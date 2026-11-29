@@ -1,0 +1,1266 @@
+{
+ "ref": "Arakhin 12",
+ "date": "2026-11-29",
+ "he": {
+  "overview": "הדף מסיים את הבעיה אם נסכים הבאים בפני עצמם טעונים שירה, ועוסק בשאלת השירה שנאמרה במוצאי שבת (״וישב עליהם את אונם״). בהמשך עוברת הגמרא לדברי רבי יוסי שבית ראשון חרב במוצאי שביעית ומברר את חשבון הגלויות והיובל לפי יחזקאל. בעמוד ב׳ היא בוחנת את חורבן בית שני לפי רבי יהודה ורבנן, ואת שנות סנחריב. הראשונים והאחרונים דנים בשאלות השירה, בחשבון השנים ובדעת הרמב״ם והתוספות.",
+  "title": "סיכום — ערכין י״ב"
+ },
+ "en": {
+  "overview": "The daf concludes the question whether libations that come on their own require song, and takes up the song said after Shabbat ('He shall bring upon them their iniquity'). It then turns to R. Yosei's statement that the First Temple was destroyed at the end of a Sabbatical year, and works out the count of exiles and the Jubilee according to Ezekiel. On amud b it examines the destruction of the Second Temple according to R. Yehuda and the Sages, and the years of Sennacherib. The Rishonim and Acharonim discuss the questions of song, the count of years, and the views of the Rambam and Tosafot.",
+  "title": "Summary — Arakhin 12"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "נסכים הבאים בפני עצמן"
+   ],
+   "he": {
+    "term": "נסכים הבאים בפני עצמם",
+    "explanation": "נסכים שמוקרבים בנפרד מהזבח שלהם, כגון שהקריבו קרבן ציבור ביום אחד והנסכים נתאחרו ליום אחר. הגמרא שואלת אם אומרים עליהם שירה."
+   },
+   "en": {
+    "term": "Libations that come on their own",
+    "explanation": "Libations offered separately from their sacrifice, for example when the communal offering was brought one day and the libations were delayed to another. The Gemara asks whether song is said over them."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 12a:1:1",
+    "quote": "ולא הביאו נסכים עמו והביאום למחר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "על אכילה ושתיה"
+   ],
+   "he": {
+    "term": "אכילה ושתייה",
+    "explanation": "הצד השני בבעיה: השירה נאמרת על אכילה ושתייה גם יחד, כלומר קרבן יחד עם נסכיו, ולא על שתייה בלבד."
+   },
+   "en": {
+    "term": "Eating and drinking",
+    "explanation": "The second side of the question: song is said over eating and drinking together, that is, the offering together with its libations, and not over drinking alone."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 12a:1:2",
+    "quote": "אכילה ושתיה - קרבן ונסכים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 4,
+   "anchors": [
+    "אילייא"
+   ],
+   "he": {
+    "term": "אילייא בעלמא",
+    "explanation": "קינה או יללה. הגמרא אומרת שהפסוק ״וישב עליהם את אונם״ נפל בפיהם כקינה בעלמא ולא נאמר כשירת היום."
+   },
+   "en": {
+    "term": "Ilya be'alma (a mere lament)",
+    "explanation": "A lament or wail. The Gemara says the verse 'He shall bring upon them their iniquity' simply fell into their mouths as a lament and was not said as the song of the day."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Taanit 29a:12:4",
+    "quote": "אילייא קינה שכן תרגום יונתן בן עוזיאל"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "נפיק מינה חורבא",
+    "נפיק מיניה חורבא",
+    "חורבא"
+   ],
+   "he": {
+    "term": "נפיק מיניה חורבא",
+    "explanation": "״ייצא ממנו חורבן״ – מסקנה שגויה שעלולה לצאת מהסברה הזו, שיאמרו שכל הנסכים הם רשות."
+   },
+   "en": {
+    "term": "Nafik minei chorba",
+    "explanation": "'A ruin would come of it' – a mistaken conclusion that might follow from this reasoning, that people would say all libations are optional."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 12a:5:1",
+    "quote": "דאתי למימר כי היכי דנסכים הבאים בפני עצמן רשות"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "בעשור לחדש"
+   ],
+   "he": {
+    "term": "ראש השנה בעשור לחדש",
+    "explanation": "בפסוק ביחזקאל ״בראש השנה בעשור לחדש״ – הגמרא דורשת שזו שנת היובל, שבה תוקעים ביום הכיפורים."
+   },
+   "en": {
+    "term": "New Year on the tenth of the month",
+    "explanation": "In Ezekiel's verse 'at the head of the year, on the tenth of the month', the Gemara expounds that it is the Jubilee year, when the shofar is blown on Yom Kippur."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 12a:7:2",
+    "quote": "אלמא שנת היובל הוה בשנת י\"ד לחורבן הבית"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 10,
+   "anchors": [
+    "גלו בשבע"
+   ],
+   "he": {
+    "term": "גלו בשבע, גלו בשמונה",
+    "explanation": "הגלות של יכניה בשנה השביעית לכיבוש יהויקים, שהיא שמינית לנבוכדנצר, שני מונים של אותה שנה."
+   },
+   "en": {
+    "term": "'Exiled in seven, exiled in eight'",
+    "explanation": "The exile of Jeconiah in the seventh year of Jehoiakim's conquest, which is the eighth year of Nebuchadnezzar – two counts of the same year."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 12a:10:4",
+    "quote": "שאותה גלות היתה בשנה שמינית למלכות נבוכדנצר"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 4,
+   "anchors": [
+    "שנת חמשים עולה לכאן ולכאן"
+   ],
+   "he": {
+    "term": "שנת חמישים עולה לכאן ולכאן",
+    "explanation": "שיטת רבי יהודה: שנת החמישים נחשבת גם שנת היובל וגם שנה ראשונה של השבוע הבא."
+   },
+   "en": {
+    "term": "The fiftieth year counts for both",
+    "explanation": "R. Yehuda's view: the fiftieth year counts both as the Jubilee year and as the first year of the next Sabbatical cycle."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 12b:2",
+    "quote": "ליובל ולמנותה שנה ראשונה של שבוע הבא"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    2
+   ],
+   "he": {
+    "title": "נסכים הבאים בפני עצמם – האם טעונים שירה",
+    "gemara": "הגמרא שואלת האם נסכים שבאים לבדם, בלא זבח, טעונים שירה. מצד אחד אמר רבי יונתן שאין אומרים שירה אלא על היין; ומצד שני אפשר שהשירה נאמרת על האכילה והשתייה יחד, ולא על השתייה לבדה. הגמרא מנסה להביא ראיה מדברי רבי יוסי במשנה (מגלגלין זכות ליום זכאי).",
+    "halakha": "הרמב״ם פוסק במשנה תורה שנסכים הבאים בפני עצמם אין אומרים עליהם שירה."
+   },
+   "en": {
+    "title": "Nesachim that come on their own – do they require song?",
+    "gemara": "The Gemara asks whether libations that come by themselves, without an animal offering, require the Levites' song. On one side, Rabbi Yonatan taught that song is said only over wine; on the other, perhaps song is said over eating and drinking together, and not over drinking alone. The Gemara tries to bring proof from R. Yosei's statement in the Mishnah (that merit is rolled onto a day of merit).",
+    "halakha": "The Rambam rules in the Mishneh Torah that libations that come by themselves have no song said over them."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:1:1",
+     "quote": "ולא הביאו נסכים עמו והביאום למחר",
+     "he": "רש״י מפרש: נסכים הבאים בפני עצמם הם כשהביאו קרבן ציבור היום בלא נסכים והביאו את הנסכים למחר.",
+     "en": "Rashi explains that libations that come on their own are those where a communal offering was brought today without its libations, and the libations were brought the next day."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:1:2",
+     "quote": "אכילה ושתיה - קרבן ונסכים",
+     "he": "רש״י מפרש ״אכילה ושתייה״ – קרבן ונסכים.",
+     "en": "Rashi explains 'eating and drinking' as the offering and its libations."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:1",
+     "quote": "האומר הרי עלי יין לא יפחות מג' לוגין",
+     "he": "רבינו גרשום מביא את הסוגיה במנחות לגבי נסכים שבאים בפני עצמם: האומר ״הרי עלי יין״ לא יפחות משלושה לוגין.",
+     "en": "Rabbeinu Gershom cites the passage in Menachot about libations that come on their own: one who says 'I take upon myself wine' brings no less than three log."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:2",
+     "quote": "על אכילה ושתיה דמזבח על זבח הקרב עם נסכיו",
+     "he": "רבינו גרשום מפרש את הצד השני של הספק: שמא השירה נאמרת על אכילה ושתייה של המזבח, על זבח הקרב עם נסכיו.",
+     "en": "Rabbeinu Gershom explains the second side of the doubt: perhaps song is said over the altar's 'eating and drinking', over an offering that comes together with its libations."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12a:1:1",
+     "quote": "נסכים מקרבן ציבור שלא הקריבו ביומו ולמחר מקריבין",
+     "he": "תוספות מפרשים שהכוונה לנסכים של קרבן ציבור שלא הוקרבו ביומו ומקריבים אותם למחר, ולא למנחת נסכים שהתנדב אדם.",
+     "en": "Tosafot explain that this means libations of a communal offering that were not offered that day and are offered the next day, and not a voluntary meal-offering of libations."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Rosh Hashanah 30b:6:1",
+     "quote": "נראה לי דלכתחלה יש להביא נסכים עם הזבח",
+     "he": "בתוספות ראש השנה מובא שלכתחילה יש להביא את הנסכים עם הזבח, כדי שלא יתבטלו השירה והלוויים.",
+     "en": "In Tosafot on Rosh Hashanah it is stated that, ab initio, the libations should be brought together with the offering, so that the song is not lost."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 6:8",
+     "quote": "וְכֵן נְסָכִים הַבָּאִין בִּפְנֵי עַצְמָן אֵין אוֹמְרִין עֲלֵיהֶן שִׁירָה",
+     "he": "הרמב״ם פוסק שנסכים הבאים בפני עצמם אין אומרים עליהם שירה.",
+     "en": "The Rambam rules that libations that come on their own have no song said over them."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Vessels of the Sanctuary and Those Who Serve Therein 3:2",
+     "quote": "אֵין אוֹמְרִין עֲלֵיהֶן שִׁירָה",
+     "he": "גם בהלכות כלי המקדש כותב הרמב״ם שעל עולות נדבה של הציבור ועל נסכים הבאים בפני עצמם אין אומרים שירה.",
+     "en": "Also in the laws of the Temple vessels the Rambam writes that no song is said over communal voluntary burnt-offerings or libations that come on their own."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 299:1:3",
+     "quote": "ופסקה הר\"מ פ\"ג מהכה\"מ לקולא דאין אומרים שירה",
+     "he": "המנחת חינוך מציין שהבעיה לא נפשטה, והרמב״ם פסק לקולא שאין אומרים שירה.",
+     "en": "The Minchat Chinukh notes that the question was left unresolved and the Rambam ruled leniently, that no song is said."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 299:1:3",
+     "quote": "ונ\"ל ברור דהאבעיא דכאן הוא רק ביינות לבדם",
+     "he": "המנחת חינוך מחדש שהספק כאן הוא רק ביין לבדו; אבל כשמביאים את המנחה עם היין יש אכילה ושתייה.",
+     "en": "The Minchat Chinukh suggests that the doubt here is only about wine alone; but where the meal-offering is brought with the wine there is eating and drinking."
+    },
+    {
+     "who": {
+      "he": "פרישה",
+      "en": "Prisha"
+     },
+     "ref": "Prisha, Orach Chayim 133:9:1",
+     "quote": "גם אם מביא למחר מיבעיא לן התוס' אם טעונין שירה",
+     "he": "הפרישה מביא את דברי התוספות שאם מביא נסכים למחר הדבר נשאר בספק האם טעונים שירה.",
+     "en": "The Prisha cites Tosafot, that if the libations are brought the next day it remains in doubt whether they require song."
+    },
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Sacrificial Procedure 2:12:3",
+     "quote": "ולפענ\"ד זה אינו דדברי התוס' מיושבים היטיב בסברא",
+     "he": "בעל הר המוריה דוחה את ההבנה שהרמב״ם חולק על התוספות, וסובר שדברי התוספות מיושבים בסברא.",
+     "en": "The author of Har HaMoriyah rejects the reading that the Rambam disputes Tosafot, holding that Tosafot's words are well settled by reasoning."
+    },
+    {
+     "who": {
+      "he": "אור שמח",
+      "en": "Ohr Sameach"
+     },
+     "ref": "Ohr Sameach on Mishneh Torah, Paschal Offering 1:12:1",
+     "quote": "דנסכים הבאין בפני עצמן אינן טעונין שירה",
+     "he": "האור שמח מציין שרבינו פסק שנסכים הבאים בפני עצמם אינם טעונים שירה, כפי שנשאל בגמרא בערכין.",
+     "en": "The Ohr Sameach notes that the Rambam ruled that libations that come on their own do not require song, as the Gemara in Arakhin asks."
+    },
+    {
+     "who": {
+      "he": "רשימות שיעורים",
+      "en": "Reshimot Shiurim"
+     },
+     "ref": "Reshimot Shiurim on Berakhot 14a:14",
+     "quote": "דמכיון דדין שירה על היין הוי קיום בהקרבת הקרבן",
+     "he": "הרב סולובייצ'יק מסביר שלדעת המסתפק שאין שירה בנסכים בפני עצמם, השירה על היין היא קיום בהקרבת הקרבן עצמו.",
+     "en": "Reshimot Shiurim explains that on the view that there is no song on libations alone, the song over the wine is part of the fulfillment of offering the sacrifice itself."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    3,
+    5
+   ],
+   "he": {
+    "title": "״האי שירה מאי עבידתיה״ – שירת יום ראשון ומוצאי שבת",
+    "gemara": "הגמרא שואלת על מה נאמרה השירה בברייתא: על עולת חובה (והרי בי״ז בתמוז בטל התמיד), על עולת נדבה (שאינה טעונה שירה), ואם כן על נסכים. רבא או רב אשי דוחה: השירה היא של היום, וקללה ״וישב עליהם את אונם״ היא משירת יום רביעי, ולכן ״אילייא בעלמא״ הוא שנפל בפיהם. כשנשאלת קושיית ״עומדים על דוכנן״ עונה הגמרא כריש לקיש שאומר שירה שלא על הקרבן, ומקשה: אם כן נאמר כן גם בנסכים – ״נפיק מיניה חורבא״.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "\"What is this song doing here?\" – the song of Sunday and after the Sabbath",
+    "gemara": "The Gemara asks over what offering the song of the baraita was said: a obligatory burnt-offering (but on the 17th of Tammuz the daily offering was cancelled), a voluntary burnt-offering (which needs no song), and so apparently libations. Rava, or Rav Ashi, rejects this: the song was that of the day, and 'He shall bring upon them their iniquity' belongs to Wednesday's song, so it was merely a lament that fell into their mouths. To the difficulty 'they stood on their platform' the Gemara answers like Reish Lakish, that one may say song without a sacrifice, and asks: then say it for libations too – 'a ruin would come of it'.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:3",
+     "quote": "והתני רב מרי על עולותיכם",
+     "he": "רבינו גרשום מציין שהגמרא מביאה את דברי רב מרי על הפסוק ״על עולותיכם״ כדי להוכיח שעולת נדבה אינה טעונה שירה.",
+     "en": "Rabbeinu Gershom points to the teaching of Rav Mari on the verse 'over your burnt-offerings', which shows that a voluntary burnt-offering needs no song."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:3:1",
+     "quote": "דאין עולת נדבה טעונה שיר שהרי אין זמנה קבוע",
+     "he": "רש״י מפרש שעולת נדבה אינה טעונה שיר כי אין זמנה קבוע.",
+     "en": "Rashi explains that a voluntary burnt-offering needs no song because its time is not fixed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:4:1",
+     "quote": "דלשם שירה אמרו באחד בשבת",
+     "he": "רש״י מפרש ״ותסברא״: האם סבור אתה שלשם שירה אמרו את הפסוק ביום ראשון בשבת?",
+     "en": "Rashi explains 'do you think so?': do you think they said that verse for the sake of song on the first day of the week?"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Taanit 29a:12:4",
+     "quote": "אילייא קינה שכן תרגום יונתן בן עוזיאל",
+     "he": "רש״י במסכת תענית מפרש ״אילייא״ – קינה, כפי שתרגם יונתן בן עוזיאל, ושהפסוק נפל בפיהם כקינה.",
+     "en": "Rashi in Taanit explains 'ilya' as a lament, as Yonatan ben Uziel translates it, and that the verse simply fell into their mouths as a lament."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12a:4:1",
+     "quote": "ואי נמי נסכים הבאים בפני עצמן טעונים שירה היינו שיר של יום",
+     "he": "תוספות מסבירים שגם אם נסכים הבאים בפני עצמם טעונים שירה, הכוונה לשיר של יום המובא, ולא לשיר שהיה ראוי ביום הבאת הקרבן.",
+     "en": "Tosafot explain that even if libations coming on their own require song, it means the song of the day on which they are brought, and not the song that was due on the day the offering was brought."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:4",
+     "quote": "כיון דאי בעי מצי למימר שירה שלא על הקרבן לימא נמי אנסכים",
+     "he": "רבינו גרשום מפרש את הקושיה: אם אפשר לומר שירה שלא על הקרבן, יש לומר שירה גם על נסכים בלבד.",
+     "en": "Rabbeinu Gershom explains the challenge: if one may say song apart from the sacrifice, let it be said over libations alone too."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:5:1",
+     "quote": "דאתי למימר כי היכי דנסכים הבאים בפני עצמן רשות",
+     "he": "רש״י מפרש ״נפיק מיניה חורבא״: יבואו לומר שכשם שנסכים בפני עצמם רשות, גם נסכים הבאים עם הקרבן רשות.",
+     "en": "Rashi explains 'a ruin would come of it': people would say that just as libations on their own are optional, so are libations that come with the sacrifice."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:5",
+     "quote": "דסברי דדינא דנסכין לא מצו קריבי אלא ע\"י שיר",
+     "he": "רבינו גרשום מסביר שהחשש הוא שיסברו שדין הנסכים הוא שאינם קרבים אלא על ידי שיר, וכשאין לוויים לא יקריבו.",
+     "en": "Rabbeinu Gershom explains the concern: they would think the law of libations is that they are offered only through song, and so without Levites they would not offer them."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מתנות כהונה",
+      "en": "Matnot Kehunah"
+     },
+     "ref": "Matnot Kehunah on Esther Rabbah 4:12:8",
+     "quote": "ליילל ולקונן כדאמרינן פרק",
+     "he": "המתנות כהונה מפרש ״אילייה״ כלשון יללה וקינה, ומביא את הגמרא בפרק שני של ערכין.",
+     "en": "The Matnot Kehunah explains 'iliya' as wailing and lamenting, citing the Gemara in the second chapter of Arakhin."
+    },
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Taanit 29a:3",
+     "quote": "הם תלמוד ערוך בערכין דף",
+     "he": "הפתח עינים מציין שדברי רבינו יצחק בתוספות הם גמרא מפורשת בערכין, ושואל מה בא לחדש.",
+     "en": "The Petach Einayim notes that the words of Rabbeinu Yitzchak in Tosafot are explicit Gemara in Arakhin, and asks what he comes to add."
+    },
+    {
+     "who": {
+      "he": "כסא רחמים",
+      "en": "Kisse Rahamim"
+     },
+     "ref": "Kisse Rahamim on Tractate Soferim 18:1:2",
+     "quote": "אמר אומרים שיר בלא נסכים",
+     "he": "הכסא רחמים מביא את הירושלמי בתענית שבו נחלקו רבי יוחנן וריש לקיש האם אומרים שיר בלא נסכים.",
+     "en": "The Kisse Rahamim cites the Yerushalmi in Taanit, where R. Yochanan and Reish Lakish differ over whether song is said without libations."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    7,
+    9
+   ],
+   "he": {
+    "title": "״בעשור לחדש״ – חורבן בית ראשון ושנת היובל",
+    "gemara": "הגמרא שואלת על דברי רבי יוסי שבית ראשון חרב במוצאי שביעית: מהו הפסוק ביחזקאל ״בעשרים וחמש שנה לגלותנו, בראש השנה בעשור לחדש, בארבע עשרה שנה אחר אשר הוכתה העיר״ – ועל כך נאמר ״הוי אומר זה יובל״. אם החורבן היה ביום ראשון בשבוע, הרי מהחורבן עד היובל הם חמש עשרה שנה. רבינא מתרץ: ארבע עשרה שנה אחר השנה שהוכתה בה העיר.",
+    "halakha": "לדברי הטור והשולחן ערוך על פי ראשונים, נוהגים להדליק נר ביום הכיפורים ולומר כל נדרי, והדבר מובא כאן על בסיס זהות יום הכיפורים כראש השנה של יובל."
+   },
+   "en": {
+    "title": "'On the tenth of the month' – the destruction of the First Temple and the Jubilee year",
+    "gemara": "The Gemara asks about R. Yosei's claim that the First Temple was destroyed at the end of a Sabbatical year, citing Ezekiel: 'In the twenty-fifth year of our exile, at the head of the year, on the tenth of the month, in the fourteenth year after the city was struck'. Which year has its New Year on the tenth of the month? 'That is the Jubilee.' If the destruction fell on the first of the cycle, it is fifteen years from the destruction to the Jubilee. Ravina answers: fourteen years after the year in which the city was struck.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:6",
+     "quote": "לגלות יכניה ארבע עשרה שנה אחרי אשר הוכתה העיר לגלות צדקיה",
+     "he": "רבינו גרשום מפרש: עשרים וחמש שנה לגלות יכניה, וארבע עשרה שנה אחרי הכאת העיר בגלות צדקיה.",
+     "en": "Rabbeinu Gershom explains: twenty-five years to the exile of Jeconiah, and fourteen years after the city was struck in the exile of Zedekiah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:7",
+     "quote": "אלמא בשנת י\"ד יובל הוא",
+     "he": "רבינו גרשום מסביר שמצאנו ראש שנה שבעשור לחדש רק ביובל ביום הכיפורים; אם כן בשנה הארבע עשרה היה יובל.",
+     "en": "Rabbeinu Gershom explains that a New Year on the tenth of the month is found only in the Jubilee, on Yom Kippur; so the fourteenth year was a Jubilee."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:7:2",
+     "quote": "אלמא שנת היובל הוה בשנת י\"ד לחורבן הבית",
+     "he": "רש״י מפרש שמהפסוק עולה שהיובל היה בשנה הארבע עשרה לחורבן הבית.",
+     "en": "Rashi explains that from the verse it emerges that the Jubilee fell in the fourteenth year after the destruction of the Temple."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:8",
+     "quote": "ולא איקלע יובל עד שנת ט\"ו",
+     "he": "רבינו גרשום מסביר את הקושיה: אילו חרב הבית ביום ראשון בשבוע, היובל לא היה מגיע עד שנה חמש עשרה.",
+     "en": "Rabbeinu Gershom explains the difficulty: if the Temple was destroyed on the first year of the cycle, the Jubilee would not arrive until the fifteenth year."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:9:1",
+     "quote": "וכי חשבת ט\"ו שנים משנת היובל למפרע משכחת חורבן במוצאי שביעית",
+     "he": "רש״י מסביר: כשסופרים חמש עשרה שנה אחורה משנת היובל מוצאים חורבן במוצאי שביעית, בשנת שלושים ושש ליובל.",
+     "en": "Rashi explains: counting fifteen years back from the Jubilee year one finds the destruction at the end of a Sabbatical year, in year thirty-six of the Jubilee cycle."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12a:9:1",
+     "quote": "בשנת ט\"ו לחורבן אז היה יובל",
+     "he": "תוספות מבארים את דברי רבינא: בארבע עשרה אחרי השנה שהוכתה, כלומר בשנה החמש עשרה לחורבן היה יובל.",
+     "en": "Tosafot explain Ravina: fourteen after the year in which it was struck, that is, in the fifteenth year from the destruction there was a Jubilee."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Ezekiel 40:1:1",
+     "quote": "שֶׁחָרַב הַבַּיִת בִּשְׁנַת שְׁלֹשִׁים וָשֵׁשׁ בַּיּוֹבֵל",
+     "he": "רש״י ביחזקאל מביא את הגמרא בערכין ומסביר שהבית חרב בשנת שלושים ושש ליובל.",
+     "en": "Rashi on Ezekiel cites the Gemara in Arakhin and explains that the Temple was destroyed in year thirty-six of the Jubilee cycle."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Zevachim 118b:18:1",
+     "quote": "איזה היא שנה שראש השנה בעשור לחדש הוי אומר זה יובל",
+     "he": "רש״י במסכת זבחים מזכיר שדרשו בערכין שהשנה שראש השנה בעשור לחדש היא היובל.",
+     "en": "Rashi in Zevachim recalls that in Arakhin they expounded that the year whose New Year is on the tenth of the month is the Jubilee."
+    },
+    {
+     "who": {
+      "he": "אור זרוע",
+      "en": "Ohr Zarua"
+     },
+     "ref": "Ohr Zarua, Volume II 277:5",
+     "quote": "ואומר ר\"ת דהיינו מה שאנו מתפללין כל נדרי בערב יום הכפורים",
+     "he": "האור זרוע מביא את רבנו תם שמסביר על פי הסוגיה שבערכין, שיום הכיפורים נקרא ראש השנה, מדוע אומרים כל נדרי בערב יום הכיפורים.",
+     "en": "The Ohr Zarua cites Rabbeinu Tam, who on the basis of the passage in Arakhin that Yom Kippur is called 'Rosh HaShanah', explains why we pray Kol Nidrei on the eve of Yom Kippur."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Orach Chayim 610:4:1",
+     "quote": "איזה הוא ר\"ה שהיא בעשור לחדש זה יום הכפורים",
+     "he": "הבית יוסף מביא את הגמרא בפרק שני של ערכין לביאור המנהג להדליק נרות בבתי כנסת ביום הכיפורים.",
+     "en": "The Beit Yosef cites the Gemara in the second chapter of Arakhin to explain the custom of lighting candles in synagogues on Yom Kippur."
+    },
+    {
+     "who": {
+      "he": "כף החיים",
+      "en": "Kaf HaChayim"
+     },
+     "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 610:22:1",
+     "quote": "לפי שהוא גמר דין כדכתיב בעשרים וחמש שנה לגלותינו",
+     "he": "הכף החיים מביא את הסבר המרדכי למנהג נר לכל אחד ביום הכיפורים, על פי הפסוק ביחזקאל.",
+     "en": "The Kaf HaChayim brings the Mordechai's explanation for the custom of a candle for each person on Yom Kippur, based on the verse in Ezekiel."
+    },
+    {
+     "who": {
+      "he": "ביאור הגר״א",
+      "en": "Beur HaGra"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Orach Chayim 619:1:2",
+     "quote": "משום דראב\"י בפ\"ג דנדרים ויה\"כ נקרא ר\"ה",
+     "he": "הגר״א מסביר את הנוסח של כל נדרי לשיטת רבנו תם: משום שיום הכיפורים נקרא ראש השנה, כמו שנאמר בערכין.",
+     "en": "The Gra explains the Kol Nidrei text according to Rabbeinu Tam: because Yom Kippur is called Rosh HaShanah, as stated in Arakhin."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Rosh Hashanah 34a:3",
+     "quote": "דביובל הוה ר\"ה בעשור לחדש",
+     "he": "הרש״ש מביא שביובל היה ראש השנה בעשור לחדש, כדאמרינן בערכין.",
+     "en": "The Rashash notes that in the Jubilee the New Year fell on the tenth of the month, as stated in Arakhin."
+    },
+    {
+     "who": {
+      "he": "עץ יוסף",
+      "en": "Etz Yosef"
+     },
+     "ref": "Etz Yosef on Vayikra Rabbah 20:4:15",
+     "quote": "ובספר א\"א כתב דבערכין אמרינן דיוה\"כ נקרא ראש השנה",
+     "he": "בעל עץ יוסף מציין שבערכין אמרו שיום הכיפורים נקרא ראש השנה.",
+     "en": "The Etz Yosef notes that in Arakhin they said Yom Kippur is called Rosh HaShanah."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 12a:2",
+     "quote": "ר\"ל עם שנת החורבן",
+     "he": "היעב״ץ מתקן ברש״י: ״לבהדה״ – כלומר עם שנת החורבן.",
+     "en": "The Ya'avetz corrects Rashi's text: 'together with' – that is, together with the year of the destruction."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    10,
+    16
+   ],
+   "he": {
+    "title": "חשבון הגלויות – ״גלו בשבע, גלו בשמונה״",
+    "gemara": "אם מחשבים ארבע עשרה שנה אחרי שנה שהוכתה העיר, מגיעים לעשרים ושש ולא עשרים וחמש כפי שכתוב ביחזקאל. הגמרא מנסה לחשב מהגלות בשנה השביעית (גלות יכניה) ועד השנה הי״ח (גלות צדקיהו), ומקשה גם על רבינא. מתרץ רבינא: ״מי סברת שלוש גליות הוו״ – הגלות ״בשבע״ ו״בשמונה״ הן גלות אחת, וכן ״בי״ח״ ו״בי״ט״, ולכן יש רק שתי גליות.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Counting the exiles – \"they were exiled in the seventh, in the eighth\"",
+    "gemara": "If one counts fourteen years after the year the city was struck, one reaches twenty-six and not the twenty-five written in Ezekiel. The Gemara tries to count from the exile in year seven (Jeconiah's) up to year eighteen (Zedekiah's), and also challenges Ravina. Ravina answers: 'Do you think there were three exiles?' – 'the seventh' and 'the eighth' are one exile, and likewise 'the eighteenth' and 'the nineteenth', so there were only two.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:10:1",
+     "quote": "דבשנת ט\"ו לחורבן הוי ההיא נבואה כ\"ו לגלות יהויכין הואי",
+     "he": "רש״י מפרש: אם הנבואה הייתה בשנת חמש עשרה לחורבן, הרי היא שנת עשרים ושש לגלות יהויכין.",
+     "en": "Rashi explains: if the prophecy was in the fifteenth year after the destruction, it was year twenty-six of Jehoiachin's exile."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:11:1",
+     "quote": "והיא היתה חרבות ירושלים והיא היתה שנת י\"ח לכיבוש יהויקים והיא שנת י\"ט לנבוכדנצר",
+     "he": "רש״י מסביר שהגלות בי״ח עם צדקיהו הייתה חורבן ירושלים, שנת י״ח לכיבוש יהויקים ושנת י״ט לנבוכדנצר.",
+     "en": "Rashi explains that the exile in year eighteen with Zedekiah was the destruction of Jerusalem, year eighteen of the conquest of Jehoiakim and year nineteen of Nebuchadnezzar."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:13:3",
+     "quote": "האי דקאמר יחזקאל בעשרים וחמש לגלותנו",
+     "he": "רש״י מציין שקושיית הגמרא ״אלא מאי אית לך למימר״ היא על דברי יחזקאל ״בעשרים וחמש לגלותנו״.",
+     "en": "Rashi indicates that 'what do you have to say?' refers to Ezekiel's words 'in the twenty-fifth year of our exile'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12a:15:1",
+     "quote": "דחד גלות הוה דבשמונה עשר לכיבוש יהויקים הוו חרבות ירושלים",
+     "he": "רש״י מסביר שהגמרא מתרצת שהיתה גלות אחת בלבד: בשמונה עשרה לכיבוש יהויקים נחרבה ירושלים.",
+     "en": "Rashi explains that the Gemara answers there was only one exile: in year eighteen of the conquest of Jehoiakim Jerusalem was destroyed."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12a:10:1",
+     "quote": "הרג יהויקים והמליך יהויכין בנו ג' חדשים",
+     "he": "תוספות מסבירים: באותה שנה הרג נבוכדנצר את יהויקים והמליך את יהויכין בנו שלושה חודשים, ואז הגלה אותו לבבל.",
+     "en": "Tosafot explain: in that year Nebuchadnezzar killed Jehoiakim and made his son Jehoiachin king for three months, and then exiled him to Babylon."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12a:12:1",
+     "quote": "אלא קים ליה דאינו כן דהגלות היה באותה שנה שנמנית ליהויקים",
+     "he": "תוספות מבארים שלא ניתן לומר ששנת הגלות היא שנה ראשונה לצדקיהו, כי הגלות הייתה באותה שנה שנמנית ליהויקים, ולכן יש אחת עשרה שנה.",
+     "en": "Tosafot explain that one cannot say the year of the exile was Zedekiah's first year, since the exile was in the year counted to Jehoiakim, so there are eleven years."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12a:13:1",
+     "quote": "ואין להקפיד דסוגיא בעלמא הוא ולמסקנא ניחא",
+     "he": "תוספות מעירים שאין להקפיד על הקושיה, כי זו סוגיה בעלמא, ולמסקנה הדברים מיושבים.",
+     "en": "Tosafot remark that one need not be exacting about the challenge, as it is only a passing give-and-take and by the conclusion things are settled."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:12",
+     "quote": "לאחר ז' שנים שגלה יהויקים",
+     "he": "רבינו גרשום מפרש ״גלו בשבע, גלו בשמונה״: לאחר שבע שנים שגלה יהויקים גלה יחזקאל.",
+     "en": "Rabbeinu Gershom explains 'exiled in the seventh, exiled in the eighth': after seven years of Jehoiakim's exile Ezekiel was exiled."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:16",
+     "quote": "לא הוו אלא שתי גליות",
+     "he": "רבינו גרשום מסביר שמשב ועד י״ח ומשב ועד י״ט אינן אלא שתי גליות, כי ״בז׳״ ו״בח׳״ הן שנה אחת.",
+     "en": "Rabbeinu Gershom explains that 'from seven to eighteen' and 'from seven to nineteen' are only two exiles, since 'seven' and 'eight' are one year."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12a:17",
+     "quote": "ולא הוו אלא ב' גליות",
+     "he": "רבינו גרשום מסכם שבין גלות יהויכין לגלות צדקיה לא היו אלא אחת עשרה שנה.",
+     "en": "Rabbeinu Gershom sums up that between the exile of Jehoiachin and that of Zedekiah there were only eleven years."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Ezekiel 1:2:1",
+     "quote": "הִיא הַשָּׁנָה הַחֲמִישִׁית לְגָלוּת הַמֶּלֶךְ יוֹיָכִין",
+     "he": "רש״י ביחזקאל מחשב את שנות היובל וגלות יכניה כדי להתאים את השנים, ומביא את הסוגיה.",
+     "en": "Rashi on Ezekiel reckons the years of the Jubilee and of Jeconiah's exile to make the dates fit, and cites our passage."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Haggai 1:2:1",
+     "quote": "אֲבָל בִּנְיַן הַבַּיִת נִתְלָה בְּחֻרְבּוֹת יְרוּשָׁלַיִם שֶׁבִּימֵי צִדְקִיָּהוּ",
+     "he": "רש״י בחגי מסביר שבניין הבית נתלה בחורבן ירושלים שבימי צדקיהו.",
+     "en": "Rashi on Haggai explains that the rebuilding of the Temple depended on the destruction of Jerusalem in the days of Zedekiah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 12a:3",
+     "quote": "משתא דגלו כצ\"ל",
+     "he": "היעב״ץ מתקן בלשון רש״י: ״משתא דגלו״.",
+     "en": "The Ya'avetz corrects Rashi's text to read 'from the year they were exiled'."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 12a:6",
+     "quote": "מכדי גלות בי\"ט כצ\"ל",
+     "he": "היעב״ץ מתקן גם כאן: ״מכדי גלות בי״ט״ בגירסת רש״י.",
+     "en": "The Ya'avetz also corrects the reading of Rashi here: 'since the exile was in year nineteen'."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 12a:1",
+     "quote": "שהרי נ\"נ לא מלך אלא בד' למלכות יהויקים",
+     "he": "הרש״ש מעיר שנבוכדנצר לא מלך אלא בשנה הרביעית למלכות יהויקים.",
+     "en": "The Rashash remarks that Nebuchadnezzar did not reign until Jehoiakim's fourth year."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 12a:2",
+     "quote": "כי לפ\"ד הגלהו לבבל בשנת יו\"ד למלכו והוא שנת ג' למרדו",
+     "he": "הרש״ש מביא את הרד״ק שלפיו הגלהו לבבל בשנת העשירית למלכו.",
+     "en": "The Rashash cites Radak, according to whom he was exiled to Babylon in the tenth year of his reign."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Torah, Deuteronomy 11:17:4",
+     "quote": "גלו בשנת שבע לנבוכדנצר",
+     "he": "הצפנת פענח מציין שהספרי מביא ״גלו בשנת שבע לנבוכדנצר״ וכן בגמרא בערכין.",
+     "en": "The Tzafnat Pa'neach notes the Sifrei's 'they were exiled in the seventh year of Nebuchadnezzar' and our Gemara in Arakhin."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    3,
+    4
+   ],
+   "he": {
+    "title": "חורבן בית שני במוצאי שביעית – שיטת רבי יהודה",
+    "gemara": "הגמרא שואלת: חורבן בית שני במוצאי שביעית – כיצד? בית שני עמד ארבע מאות ועשרים שנה, ארבע מאות הן שמונה יובלות, ארבע עשרה הן שני שבועות, ונשארו שש – הוה ליה בשיתא בשבוע. מתרצת הגמרא: זו שיטת רבי יהודה, שאמר ״שנת חמישים עולה לכאן ולכאן״, ולכן מביאים שמונה משמונה יובלות ושש, והם ארבע עשרה, ונמצא שבמוצאי שביעית חרב.",
+    "halakha": "הרא״ש מביא את דברי רב הונא בריה דרב יהושע, ומכך הוכחה שההלכה כרבי יהודה."
+   },
+   "en": {
+    "title": "The destruction of the Second Temple at the end of a Sabbatical year – R. Yehuda's view",
+    "gemara": "The Gemara asks how the Second Temple's destruction can have been at the end of a Sabbatical year. The Second Temple stood 420 years; 400 is eight Jubilees, fourteen is two Sabbatical cycles, and six remain – so it falls in the sixth year of the cycle. The Gemara answers: this is R. Yehuda, who said 'the fiftieth year counts for both', so one takes eight from eight Jubilees and these six, making fourteen, and so the destruction was at the end of a Sabbatical year.",
+    "halakha": "The Rosh cites Rav Huna son of Rav Yehoshua and from this derives that the halakha follows R. Yehuda."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12b:3:1",
+     "quote": "שלמין לבד שנה שחרב בו",
+     "he": "רש״י מפרש ״ארבע מאה ועשרים״: שנים שלמות, לא כולל השנה שחרב בה הבית.",
+     "en": "Rashi explains '420': complete years, not including the year in which the Temple was destroyed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12b:3:2",
+     "quote": "ובשביעית עצמה חרב",
+     "he": "רש״י מפרש ״הוה ליה בשיתא בשבוע״: כלו ארבע מאות ועשרים שנים ובשביעית עצמה חרב.",
+     "en": "Rashi explains 'it is in the sixth': 420 years were completed and it was destroyed in the seventh year itself."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12b:4:1",
+     "quote": "לר' יהודה לא הוי בכל יובל אלא מ\"ט שנים",
+     "he": "רש״י מסביר שלרבי יהודה שנת החמישים היא תחילת היובל הבא, ולכן לא הוי בכל יובל אלא תשע וארבעים שנים.",
+     "en": "Rashi explains that for R. Yehuda the fiftieth year is the start of the next Jubilee, so each Jubilee has only forty-nine years."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12b:2",
+     "quote": "ליובל ולמנותה שנה ראשונה של שבוע הבא",
+     "he": "רבינו גרשום מפרש ״עולה לכאן ולכאן״: עולה ליובל ונמנית שנה ראשונה של השבוע הבא.",
+     "en": "Rabbeinu Gershom explains 'counts for both': it counts as the Jubilee and is counted as the first year of the next cycle."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12b:3:1",
+     "quote": "והחורבן היה בשנת כ\"א",
+     "he": "תוספות מבארים שמניין ארבע מאות ועשרים כלה בשית בשבוע והחורבן היה בשנת עשרים ואחת.",
+     "en": "Tosafot explain that the count of 420 ends in the sixth year of the cycle and the destruction was in year twenty-one."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Rosh Hashanah 9a:1:3",
+     "quote": "אומר ר\"י אפ\"ה הלכה כרבי יהודה דאמר שנת החמשים עולה לכאן ולכאן",
+     "he": "רבינו יצחק בתוספות ראש השנה סובר שהלכה כרבי יהודה, ומביא ראיה מהסוגיה בעבודה זרה.",
+     "en": "Rabbeinu Yitzchak in Tosafot on Rosh Hashanah holds that the halakha follows R. Yehuda, bringing proof from the passage in Avodah Zarah."
+    },
+    {
+     "who": {
+      "he": "ספר התרומה",
+      "en": "Sefer HaTerumah"
+     },
+     "ref": "Sefer HaTerumah, Psakim 135:2",
+     "quote": "ונחשוב בכללי ביובילי ופרטי בשבועי ונשקל מכל מאה תרתין ונשדי אפרטי",
+     "he": "ספר התרומה מביא את דברי רב הונא בריה דרב יהושע לחשבון השנים בשבוע, וזה כרבי יהודה.",
+     "en": "The Sefer HaTerumah cites Rav Huna son of Rav Yehoshua on counting the years in the cycle, which follows R. Yehuda."
+    },
+    {
+     "who": {
+      "he": "רא״ש",
+      "en": "Rosh"
+     },
+     "ref": "Rosh on Avodah Zarah 1:7:1",
+     "quote": "היינו כרבי יהודה דאמר שנת חמשים עולה לכאן ולכאן",
+     "he": "הרא״ש מציין שהחשבון בעבודה זרה הוא כרבי יהודה.",
+     "en": "The Rosh notes that the reckoning in Avodah Zarah follows R. Yehuda."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Avodah Zarah 9b:1",
+     "quote": "הכי משנינן בערכין דשית שנין דסליק עזרא וקדיש לא קחשיב",
+     "he": "הרמב״ן בעבודה זרה מסביר שהסוגיה בערכין משנה שהשש שנים שעלה עזרא וקידש אינן נחשבות.",
+     "en": "The Ramban in Avodah Zarah explains that the passage in Arakhin answers that the six years until Ezra went up and sanctified are not counted."
+    },
+    {
+     "who": {
+      "he": "מאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Avodah Zarah 9b:2",
+     "quote": "ששנת החורבן נמנית עם שנות החורבן",
+     "he": "המאירי בעבודה זרה סובר, אחרי שעבר על מסכת ערכין, ששנת החורבן נמנית עם שנות החורבן.",
+     "en": "The Meiri in Avodah Zarah holds, after going through Arakhin, that the year of the destruction is counted with the years of the destruction."
+    },
+    {
+     "who": {
+      "he": "ריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Avodah Zarah 9b:3",
+     "quote": "הני תרתי מסוגיא דערכין",
+     "he": "הריטב״א מקשה על שיטה אחת בעבודה זרה משתי ראיות מסוגיית ערכין.",
+     "en": "The Ritva challenges one view in Avodah Zarah on two grounds from the passage in Arakhin."
+    },
+    {
+     "who": {
+      "he": "תוספות רי״ד",
+      "en": "Tosafot Rid"
+     },
+     "ref": "Tosafot Rid on Avodah Zarah Second Recension 8a:2",
+     "quote": "קשיא לי טובא דבמסכת ערכין בשילהי פרק שני",
+     "he": "התוספות רי״ד מקשה מאוד מהסוגיה בסוף הפרק השני של ערכין.",
+     "en": "The Tosafot Rid objects strongly from the passage at the end of the second chapter of Arakhin."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sabbatical Year and the Jubilee 10:7:1",
+     "quote": "וכרבנן דפליגי אדרבי יהודה",
+     "he": "הכסף משנה מציין שהרמב״ם פוסק כרבנן החולקים על רבי יהודה, ומביא את הסוגיות בערכין ובראש השנה.",
+     "en": "The Kessef Mishneh notes that the Rambam rules like the Sages who dispute R. Yehuda, citing the passages in Arakhin and Rosh Hashanah."
+    },
+    {
+     "who": {
+      "he": "ביאור הגר״א",
+      "en": "Beur HaGra"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 67:8",
+     "quote": "בכל הספרים ישנים ל\"ג בע\"ז ט' ב' ונטפי חד שתא",
+     "he": "הגר״א כותב שבכל הספרים הישנים אין גורסים בעבודה זרה ״ונטפי חד שתא״.",
+     "en": "The Gra writes that in all the old books the words 'let us add one year' are not in Avodah Zarah."
+    },
+    {
+     "who": {
+      "he": "דרישה",
+      "en": "Drisha"
+     },
+     "ref": "Drisha, Choshen Mishpat 67:9:1",
+     "quote": "והתוס' והרא\"ש הקשו זה אפירוש ר\"י",
+     "he": "הדרישה מביא שהתוספות והרא״ש הקשו על פירוש רבינו יצחק.",
+     "en": "The Drisha cites that Tosafot and the Rosh challenged the explanation of Rabbeinu Yitzchak."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    5,
+    8
+   ],
+   "he": {
+    "title": "חורבן בית ראשון – שבע שכבשו ושבע שחלקו, ושלוש שנים של סנחריב",
+    "gemara": "אם החורבן במוצאי שביעית, קשה לרבי יהודה בבית ראשון. הברייתא אומרת שמנו ישראל שבעה עשר יובלות מכניסתם ועד שיצאו; אינך יכול לומר שמנו משעה שנכנסו, אלא יש לצאת מהם שבע שכבשו ושבע שחילקו. לרבי יהודה היו מגיעים רק לשלוש בשבוע. מתרצת הגמרא: אותן שנים שהגלה סנחריב עד שבא ירמיה – לא חשיב להו.",
+    "halakha": "הרמב״ם כותב שישראל מנו שבעה עשר יובלות מכניסתם לארץ ועד שיצאו."
+   },
+   "en": {
+    "title": "The destruction of the First Temple – seven of conquest, seven of division, and Sennacherib's years",
+    "gemara": "If the destruction was at the end of a Sabbatical year, R. Yehuda has difficulty with the First Temple. The baraita says Israel counted seventeen Jubilees from entering the land until leaving; you cannot say they counted from the time they entered, but one removes the seven of conquest and seven of division. For R. Yehuda this would give only year three of the cycle. The Gemara answers: those years in which Sennacherib exiled them until Jeremiah returned them – he does not count them.",
+    "halakha": "The Rambam writes that Israel counted seventeen Jubilees from entering the land until they left."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12b:3",
+     "quote": "מוקמת לה בראשונה לא משכחת לה לטעמא דחרב במוצאי שביעית",
+     "he": "רבינו גרשום מסביר: אם נעמיד את דברי רבי יוסי כרבי יהודה, בבית ראשון לא נמצא שחרב במוצאי שביעית.",
+     "en": "Rabbeinu Gershom explains: if we establish R. Yosei like R. Yehuda, for the First Temple we cannot find that it was destroyed at the end of a Sabbatical year."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12b:5:2",
+     "quote": "דל ארבעים דמדבר אשתכח דנכנסו לארץ קודם בנין הבית ארבע מאות וארבעים",
+     "he": "רש״י מסביר את החשבון: מארבע מאות ושמונים מורידים ארבעים שנות המדבר, ונמצא שמהכניסה עד בניין הבית ארבע מאות וארבעים.",
+     "en": "Rashi explains the calculation: from 480 subtract the forty years in the desert, so from entering the land to building the Temple was 440."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12b:6:1",
+     "quote": "ולא מנו שמיטין ויובלות עד לאחר י\"ד",
+     "he": "רש״י מפרש שלא מנו שמיטין ויובלות עד לאחר ארבע עשרה שנה, ולכן חרב הבית בשנת שלושים ושש.",
+     "en": "Rashi explains that they did not count Sabbatical years and Jubilees until after fourteen years, and so the Temple was destroyed in year thirty-six."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12b:5",
+     "quote": "אישתכח דבתלת בשבוע חרב",
+     "he": "רבינו גרשום מסביר: לרבי יהודה היה חורבן בית ראשון בשנה השלישית של השבוע.",
+     "en": "Rabbeinu Gershom explains: according to R. Yehuda the First Temple was destroyed in the third year of the cycle."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12b:8:1",
+     "quote": "ולא היה להם פנאי לחרוש ולזרוע ולא מנו שמיטין ויובלות",
+     "he": "רש״י מפרש את שלוש שנות הצרה של סנחריב: לא היה להם פנאי לחרוש ולזרוע ולא מנו שמיטין ויובלות.",
+     "en": "Rashi explains Sennacherib's three years of siege: they had no leisure to plow or sow and did not count Sabbatical years and Jubilees."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12b:6",
+     "quote": "דלא קא חשיב להו משום דלא הוו ישראל על אדמתם ולא מנו ליובלות עד שחזרו",
+     "he": "רבינו גרשום מסביר שאינו מונה אותן כי לא היו ישראל על אדמתם, ולא מנו יובלות עד שחזרו.",
+     "en": "Rabbeinu Gershom explains that he does not count them because Israel were not on their land, and did not count Jubilees until they returned."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12b:6:1",
+     "quote": "ובאותה שנה חרבה העיר",
+     "he": "תוספות מבארים שאחרי הוצאת השבע של כיבוש והשבע של חילוק נשארות שלושים ושש, ובאותה שנה חרבה העיר.",
+     "en": "Tosafot explain that after removing the seven of conquest and seven of division thirty-six remain, and in that year the city was destroyed."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12b:8:1",
+     "quote": "ול\"ג תלת שנים כי טובא הוו",
+     "he": "תוספות כותבים שאין לגרוס ״שלוש שנים״ כי היו הרבה יותר, כמעט מאה שנה.",
+     "en": "Tosafot write that one should not read 'three years' since it was much more, nearly a hundred years."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12b:8:2",
+     "quote": "וכשהחזירום החזירו למנות ולקדש",
+     "he": "תוספות מסבירים שכשגלו פסקו מלמנות יובלות, וכשהחזירום ירמיהו חזרו למנות ולקדש.",
+     "en": "Tosafot explain that when they were exiled they stopped counting Jubilees, and when Jeremiah returned them they resumed counting and sanctifying."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 10:3",
+     "quote": "שִׁבְעָה עָשָׂר יוֹבְלִים מָנוּ יִשְׂרָאֵל מִשֶּׁנִּכְנְסוּ לָאָרֶץ וְעַד שֶׁיָּצְאוּ",
+     "he": "הרמב״ם פוסק שישראל מנו שבעה עשר יובלות מכניסתם לארץ ועד שיצאו.",
+     "en": "The Rambam rules that Israel counted seventeen Jubilees from entering the land until they left."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 12b:4",
+     "quote": "משמע דשמיטין נוהגין מדאורייתא",
+     "he": "הרש״ש מעיר שמדברי תוספות משמע ששמיטין נוהגים מדאורייתא.",
+     "en": "The Rashash remarks that from Tosafot it appears that the Sabbatical years applied by Torah law."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 12b:5",
+     "quote": "לא היו מונין יובלות כלל",
+     "he": "הרש״ש מתקן בתוספות: לרבי יהודה לא היו מונין יובלות כלל.",
+     "en": "The Rashash corrects Tosafot: according to R. Yehuda they did not count Jubilees at all."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Deuteronomy 31:10:1",
+     "quote": "שלא מנו שמיטין עד לאחר שבע שכבשו ושבע שחלקו",
+     "he": "התורה תמימה מביא שלא מנו שמיטין עד אחרי שבע שכבשו ושבע שחילקו, כמבואר בערכין.",
+     "en": "The Torah Temimah cites that they did not count Sabbatical years until after the seven of conquest and the seven of division, as explained in Arakhin."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    9,
+    11
+   ],
+   "he": {
+    "title": "״איבעית אימא לעולם רבנן״ ומשמרות הכהונה",
+    "gemara": "תירוץ שני: לעולם כרבנן, ומה שנאמר ״וכן בשניה״ נאמר על שאר הדברים – תשעה באב ומוצאי שבת. הגמרא מוכיחה שכך נכון מכך שמשמרתו של יהויריב לא היתה בבית שני, והבריתא על ארבע משמרות שעלו מן הגולה ועזרא ושבהן ידעיה, חרים, פשחור ואמר, והנביאים חילקו אותן לכ״ד משמרות והטילו גורל בקלפי.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "\"If you wish, say: the Sages after all\" – and the priestly watches",
+    "gemara": "A second answer: it is really like the Sages, and when it says 'and so in the Second' that refers to the other matters – the Ninth of Av and the close of Shabbat. The Gemara supports this from the fact that the watch of Yehoyariv did not exist in the Second Temple, and the baraita on four watches that came up from the exile, Yedaya, Harim, Pashchur and Immer, which the prophets divided into twenty-four watches and cast in lots in the urn.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12b:9:2",
+     "quote": "אתשעה באב ומוצאי שבת",
+     "he": "רש״י מסביר ״וכן בשניה אשארא״: על תשעה באב ומוצאי שבת.",
+     "en": "Rashi explains 'and so in the Second refers to the rest': to the Ninth of Av and the close of Shabbat."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12b:1",
+     "quote": "בחורבן בית שני גלו במוצאי שביעית ובמוצאי שבת",
+     "he": "רבינו גרשום מפרש ״וכן בשניה״: בחורבן בית שני גלו במוצאי שביעית ובמוצאי שבת.",
+     "en": "Rabbeinu Gershom explains 'and so in the Second': at the destruction of the Second Temple they went into exile at the end of the Sabbatical year and at the end of Shabbat."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12b:7",
+     "quote": "לאו אמוצאי שביעית אמרי וכן אלא אשארא בתשעה באב ובמוצאי שבת",
+     "he": "רבינו גרשום מסביר שמה שנאמר ״וכן בשניה״ לא נאמר על מוצאי שביעית אלא על ט׳ באב ומוצאי שבת.",
+     "en": "Rabbeinu Gershom explains that 'and so in the Second' was not said about the end of the Sabbatical year but about the Ninth of Av and the close of Shabbat."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12b:11:3",
+     "quote": "ולא היו יודעין כיצד יסדרן מי יעבוד אחר מי",
+     "he": "רש״י מסביר שלא ידעו כיצד לסדר את המשמרות, מי יעבוד אחר מי.",
+     "en": "Rashi explains that they did not know how to arrange the watches, who would serve after whom."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 12b:11:5",
+     "quote": "וכוון ידעיה ברוח הקודש ועלתה איגרתו בידו",
+     "he": "רש״י מסביר שידעיה כיוון ברוח הקודש ועלתה איגרתו בידו.",
+     "en": "Rashi explains that Yedaya aimed by divine inspiration and his slip came up in his hand."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 12b:8",
+     "quote": "עם עזרא ותו לא",
+     "he": "רבינו גרשום מפרש שארבע משמרות עלו מן הגולה עם עזרא ולא יותר.",
+     "en": "Rabbeinu Gershom explains that four watches came up from the exile with Ezra and no more."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 12b:10:1",
+     "quote": "אי נמי לא יהויריב דווקא אלא המשמר תחת יהויריב",
+     "he": "תוספות מתרצים שאולי לא נתכוונו ליהויריב דווקא אלא למשמר שתחת יהויריב.",
+     "en": "Tosafot answer that perhaps it does not mean Yehoyariv specifically but the watch that fell under Yehoyariv."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ערוך לנר",
+      "en": "Arukh LaNer"
+     },
+     "ref": "Arukh LaNer on Rosh Hashanah 9a:8",
+     "quote": "ומשני הא מני ר' יהודה היא כו' ואיבעית אימא רבנן",
+     "he": "הערוך לנר מקשה על התוספות בראש השנה מתירוץ הגמרא ״איבעית אימא רבנן״ בערכין.",
+     "en": "The Arukh LaNer challenges Tosafot in Rosh Hashanah from the Gemara's 'if you wish, say the Sages' in Arakhin."
+    },
+    {
+     "who": {
+      "he": "דרישה",
+      "en": "Drisha"
+     },
+     "ref": "Drisha, Choshen Mishpat 67:9:1",
+     "quote": "והתוס' והרא\"ש הקשו זה אפירוש ר\"י",
+     "he": "הדרישה מזכיר את קושיית התוספות והרא״ש על פירוש ר״י בחשבון השנים.",
+     "en": "The Drisha mentions the challenge of Tosafot and the Rosh to R. Yitzchak's explanation of the year count."
+    }
+   ]
+  }
+ ]
+}
