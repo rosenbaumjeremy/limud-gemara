@@ -1,0 +1,1342 @@
+{
+ "ref": "Arakhin 13",
+ "date": "2026-11-30",
+ "he": {
+  "overview": "הדף פותח בסוף סוגיית מניין השמיטות והיובלות: רב אשי מסביר שאת שש השנים עד שעלה עזרא וקידש לא מנו, וברייתא מונה שבעה עשר יובלות מכניסת ישראל לארץ ועד חורבן הבית, בהפחתת שבע שכבשו ושבע שחילקו. אחר כך עוברת המשנה (עמוד א) לשיעורי המקדש: שישה טלאים מבוקרים בלשכת הטלאים, שתי חצוצרות לפחות ועד מאה ועשרים, תשעה כינורות וצלצל אחד. בעמוד ב עוסקים בשנים עשר הלוים על הדוכן, בקטנים הנכנסים לעזרה לשיר, בנימי הכינור (שבע, שמונה ועשר) ובשם ״צוערי הלוים״. הדף נסגר בסיום פרק ״אין נערכין״ ופותח את פרק ״יש בערכין״, שבו הערך להקל ולהחמיר. הראשונים והאחרונים דנים במיוחד בחשבון חורבן הבית ובדין הקטנים בשיר.",
+  "title": "סיכום — ערכין י״ג"
+ },
+ "en": {
+  "overview": "The daf opens at the end of the passage on counting shemitot and jubilees: Rav Ashi explains that the six years until Ezra went up and sanctified were not counted, and a baraita counts seventeen jubilees from Israel's entry into the Land until the Temple's destruction, excluding the seven years of conquest and the seven of division. The Mishnah (amud a) then turns to the Temple's measures: six examined lambs in the Lamb Chamber, at least two trumpets and up to one hundred twenty, nine lyres and a single cymbal. Amud b deals with the twelve Levites on the platform, the minors who enter the Azarah to sing, the strings of the kinnor (seven, eight and ten), and the name 'Tzo'arei HaLevi'im.' The daf closes the chapter 'Ein Ne'erakhin' and opens the chapter 'Yesh ba'Arakhin,' in which valuation can be lenient or stringent. The Rishonim and Acharonim focus especially on the calculation of the Temple's destruction and on the law of minors in song.",
+  "title": "Summary — Arakhin 13"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "הנך שית שני עד דסליק עזרא"
+   ],
+   "he": {
+    "term": "שית שנין דסליק עזרא",
+    "explanation": "שש השנים הראשונות של בניין הבית השני, עד שעלה עזרא מבבל וקידש מחדש את ארץ ישראל. בשנים אלו לא מנו שמיטין ויובלות, ולכן מורידים אותן מחשבון שנות הבית."
+   },
+   "en": {
+    "term": "Shit shnin d'salik Ezra (the six years until Ezra went up)",
+    "explanation": "The first six years of building the Second Temple, until Ezra came from Babylon and re-sanctified the Land of Israel. During them shemitot and jubilees were not counted, so they are subtracted from the years of the Temple."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 13a:2:1",
+    "quote": "שית שני קמאי מבנין הבית עד דסליק עזרא וקידש ארץ ישראל לא מנו שמיטין ויובלות"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 9,
+   "anchors": [
+    "המבוקרין בלשכת הטלאים"
+   ],
+   "he": {
+    "term": "טלאים מבוקרים",
+    "explanation": "טלאים שנבדקו לוודא שאין בהם מום, ושמורים בלשכה מיוחדת בבית המקדש. התמיד טעון ביקור כזה ארבעה ימים לפני שחיטתו."
+   },
+   "en": {
+    "term": "Examined lambs (mevukarim)",
+    "explanation": "Lambs checked to be sure they have no blemish and kept in a special chamber of the Temple. The tamid requires such examination four days before its slaughter."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 13b:1:1",
+    "quote": "ונמצאו כל התמידין הנשחטין מבוקרין ד' ימים קודם שחיטה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "סימנא בעלמא"
+   ],
+   "he": {
+    "term": "סימנא בעלמא",
+    "explanation": "ביטוי בגמרא לדבר שאינו הטעם עצמו אלא סימן לזכירה. ״כדי לשבת ולימים טובים״ אינו הסיבה לששה הטלאים אלא סימן לזכור את המספר."
+   },
+   "en": {
+    "term": "Simana b'alma (a mere mnemonic)",
+    "explanation": "A Gemara expression for something that is not the actual reason but a sign to aid memory. 'For Shabbat and the festivals' is not the reason for the six lambs but a sign to remember the number."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 13a:11:2",
+    "quote": "שלא תטעה בגירסא שלא תשנה ארבעה או חמשה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 5,
+   "anchors": [
+    "וצלצל לבד"
+   ],
+   "he": {
+    "term": "צלצל",
+    "explanation": "כלי נגינה של שתי חתיכות מתכת רחבות המוכות זו בזו; מכיוון שהם עושים עבודה אחת בידי אדם אחד נחשבים כלי אחד."
+   },
+   "en": {
+    "term": "Tzeltzal (cymbal)",
+    "explanation": "A percussion instrument of two broad pieces of metal struck against each other; since they do one task in the hands of one person they count as one instrument."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 13b:5:3",
+    "quote": "דאין אחד מועיל בלא חבירו שהן ב' חתיכות רחבות של מתכת ומכין זו על זו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 6,
+   "anchors": [
+    "ליתן תבל בנעימה"
+   ],
+   "he": {
+    "term": "ליתן תבל בנעימה",
+    "explanation": "הלוים הקטנים עמדו עם הגדולים בשיר כדי להוסיף נעימות; קולם הדק ״מתבל״ את קול הגדולים כמו שתבלין משפר מאכל."
+   },
+   "en": {
+    "term": "Liten tevel ba-ne'imah (to add spice to the melody)",
+    "explanation": "The young Levites stood with the adults in song to add pleasantness; their thin voice 'spices' the adults' voice as a spice improves food."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 13b:6:3",
+    "quote": "ליתן תבלין בנעימות הלוים לפי שקול הלוים הקטנים דק ומתבל את קול הלוים הגדולים"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 7,
+   "anchors": [
+    "ואין עולין לדוכן"
+   ],
+   "he": {
+    "term": "דוכן",
+    "explanation": "האצטבא (במה) שעליה עמדו הלוים לשורר. הקטנים לא עלו עליה אלא עמדו בארץ, וראשיהם בין רגלי הלוים."
+   },
+   "en": {
+    "term": "Dukhan (the platform)",
+    "explanation": "The platform on which the Levites stood to sing. The minors did not ascend it but stood on the ground, their heads between the Levites' feet."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 13b:7:2",
+    "quote": "על האצטבא המוכנת לדוכן אלא בארץ היו עומדין"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 7,
+   "anchors": [
+    "וצערי הלוים"
+   ],
+   "he": {
+    "term": "צוערי הלוים",
+    "explanation": "שמם של הקטנים העומדים בין רגלי הלוים; השם בא מכך שהם ״מצערים״ את הלוים, שאינם יכולים לבסם קולם כמותם."
+   },
+   "en": {
+    "term": "Tzo'arei HaLevi'im",
+    "explanation": "The name of the minors standing between the Levites' feet; the name comes from their 'paining' the Levites, who cannot sweeten their voices as they do."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 13b:7:3",
+    "quote": "שמצערין את הלוים כדמפרש בגמרא"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 10,
+   "anchors": [
+    "כנור של מקדש של שבעת נימין"
+   ],
+   "he": {
+    "term": "כינור ונבל",
+    "explanation": "שני כלי נגינה בעלי נימים; הגמרא דנה אם הם כלי אחד או שניים. לרבי יהודה כינור המקדש היה בן שבע נימין, בימות המשיח שמונה ובעולם הבא עשר."
+   },
+   "en": {
+    "term": "Kinnor and nevel",
+    "explanation": "Two stringed instruments; the Gemara discusses whether they are one instrument or two. According to Rabbi Yehudah the Temple's kinnor had seven strings, in the days of the Messiah eight and in the World to Come ten."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 13b:14:2",
+    "quote": "ונבל עשוי כמפוח של נפחים ומוציא קול ע\"י רוח"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    4
+   ],
+   "he": {
+    "title": "שש השנים עד עליית עזרא – מניין השמיטות",
+    "gemara": "הגמרא מביאה את מימרת רב אשי: שש השנים מבניין הבית השני ועד שעלה עזרא וקידש את הארץ לא נמנו בחשבון השמיטות והיובלות. ההוכחה מן הכתוב בעזרא: עבודת הבית פסקה ונגמרה בשנת שש לדריוש, ובאותו זמן בשנה הבאה עלה עזרא בחודש החמישי של השנה השביעית למלך.",
+    "halakha": "הרמב״ם פוסק במשנה תורה שעזרא עלה בשנה השביעית לבניינו של הבית השני, ומשנה זו התחילו למנות מניין אחר."
+   },
+   "en": {
+    "title": "The six years until Ezra's ascent – the count of the shemitot",
+    "gemara": "The Gemara brings Rav Ashi's statement: the six years from the building of the Second Temple until Ezra ascended and sanctified the land were not counted in the reckoning of the shemitot and jubilees. The proof is from the verses in Ezra: the work on the House stopped and was completed in the sixth year of Darius, and at that time the following year Ezra went up, in the fifth month of the seventh year of the king.",
+    "halakha": "The Rambam writes in the Mishneh Torah that Ezra went up in the seventh year of the Second Temple's building, and from that year a different count began."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13a:2:1",
+     "quote": "שית שני קמאי מבנין הבית עד דסליק עזרא וקידש ארץ ישראל לא מנו שמיטין ויובלות",
+     "he": "רש״י מבאר ששש השנים הראשונות מבניין הבית ועד שעלה עזרא וקידש את ארץ ישראל לא מנו בהן שמיטין ויובלות, וכשמורידים אותן משנות הבית השני מוצאים שנת ת״כ בשביעית.",
+     "en": "Rashi explains that the first six years from the building of the Temple until Ezra ascended and sanctified the Land of Israel were not counted for shemitot and jubilees; subtract them from the years of the Second Temple and year 420 falls in a shemitah year."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13a:3:1",
+     "quote": "ובאותו זמן לשנה הבאה שהיא שנה ששית לבנין עלה עזרא",
+     "he": "רש״י: הבניין נשלם בשנה השישית לדריוש, ובאותו זמן בשנה שלאחריה, שהיא השנה השישית לבניין, עלה עזרא.",
+     "en": "Rashi: the building was completed in Darius' sixth year, and at that time the following year, the sixth year of the building, Ezra went up."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13a:1:1",
+     "quote": "ויהויריב שוב לא עלה",
+     "he": "רש״י מפרש שיהויריב שוב לא עלה.",
+     "en": "Rashi explains that Jehoiarib did not go up again."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13a:1:1",
+     "quote": "תימה דמנא ליה ששוב לא עלה",
+     "he": "התוספות תמהים על פירוש רש״י: מנין לו ששוב לא עלה יהויריב.",
+     "en": "Tosafot are puzzled by Rashi's explanation: from where does he know that Jehoiarib did not go up again?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13a:2:1",
+     "quote": "בגלות לא היו מקדשין כלל שביעית",
+     "he": "התוספות מבחינים בין ישראל על אדמתם, שהיו מקדשים שמיטין גם בלי יובל, לבין הגלות, שבה לא היו מקדשים שביעית כלל, וכותבים שדבר זה צריך עיון.",
+     "en": "Tosafot distinguish between Israel on their land, who sanctified shemitot even without a jubilee, and exile, in which they did not sanctify the seventh year at all, and note that the matter requires further study."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13a:4:1",
+     "quote": "במהלך הדרך מחדש אדר עד חדש אב",
+     "he": "התוספות מסבירים שעזרא איחר במהלך הדרך מחודש אדר עד חודש אב.",
+     "en": "Tosafot explain that Ezra was delayed on the journey from the month of Adar until the month of Av."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13a:3",
+     "quote": "מלמד שמשביעית ואילך התחיל לקדש",
+     "he": "רבינו גרשום: הכתוב ״בחודש החמישי היא השנה השביעית״ מלמד שמהשנה השביעית ואילך התחיל עזרא לקדש.",
+     "en": "Rabbeinu Gershom: the verse 'in the fifth month, which is the seventh year' teaches that from the seventh year on Ezra began to sanctify."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13a:2",
+     "quote": "דהנך חמש שני קמייתא דבנו בית שני עד דסליק עזרא וקידש שמיטין ויובלות לא קא חשיב",
+     "he": "רבינו גרשום מפרש שחמש השנים הראשונות של בניין הבית השני, עד שעלה עזרא וקידש, לא נחשבו לשמיטין ויובלות.",
+     "en": "Rabbeinu Gershom explains that the first years of building the Second Temple, until Ezra ascended and sanctified, were not counted for shemitot and jubilees."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 10:3",
+     "quote": "וּבַשָּׁנָה הַשְּׁבִיעִית מִבִּנְיָנוֹ עָלָה עֶזְרָא וְהִיא הַבִּיאָה הַשְּׁנִיָּה",
+     "he": "הרמב״ם כותב שבשנה השביעית לבניינו של הבית השני עלה עזרא, וזוהי העלייה השנייה, ומשנה זו התחילו למנות מניין אחר.",
+     "en": "The Rambam writes that Ezra went up in the seventh year of the Second Temple's building, this being the second entry into the Land, and from that year they began a different count."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Avodah Zarah 9b:1",
+     "quote": "מונין יובלות לקדש שמיטין בזמן הראוי להם",
+     "he": "הרמב״ן (בסוגיה המקבילה בעבודה זרה) כותב שמונים יובלות כדי לקדש שמיטין בזמן הראוי להם.",
+     "en": "The Ramban (in the parallel passage in Avodah Zarah) writes that jubilees are counted in order to sanctify the shemitot in the time fitting for them."
+    },
+    {
+     "who": {
+      "he": "ספר התרומה",
+      "en": "Sefer HaTerumah"
+     },
+     "ref": "Sefer HaTerumah, Psakim 135:2",
+     "quote": "דמני רב אשי שית שנין דסליק עזרא ולא קדיש לא קא חשיב",
+     "he": "ספר התרומה דן בדבריו של רב הונא בריה דרב יהושע לגבי מי שאינו יודע באיזו שנה של השבוע הוא עומד, ומזכיר שרב אשי במסכת ערכין מונה את שש השנים שעד שעלה עזרא ולא קידש ואינו חושב אותן.",
+     "en": "Sefer HaTerumah discusses Rav Huna son of Rav Yehoshua's statement about one who does not know where in the shemitah cycle he stands, and mentions that Rav Ashi in Arakhin counts the six years until Ezra ascended and sanctified, and does not reckon them."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ביאור הגר״א",
+      "en": "Beur HaGra"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 67:8",
+     "quote": "דעת רש\"י בערכין ששנת תכ\"א חרב",
+     "he": "הגר״א כותב שדעת רש״י בערכין היא שהבית נחרב בשנת תכ״א, כפי שמוכח מהסוגיה.",
+     "en": "The Gra writes that Rashi's view in Arakhin is that the Temple was destroyed in year 421, as is evident from the passage."
+    },
+    {
+     "who": {
+      "he": "ביאור הגר״א",
+      "en": "Beur HaGra"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 67:8",
+     "quote": "כפסק הרמב\"ם בשם הגאונים בפ\"י דה' שמטה",
+     "he": "הגר״א כותב שהעיקר כפסק הרמב״ם בשם הגאונים בהלכות שמיטה פרק י.",
+     "en": "The Gra writes that the main view is as the Rambam rules, in the name of the Geonim, in Hilchot Shemitah chapter 10."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Vayikra 43",
+     "quote": "דלא סליק עזרא עדן לא נתקדשה הארץ",
+     "he": "המשך חכמה כותב שכל זמן שעזרא עדיין לא עלה לא נתקדשה הארץ, כדאמרו בערכין.",
+     "en": "The Meshekh Chokhmah writes that so long as Ezra had not yet ascended the Land was not yet sanctified, as stated in Arakhin."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Behaalotkha 17",
+     "quote": "וכל כמה דלא סליק עזרא לא חשיב",
+     "he": "המשך חכמה מסיק מסוגייתנו שכל כמה שעזרא לא עלה, העולים מהגולה לא נחשבו כציבור, ולכן לא הקריבו פסח.",
+     "en": "The Meshekh Chokhmah draws from our passage that as long as Ezra had not ascended, those returning from exile were not reckoned as the community, and this is why they did not bring the Pesach offering."
+    },
+    {
+     "who": {
+      "he": "כלי חמדה",
+      "en": "Keli Chemdah"
+     },
+     "ref": "Keli Chemdah on Torah, Chukat 4:22",
+     "quote": "לענין שמיטות שלא מנו עד שעלה עזרא וקידש",
+     "he": "כלי חמדה מצטט את הסוגיה בערכין לענין שמיטות, שלא מנו עד שעלה עזרא וקידש.",
+     "en": "The Keli Chemdah cites the passage in Arakhin regarding shemitot, that they were not counted until Ezra ascended and sanctified."
+    },
+    {
+     "who": {
+      "he": "דרישה",
+      "en": "Drisha"
+     },
+     "ref": "Drisha, Choshen Mishpat 67:9:1",
+     "quote": "שגם בע' שנה דחורבן ראשון מנו שמיטין אלא דלא מנו יובלות",
+     "he": "הדרישה מביא שלפי הגאונים גם בשבעים שנות החורבן הראשון מנו שמיטין, אלא שלא מנו יובלות.",
+     "en": "The Drisha cites the view that even in the seventy years of the first destruction they counted shemitot but did not count jubilees."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 13a:6",
+     "quote": "נראה שט\"ס היא מלת ועשרים או צ\"ל שלש ועשרים בניסן",
+     "he": "היעב״ץ מעיר על דברי התוספות ״שלש ועשרים באדר״ שנראה שיש כאן טעות סופר.",
+     "en": "The Ya'avetz remarks on Tosafot's 'the twenty-third of Adar' that there appears to be a scribal error."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    8
+   ],
+   "he": {
+    "title": "שבעה עשר יובלות; שבע שכבשו ושבע שחילקו",
+    "gemara": "הגמרא מביאה ברייתא: שבעה עשר יובלות מנו ישראל מכניסתם לארץ ועד שיצאו; ואין לומר שמנו מיד בכניסתם, שאז היה החורבן בתחילת יובל. לכן מניחים ארבע עשרה שנה (כיבוש וחילוק) שלא נמנו, כדי שיתקיים ״ארבע עשרה שנה אחר אשר הוכתה העיר״. את שבע שכבשו לומדים מדברי כלב, ואת שבע שחילקו – או משום שבע שכבשו או מכך שלא ימצא אחרת י״ד שנה.",
+    "halakha": "הרמב״ם פוסק כברייתא שבעה עשר יובלות מנו ישראל משנכנסו לארץ ועד שיצאו."
+   },
+   "en": {
+    "title": "Seventeen jubilees; the seven years of conquest and seven of division",
+    "gemara": "The Gemara brings a baraita: Israel counted seventeen jubilees from entering the Land until they left; one cannot say they counted from the entry itself, since then the Temple would have been destroyed at the start of a jubilee. So fourteen years (conquest and division) are not counted, so that 'fourteen years after the city was smitten' can be found. The seven years of conquest are learned from Caleb's words, and the seven of division either from the seven of conquest or from the fact that otherwise the fourteen years cannot be found.",
+    "halakha": "The Rambam rules like the baraita that Israel counted seventeen jubilees from entering the Land until they left."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13a:7:1",
+     "quote": "מרגלים עד שנכנסו לארץ אינו אלא ל\"ח לבד משנת השילוח",
+     "he": "רש״י מסביר שמשילוח המרגלים ועד שנכנסו לארץ יש רק שלושים ושמונה שנה, לא כולל את שנת השילוח.",
+     "en": "Rashi explains that from the sending of the spies until they entered the Land there are only thirty-eight years, not counting the year of the sending."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13a:8:1",
+     "quote": "דליהוי יובל אי לא מדלית ארבע עשרה לכיבוש ולחילוק",
+     "he": "רש״י: לא ימצא יובל ״ארבע עשרה שנה אחר אשר הוכתה העיר״ אם לא מורידים ארבע עשרה שנה לכיבוש ולחילוק.",
+     "en": "Rashi: a jubilee 'fourteen years after the city was smitten' will not be found unless fourteen years are deducted for the conquest and the division."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13a:7:1",
+     "quote": "והקשה רבינו אלחנן והא מנין לנו שבשנה שניה דווקא היה כלב בן מ' שנה",
+     "he": "התוספות מביאים את קושיית רבינו אלחנן: מנין לנו שבשנה השנייה דווקא היה כלב בן ארבעים.",
+     "en": "Tosafot bring Rabbeinu Elchanan's question: how do we know that it was specifically in the second year that Caleb was forty?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13a:7:1",
+     "quote": "מה לנו לשנות כלב אם לא להודיענו בודאי שז' כיבשו וז' חילקו",
+     "he": "ובתשובה כותבים בשם ״רבי״ שהכתוב לא בא לסתום אלא לפרש: מה לנו בשנות כלב אם לא להודיע שבע שכבשו ושבע שחילקו.",
+     "en": "In reply they write in the name of Rabbi that the verse does not come to be vague but to be explicit: what purpose would Caleb's years serve unless to tell us that seven were of conquest and seven of division?"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13a:4",
+     "quote": "כי עברו ישראל הירדן לסוף מ' שנה שהיו במדבר הוה כלב בן ע\"ח שנים",
+     "he": "רבינו גרשום: כשעברו ישראל את הירדן, בסוף ארבעים שנה במדבר, היה כלב בן שמונים ושמונה שנים.",
+     "en": "Rabbeinu Gershom: when Israel crossed the Jordan, at the end of forty years in the wilderness, Caleb was eighty-eight years old."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13a:5",
+     "quote": "אלא א\"כ חשבת נמי ז' שחילקו",
+     "he": "רבינו גרשום: לא תמצא ארבע עשרה שנה אחרי שהוכתה העיר אלא אם חשבת גם את שבע שחילקו.",
+     "en": "Rabbeinu Gershom: the fourteen years after the city was smitten cannot be found unless you also reckon the seven of division."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 10:3",
+     "quote": "שִׁבְעָה עָשָׂר יוֹבְלִים מָנוּ יִשְׂרָאֵל מִשֶּׁנִּכְנְסוּ לָאָרֶץ וְעַד שֶׁיָּצְאוּ",
+     "he": "הרמב״ם פוסק כברייתא שבעה עשר יובלות מנו ישראל משנכנסו לארץ ועד שיצאו.",
+     "en": "The Rambam rules like the baraita: Israel counted seventeen jubilees from entering the Land until they left."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, The Chosen Temple 1:2:1",
+     "quote": "אלא ודאי די\"ד שנה של כיבוש וחילוק לא היה בכלל מנין היובלות",
+     "he": "הר המוריה כותב שהארבע עשרה שנה של כיבוש וחילוק לא היו בכלל מניין היובלות, כדי שיעלו שבעה עשר יובלות שלמים.",
+     "en": "Har HaMoriyah writes that the fourteen years of conquest and division were not part of the count of jubilees, so that the seventeen full jubilees work out."
+    },
+    {
+     "who": {
+      "he": "חידושי אגדות",
+      "en": "Chidushei Agadot"
+     },
+     "ref": "Chidushei Agadot on Arakhin 13a:1",
+     "quote": "מבואר פ\"ב דזבחים",
+     "he": "חידושי אגדות מציין שעניין ״שבע שכבשו״ מבואר בפרק שני של מסכת זבחים.",
+     "en": "Chidushei Agadot notes that the matter of 'the seven that they conquered' is explained in chapter 2 of Zevachim."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    9,
+    3
+   ],
+   "he": {
+    "title": "ששה טלאים מבוקרים בלשכת הטלאים",
+    "gemara": "המשנה קובעת שאין פוחתין משישה טלאים מבוקרים בלשכת הטלאים, ״כדי לשבת ולימים טובים של ראש השנה״. הגמרא מקשה שהתמידין והמוספין רבים מזה, ומתרצת שהתנא עוסק בתמידין בלבד, וש״כדי לשבת ולימים טובים״ הוא סימן בעלמא. הדין הוא כבן בג בג, שהתמיד טעון ביקור ארבעה ימים קודם שחיטה, שנלמד בגזרה שווה ״תשמרו״ ו״למשמרת״ מקרבן פסח. ומן הלשון ״כדי לשבת״ ולא ״לשבת״ מוכח שהוא סימן בלבד."
+   },
+   "en": {
+    "title": "Six examined lambs in the Lamb Chamber",
+    "gemara": "The Mishnah rules that no fewer than six examined lambs are kept in the Lamb Chamber, 'for the Shabbat and the festivals of Rosh HaShanah.' The Gemara objects that the tamidim and musafim are more than that, and answers that the tanna speaks only of the tamidim, and that 'for Shabbat and festivals' is only a mnemonic. The law follows Ben Bag Bag, that the tamid needs examination four days before slaughter, learned by analogy of 'tishmeru' and 'lemishmeret' from the Pesach offering. And from the wording 'kedei la-Shabbat' rather than 'la-Shabbat' it is evident that it is only a mnemonic."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13a:10:1",
+     "quote": "שאם יבאו יחד שבת ושני ימים טובים של ראש השנה ולא יוכלו לבקר יהו להם אילים מזומנים",
+     "he": "רש״י (בהבנה הראשונית של המשנה): צריך ששה כדי שאם יבואו יחד שבת ושני ימי ראש השנה ולא יוכלו לבקר, יהיו להם טלאים מזומנים.",
+     "en": "Rashi (on the initial understanding of the Mishnah): six are needed so that if Shabbat and the two days of Rosh HaShanah come together and examination is impossible, they will have prepared lambs."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13a:11:2",
+     "quote": "שלא תטעה בגירסא שלא תשנה ארבעה או חמשה",
+     "he": "רש״י על ״סימנא בעלמא״: כדי שלא תטעה בגרסה ותשנה ארבעה או חמישה, ולכן נקט שלושה ימים שבהם צריך ששה תמידין.",
+     "en": "Rashi on 'a mere mnemonic': so that you will not err in the version and teach four or five, therefore it mentions the three days in which six tamidim are needed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:1:1",
+     "quote": "ונמצאו כל התמידין הנשחטין מבוקרין ד' ימים קודם שחיטה",
+     "he": "רש״י מסביר את המחזור: כל יום נוטלים שניים ונותנים שניים, ונמצאים כל התמידין הנשחטין מבוקרין ארבעה ימים קודם שחיטה.",
+     "en": "Rashi explains the cycle: each day two are taken and two are put in their place, so that all the tamidim slaughtered have been examined four days before slaughter."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:3:1",
+     "quote": "מדלא קתני לשבת ולשני ימים",
+     "he": "רש״י: ההוכחה שזה סימן בעלמא היא מכך שלא שנה ״לשבת ולשני ימים״ אלא ״כדי לשבת״, כלומר כפי החשבון הראוי.",
+     "en": "Rashi: the proof that it is a mere mnemonic is that it did not teach 'for Shabbat and two days' but 'kedei la-Shabbat,' meaning according to the fitting count."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13a:11:1",
+     "quote": "אמר רבינא לרב אשי הני ששה שבעה הוו דהא איכא צפרא דחד בשבתא",
+     "he": "התוספות מביאים שבמסכת מנחות אין התירוץ כאן מובא כך, ושם אמר רבינא לרב אשי שהששה הם שבעה, כי יש גם בוקר של יום ראשון.",
+     "en": "Tosafot bring that in Menachot this answer is not given the same way, and there Ravina said to Rav Ashi that the six are seven, since there is also the morning of Sunday."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:1",
+     "quote": "ואתמידין לחודייהו קאמר",
+     "he": "רבינו גרשום: המשנה מדברת על ימות החול ועל התמידין לבדם.",
+     "en": "Rabbeinu Gershom: the Mishnah speaks of weekdays and of the tamidim alone."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13a:8",
+     "quote": "טובא הוי לצורך שבת ולשני ימים טובים של ר\"ה צריכין טלאין הרבה",
+     "he": "רבינו גרשום מפרש את קושיית הגמרא: לצורך שבת ושני ימי ראש השנה צריכים טלאים הרבה, ואין די בשישה.",
+     "en": "Rabbeinu Gershom explains the Gemara's objection: for Shabbat and the two days of Rosh HaShanah many lambs are needed and six are not enough."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Daily Offerings and Additional Offerings 1:9:1",
+     "quote": "ומבואר מזה שיהיה מבוקר ארבע ימים לבד יום השחיטה",
+     "he": "הר המוריה מסיק מדברי הרמב״ם בפירוש המשנה שהתמיד צריך להיות מבוקר ארבעה ימים לבד מיום השחיטה.",
+     "en": "Har HaMoriyah infers from the Rambam's commentary on the Mishnah that the tamid must be examined four days apart from the day of slaughter."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 401:1:1",
+     "quote": "ורש\"י מביא שתי לשונות ל' אחד דטעון ביקור ד\"י חוץ יום השחיטה",
+     "he": "מנחת חינוך: רש״י מביא שתי לשונות, האחת שהתמיד טעון ביקור ארבעה ימים חוץ מיום השחיטה, והאחרת שמספיק ארבעה ימים עם יום השחיטה.",
+     "en": "Minchat Chinukh: Rashi brings two versions, one that the tamid needs examination four days apart from the day of slaughter, and the other that four days including the day of slaughter suffices."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Numbers 28:2:3",
+     "quote": "וממה שתפס לשון שמירה למדינן מפסח שצריך בקור ד' ימים",
+     "he": "המלבי״ם: ממה שנקט הכתוב לשון שמירה לומדים מפסח שצריך ביקור ארבעה ימים.",
+     "en": "The Malbim: from the verse's use of the language of guarding we learn from Pesach that examination for four days is required."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Exodus 12:6:1",
+     "quote": "ולמד מזה לתמיד שגם שם כתיב לשון שמירה",
+     "he": "המלבי״ם בפרשת בא: ״למשמרת״ בא על ביקור המומין ארבעה ימים קודם, ומכאן לומדים לתמיד שגם בו כתוב לשון שמירה.",
+     "en": "The Malbim on Parashat Bo: 'lemishmeret' refers to examination for blemishes four days beforehand, and from this we learn for the tamid, where too the language of guarding is written."
+    },
+    {
+     "who": {
+      "he": "שואל ומשיב",
+      "en": "Shoel uMeshiv"
+     },
+     "ref": "Shoel uMeshiv Mahadura III 1:473:5",
+     "quote": "ודוחק לומר דדוקא בתמיד",
+     "he": "השואל ומשיב מביא את דרשת בן בג בג ״תשמרו לי במועדו״ ומעיר שדוחק לומר שהדין הזה הוא דווקא בתמיד.",
+     "en": "The Shoel uMeshiv cites Ben Bag Bag's derivation from 'tishmeru li bemo'ado' and remarks that it is a stretch to say this applies only to the tamid."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    4,
+    5
+   ],
+   "he": {
+    "title": "חצוצרות עד מאה ועשרים וצלצל אחד",
+    "gemara": "המשנה: אין פוחתין משתי חצוצרות ומתשעה כינורות, ומוסיפין עד עולם, והצלצל לבדו. הגמרא שואלת עד כמה, ורב הונא משיב עד מאה ועשרים, כמו שנאמר ״ועמהם כהנים למאה ועשרים מחצרים בחצוצרות״. את הצלצל לומדים מ״ואסף במצלתיים״, ואף שהם שניים – כיון שעבודה אחת הם עושים ואדם אחד מפעיל אותם, הם נחשבים אחד.",
+    "halakha": "הרמב״ם פוסק שאין פוחתין משתי חצוצרות ואין מוסיפין על מאה ועשרים."
+   },
+   "en": {
+    "title": "Trumpets up to one hundred twenty, and a single cymbal",
+    "gemara": "The Mishnah: no fewer than two trumpets and nine lyres, and more may be added, but the cymbal is alone. The Gemara asks up to how many, and Rav Huna answers up to one hundred twenty, as it says 'and with them one hundred twenty priests sounding trumpets.' The cymbal is learned from 'and Asaf with cymbals,' and though they are two, since they do one task and one man operates them, they are called one.",
+    "halakha": "The Rambam rules that no fewer than two trumpets are used and no more than one hundred twenty are added."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13b:4:1",
+     "quote": "שחפשו אחרי ק\"כ כהנים לתקוע בחצוצרות ולא יותר",
+     "he": "התוספות מסבירים: שאלת ״עד כמה״ היא עד כמה יש הידור מצווה בלי לחפש יותר כהנים; ורב הונא משיב על פי הכתוב שחיפשו מאה ועשרים כהנים לתקוע בחצוצרות ולא יותר.",
+     "en": "Tosafot explain: the question 'up to how many' is up to how many there is beautification of the commandment without seeking more priests; Rav Huna answers from the verse that they sought one hundred twenty priests to sound the trumpets and no more."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13b:4:1",
+     "quote": "דאין מוסיפין עד העולם שאם יוסיפו יותר עירבוב קלא",
+     "he": "התוספות מביאים אפשרות נוספת: שאין מוסיפים עד אין סוף כי אם יוסיפו יותר יהיה עירבוב קול.",
+     "en": "Tosafot bring another possibility: that they do not add without limit, since if they add more the sound would be confused."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:5:3",
+     "quote": "דאין אחד מועיל בלא חבירו שהן ב' חתיכות רחבות של מתכת ומכין זו על זו",
+     "he": "רש״י מסביר שהצלצל הוא שתי חתיכות רחבות של מתכת המוכות זו על זו, ואחת אינה מועילה בלי חברתה.",
+     "en": "Rashi explains that the cymbal is two broad pieces of metal struck against each other, and one is of no use without the other."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13a:9:2",
+     "quote": "צלצל אחד היה שם ולא יותר",
+     "he": "רש״י במשנה: צלצל אחד היה שם ולא יותר, והטעם מפורש בגמרא.",
+     "en": "Rashi on the Mishnah: there was one cymbal there and no more, and the reason is explained in the Gemara."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:3",
+     "quote": "כיון דחדא עיבידתא עבדי וחד גברא שמכה זה בזה קרו להו חד צלצל",
+     "he": "רבינו גרשום: מכיוון שעבודה אחת הם עושים ואדם אחד מכה אחד בשני, קוראים להם צלצל אחד.",
+     "en": "Rabbeinu Gershom: since they do one task and one man strikes one against the other, they are called one cymbal."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Vessels of the Sanctuary and Those Who Serve Therein 3:4",
+     "quote": "וְאֵין פּוֹחֲתִין מִשְּׁתֵי חֲצוֹצְרוֹת וְלֹא מוֹסִיפִין עַל עֶשְׂרִים וּמֵאָה",
+     "he": "הרמב״ם פוסק שאין פוחתין משתי חצוצרות ואין מוסיפין על מאה ועשרים.",
+     "en": "The Rambam rules that no fewer than two trumpets are used and no more than one hundred twenty are added."
+    },
+    {
+     "who": {
+      "he": "ספר החינוך",
+      "en": "Sefer HaChinukh"
+     },
+     "ref": "Sefer HaChinukh 384:3",
+     "quote": "שֶׁאֵין פּוֹחֲתִין לְעוֹלָם בַּמִּקְדָּשׁ מִשְּׁתֵּי חֲצוֹצְרוֹת, וְלֹא מוֹסִיפִין עַל מֵאָה וְעֶשְׂרִים",
+     "he": "ספר החינוך מזכיר את דברי חז״ל בערכין שאין פוחתין מעולם במקדש משתי חצוצרות ואין מוסיפין על מאה ועשרים.",
+     "en": "Sefer HaChinukh cites the Sages in Arakhin that the Temple never uses fewer than two trumpets and does not add beyond one hundred twenty."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on I Chronicles 25:1:4",
+     "quote": "ולצורך השיר בכלי הדין הוא שלא יפחות משני נבלים ותשעה כנורות וצלצל א' שהם ג\"כ י\"ב",
+     "he": "המלבי״ם: לצורך השיר בכלי נגינה הדין הוא שלא יפחתו משני נבלים ותשעה כינורות וצלצל אחד, שהם גם כן שנים עשר.",
+     "en": "The Malbim: for the song with instruments the law is that there be no fewer than two nevalim, nine lyres and one cymbal, which also make twelve."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 13b:2",
+     "quote": "תחלתו אסף הראש והדר קחשיב מן זכרי' תשעה לוים",
+     "he": "היעב״ץ מציע שהפסוק שהגמרא מביאה הוא ״ואסף במצלתיים משמיע״ בדברי הימים, שבו מונה אסף הראש ואחר כך תשעה לוים מזכריה.",
+     "en": "The Ya'avetz proposes that the verse the Gemara cites is 'and Asaf with cymbals sounding' in Chronicles, in which Asaf the head is mentioned and then nine Levites beginning with Zechariah."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 394:1:2",
+     "quote": "ומבואר במשנה ובר\"מ באיזה כ\"ש היו מנגנים",
+     "he": "מנחת חינוך מציין שבמשנה וברמב״ם מבואר באילו כלי שיר היו מנגנים.",
+     "en": "Minchat Chinukh notes that the Mishnah and the Rambam explain with which instruments they played."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    6,
+    9
+   ],
+   "he": {
+    "title": "שנים עשר לוים על הדוכן וקטן הנכנס לעזרה",
+    "gemara": "המשנה: אין פוחתין משנים עשר לוים העומדים על הדוכן, ואין קטן נכנס לעזרה לעבודה אלא בשעה שהלוים אומרים שירה, ולא אמרו שירה בנבל ובכינור אלא בפה, ״כדי ליתן תבל בנעימה״. רב פפא מסביר שהשנים עשר הם כנגד תשעה כינורות, שני נבלים וצלצל אחד. ורבי יוחנן לומד את דין הקטנים מ״ויעמוד ישוע בניו ואחיו קדמיאל ובניו בני יהודה כאחד״.",
+    "halakha": "הרמב״ם פוסק שאין פוחתין משנים עשר לוים על הדוכן בכל יום, ואין אומרים שירה אלא בפה."
+   },
+   "en": {
+    "title": "Twelve Levites on the platform, and a minor entering the Azarah",
+    "gemara": "The Mishnah: no fewer than twelve Levites stand on the platform, and a minor enters the Azarah for service only when the Levites sing, and they did not sing with nevel and kinnor but with the mouth, 'to add spice to the melody.' Rav Papa explains that the twelve correspond to nine lyres, two nevalim and one cymbal. And Rabbi Yochanan learns the law of minors from 'And Yeshua stood, his sons and brothers, Kadmiel and his sons, the sons of Yehudah, as one.'",
+    "halakha": "The Rambam rules that no fewer than twelve Levites stand on the platform each day, and song is said only with the mouth."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:6:1",
+     "quote": "לוי קטן נכנס לעזרה לשום עבודה כגון לכבד את העזרה ולהגיף את הדלתות",
+     "he": "רש״י מפרש ״אין הקטן נכנס״ – אין לוי קטן נכנס לשום עבודה, כגון לכבד את העזרה ולהגיף את הדלתות, אלא בשעה שהלוים על הדוכן, ואז נכנסים הקטנים לשורר עמהם.",
+     "en": "Rashi explains 'a minor does not enter' – a minor Levite does not enter for any service, such as sweeping the Azarah or closing the doors, except when the Levites are on the platform, and then the minors enter to sing with them."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:6:3",
+     "quote": "לפי שקול הלוים הקטנים דק ומתבל את קול הלוים הגדולים",
+     "he": "רש״י: ״ליתן תבל בנעימה״ – כי קול הלוים הקטנים דק ומתבל את קולם של הגדולים.",
+     "en": "Rashi: 'to add spice to the melody' – because the voice of the young Levites is thin and spices the voice of the adult Levites."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:7:2",
+     "quote": "על האצטבא המוכנת לדוכן אלא בארץ היו עומדין",
+     "he": "רש״י: ״ולא עולין״ – על האצטבא המוכנת לדוכן, אלא בארץ היו עומדים.",
+     "en": "Rashi: 'and they do not ascend' – onto the platform prepared as the dukhan, but they stood on the ground."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13b:6:1",
+     "quote": "שנים לנבלים וט' כינורות וצלצל הרי י\"ב ושתי חצוצרות כהנים תוקעים בהן ולא לוים",
+     "he": "התוספות: שנים עשר הלוים הם שניים לנבלים, תשעה כינורות וצלצל, והחצוצרות תוקעים בהן כהנים ולא לוים.",
+     "en": "Tosafot: the twelve Levites are two for nevalim, nine lyres and a cymbal, and the trumpets are sounded by priests, not Levites."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 13b:9:1",
+     "quote": "דרבי ליה מיתורא דקרא כתיב בניהם ואחיהם הלוים",
+     "he": "התוספות מביאים את דברי ר״י: למדו שקטנים נכנסים משום ריבוי מיותר הכתוב, שהרי הוזכר ״בניהם ואחיהם הלוים״ ו״בניו״ גם אצל כל אחד.",
+     "en": "Tosafot bring R\"I's words: it was learned that minors enter from an extra expression in the verse, as 'their sons and brothers the Levites' is written, and 'his sons' by each one."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:4",
+     "quote": "שחילקו הלויים לכ\"ד משמרות כנגד כ\"ד משמרות כהונה והגיע לכל משמר י\"ב",
+     "he": "רבינו גרשום מסביר את דברי רב פפא: הלוים חולקו לעשרים וארבע משמרות כנגד משמרות הכהונה, ולכל משמר יש שנים עשר.",
+     "en": "Rabbeinu Gershom explains Rav Papa's words: the Levites were divided into twenty-four watches corresponding to the priestly watches, and each watch has twelve."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:7",
+     "quote": "שהיו קטני הלוים נכנסין לסייע את הלוים בשיר",
+     "he": "רבינו גרשום: קטני הלוים היו נכנסים לסייע ללוים בשיר.",
+     "en": "Rabbeinu Gershom: the young Levites would enter to assist the Levites in song."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:10",
+     "quote": "מלמד שכולן מנצחין בשיר גדולים וקטנים",
+     "he": "רבינו גרשום על דרשת ר׳ יוחנן: הכתוב מלמד שכולם מנצחים בשיר, גדולים וקטנים.",
+     "en": "Rabbeinu Gershom on R. Yochanan's derivation: the verse teaches that all lead in song, adults and minors."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Vessels of the Sanctuary and Those Who Serve Therein 3:3",
+     "quote": "וְאֵין פּוֹחֲתִין מִשְּׁנֵים עָשָׂר לְוִיִּם עוֹמְדִים עַל הַדּוּכָן בְּכָל יוֹם לוֹמַר שִׁירָה עַל הַקָּרְבָּן",
+     "he": "הרמב״ם פוסק שאין פוחתין משנים עשר לוים העומדים על הדוכן בכל יום לומר שירה על הקרבן.",
+     "en": "The Rambam rules that no fewer than twelve Levites stand on the platform each day to say song over the offering."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Vessels of the Sanctuary and Those Who Serve Therein 3:3",
+     "quote": "וְאֵין אוֹמְרִין שִׁירָה אֶלָּא בַּפֶּה בְּלֹא כְּלִי",
+     "he": "הרמב״ם: אין אומרים שירה אלא בפה בלי כלי, ואחרים עומדים שם ומנגנים בכלי שיר.",
+     "en": "The Rambam: song is said only with the mouth without an instrument, while others stand there playing instruments."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 3:7:2",
+     "quote": "ופירש\"י אין לוי קטן נכנס לשום עבודה כגון לכבד את העזרה ולהגיף את הדלתות",
+     "he": "הכסף משנה מביא את המשנה בערכין כמקור דברי הרמב״ם שאינו נכנס לעבודה עד שיגדיל, ומוסיף את פירוש רש״י על הלוי הקטן.",
+     "en": "The Kessef Mishneh brings the Mishnah in Arakhin as the source of the Rambam's rule that he does not enter service until he grows up, and adds Rashi's explanation of the minor Levite."
+    },
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 5:15:2",
+     "quote": "וצ\"ל לדעת רבינו דקטן דתנן היינו שהביא שתי שערות",
+     "he": "הכסף משנה: לדעת הרמב״ם ״קטן״ שבמשנה הוא מי שהביא שתי שערות, שהרי פחות מזה פסול לעבודה.",
+     "en": "The Kessef Mishneh: according to the Rambam, the 'katan' in the Mishnah must mean one who has brought two hairs, since one younger than that is unfit for service."
+    },
+    {
+     "who": {
+      "he": "הפלאה שבערכין",
+      "en": "Hafla'ah ShebaArakhin"
+     },
+     "ref": "Hafla'ah ShebaArakhin on Sefer HeArukh, Letter Tav 2",
+     "quote": "פירוש לפי שקול הילדים הוא דק היה קולן מנעים את השירה כמו התבלין המנעימים את המאכל",
+     "he": "ההפלאה שבערכין מביא את פירוש הערוך: קול הילדים דק והיה מנעים את השירה כמו התבלין המנעימים את המאכל.",
+     "en": "Hafla'ah ShebaArakhin cites the Arukh's explanation: the voice of the children was thin and made the song pleasant like spices that make food pleasant."
+    },
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, The Chosen Temple 6:6:2",
+     "quote": "כי דוכן הוא האיצטבא שעומדין עליה",
+     "he": "הר המוריה מציע שדוכן הוא האצטבא שעומדים עליה, ועיקרה מקום שהלוים עומדים עליו בכלי שיר.",
+     "en": "Har HaMoriyah suggests that dukhan is the platform one stands on, primarily the place where the Levites stand with instruments."
+    },
+    {
+     "who": {
+      "he": "בינת אדם",
+      "en": "Binat Adam"
+     },
+     "ref": "Binat Adam, Epilogue 2",
+     "quote": "ובערכין פ\"ב קחשיב י\"ב לוים ב' נבלים ט' כנורות א' בצלצל",
+     "he": "בינת אדם: בערכין פרק ב נמנים שנים עשר לוים – שני נבלים, תשעה כינורות ואחד בצלצל, ואילו חליל לא נכתב במקרא.",
+     "en": "Binat Adam: Arakhin chapter 2 counts twelve Levites – two nevalim, nine lyres and one on the cymbal – while the flute is not written in a verse."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    10,
+    14
+   ],
+   "he": {
+    "title": "כינור של שבע, שמונה ועשר נימין",
+    "gemara": "הגמרא שואלת אם נבל וכינור הם שני כלים, ומעמידה את המשנה שלא כרבי יהודה: לדבריו כינור של מקדש היה של שבע נימין, של ימות המשיח שמונה, ושל העולם הבא עשר, שנאמר ״עלי עשור ועלי נבל״. מקשים מ״בכינור בנבל עשור״ – ומתרצים שלעולם הבא, מרוב נימין, קולו רב כנבל וקורא לו ״נבל״."
+   },
+   "en": {
+    "title": "The kinnor of seven, eight and ten strings",
+    "gemara": "The Gemara asks whether nevel and kinnor are two different instruments, and sets the Mishnah as not according to Rabbi Yehudah: in his view the Temple's kinnor had seven strings, that of the days of the Messiah eight, and that of the World to Come ten, as it says 'upon an ten-stringed instrument and upon a nevel.' It objects from 'with kinnor, with a ten-stringed nevel' and answers that in the World to Come, because it has many strings, its sound is loud like a nevel, so he calls it 'nevel.'"
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Psalms 92:4:1",
+     "quote": "כנור של עשרה נימין",
+     "he": "רש״י בתהלים על ״עלי עשור ועלי נבל״: כינור של עשרה נימין (ערכין י״ג ב).",
+     "en": "Rashi on Psalms 'upon an asor and upon a nevel': a kinnor of ten strings (Arakhin 13b)."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:13:1",
+     "quote": "לעולם הבא משתעי מדכתיב שיר חדש לשון זכר",
+     "he": "רש״י: ״בנבל עשור״ הוא של עשר נימין, ואומר על העולם הבא מכך שנאמר ״שיר חדש״ בלשון זכר, כי שירות העולם הזה לשון נקבה.",
+     "en": "Rashi: 'with a ten-stringed nevel' means ten strings, and it speaks of the World to Come because 'shir chadash' is written in the masculine, whereas songs of this world are in the feminine."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:14:2",
+     "quote": "ונבל עשוי כמפוח של נפחים ומוציא קול ע\"י רוח",
+     "he": "רש״י: הנבל עשוי כמפוח של נפחים ומוציא קול על ידי רוח.",
+     "en": "Rashi: the nevel is made like a smiths' bellows and produces sound by means of air."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:12",
+     "quote": "ואומר הודו לה' בכנור בנבל עשור ולא כתיב ובנבל",
+     "he": "רבינו גרשום: בפסוק ״הודו לה׳ בכינור בנבל עשור״ לא נאמר ״ובנבל״, ומכאן שסובר ששניהם אחד.",
+     "en": "Rabbeinu Gershom: in the verse 'Praise the Lord with a kinnor, with a ten-stringed nevel' it does not say 'and with a nevel,' hence it holds that they are one."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:14",
+     "quote": "באותו נבל שמכוסה בעור הכרס קרי ליה נבל",
+     "he": "רבינו גרשום מסביר שהכינור נקרא ״נבל״ כי קולו רב כאותו נבל המכוסה בעור הכרס.",
+     "en": "Rabbeinu Gershom explains that the kinnor is called 'nevel' because its sound is loud like that nevel covered with belly-skin."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:11",
+     "quote": "עלי עשור ועלי נבל. כלומר היה",
+     "he": "רבינו גרשום מפרש את ״עלי עשור ועלי נבל״: כלומר, היה עשור בנימין.",
+     "en": "Rabbeinu Gershom explains 'upon an asor and upon a nevel': it had ten in strings."
+    },
+    {
+     "who": {
+      "he": "רקנאטי",
+      "en": "Recanati"
+     },
+     "ref": "Recanati on the Torah, Beha'alotcha 2",
+     "quote": "ובערכין אמרינן תניא אמר רבי כנור של מקדש היה של שבע נימין",
+     "he": "הרקנאטי בפרשת בהעלותך מביא את הברייתא בערכין על כינור של מקדש של שבע נימין.",
+     "en": "Recanati on Parashat Beha'alotcha brings the baraita in Arakhin about the Temple's kinnor of seven strings."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "חידושי אגדות",
+      "en": "Chidushei Agadot"
+     },
+     "ref": "Chidushei Agadot on Arakhin 13b:1",
+     "quote": "מדכתיב שבע חסר וי\"ו דריש מלשון שבע דהיינו ז' נימין",
+     "he": "חידושי אגדות מסביר שרבי יהודה דורש ״שבע״ חסר וי״ו מלשון שבע, דהיינו שבע נימין.",
+     "en": "Chidushei Agadot explains that Rabbi Yehudah derives from 'sava' (written without a vav) the word 'sheva,' meaning seven strings."
+    },
+    {
+     "who": {
+      "he": "כלי יקר",
+      "en": "Kli Yakar"
+     },
+     "ref": "Kli Yakar on Leviticus 9:1:2",
+     "quote": "כִּנּוֹר שֶׁל יְמוֹת הַמָּשִׁיחַ יִהְיֶה שְׁמֹנָה נִימִין וְשֶׁל הָעוֹלָם הַבָּא עֲשָׂרָה נִימִין",
+     "he": "הכלי יקר מזכיר את דברי חז״ל בערכין שכינור ימות המשיח שמונה נימין ושל העולם הבא עשרה, ומוצא בכך רמז ליום השמיני.",
+     "en": "The Kli Yakar cites the Sages in Arakhin that the kinnor of the days of the Messiah has eight strings and that of the World to Come ten, and finds in this an allusion to the eighth day."
+    },
+    {
+     "who": {
+      "he": "בן יהוידע",
+      "en": "Ben Yehoyada"
+     },
+     "ref": "Ben Yehoyada on Arakhin 13b:2",
+     "quote": "הבינה היא ספירה שמינית לכן יהיה הכינור שמונה נימין רמז לבינה",
+     "he": "בן יהוידע מסביר בדרך הסוד שהכינור יהיה של שמונה נימין כרמז לבינה, שהיא הספירה השמינית.",
+     "en": "Ben Yehoyada explains in the mystical way that the kinnor will have eight strings as an allusion to Binah, the eighth sefirah."
+    },
+    {
+     "who": {
+      "he": "חומת אנך",
+      "en": "Chomat Anakh"
+     },
+     "ref": "Chomat Anakh on Psalms 92:4:1",
+     "quote": "אמרו בערכין דף י\"ג ע\"ב תנא ר' יהודה אומר כנור של מקדש של ז' נימין",
+     "he": "חומת אנך על ״עלי עשור ועלי נבל״ מביא את דברי ר׳ יהודה בערכין שכינור המקדש של שבע נימין.",
+     "en": "Chomat Anakh on 'upon an asor and upon a nevel' brings Rabbi Yehudah's words in Arakhin that the Temple's kinnor had seven strings."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 13b:4",
+     "quote": "וי\"ל דאפשר לפרש נבלים דהתם היינו נמי כנורות בני עשרה נימין",
+     "he": "היעב״ץ שואל מדוע סלקא דעתך שנבל וכינור אחד, והרי כתוב ״הנבלים״, ומיישב שאפשר שהנבלים שם הם כינורות בני עשר נימין.",
+     "en": "The Ya'avetz asks how one could think nevel and kinnor are one when 'nevalim' is written, and answers that the nevalim there may also be kinnorot of ten strings."
+    },
+    {
+     "who": {
+      "he": "מראה הפנים",
+      "en": "Mareh HaPanim"
+     },
+     "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 5:6:3:1",
+     "quote": "בבבלי ערכין סוף פ\"ב משמע דכינור נפישי נימין דידיה",
+     "he": "מראה הפנים מציין שבבבלי ערכין סוף פרק ב משמע שלכינור הנימין רבות.",
+     "en": "Mareh HaPanim notes that from the Bavli at the end of Arakhin chapter 2 it appears that the kinnor has many strings."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    15,
+    15
+   ],
+   "he": {
+    "title": "צוערי הלוים וסועדי הלוים",
+    "gemara": "רבי אליעזר בן יעקב: הקטנים אינם עולים למניין ולדוכן, אלא עומדים בארץ וראשיהם בין רגלי הלוים, ונקראים ״צוערי הלוים״. תנא אחר שנה ״סועדי הלוים״. התנא שלנו קורא להם ״צוערי״ כי הקטנים קולם דק והגדולים קולם עב; אלה מקטטים ואלה לא, ולכן הם מצערים."
+   },
+   "en": {
+    "title": "'Tzo'arei HaLevi'im' and 'So'adei HaLevi'im'",
+    "gemara": "Rabbi Eliezer ben Yaakov: the minors do not ascend to the count or to the platform but stand on the ground with their heads between the Levites' feet, and are called 'Tzo'arei HaLevi'im.' Another tanna taught 'So'adei HaLevi'im.' Our tanna calls them 'tzo'arei' since the minors' voices are thin and the adults' are thick; these 'make small' and those do not, hence they pain."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:15:3",
+     "quote": "מקטינין ועושים קולם דק דק ויפה ומצערין הלוים שאין יכולים לבסם קולם כמותן",
+     "he": "רש״י: ״מקטטי״ – מקטינים ועושים קולם דק ויפה, ומצערים את הלוים שאינם יכולים לבסם קולם כמותם.",
+     "en": "Rashi: 'mekatetei' – they make their voices thin and fine, and pain the Levites, who cannot sweeten their voices like them."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:7:3",
+     "quote": "שמצערין את הלוים כדמפרש בגמרא",
+     "he": "רש״י: ״וצוערי הלוים״ – שמצערים את הלוים, כמו שמפרש בגמרא.",
+     "en": "Rashi: 'Tzo'arei HaLevi'im' – because they pain the Levites, as the Gemara explains."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:18",
+     "quote": "הקטנים מקטטין מקטינין קולן שקולן דק והני הגדולים לא מקטטי קולן שקולן עבה",
+     "he": "רבינו גרשום: הקטנים מקטינים קולם כי קולם דק, והגדולים אינם מקטינים כי קולם עבה, ולכן קוראים להם צעירי הלוים.",
+     "en": "Rabbeinu Gershom: the minors make their voices thin since their voices are thin, and the adults do not, since their voices are thick, hence they are called tze'irei haLevi'im."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:17",
+     "quote": "וסועדי הלוים. מסייעי הלוים בשיר",
+     "he": "רבינו גרשום: ״סועדי הלוים״ – מסייעי הלוים בשיר.",
+     "en": "Rabbeinu Gershom: 'So'adei HaLevi'im' – assistants of the Levites in song."
+    },
+    {
+     "who": {
+      "he": "ריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Sukkah 42a:4",
+     "quote": "שהיו לוים קטנים מסייעים להם ונקראים צעירי הלוים ואמרי לה סועדי הלוים",
+     "he": "הריטב״א בסוכה: הלוים הקטנים היו מסייעים להם ונקראים צעירי הלוים, ויש אומרים סועדי הלוים.",
+     "en": "Ritva on Sukkah: the young Levites assisted them and were called tze'irei haLevi'im, and some say so'adei haLevi'im."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Chullin 24b:5:1",
+     "quote": "וי\"ל דהא דקטן נושא את כפיו היינו עם הגדולים כדאמרינן גבי שיר בין רגלי הלוים היו עומדין",
+     "he": "התוספות בחולין מביאים את הנאמר בערכין על הקטנים העומדים בין רגלי הלוים כדי להסביר שקטן נושא כפיו עם הגדולים.",
+     "en": "Tosafot in Chullin bring what is said in Arakhin about the minors standing between the Levites' feet to explain that a minor raises his hands with the adults."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Chullin 24b:1",
+     "quote": "ובתוספות מפרשים שהוא פורס עם הגדולים לבסומי קלא כמו שהיו עושים בשיר כדאמרינן בערכין",
+     "he": "הרמב״ן בחולין מזכיר שהתוספות מפרשים שהוא פורס עם הגדולים כדי לבשם את הקול, כמו בשיר שבערכין.",
+     "en": "The Ramban in Chullin mentions that Tosafot explain that he spreads his hands with the adults to sweeten the sound, as in the song in Arakhin."
+    },
+    {
+     "who": {
+      "he": "ר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Sukkah 20b:14",
+     "quote": "שהיו לויים קטנים מסייעין לגדולים בשיר",
+     "he": "הר״ן בסוכה מביא את דברי הערכין שהיו לויים קטנים מסייעים לגדולים בשיר.",
+     "en": "The Ran on Sukkah brings the statement in Arakhin that young Levites assisted the adults in song."
+    },
+    {
+     "who": {
+      "he": "סמ״ג",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Positive Commandments 20:3",
+     "quote": "גבי שיר בין רגלי הלוים היו עומדים וצעירי הלוים היו נקראים",
+     "he": "הסמ״ג מביא מערכין שהקטנים עם אחרים נושאים כפיהם, ״בין רגלי הלוים היו עומדים וצעירי הלוים היו נקראים״.",
+     "en": "The Sefer Mitzvot Gadol brings from Arakhin that minors raise their hands with others, 'between the Levites' feet they stood and tze'irei haLevi'im they were called.'"
+    },
+    {
+     "who": {
+      "he": "מהר״י קורקוס והרדב״ז",
+      "en": "Mahari Kurkus and Radbaz"
+     },
+     "ref": "Commentary of Mahari Kurkus and Radbaz on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 7:7:2",
+     "quote": "תפס הרב עיקר גרסת תנא ברא דגריס וסועדי הלוים היו נקראים",
+     "he": "הרדב״ז מביא שהרמב״ם תפס כעיקר את גרסת התנא האחר, ״סועדי הלוים היו נקראים״.",
+     "en": "The Radbaz brings that the Rambam took as the main version that of the other tanna, 'so'adei haLevi'im were they called.'"
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "קרבן נתנאל",
+      "en": "Korban Netanel"
+     },
+     "ref": "Korban Netanel on Megillah 31:2",
+     "quote": "והכי גירסת התוספות ורשב\"א ור\"ן כדאמרינן בערכין גבי שיר בין רגלי הלוים היו עומדין וצעירי הלוים היו נקראים",
+     "he": "קרבן נתנאל מציין שגירסת התוספות, הרשב״א והר״ן היא בערכין ״בין רגלי הלוים היו עומדין וצעירי הלוים היו נקראים״.",
+     "en": "Korban Netanel notes that the version of Tosafot, the Rashba and the Ran in Arakhin is 'between the Levites' feet they stood and tze'irei haLevi'im they were called.'"
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    17,
+    21
+   ],
+   "he": {
+    "title": "יש בערכין להקל ולהחמיר",
+    "gemara": "פרק שלישי של ערכין מתחיל: יש בערכין להקל ולהחמיר – המעריך את הנאה שבישראל ואת הכעור שבישראל נותן חמישים סלע, ואם אמר ״הרי דמיו עלי״ נותן את שוויו. הגמרא מדגישה שהמשנה אמורה בישראל ולא בגויים, ושואלת אם המשנה שלא כרבי מאיר, הסובר שגוי ״נערך אבל לא מעריך״, ומתרצת שאף אם כרבי מאיר.",
+    "halakha": "הרמב״ם פוסק שהמעריך נותן לפי שניו, בין שהנערך יפה ובריא ובין שהוא כעור וחולה או בעל מום."
+   },
+   "en": {
+    "title": "'There is leniency and stringency in valuations'",
+    "gemara": "The third chapter of Arakhin begins: there is leniency and stringency in valuations – one who values the most handsome Israelite or the ugliest pays fifty sela, and if he says 'his value is upon me' he pays his worth. The Gemara emphasizes that the Mishnah is about Israelites and not gentiles, and asks whether the Mishnah is not like Rabbi Meir, who holds a gentile 'is valued but does not value,' and answers that even according to Rabbi Meir it works.",
+    "halakha": "The Rambam rules that the one valuing pays according to the person's years, whether the person is handsome and healthy or ugly and sick or blemished."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:17:2",
+     "quote": "שהמעריך הכעור שבישראל אפי' אינו שוה אלא ה' סלעים נותן נ' סלעים",
+     "he": "רש״י: ״להחמיר״ – שהמעריך את הכעור שבישראל, אף שאינו שווה אלא חמישה סלעים, נותן חמישים סלעים.",
+     "en": "Rashi: 'to stringency' – one who values the ugly Israelite, though he is worth only five sela, pays fifty."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:18:1",
+     "quote": "שוה מאה מנה אין נותן אלא נ' סלע",
+     "he": "רש״י: ״נאה שבישראל״ – שהוא שווה מאה מנה, אינו נותן אלא חמישים סלע.",
+     "en": "Rashi: 'the most handsome of Israel' – even one worth a hundred maneh, he gives only fifty sela."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:19:1",
+     "quote": "שאם אמר ישראל ערך עובד כוכבים פלוני עלי לא אמר כלום דעובד כוכבים אינו נערך",
+     "he": "רש״י: ״בגויים לא״ – אם אמר ישראל ״ערך גוי פלוני עלי״ לא אמר כלום, שהרי גוי אינו נערך.",
+     "en": "Rashi: 'not for gentiles' – if an Israelite said 'the valuation of a certain gentile is upon me' he said nothing, since a gentile is not valued."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 13b:20:1",
+     "quote": "נערך אבל לא מעריך טעמא מפרש בפ\"ק",
+     "he": "רש״י: ״נערך אבל לא מעריך״ – הטעם מפורש בפרק ראשון.",
+     "en": "Rashi: 'is valued but does not value' – the reason is explained in the first chapter."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:20",
+     "quote": "שאם העריך את הנאה שבישראל אינו נותן אלא נ' סלע",
+     "he": "רבינו גרשום: ״להקל״ – שאם העריך את הנאה שבישראל אינו נותן אלא חמישים סלע.",
+     "en": "Rabbeinu Gershom: 'to leniency' – if he valued the most handsome Israelite he gives only fifty sela."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:21",
+     "quote": "שאם העריך את הכעור שבישראל נותן נמי נ' סלע",
+     "he": "רבינו גרשום: ״להחמיר״ – שאם העריך את הכעור שבישראל נותן אף כן חמישים סלע.",
+     "en": "Rabbeinu Gershom: 'to stringency' – if he valued the ugliest Israelite he also gives fifty sela."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 13b:23",
+     "quote": "כלומר את הנאה שבישראל קתני ולא תנא את הנאה שבעובד כוכבים",
+     "he": "רבינו גרשום: ״בישראל אין״ – כלומר שנה את הנאה שבישראל ולא שנה את הנאה שבעובד כוכבים.",
+     "en": "Rabbeinu Gershom: 'for Israel yes' – that is, it taught the handsome among Israel and did not teach the handsome among a gentile."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 1:8",
+     "quote": "אֲפִלּוּ הָיָה הַנֶּעֱרָךְ מֻכֶּה שְׁחִין אוֹ סוּמָא אוֹ גִּדֵּם וְיֵשׁ בּוֹ כָּל מוּם נוֹתֵן לְפִי שָׁנָיו",
+     "he": "הרמב״ם: אחד המעריך את היפה הבריא ואחד המעריך את הכעור החולה – אפילו היה מוכה שחין או סומא או גידם ויש בו כל מום, נותן לפי שניו כמו שכתוב בתורה.",
+     "en": "The Rambam: whether one values the handsome and healthy or the ugly and sick – even if the valued person was afflicted with boils or blind or maimed and had any blemish, he pays according to his years, as written in the Torah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 1:8:1",
+     "quote": "משנה ריש פרק ג' דערכין",
+     "he": "הכסף משנה מציין שדברי הרמב״ם על המעריך את היפה ואת הכעור הם משנה בראש פרק שלישי של ערכין.",
+     "en": "The Kessef Mishneh notes that the Rambam's words on one who values the handsome and the ugly are a Mishnah at the start of chapter 3 of Arakhin."
+    },
+    {
+     "who": {
+      "he": "הפלאה שבערכין",
+      "en": "Hafla'ah ShebaArakhin"
+     },
+     "ref": "Hafla'ah ShebaArakhin on Sefer HeArukh, Letter Kaf 3",
+     "quote": "ס\"א כעור פי' משונה",
+     "he": "ההפלאה שבערכין מביא נוסח ״הכאור״ ומבאר שלגרסה אחרת ״כעור״ פירושו משונה.",
+     "en": "Hafla'ah ShebaArakhin brings the version 'ha-ka'or' and explains that in another version 'ka'ur' means different or odd."
+    }
+   ]
+  }
+ ]
+}
