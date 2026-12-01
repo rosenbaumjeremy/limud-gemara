@@ -1,0 +1,1607 @@
+{
+ "ref": "Arakhin 14",
+ "date": "2026-12-01",
+ "he": {
+  "overview": "דף י״ד פותח בסיום המשנה על ״הנאה שבגויים״ ובשאלה מדוע אין המשנה מונה אותה, וממשיך במשנה הדנה בשדה אחוזה ושדה מקנה — מה בין ההקדש בחמישים שקל לבין ההקדש לפי שווי. בעמוד א׳ דנה הגמרא בדברי רב הונא על שדה מלאה אילנות ובדין הלוקח שדה מאביו; הראשונים (רש״י, תוספות, רבינו גרשום, הרמב״ם והראב״ד) נחלקים כיצד נפדים האילנות והקרקע, ובשאלת ״הולכים אחר פדיון״. בעמוד ב׳ מתבררים דיני טרשים ואילנות במכירה ובהקדש וביובל, הגזרה השוה ״וחשב״ והחומש בשדה מקנה, ושתי משניות על קנסות שוויון: שור המועד שהמית עבד, והאונס והמפתה.",
+  "title": "סיכום — ערכין י״ד"
+ },
+ "en": {
+  "overview": "Daf 14 opens with the end of the Mishnah's discussion of \"the handsome of the gentiles\" and why the Mishnah does not list them, then moves to the Mishnah on the ancestral and acquired field — the difference between dedication at fifty shekels and at value. On amud a the Gemara discusses Rav Huna on a field full of trees and the law of one who buys a field from his father; the Rishonim (Rashi, Tosafot, Rabbeinu Gershom, Rambam and Raavad) differ on how the trees and the ground are redeemed and on whether we \"follow redemption.\" Amud b clarifies the laws of rocky ground and trees in dedication, sale and the Jubilee, the gezera shava of \"vechishav\" and the fifth for the acquired field, and two Mishnayot on fixed fines: the forewarned ox that killed a slave, and the rapist and seducer.",
+  "title": "Summary — Arakhin 14"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "שדה אחוזה"
+   ],
+   "he": {
+    "term": "שדה אחוזה ושדה מקנה",
+    "explanation": "שדה אחוזה היא שדה שירש האדם מאבותיו, ושדה מקנה היא שדה שקנה. המקדיש שדה אחוזה נפדית בחמישים שקל כסף לבית זרע חומר שעורים (ופודה הבעלים מוסיף חומש); שדה מקנה — נפדית לפי שוויה."
+   },
+   "en": {
+    "term": "Sedeh achuzah and sedeh mikneh (ancestral vs. acquired field)",
+    "explanation": "An ancestral field (achuzah) is one a person inherited from his fathers; an acquired field (mikneh) is one he bought. A dedicated ancestral field is redeemed at fifty silver shekels per bet-zera of a chomer of barley (and an owner who redeems it adds a fifth); an acquired field is redeemed at its value."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 14a:6:2",
+    "quote": "אם בעלים פודין אותה מוסיפין חומש על החמישים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "זרע חומר שעורים"
+   ],
+   "he": {
+    "term": "בית זרע חומר שעורים",
+    "explanation": "מידת הקרקע שבה נקבע ערך שדה אחוזה: כמות הקרקע שאפשר לזרוע בה חומר (שלושים סאה) שעורים. ערכה חמישים שקל כסף לכל שנות היובל, ולפי השנים שנותרו עד היובל משלמים סלע ופונדיון לשנה."
+   },
+   "en": {
+    "term": "Bet zera chomer se'orim (the area for a chomer of barley seed)",
+    "explanation": "The land-measure by which an ancestral field is valued: as much ground as a chomer (thirty se'ah) of barley seed can sow. Its value is fifty silver shekels for a full Jubilee cycle, and for the years left until the Jubilee one pays a sela and a pundion per year."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 14a:5:3",
+    "quote": "בית זרע חומר שעורים חמשים שקל כסף"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "בעין יפה מקדיש"
+   ],
+   "he": {
+    "term": "מקדיש בעין יפה",
+    "explanation": "כלל בהקדש: אדם המקדיש מקדיש בעין יפה — כלומר, מקדיש גם את מה שלא פירש, כמו אילנות בשדה. לפי רב הונא, זה משפיע על הפדיון: האילנות נפדים בנפרד."
+   },
+   "en": {
+    "term": "Makdish be'ayin yafah (dedicating generously)",
+    "explanation": "A rule in dedication: a person dedicates with a generous eye — i.e., he also dedicates what he did not specify, such as the trees in a field. According to Rav Huna this affects redemption: the trees are redeemed separately."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 14a:7:1",
+    "quote": "אילנות לבד וקרקע לבד"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "ממטע עשרה לבית סאה"
+   ],
+   "he": {
+    "term": "ממטע עשרה לבית סאה",
+    "explanation": "סדר נטיעה שבו עשרה אילנות ממלאים בית סאה. שלשה אילנות בסדר זה נחשבים כשדה אילנות, ולכן ההקדש כולל גם את הקרקע שביניהם; בפחות או ביותר מכך, או בהקדש זה אחר זה — לא."
+   },
+   "en": {
+    "term": "Mamta asarah le-bet se'ah (planting of ten per bet-se'ah)",
+    "explanation": "A planting pattern in which ten trees would fill a bet-se'ah. Three trees in this pattern count as a tree-field, so the dedication includes the ground between them; with closer or sparser planting, or dedication one after another, it does not."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 14a:11:1",
+    "quote": "שאם היו עשרה מפוזרין כדרך אלו היו מחזיקין בית סאה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 17,
+   "anchors": [
+    "ליזיל בתר פדיון"
+   ],
+   "he": {
+    "term": "הולכים אחר פדיון",
+    "explanation": "שאלה אם דינו של דבר נקבע לפי מצבו בשעת ההקדש או בשעת הפדיון. הגמרא מקשה שרבי שמעון הולך אחר שעת הפדיון, ומסיקה שבשדה הלוקח מאביו הדרשה היא מן הפסוק."
+   },
+   "en": {
+    "term": "Azlinan batar pidyon (following the time of redemption)",
+    "explanation": "The question whether an item's law is fixed by its state at the time of dedication or at redemption. The Gemara objects that R. Shimon follows the time of redemption, and concludes that regarding the field bought from one's father the rule is from the verse."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 14a:20",
+    "quote": "אלמא אזיל רבי שמעון בתר פדיון"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 6,
+   "anchors": [
+    "הקדיש טרשין"
+   ],
+   "he": {
+    "term": "טרשין",
+    "explanation": "שדה מלאה סלעים שאינה ראויה לזרע. הקדשה נפדית בשוויה ולא בחמישים שקל, אך אם לא נגאלה — יוצאת לכהנים ביובל, כי היא ״שדה״."
+   },
+   "en": {
+    "term": "Terashin (rocky ground)",
+    "explanation": "A field full of rocks that cannot be sown. If dedicated it is redeemed at its value, not at fifty shekels, but if it is not redeemed it goes to the kohanim at the Jubilee, since it is a \"field.\""
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 14b:3",
+    "quote": "שדה מליאה סלעים שאינה ראויה לזרע"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 16,
+   "anchors": [
+    "שני כתובין הבאין כאחד"
+   ],
+   "he": {
+    "term": "שני כתובין הבאין כאחד",
+    "explanation": "כלל בלימוד: כשהתורה כותבת אותו דין בשני מקומות, אין מלמדים ממנו לשאר מקרים, כי שני הכתובים באו כאחד. כאן — החומש נכתב בשדה אחוזה ובמקדיש ביתו, ולכן אין לומדים ממנו לשדה מקנה."
+   },
+   "en": {
+    "term": "Shnei ketuvin ha-ba'in ke-echad (two verses that come as one)",
+    "explanation": "A rule of interpretation: when the Torah writes the same law in two places, nothing is derived from them for other cases, since the two verses came as one. Here the fifth is written for the ancestral field and for one who dedicates his house, so it is not learned for the acquired field."
+   },
+   "source": {
+    "who": {
+     "he": "תוספות",
+     "en": "Tosafot"
+    },
+    "ref": "Tosafot on Arakhin 14b:15:1",
+    "quote": "ולא ילפינן מינייהו בעלמא אפילו בג\"ש"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 22,
+   "anchors": [
+    "והבושת והפגם"
+   ],
+   "he": {
+    "term": "בושת ופגם",
+    "explanation": "שני תשלומי נזק לאונס ולמפתה, נוסף על הקנס הקצוב: בושת — לפי המבייש והמתבייש, ופגם — הפחתת ערכה כאילו היתה שפחה נמכרת."
+   },
+   "en": {
+    "term": "Boshet and pegam (shame and blemish)",
+    "explanation": "Two payments for damage owed by a rapist or seducer, beyond the fixed fine: shame — according to the one who shames and the one shamed; and blemish — the drop in her value as if she were a maidservant being sold."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 14b:22:1",
+    "quote": "שמין אותה כמה אדם רוצה ליתן בין שפחה בתולה לשפחה בעולה"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    4
+   ],
+   "he": {
+    "title": "״כמה נאה גוי זה״ — ולמה המשנה לא מונה את הנאה שבגויים",
+    "gemara": "המשנה בערכין (ג, ג) מונה ״הנאה שבישראל והכעור שבישראל״ ולא נאה וכעור שבגויים. הגמרא אומרת שהמשנה השמיעה דבר אגב אורחיה כרב יהודה אמר רב: אסור לומר ״כמה נאה גוי זה״. הקושיה: אפשר היה לתנות גם נאה שבגויים — ותירוצה: המשנה עוסקת באומה אחת ולא בשתי אומות; וכשהקשו מ״הגדולה שבכהונה והקטנה שבישראל״ ענתה שהכהונה והישראל אומה אחת הם. תירוץ נוסף: המשנה רוצה לשנות בסוף ״שדה אחוזה״ שנמצאת בישראל ולא בגוי.",
+    "halakha": "הרמב״ם (עבודה זרה י, ד) והשולחן ערוך (יו״ד קנא, יד) פוסקים שאסור לספר בשבחם ואפילו לומר כמה נאה גוי זה; והשולחן ערוך מוסיף שאם מכוון להודות לה׳ שברא בריה נאה כזו — מותר."
+   },
+   "en": {
+    "title": "'How handsome is this gentile' — and why the Mishnah does not list the gentile's beauty",
+    "gemara": "The Mishnah (Arakhin 3:3) lists the handsome and the ugly of Israel, not of the gentiles. The Gemara says the Mishnah teaches a point in passing, in line with Rav Yehuda citing Rav: it is forbidden to say 'how handsome is this gentile.' It asks why the Mishnah did not list the handsome among Israel and the ugly among gentiles, and answers that the Mishnah deals with one nation, not two; against 'the greatest of the priesthood and the least of Israel' it answers that kohanim and Israel are one nation. Another answer: the Mishnah wants to teach 'ancestral field' at the end, which applies to Israel and not to a gentile.",
+    "halakha": "Rambam (Foreign Worship 10:4) and Shulchan Arukh (YD 151:14) rule that praising them is forbidden, even to say how handsome a gentile is; the Shulchan Arukh adds that if one intends to thank God who created so fine a creature, it is permitted."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:1:1",
+     "quote": "לפי שאסור להזכיר שם נוי על כנעני כדרב יהודה",
+     "he": "המשנה לא תנתה ״הנאה שבכנענים״ כי אסור להזכיר שם יופי על כנעני, כדרב יהודה — שנאמר ״לא תחנם״, לא תתן להם חן.",
+     "en": "The Mishnah did not teach \"the handsome among Canaanites,\" because it is forbidden to attach a term of beauty to a Canaanite, as Rav Yehuda said, from \"do not grant them favor\" (lo techanem)."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:2",
+     "quote": "משום שנאמר לא תחנם לא תתן להם חן",
+     "he": "רבינו גרשום מסביר שהאיסור לומר ״כמה נאה עובד כוכבים זה״ הוא משום שנאמר ״לא תחנם״ — לא תתן להם חן.",
+     "en": "Rabbeinu Gershom explains that saying \"how handsome is this idolater\" is forbidden because it is said \"lo techanem\": do not grant them favor."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:3:2",
+     "quote": "אלמא בתרתי אומי קא מיירי",
+     "he": "על ״הגדולה שבכהונה והקטנה שבישראל״: הרי שהמשנה מדברת בשתי אומות — ומכאן הקושיה.",
+     "en": "On \"the greatest of the priesthood and the least of Israel\": this shows the Mishnah does speak of two nations, hence the question."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:3",
+     "quote": "ועוד שאין לו שאר אב",
+     "he": "רבינו גרשום מבאר מדוע שדה אחוזה לא נמצאת בגוי: עובד כוכבים אינו יורש את אביו ואין לו שאר אב.",
+     "en": "Rabbeinu Gershom explains why an ancestral field is not found with a gentile: a gentile has no kinship of a father and does not inherit his father."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:4:1",
+     "quote": "דלאו בני אחוזה בארץ ישראל נינהו",
+     "he": "דין שדה אחוזה (פדיון בחמישים שקל) לא נמצא בגוי, כי אין להם אחוזה בארץ ישראל.",
+     "en": "The law of the ancestral field (redemption at fifty shekels) is not found with a gentile, since they have no ancestral holding in the Land of Israel."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 14a:4:1",
+     "quote": "ועובד כוכבים אין לו נחלה בארץ",
+     "he": "תוספות: אף שגוי יורש את אביו מן התורה, אין לו אחוזה בארץ, והדין תלוי בארץ ישראל; ״ועובד כוכבים אין לו נחלה בארץ״.",
+     "en": "Tosafot: although a gentile inherits his father by Torah law, he had no holding in the Land, and this law is a commandment tied to the Land: \"a gentile has no inheritance in the Land.\""
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 10:4",
+     "quote": "וְכֵן אָסוּר לְסַפֵּר בְּשִׁבְחָן וַאֲפִלּוּ לוֹמַר כַּמָּה נָאֶה עוֹבֵד כּוֹכָבִים זֶה בְּצוּרָתוֹ",
+     "he": "הרמב״ם פוסק כרב יהודה: אסור לספר בשבחם, ואפילו לומר כמה נאה עובד כוכבים זה בצורתו.",
+     "en": "Rambam rules like Rav Yehuda: it is forbidden to praise them, even to say how handsome this idolater is in appearance."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 151:14",
+     "quote": "אבל אם מכוין בשבחו להודות להקב\"ה שברא בריה נאה כזו מותר",
+     "he": "השולחן ערוך מביא את דברי הרמב״ם ומוסיף: אם מכוון להודות להקב״ה שברא בריה נאה כזו — מותר.",
+     "en": "The Shulchan Arukh brings Rambam and adds: if his intent is to thank the Holy One for creating so fine a creature, it is permitted."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    6
+   ],
+   "he": {
+    "title": "משנה: שדה אחוזה להקל ולהחמיר — חולת המחוז ופרדיסות סבסטי",
+    "gemara": "המשנה: המקדיש שדה אחוזה — בין בחולת המחוז ובין בפרדיסות סבסטי — נותן ״זרע חומר שעורים בחמישים שקל כסף״, ובשדה מקנה נותן את שוויו. רבי אליעזר: שדה אחוזה נותן חומש ושדה מקנה אינו נותן חומש.",
+    "halakha": "הרמב״ם (ערכין ד, ב): כל מקום הראוי לזרוע בו חומר שעורים בידו — ערכו חמישים שקל; בשדה מקנה (ד, כו) שמין אותה בדמיה, ואין הלכה כרבי אליעזר."
+   },
+   "en": {
+    "title": "Mishnah: the ancestral field, lenient and strict — Cholat HaMechoz and the Sevaste orchards",
+    "gemara": "The Mishnah: whoever dedicates an ancestral field, whether in Cholat HaMechoz or in the orchards of Sevaste, gives 'a barley-chomer of seed for fifty silver shekels,' while for an acquired field he gives its value. R. Eliezer: the ancestral field adds a fifth and the acquired field does not.",
+    "halakha": "Rambam (Appraisals 4:2): any place where a chomer of barley can be sown by hand is valued at fifty shekels; for an acquired field (4:26) it is appraised at its value, and the halakha does not follow R. Eliezer."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:5:1",
+     "quote": "סביבות עיר שאינה חשובה כ\"כ מפני מדרס הרגלים",
+     "he": "״חולת המחוז״ הוא שדה סביב העיר שאינה חשובה כל כך מפני שדורכים עליה.",
+     "en": "\"Cholat HaMechoz\" is land around a city, not so valued because people trample it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:5:2",
+     "quote": "כרמים של אותו מקום ומעולים הם מאוד",
+     "he": "״פרדיסות סבסטי״ הם כרמי אותו מקום, והם מעולים מאוד.",
+     "en": "\"Pardesiyot Sevaste\" are the vineyards of that place, and they are very choice."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:4",
+     "quote": "ונותנין בה עין רעה",
+     "he": "רבינו גרשום: שדה הסמוכה לעיר נראית לבני אדם ״ונותנין בה עין רעה״ ואינה עושה פירות כל כך.",
+     "en": "Rabbeinu Gershom: a field adjoining the city is seen by people who \"cast an evil eye\" on it, and it does not yield so much fruit."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:1",
+     "quote": "שבאותו מקום שהן מעולות הרבה",
+     "he": "רבינו גרשום: הפרדסים של סביסטי מעולים מאוד באותו מקום, ובכל זאת בין בזו ובין בזו נותן חמישים שקל.",
+     "en": "Rabbeinu Gershom: the orchards of that place are very choice, and yet in both cases he gives fifty shekels."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:6:2",
+     "quote": "אם בעלים פודין אותה מוסיפין חומש על החמישים",
+     "he": "אם הבעלים פודים שדה אחוזה — מוסיפים חומש על החמישים.",
+     "en": "If the owners redeem an ancestral field they add a fifth on top of the fifty."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:6:3",
+     "quote": "ובשדה מקנה אין נותן חומש",
+     "he": "רבי אליעזר: בשדה מקנה אין נותן חומש, כמבואר בגמרא.",
+     "en": "R. Eliezer: for an acquired field there is no fifth, as the Gemara explains."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:2",
+     "quote": "כָּל מָקוֹם שֶׁרָאוּי לִזְרֹעַ בּוֹ חֹמֶר שְׂעוֹרִים וְיִזְרָעֶנּוּ בַּיָּד",
+     "he": "הרמב״ם: ״וכמה הוא — כל מקום שראוי לזרוע בו חומר שעורים וזורעו ביד״, וערכו חמישים שקלים.",
+     "en": "Rambam: how much? Any place fit to sow a chomer of barley by hand is valued at fifty shekels."
+    },
+    {
+     "who": {
+      "he": "פסקי תוספות",
+      "en": "Piskei Tosafot"
+     },
+     "ref": "Piskei Tosafot on Arakhin 43:1",
+     "quote": "הפודה שדה אחוזה מוסיף חומש ביובל משא\"כ בשדה מקנה",
+     "he": "פסקי תוספות: הפודה שדה אחוזה מוסיף חומש, ולא כן בשדה מקנה.",
+     "en": "Piskei Tosafot: one who redeems an ancestral field adds a fifth, unlike the acquired field."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 4:2:3",
+     "quote": "אחד המקדיש בחולת המחוז ואחד המקדיש בפרדיסות סבסטי",
+     "he": "הכסף משנה מציין שמקור דברי הרמב״ם הוא משנת ערכין פרק ג.",
+     "en": "Kessef Mishneh notes that the source of Rambam is the Mishnah in Arakhin, chapter 3."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 14a:1",
+     "quote": "ופסק הרמב\"ם פ\"ד מהלכות ערכין הכ\"ו כת\"ק ושאינו מוסיף חומש כדמסקינן לקמן בגמרא",
+     "he": "הרש״ש: הרמב״ם פסק כתנא קמא — ושדה מקנה אינו מוסיף חומש כמסקנת הגמרא; ותמה על המשנה למלך ועל הכסף משנה שלא הזכירו את המשנה והגמרא כאן.",
+     "en": "Rashash: Rambam rules like the first Tanna, with no fifth for an acquired field, as the Gemara concludes; he is surprised that the Mishneh LaMelekh and Kessef Mishneh overlooked this Mishnah and Gemara."
+    },
+    {
+     "who": {
+      "he": "בן אריה",
+      "en": "Ben Aryeh"
+     },
+     "ref": "Ben Aryeh on Mishneh Torah, Appraisals and Devoted Property 4:26:1",
+     "quote": "ורש\"י פי' כר\"א והרמב\"ם פסק כרבנן",
+     "he": "בן אריה: רש״י פירש כרבי אליעזר, והרמב״ם פסק כחכמים.",
+     "en": "Ben Aryeh: Rashi explained like R. Eliezer, while Rambam ruled like the Sages."
+    },
+    {
+     "who": {
+      "he": "יד איתן",
+      "en": "Yad Eitan"
+     },
+     "ref": "Yad Eitan on Mishneh Torah, Appraisals and Devoted Property 4:26:1",
+     "quote": "ועיין במשנה למלך שתמה על מ\"ש רש\"י בפירוש החומש",
+     "he": "יד איתן: המשנה למלך תמה על דברי רש״י בחומש, אך פירוש רש״י הוא דברי רבי אליעזר במשנה כאן.",
+     "en": "Yad Eitan: the Mishneh LaMelekh was puzzled at Rashi's comment on the Chumash, but Rashi's words are those of R. Eliezer in our Mishnah."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:16:3",
+     "quote": "ולכן אין בזה הפסד לא להקדש ולא להפודה",
+     "he": "התורה תמימה: התורה קבעה את המידה בשעורים משום שגרעין שעורה הוא בינוני בין גרעיני שאר התבואות, ולכן אין הפסד לא להקדש ולא לפודה.",
+     "en": "Torah Temimah: the Torah fixed the measure in barley because a barley kernel is average among grains, so neither the Temple treasury nor the redeemer loses."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    7,
+    14
+   ],
+   "he": {
+    "title": "רב הונא: הקדיש שדה מליאה אילנות — אילנות בשוויין וקרקע בחמישים",
+    "gemara": "רב הונא: המקדיש שדה מלאה אילנות פודה את האילנות בשוויין ואחר כך פודה את הקרקע בחמישים שקל לבית זרע חומר שעורים, שהאדם ״מקדיש בעין יפה״. רב נחמן מקשה ממשנתנו (״פרדיסות״) והוא עונה: ״ראויה לפרדיסות קאמינא״. מקשה מדרשת ״שדה״ (פודה וחוזר ופודה), ומברייתא של שלושה אילנות ממטע עשרה לבית סאה — שפודה הכול בחמישים, ו״אפילו הקדיש אילנות ואחר כך קרקע״ פודה אילנות בשוויין. הגמרא מסיקה ״תיובתא״ מהרישא לרב הונא.",
+    "halakha": "הרמב״ם (ערכין ד, טו) פסק כרב הונא: מחשבים האילנות בשוויין והקרקע נמדדת; אך הראב״ד חלק עליו (ד, טו) ואמר שהאילנות נפדים על גבי השדה."
+   },
+   "en": {
+    "title": "Rav Huna: one who dedicated a field full of trees — the trees at value, the land at fifty",
+    "gemara": "Rav Huna: one who dedicates a field full of trees redeems the trees at their value and then redeems the land at fifty shekels per bet-zera of a chomer of barley, because a person dedicates 'with a generous eye.' Rav Nachman objects from our Mishnah ('orchards'), and Rav Huna answers: I spoke of land fit for orchards. He objects from the derasha on 'field' (he redeems and then redeems again) and from a baraita: three trees at ten to a bet-se'a, he redeems it all at fifty; and 'even if he dedicated the trees and afterwards the land' he redeems the trees at value. The Gemara concludes: this is a refutation of Rav Huna from the first clause.",
+    "halakha": "Rambam (Appraisals 4:15) ruled like Rav Huna: the trees are appraised at their value and the ground is measured; Raavad disagreed there and said the trees are redeemed together with the field."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:7:1",
+     "quote": "אילנות לבד וקרקע לבד ולא שיפדה אילנות אגב קרקע",
+     "he": "״בעין יפה מקדיש״ — מקדיש אילנות לבד וקרקע לבד, ולא שיפדה אילנות אגב קרקע.",
+     "en": "\"With a generous eye\" means he dedicates the trees separately and the land separately, not that the trees are redeemed together with the land."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:8:1",
+     "quote": "וקתני חמשים שקל אלמא נפדין אילנות אגב קרקע",
+     "he": "״פרדיסות״ הם כרמים נטועים והמשנה אומרת חמישים שקל — הרי שנפדים אילנות אגב קרקע; זו קושיית רב נחמן.",
+     "en": "\"Pardesiyot\" are planted vineyards, yet the Mishnah says fifty shekels — so trees are redeemed along with land; this is Rav Nachman's objection."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:7",
+     "quote": "ראויה לפרדיסאות קאמינא ולא דאית ביה אילנות",
+     "he": "רבינו גרשום: רב הונא אומר שדיבר על שדה הראויה לפרדסים, ולא על שדה שיש בה אילנות.",
+     "en": "Rabbeinu Gershom: Rav Huna said he spoke of a field fit for orchards, not one that has trees in it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:6",
+     "quote": "אלמא אינו צריך לפדות את האילנות בפני עצמן",
+     "he": "רבינו גרשום: ״פרדיסות״ משמע שיש בה אילנות, והמשנה אומרת חמישים שקל — הרי שאין צריך לפדות את האילנות בפני עצמן.",
+     "en": "Rabbeinu Gershom: \"pardesiyot\" implies trees, yet it says fifty shekels — so the trees do not need redeeming separately."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:8",
+     "quote": "שיפדה את השדה ואין צריך לפדות את האילנות",
+     "he": "רבינו גרשום: הדרשה ״שדה מכל מקום״ — שיפדה את השדה ואין צריך לפדות את האילנות.",
+     "en": "Rabbeinu Gershom: the derasha \"field in any case\" means he redeems the field and need not redeem the trees separately."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:11:1",
+     "quote": "שאם היו עשרה מפוזרין כדרך אלו היו מחזיקין בית סאה",
+     "he": "״שלשה אילנות ממטע עשרה לבית סאה״: סדר נטיעה שבו עשרה אילנות ממלאים בית סאה; ואז הקדיש גם את הקרקע שביניהם.",
+     "en": "\"Three trees at ten to a bet-se'a\": the standard planting, in which ten trees spread like these would fill a bet-se'a; then he also dedicated the ground between them."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:10",
+     "quote": "הרי זה הקדיש את הקרקע אגב האילנות אע\"ג שלא הזכיר את הקרקע",
+     "he": "רבינו גרשום: בשלשה אילנות כסדר — הקדיש את הקרקע אגב האילנות אף שלא הזכירה.",
+     "en": "Rabbeinu Gershom: with three trees in the standard planting he dedicated the ground along with the trees even though he did not mention it."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 14a:11:1",
+     "quote": "והנך אילנות בנטיעות איירי",
+     "he": "תוספות: ״ממטע עשרה לבית סאה״ מדובר בנטיעות; אילנות גדולים — שלשה לבית סאה די.",
+     "en": "Tosafot: \"ten to a bet-se'a\" speaks of saplings; for mature trees, three to a bet-se'a suffice."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 14a:12:1",
+     "quote": "ואור\"י דיש חילוק בין מוכר למקדיש",
+     "he": "תוספות מקשים מהמוכר שלשה אילנות בבבא בתרא (שם לא בעינן כל כך) ומתרצים בשם ר״י שיש חילוק בין מוכר למקדיש.",
+     "en": "Tosafot raise the case of selling three trees in Bava Batra (where less is needed) and answer in the name of R. Yitzchak that there is a difference between a seller and a dedicator."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:12:2",
+     "quote": "שאין קנין קרקע אלא לג' אילנות כדאמר בבבא בתרא",
+     "he": "״זה אחר זה״ — לא קנה הקדש קרקע, שאין קנין קרקע אלא בשלושה אילנות כדאמרו בבבא בתרא.",
+     "en": "\"One after another\": the Temple treasury did not acquire the ground, since land is acquired only with three trees, as said in Bava Batra."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:13:3",
+     "quote": "הואיל ולא קדשו יחד פודה אילנות בשויהן",
+     "he": "אפילו הקדיש אילנות ואחר כך קרקע — הואיל ולא קדשו יחד, פודה אילנות בשויהן והקרקע בחמישים שקל.",
+     "en": "Even if he dedicated trees and afterwards the ground — since they were not sanctified together — he redeems the trees at value and the ground at fifty shekels."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:14:1",
+     "quote": "מרישא דהיכא דהקדישן יחד נפדין אגב קרקע",
+     "he": "״תיובתא לרב הונא״ — מהרישא, שכשהקדישן יחד נפדים אילנות אגב קרקע.",
+     "en": "\"A refutation of Rav Huna\" — from the first clause, that when he dedicated them together, the trees are redeemed together with the ground."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:15",
+     "quote": "וּמְחַשְּׁבִין אֶת הָאִילָנוֹת בְּשָׁוְיֵיהֶן וְהַקַּרְקַע מוֹדְדִין אוֹתָהּ",
+     "he": "הרמב״ם: שדה מלאה אילנות, אף שלא פירש — הקדיש גם אילנות, שהמקדיש בעין יפה מקדיש; מחשבים את האילנות בשוויהן והקרקע נמדדת.",
+     "en": "Rambam: a field full of trees, even if he did not specify, he dedicated the trees too, as one dedicates generously; the trees are appraised at value and the ground is measured."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:17",
+     "quote": "הֲרֵי זֶה הִקְדִּישׁ אֶת הַקַּרְקַע וְאֶת הָאִילָנוֹת שֶׁבֵּינֵיהֶן",
+     "he": "הרמב״ם: שלשה אילנות לתוך בית סאה ולא פירש שהאילנות בלבד — הקדיש את הקרקע ואת האילנות שביניהן.",
+     "en": "Rambam: three trees within a bet-se'a, without specifying the trees only — he dedicated the ground and the trees between them."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:18",
+     "quote": "הִקְדִּישׁ הָאִילָנוֹת וְאַחַר כָּךְ הִקְדִּישׁ אֶת הַקַּרְקַע פּוֹדֶה אֶת הָאִילָנוֹת בְּשָׁוְיֵיהֶן",
+     "he": "הרמב״ם: הקדיש האילנות ואחר כך הקרקע — פודה את האילנות בשוויהן ואת הקרקע לפי מדתה.",
+     "en": "Rambam: if he dedicated the trees and afterwards the land, he redeems the trees at value and the land by its measure."
+    },
+    {
+     "who": {
+      "he": "ראב״ד",
+      "en": "Raavad"
+     },
+     "ref": "Hasagot HaRa'avad on Mishneh Torah, Appraisals and Devoted Property 4:15:1",
+     "quote": "אלא שהן נפדין על גבי השדה",
+     "he": "הראב״ד חולק: האילנות נפדים על גבי השדה, ודברי רב הונא נדחו מפני שמעתתא דרב פפא.",
+     "en": "Raavad disagrees: the trees are redeemed together with the field, and Rav Huna's statement is set aside in favor of Rav Pappa's."
+    },
+    {
+     "who": {
+      "he": "מגדל עוז",
+      "en": "Migdal Oz"
+     },
+     "ref": "Migdal Oz on Mishneh Torah, Appraisals and Devoted Property 4:25:1",
+     "quote": "וסוגיין דשמעתא כוותיה בכל דוכתא",
+     "he": "מגדל עוז משיב על הראב״ד: זו מימרא דרב הונא, וסוגיית הגמרא כמותו בכל מקום.",
+     "en": "Migdal Oz answers Raavad: this is Rav Huna's statement, and the flow of the sugya follows him everywhere."
+    },
+    {
+     "who": {
+      "he": "רדב״ז",
+      "en": "Radbaz"
+     },
+     "ref": "Teshuvot HaRadbaz Volume 5 1651:1",
+     "quote": "והרב איירי הכא באילנות גדולות שצריך להם כל בית סאה",
+     "he": "הרדב״ז: דברי תוספות על נטיעות; ואילו הרמב״ם בכלאים מדבר באילנות גדולות.",
+     "en": "Radbaz: Tosafot's words are about saplings, while Rambam in Kilayim speaks of large trees that need a whole bet-se'a."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 4:15:1",
+     "quote": "אמר רב הונא הקדיש שדה מליאה כשהוא פודן פודה אילנות בשויין",
+     "he": "הכסף משנה מציין שמקור הרמב״ם הוא דברי רב הונא בריש פרק ״יש בערכין״.",
+     "en": "Kessef Mishneh identifies Rambam's source as Rav Huna's statement at the start of \"Yesh BaArakhin.\""
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 35:24",
+     "quote": "ופירש\"י דאלו הקדיש בעין רעה היה מקדיש האילנות אגב קרקע",
+     "he": "ערוך השולחן העתיד: לפי רש״י, אילו הקדיש בעין רעה היה מקדיש את האילנות אגב הקרקע; בעין יפה — האילנות לבד והקרקע לבד, וזו טובה להקדש.",
+     "en": "Arukh HaShulchan HeAtid: per Rashi, had he dedicated with a poor eye he would dedicate the trees together with the land; with a generous eye, each separately, which benefits the treasury."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:16:4",
+     "quote": "אלא מעיקרא פודה אילנות בשווייהן",
+     "he": "התורה תמימה: המקדיש שדה סתם — קדשו גם האילנות, אך מעיקרא פודה את האילנות בשוויין והקרקע נמדדת בחמישים שקל לבית זרע חומר שעורים.",
+     "en": "Torah Temimah: one who dedicates a field generally also sanctifies the trees, but he first redeems the trees at value and the ground is measured at fifty shekels per bet-zera."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 14a:8",
+     "quote": "ותימה דבפ' המוכר אה\"ס תניא",
+     "he": "הרש״ש מדייק בגירסת דברי התוספות על מדת האמות בין האילנות (ארבע או שמונה).",
+     "en": "Rashash examines the wording of Tosafot on the measure in cubits between the trees (four or eight)."
+    },
+    {
+     "who": {
+      "he": "יעב״ץ",
+      "en": "Yaavetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 14a:2",
+     "quote": "רש\"י ד\"ה הקדיש שלשה וכו' עשרה מפוזרין כדרך אלו כצ\"ל",
+     "he": "היעב״ץ מתקן את הנוסח ברש״י: ״עשרה מפוזרין כדרך אלו״ כצ״ל.",
+     "en": "Yaavetz emends the text of Rashi: \"ten scattered like these,\" so it should read."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    15,
+    2
+   ],
+   "he": {
+    "title": "הברייתא כרבי שמעון — ״הולכים אחר פדיון״ והלוקח שדה מאביו",
+    "gemara": "הגמרא מעמידה את הברייתא (אילנות בשוויין וקרקע בחמישים) כרבי שמעון ש״מקדיש בעין רעה מקדיש״ — ״לא הקדיש אלא חרוב המורכב וסדן השקמה״. מקשים: אם רבי שמעון, הוא הולך אחר שעת הפדיון, וצריך לפדות אילנות אגב ארעייהו. מוכיחים שהולך אחר פדיון ממה שלמד ממקרא ״אשר לא משדה אחוזתו״ — לוקח שדה מאביו והקדישה ואחר כך מת אביו הרי היא כשדה אחוזה (רבי יהודה ורבי שמעון), ורבי מאיר: רק אם מת אביו ואחר כך הקדישה. רב נחמן בר יצחק: רבי יהודה ורבי שמעון ״קרא אשכחו ודרוש״ ולא משום שהולכים אחר פדיון.",
+    "halakha": "הרמב״ם (ערכין ד, כח): הלוקח שדה מאביו והקדישה — בין אחרי מות אביו ובין בחייו ואחר כך מת — הרי היא כשדה אחוזה, שנאמר ״אשר לא משדה אחוזתו״."
+   },
+   "en": {
+    "title": "The baraita as R. Shimon — 'follow the time of redemption' and the field bought from one's father",
+    "gemara": "The Gemara establishes the baraita (trees at value, land at fifty) as R. Shimon, who holds that one dedicates with a poor eye — 'he dedicated only the grafted carob and the sycamore trunk.' It objects: if R. Shimon, who follows the time of redemption, the trees should be redeemed along with their land. It proves he follows redemption from the derasha on 'not of his ancestral field': one who buys a field from his father and dedicates it and then his father dies, it is like an ancestral field (R. Yehuda and R. Shimon); R. Meir: only if the father died and then he dedicated. Rav Nachman bar Yitzchak: R. Yehuda and R. Shimon 'found a verse and expounded it,' not because they follow redemption.",
+    "halakha": "Rambam (Appraisals 4:28): one who buys a field from his father and dedicates it, whether after his father's death or during his life with the father dying afterwards, it is like an ancestral field, as it says 'which is not of his ancestral field.'"
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:15:3",
+     "quote": "שהם זקנים וגדולים מאד ויונקים משדה הקדש טפי משאר אילנות",
+     "he": "רבי שמעון: לא הקדיש אלא חרוב המורכב וסדן השקמה, ״שהם זקנים וגדולים מאוד ויונקים משדה הקדש יותר משאר אילנות״.",
+     "en": "R. Shimon: he dedicated only the grafted carob and the sycamore trunk, \"which are old and very large and draw from the consecrated field more than other trees.\""
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:13",
+     "quote": "דדבר חשוב הן דקא ינקי משדה הקדש",
+     "he": "רבינו גרשום: החרוב וסדן השקמה דבר חשוב הם שיונקים משדה הקדש, אבל לא שאר האילנות, ״דמקדיש בעין רעה מקדיש״.",
+     "en": "Rabbeinu Gershom: the carob and sycamore trunk are important, drawing from the consecrated field, but not other trees, since one dedicates with a poor eye."
+    },
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Bava Batra 4:9:13",
+     "quote": "דמוכר בעין רעה מוכר מקדיש נמי בעין רעה מקדיש",
+     "he": "המלאכת שלמה: הגמרא מפרשת שרבי שמעון אומר לדבריהם — כשם שמוכר בעין רעה מוכר, כך מקדיש בעין רעה מקדיש.",
+     "en": "Melekhet Shelomoh: the Gemara explains that R. Shimon speaks according to their view — as a seller sells with a poor eye, so one dedicates with a poor eye."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:17:1",
+     "quote": "והואיל ובשעת פדיון יש קרקע עם האילנות",
+     "he": "״ליזיל בתר פדיון״ — הואיל ובשעת הפדיון יש קרקע עם האילנות; ״ליפרקו אגב ארעייהו״ אף שבשעת הקדש הקדישם בפני עצמם.",
+     "en": "\"Let him follow the redemption\" — since at redemption the land is together with the trees; \"let them be redeemed with their land,\" even though at dedication they were dedicated separately."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:15",
+     "quote": "הואיל ובשעת פדיון ישנה לקרקע מקודשת עם האילנות",
+     "he": "רבינו גרשום: הקושיה ״ניזיל בתר פדיון״ — שבשעת פדיון הקרקע מקודשת עם האילנות ונפרקו אגב ארעייהו.",
+     "en": "Rabbeinu Gershom: the question \"let him follow redemption\" is that at redemption the land is consecrated along with the trees, and they would be redeemed with their land."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:18:1",
+     "quote": "הואיל ולאחר שמת אביו הוי שדה אחוזה",
+     "he": "לוקח שדה מאביו והקדישה ואחר כך מת אביו — אף שבשעת ההקדש היתה מקנה, הואיל ולאחר מות אביו היא אחוזה, היא נפדית בחמישים שקל.",
+     "en": "One who bought a field from his father and dedicated it, and then his father died — although at dedication it was acquired, since after the father's death it is ancestral, it is redeemed at fifty shekels."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:20",
+     "quote": "אלמא אזיל רבי שמעון בתר פדיון",
+     "he": "רבינו גרשום: מכאן שרבי שמעון הולך אחר שעת הפדיון, אף שלא היתה אחוזה בשעת ההקדש.",
+     "en": "Rabbeinu Gershom: this shows R. Shimon follows the time of redemption, even though it was not ancestral at the time of dedication."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14a:20:1",
+     "quote": "דבשעת הקדש הויא שדה אחוזה אבל הקדישה ואח\"כ מת אביו אינה אלא כשדה מקנה",
+     "he": "רבי מאיר: רק אם מת אביו ואחר כך הקדישה היא אחוזה; הקדישה ואחר כך מת — אינה אלא כשדה מקנה.",
+     "en": "R. Meir: only if the father died and then he dedicated is it ancestral; if he dedicated and the father then died, it is only like an acquired field."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14a:21",
+     "quote": "דבין בשעת הקדש ובין בשעת פדיון הוי שדה אחוזה",
+     "he": "רבינו גרשום: במת אביו ואחר כך הקדישה, בין בשעת הקדש ובין בשעת פדיון היא שדה אחוזה.",
+     "en": "Rabbeinu Gershom: where the father died first and then he dedicated, it is an ancestral field both at dedication and at redemption."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:2:1",
+     "quote": "דלמא לאו למעוטי הקדישה ואח\"כ מת אביו",
+     "he": "״אי משום קרא״: אולי הפסוק ״אשר לא משדה אחוזתו״ לא בא למעט הקדישה ואחר כך מת אביו, אלא למעט מת אביו ואחר כך הקדישה, כדרש רבי מאיר.",
+     "en": "\"If because of the verse\": perhaps the verse does not exclude one who dedicated and then his father died, but one whose father died and then he dedicated, as R. Meir expounds."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:2",
+     "quote": "רבי יהודה ורבי שמעון בעלמא לא אזלי בתר פדיון",
+     "he": "רבינו גרשום: רב נחמן בר יצחק — רבי יהודה ורבי שמעון בעלמא אינם הולכים אחר פדיון, וכאן ״קרא אשכחו ודרוש״ מן המקרא היתר.",
+     "en": "Rabbeinu Gershom: Rav Nachman bar Yitzchak — R. Yehuda and R. Shimon generally do not follow redemption; here they \"found a verse and expounded it\" from the superfluous wording."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:5:1",
+     "quote": "דלכדר' מאיר הוא דאתא לכתוב רחמנא",
+     "he": "״אם כן״ — שלדרשת רבי מאיר בא הכתוב לכתוב.",
+     "en": "\"If so\" — that the Torah came to write it for R. Meir's derasha."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Gittin 48a:10:2",
+     "quote": "ולא גרסינן הכא אלא לאו דאזלי בתר פדיון",
+     "he": "רש״י בגיטין: שם גורסים רק ״אלא לאו דאזלי בתר פדיון״, ובמסכת ערכין (יד ב) גורסים את הסוגיה.",
+     "en": "Rashi in Gittin: there we read only \"is it not that they follow redemption,\" and in Arakhin (14b) we read it in full."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:28",
+     "quote": "הֲרֵי זוֹ כִּשְׂדֵה אֲחֻזָּה",
+     "he": "הרמב״ם פוסק שלוקח שדה מאביו והקדישה — בין לפני מות אביו ובין אחריו — הרי היא כשדה אחוזה.",
+     "en": "Rambam rules that one who buys a field from his father and dedicates it, whether before or after the father's death, it is like an ancestral field."
+    },
+    {
+     "who": {
+      "he": "מגדל עוז",
+      "en": "Migdal Oz"
+     },
+     "ref": "Migdal Oz on Mishneh Torah, Appraisals and Devoted Property 4:28:1",
+     "quote": "בערכין (דף י\"ד) ובגיטין פרק השולח",
+     "he": "מגדל עוז מציין שמקור דין הלוקח שדה מאביו בערכין, בגיטין ובבבא בתרא.",
+     "en": "Migdal Oz notes the sources for the law of one who buys from his father: Arakhin, Gittin and Bava Batra."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "b",
+   "lines": [
+    6,
+    12
+   ],
+   "he": {
+    "title": "רב פפא: טרשין ואילנות — פדיון, יובל ומכירה",
+    "gemara": "רב פפא: הקדיש טרשין (שדה סלעים) — פודן בשוויין, כי ״בית זרע״ והם לאו בני זריעה; לא גאלן — יוצאין לכהנים ביובל, כי ״שדה״ כל דהו. מכר טרשין — נגאלים פחות משתי שנים (״מספר שני תבואות״) ואם לא נגאלו חוזרים לבעלים. אילנות: הקדש — בשוויין, ולא יוצאין לכהנים (״והיה השדה״ ולא אילנות); מכר אילנות — אין נגאלין פחות משתי שנים, ואינם חוזרים לבעלים (״ושב לאחוזתו״ ולא אילנות). מקשים: ״ליקדשו אגב ארעייהו וליפרקו אגב ארעייהו״, ומשיבים מהנהרדעי: המוכר דקל קנה משיפולא ועד תהומא, ו״בבא מחמת טענה״.",
+    "halakha": "הרמב״ם (ערכין ד, טז; ד, כה): המקדיש טרשים ואילנות פודה בשוויין; הטרשים יוצאין לכהנים ביובל והאילנות לא (שביעית ויובל יא, יג–יד)."
+   },
+   "en": {
+    "title": "Rav Pappa: rocky ground and trees — redemption, Jubilee and sale",
+    "gemara": "Rav Pappa: one who dedicated rocky ground redeems it at value, since the verse says 'bet-zera' and these are not seedable; if unredeemed it goes to the kohanim at the Jubilee, since the verse says 'field' — any field. If he sold rocky ground it can be redeemed in less than two years ('the number of years of crops'), and if unredeemed it reverts to the owners. Trees: dedicated, they are redeemed at value and do not go to the kohanim ('and the field' — not trees); sold trees cannot be redeemed in under two years and do not revert ('he shall return to his holding' — not trees). The Gemara asks: let them be sanctified and redeemed along with their ground, and answers from the Nehardeans: one who sells a palm acquires from its base to the depths, and 'he comes through a claim.'",
+    "halakha": "Rambam (Appraisals 4:16, 4:25): one who dedicates rocky ground or trees redeems at value; the rocky ground goes to the kohanim at the Jubilee and trees do not (Sabbatical and Jubilee 11:13–14)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:3",
+     "quote": "שדה מליאה סלעים שאינה ראויה לזרע",
+     "he": "רבינו גרשום: ״טרשים״ הם שדה מליאה סלעים שאינה ראויה לזרע.",
+     "en": "Rabbeinu Gershom: \"terashin\" are a field full of rocks that is not fit for sowing."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:16",
+     "quote": "הִיא הַנִּקְרֵאת טְרָשִׁין פּוֹדִין אוֹתָהּ בְּשָׁוְיָהּ",
+     "he": "הרמב״ם: המקדיש שדה שאינה ראויה לזריעה (טרשין) — פודים אותה בשוויה; וכן האילנות בלבד.",
+     "en": "Rambam: one who dedicates a field not fit for sowing, called terashin, it is redeemed at its value; likewise trees alone."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:6:1",
+     "quote": "ואע\"ג דאחוזה נינהו",
+     "he": "״פודן בשויהן״ — אף שהם אחוזה.",
+     "en": "\"He redeems them at value\" — even though they are ancestral."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:4",
+     "quote": "שדה כל דהו בין ראוי לזרע בין אין ראוי לזרע",
+     "he": "רבינו גרשום: ״שדה אמר רחמנא כל דהו״ — בין ראוי לזרע ובין שאינו ראוי לזרע.",
+     "en": "Rabbeinu Gershom: \"the Torah said 'field' — any field,\" whether fit for sowing or not."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:25",
+     "quote": "אֲבָל הַמַּקְדִּישׁ אֶת הַטְּרָשִׁים וְהִגִּיעַ יוֹבֵל וְלֹא פָּדוּ אוֹתָן הַבְּעָלִים הֲרֵי אֵלּוּ יוֹצְאִין לַכֹּהֲנִים",
+     "he": "הרמב״ם: אילנות שלא נפדו אינן יוצאין לכהנים (״והיה השדה״ — ואין אלו שדה); טרשים שלא נפדו — יוצאים לכהנים, כי זו נקראת שדה.",
+     "en": "Rambam: dedicated trees not redeemed do not go to the kohanim (\"and the field\" — and these are not a field); but rocky ground not redeemed goes to the kohanim, as this is called a field."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:8:1",
+     "quote": "ואע\"ג דמוכר קרקע לחבירו אין רשאי לגאול עד שתהא שתי שנים ביד הלוקח",
+     "he": "״נגאלין פחות משתי שנים״ — אף שהמוכר קרקע אינו רשאי לגאול עד שתי שנים ביד הלוקח, כדכתיב ״במספר שני תבואות״.",
+     "en": "\"They can be redeemed in less than two years\" — although one who sells land may not redeem until two years pass in the buyer's hands, as it is written \"by the number of crop years.\""
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:5",
+     "quote": "אינו מותר לגאול פחות מב' שנים שנאמר במספר שני תבואות",
+     "he": "רבינו גרשום: המוכר שדהו אינו מותר לגאול פחות משתי שנים, שנאמר ״במספר שני תבואות״.",
+     "en": "Rabbeinu Gershom: one who sold his field may not redeem it in under two years, as it says \"by the number of crop years.\""
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:13",
+     "quote": "וְאִם לֹא גְּאָלָהּ אַף עַל פִּי שֶׁאֵינָהּ רְאוּיָה לִזְרִיעָה חוֹזֶרֶת לַבְּעָלִים בַּיּוֹבֵל",
+     "he": "הרמב״ם: מכר נקעים מלאים מים או סלעים — פודה בפחות משתי שנים, ואם לא גאלה חוזרת לבעלים ביובל.",
+     "en": "Rambam: one who sold water-filled pits or rocks redeems in under two years, and if not redeemed it returns to the owners at the Jubilee."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:14",
+     "quote": "וְאִם לֹא גְּאָלָן אֵינָן חוֹזְרִין לַבְּעָלִים בַּיּוֹבֵל",
+     "he": "הרמב״ם: מכר אילנות — אין נגאלין לפחות משתי שנים, ואם לא גאלן אינן חוזרין לבעלים ביובל, שנאמר ״ושב לאחוזתו״ ולא לאילנות.",
+     "en": "Rambam: one who sold trees — they are not redeemed in under two years, and if not redeemed they do not return to the owners at the Jubilee, as \"he shall return to his holding\" — and not to the trees."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:9",
+     "quote": "שיפוליה שוליו מסביבות שרשיו ולמטה עד התהום",
+     "he": "רבינו גרשום: ״משיפולא ועד תהומא״ — מסביבות שרשיו ולמטה עד התהום.",
+     "en": "Rabbeinu Gershom: \"from its base to the depths\" — from around its roots downward to the abyss."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:10",
+     "quote": "כשטוען שלקח הקרקע",
+     "he": "רבינו גרשום: ״בבא מחמת טענה״ — כשטוען שלקח את הקרקע ויש לו כבר שלוש שנות חזקה.",
+     "en": "Rabbeinu Gershom: \"he comes through a claim\" — when he claims he bought the ground, and he already has the years of possession."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:12:2",
+     "quote": "שטוענו שהזכיר לו שם קרקע",
+     "he": "רש״י: ״מחמת טענה״ — שטוענו שהזכיר לו שם קרקע.",
+     "en": "Rashi: \"through a claim\" — that he claims that the seller mentioned the word \"land\" to him."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 4:25:1",
+     "quote": "מימרא דרב פפא רפ\"ג דערכין",
+     "he": "הכסף משנה: דין הרמב״ם בטרשים ובאילנות הוא מימרא דרב פפא בריש פרק ג בערכין.",
+     "en": "Kessef Mishneh: Rambam's law on rocky ground and trees is Rav Pappa's statement at the start of chapter 3 of Arakhin."
+    },
+    {
+     "who": {
+      "he": "גור אריה",
+      "en": "Gur Aryeh"
+     },
+     "ref": "Gur Aryeh on Vayikra 25:15:2",
+     "quote": "ולפיכך המוכר שדה לחבירו אין רשאי לגאול אותו בפחות משתי שנים",
+     "he": "הגור אריה מפרש את הדרשה ״במספר שני תבואות״: הקונה דעתו על שני תבואות, ולכן אין המוכר רשאי לגאול בפחות משתי שנים.",
+     "en": "Gur Aryeh explains the derasha: the buyer expects two crops, so the seller may not redeem in under two years."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 339:1:4",
+     "quote": "ואם מכר אילנות לבד אין חוזרים ביובל שנאמר ושב לאחוזתו ולא לאילנות",
+     "he": "מנחת חינוך: מכר אילנות לבד — אינם חוזרים ביובל (״ושב לאחוזתו ולא לאילנות״) ואינם נגאלים בפחות משתי שנים.",
+     "en": "Minchat Chinukh: one who sold trees alone — they do not return at the Jubilee (\"and not to the trees\") and are not redeemed in under two years."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 33:17",
+     "quote": "וממילא דאחר שתי שנים יכול לגאול מיד הלוקח כקרקע",
+     "he": "ערוך השולחן העתיד: מכר אילנות — אחרי שתי שנים יכול לגאול מיד הלוקח כקרקע.",
+     "en": "Arukh HaShulchan HeAtid: one who sold trees can redeem them from the buyer after two years, like land."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 25:15:3",
+     "quote": "נגאלין פחות משתי שנים, דאמר קרא במספר שני תבואות",
+     "he": "התורה תמימה מציין את דברי רב פפא על טרשים ב״במספר שני תבואות״.",
+     "en": "Torah Temimah cites Rav Pappa on rocky ground from \"by the number of crop years.\""
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Genesis 4:8:2",
+     "quote": "שדה אינו מקום אילנות",
+     "he": "העמק דבר על הפסוק ״ויהי בהיותם בשדה״: שדה אינו מקום אילנות, כדאיתא בערכין י״ד ב׳ ״והיה השדה אמר רחמנא ולא אילנות״.",
+     "en": "Haamek Davar on \"when they were in the field\": a field is not a place of trees, as in Arakhin 14b, \"the Torah said 'the field' and not trees.\""
+    },
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 27:16:2",
+     "quote": "זרע. ולא טריסין ואילנות",
+     "he": "אדרת אליהו: ״זרע״ — ולא טרשין ואילנות.",
+     "en": "Aderet Eliyahu: \"seed\" — and not rocky ground or trees."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 14b:1",
+     "quote": "ודע דלכאורה התוס' שם הקשו בשם הרשב\"א קושיא זו עצמה שבגמרא שלפנינו",
+     "he": "הרש״ש: התוספות בבבא בתרא הקשו בשם הרשב״א את הקושיה שבגמרא שלפנינו; ומעיר שהציון הוא בטעות.",
+     "en": "Rashash: Tosafot in Bava Batra raised, in Rashba's name, this very question of our Gemara; he also notes that the cross-reference is a mistake."
+    },
+    {
+     "who": {
+      "he": "יעב״ץ",
+      "en": "Yaavetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 14b:3",
+     "quote": "שטוענו שמכר לו שם קרקע כצ\"ל",
+     "he": "היעב״ץ מתקן ברש״י: ״שטוענו שמכר לו שם קרקע״.",
+     "en": "Yaavetz emends Rashi: \"that he claims he sold him the word land.\""
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    13,
+    18
+   ],
+   "he": {
+    "title": "שדה מקנה: ״מכסת״, גזרה שוה ״וחשב״ וחומש — האם רבנן יש להם גזרה שוה",
+    "gemara": "״שדה מקנה נותן שוויו״: ״במכסת״ — מנין דמיו; ״יכול אף שדה מקנה כן? תלמוד לומר מכסת״. רבי אליעזר: ״וחשב״ ״וחשב״ גזרה שוה — כאן כאחוזה דבר קצוב. נשאלת הבעיה: האם רבנן יש להם גזרה שוה ומוציאים חומש לשדה מקנה? רבא: מסתברא שאין להם — החומש נתפרש בשדה אחוזה ובמקדיש ביתו, ״שני כתובין הבאין כאחד אין מלמדין״. ברייתא כרבא אך לא מטעמו: ״במכסת הערכך״ — הקישו לערכין, ומה ערכין אין מוסיף חומש אף שדה מקנה אין מוסיף חומש.",
+    "halakha": "הרמב״ם (ערכין ד, כו): המקדיש שדה מקנתו שמין אותה בדמיה; ואם פדאה המקדיש אינו מוסיף חומש."
+   },
+   "en": {
+    "title": "The acquired field: 'mikhsat,' the gezera shava 'vechishav' and the fifth — do the Rabbis have the gezera shava?",
+    "gemara": "'The acquired field: he gives its value': 'by the mikhsat' — what does it teach? Since it says 'a chomer of barley for fifty shekels,' I might think the acquired field likewise; therefore 'mikhsat.' R. Eliezer: 'vechishav' here and 'vechishav' there — as there a fixed amount, so here. It was asked: do the Rabbis have the gezera shava, deriving the fifth for the acquired field? Rava: logically they do not — the fifth was written explicitly for the ancestral field and for one who dedicates his house, 'two verses that come as one do not teach.' A baraita supports Rava, but not on his reasoning: 'by the mikhsat of your valuation' — Scripture likened it to valuations, and as valuations add no fifth, neither does the acquired field.",
+    "halakha": "Rambam (Appraisals 4:26): one who dedicates an acquired field has it appraised at its value; if the dedicator redeems it he does not add a fifth."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:13:3",
+     "quote": "מנין דמיו דהיינו שויין",
+     "he": "״מכסת״ — מנין דמיו, דהיינו שוויו.",
+     "en": "\"Mikhsat\" — the count of its price, that is, its value."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:11",
+     "quote": "ואין מכסת אלא דמים דמי שוויו",
+     "he": "רבינו גרשום: ״מכסת״ אין אלא דמים — דמי שוויו.",
+     "en": "Rabbeinu Gershom: \"mikhsat\" means only money — its value in money."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:14:1",
+     "quote": "בשדה מקנה ולהלן בשדה אחוזה",
+     "he": "״נאמר כאן וחשב״ — בשדה מקנה, ״ולהלן״ — בשדה אחוזה; והקצוב — חמישים כסף.",
+     "en": "\"Here it says vechishav\" — in the acquired field, \"there\" — in the ancestral; the fixed amount is fifty silver."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:12",
+     "quote": "מה להלן דבר קצוב זרע חומר שעורים בנ' שקל אף כאן נמי",
+     "he": "רבינו גרשום: ״נאמר כאן וחשב ונאמר להלן וחשב״ — מה להלן דבר קצוב, חומר שעורים בחמישים שקל, אף כאן.",
+     "en": "Rabbeinu Gershom: \"here vechishav and there vechishav\" — as there the amount is fixed, a chomer of barley for fifty shekels, so here too."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 14b:15:1",
+     "quote": "קשה לרבינו אלחנן אמאי לא נילף מינהון ג\"ש",
+     "he": "רבינו אלחנן מקשה מדוע לא נלמד גזרה שוה מהם, ומתרץ: מדכתב חומש בשני מקומות — ״שני כתובין הבאים כאחד ולא ילפינן מינייהו בעלמא אפילו בג״ש״.",
+     "en": "Rabbeinu Elchanan asks why a gezera shava is not derived from them; he answers that since the fifth was written in two places, they are \"two verses that come as one\" and nothing is derived from them, even by gezera shava."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 14b:16:1",
+     "quote": "וקודש קודש ג\"ש גמורה היא",
+     "he": "תוספות: אפשר ש״וחשב״ אינה גזרה שוה גמורה; או שמא משום ש״קודש״ כתוב בשניהם ו״קודש קודש גזרה שוה גמורה היא״ — ולכן קורא לזה שני כתובין הבאים כאחד.",
+     "en": "Tosafot: perhaps \"vechishav\" is not a full gezera shava; or because \"kodesh\" is written in both and \"kodesh—kodesh is a complete gezera shava\" — hence he calls it two verses that come as one."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:16:1",
+     "quote": "וחומש דבהמה טמאה וטהורה ומעשר שני נמי התם כתיב",
+     "he": "החומש נכתב בשדה אחוזה, במקדיש ביתו, בבהמה טמאה וטהורה ובמעשר שני — כולם נכתבו שם.",
+     "en": "The fifth is written for the ancestral field, for dedicating a house, for impure and pure animals, and for second tithe — all are written there."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:15",
+     "quote": "כתובים הבאין כאחד ואין מלמדין",
+     "he": "רבינו גרשום: ״הוו להו טובא״ — כתובים הבאין כאחד ואין מלמדין.",
+     "en": "Rabbeinu Gershom: \"there are many\" — verses that come as one and do not teach."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:18:2",
+     "quote": "וטעמא דברייתא מדהיקישו לערכין לאדם שהעריך עצמו או חבירו",
+     "he": "הברייתא כרבא ״ולא מטעמיה״: טעם הברייתא — מדהקישו לערכין של אדם שהעריך עצמו או חברו.",
+     "en": "The baraita agrees with Rava \"but not his reasoning\": the baraita's reason is that it was likened to valuations of a person who valued himself or another."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:18",
+     "quote": "מה ערכין ערכי אדם",
+     "he": "רבינו גרשום: ״מה ערכין״ — ערכי אדם — אין מוסיף חומש.",
+     "en": "Rabbeinu Gershom: \"as valuations\" — valuations of a person — add no fifth."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:26",
+     "quote": "וְאִם פָּדָה אוֹתָהּ הַמַּקְדִּישׁ אֵינוֹ מוֹסִיף חֹמֶשׁ",
+     "he": "הרמב״ם פוסק שהמקדיש שדה מקנתו ופדאה אינו מוסיף חומש.",
+     "en": "Rambam rules that one who dedicated his acquired field and redeemed it does not add a fifth."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הכתב והקבלה",
+      "en": "HaKtav VeHaKabalah"
+     },
+     "ref": "HaKtav VeHaKabalah, Leviticus 27:23:1",
+     "quote": "ואין הלכה כמותו",
+     "he": "הכתב והקבלה: דעת רש״י (שבשדה מקנה גואלים בדמים הקצובים) היא דעת רבי אליעזר בערכין, ״ואין הלכה כמותו״ כי חכמים חולקים.",
+     "en": "HaKtav VeHaKabalah: Rashi's view that the acquired field is redeemed at the fixed amount is R. Eliezer's in Arakhin, and \"the halakha is not like him,\" since the Sages disagree."
+    },
+    {
+     "who": {
+      "he": "בן אריה",
+      "en": "Ben Aryeh"
+     },
+     "ref": "Ben Aryeh on Mishneh Torah, Appraisals and Devoted Property 4:26:1",
+     "quote": "ורש\"י פי' כר\"א והרמב\"ם פסק כרבנן",
+     "he": "בן אריה: רש״י פירש כרבי אליעזר והרמב״ם פסק כרבנן, וכן מפורש בגמרא ערכין י״ד ע״ב שרבי אליעזר ורבנן חלוקים בזה.",
+     "en": "Ben Aryeh: Rashi explained like R. Eliezer and Rambam ruled like the Sages, and so it is stated in Arakhin 14b that R. Eliezer and the Rabbis differ on this."
+    },
+    {
+     "who": {
+      "he": "ציוני מהר״ן",
+      "en": "Tziunei Maharan"
+     },
+     "ref": "Tziunei Maharan on Mishneh Torah, Appraisals and Devoted Property 4:26:1",
+     "quote": "דר\"א ס\"ל דוחשב האמור בשדה מקנה הוא דבר קצוב כמו בשדה אחוזה",
+     "he": "ציוני מהר״ן: המשנה למלך החסיר גמרא מפורשת בערכין י״ד ב׳ — שרבי אליעזר סובר ש״וחשב״ בשדה מקנה הוא דבר קצוב כבאחוזה.",
+     "en": "Tziunei Maharan: the Mishneh LaMelekh overlooked an explicit Gemara in Arakhin 14b — R. Eliezer holds that \"vechishav\" in the acquired field is a fixed amount as in the ancestral."
+    },
+    {
+     "who": {
+      "he": "פסקי תוספות",
+      "en": "Piskei Tosafot"
+     },
+     "ref": "Piskei Tosafot on Arakhin 44:1",
+     "quote": "ב' כתובים הבאים כאחד אין מלמדין אף בג\"ש",
+     "he": "פסקי תוספות: שני כתובים הבאים כאחד אין מלמדין אף בגזרה שוה.",
+     "en": "Piskei Tosafot: two verses that come as one do not teach, even by gezera shava."
+    },
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 27:23:2",
+     "quote": "מקיש שדה מקנה לערכין מה ערכין אין מוסיף חומש אף שדה מקנה אין מוסיף חומש",
+     "he": "אדרת אליהו: ״מכסת הערכך״ — מקיש שדה מקנה לערכין, מה ערכין אין מוסיף חומש אף שדה מקנה.",
+     "en": "Aderet Eliyahu: \"mikhsat of your valuation\" likens the acquired field to valuations; as valuations add no fifth, neither does the acquired field."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:23:2",
+     "quote": "הקישו לאדם שהעריך עצמו או את חבירו",
+     "he": "התורה תמימה: ״הקישו לערכין״ — לאדם שהעריך עצמו או את חבירו.",
+     "en": "Torah Temimah: Scripture likened it to valuations — of a person who valued himself or his fellow."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 357:1:1",
+     "quote": "וגם הבעלים אין מוסיפין חומש כי לא נזכר בכתוב חומש עיין בערכין י\"ד",
+     "he": "מנחת חינוך: במי שאמר ״חרם לבדק הבית״ נפדה בשווייהן וגם הבעלים אינם מוסיפים חומש כי לא נזכר בכתוב חומש; ומציין לערכין י״ד.",
+     "en": "Minchat Chinukh: for one who said \"cherem to the Temple upkeep,\" items are redeemed at value and the owners do not add a fifth since no fifth is mentioned in the verse, citing Arakhin 14."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    19,
+    21
+   ],
+   "he": {
+    "title": "משנה: שור המועד שהמית עבד — שלושים סלע, ובן חורין — שוויו",
+    "gemara": "המשנה: שור המועד שהמית עבד, נאה או כעור — נותן שלושים סלע; המית בן חורין — נותן שוויו; חבל בזה ובזה — נזק שלם. הגמרא: ״במועד אין, בתם לא״ — ואם כן המשנה לא כרבי עקיבא (שתם שחבל באדם משלם במותר נזק שלם). ומתרצת: אפילו כרבי עקיבא, והמשנה נקטה מועד ״איידי דבעי למיתני סיפא המית עבד המית בן חורין״, שאין למצוא אלא במועד.",
+    "halakha": "הרמב״ם (נזקי ממון יא, א): כופר העבדים הוא הקנס הקצוב — שלושים סלע, בין שהעבד שווה הרבה בין שאינו שווה אלא דינר; והטור והשולחן ערוך (חו״מ תה, א): תם משלם חצי נזק ומועד נזק שלם."
+   },
+   "en": {
+    "title": "Mishnah: the forewarned ox that killed a slave — thirty sela; a freeman — its value",
+    "gemara": "The Mishnah: a forewarned ox that killed a slave, handsome or ugly, pays thirty sela; killing a freeman, it pays the value; if it injured both, full damages. The Gemara: 'for a forewarned ox yes, for a tam no' — so the Mishnah is not like R. Akiva (who holds a tam that injured a person pays full damages from the surplus). It answers: even like R. Akiva, the Mishnah mentions the forewarned ox because it wants to teach in the end 'killed a slave, killed a freeman,' which is found only with a forewarned ox.",
+    "halakha": "Rambam (Damages to Property 11:1): the ransom for slaves is the fixed fine of thirty sela, whether the slave is worth much or a dinar; Tur and Shulchan Arukh (CM 405:1): a tam pays half damages, a forewarned ox full damages."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:19:1",
+     "quote": "אם כופר יושת עליו",
+     "he": "״המית בן חורין נותן שוויו״ — דכתיב במועד ״אם כופר יושת עליו״, והכופר הוא דמי ניזק.",
+     "en": "\"Killed a freeman, he gives its value\" — as written regarding the forewarned ox, \"if a ransom is imposed on him,\" and the ransom is the value of the one killed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:19:2",
+     "quote": "בין בעבד בין בבן חורין ולא המיתו משלם נזק שלם",
+     "he": "״חבל בזה ובזה״ — בין בעבד ובין בבן חורין, ולא המיתו — משלם נזק שלם.",
+     "en": "\"Injured both\" — a slave or a freeman, without killing him — he pays full damages."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:20:2",
+     "quote": "אלמא תם שחבל באדם משלם נזק שלם",
+     "he": "רבי עקיבא: ״אף תם שחבל באדם משלם במותר נזק שלם״, והמותר הוא כשחבלת האדם בשור מועטת — ״אלמא תם שחבל באדם משלם נזק שלם״.",
+     "en": "R. Akiva: \"even a tam that injured a person pays the surplus in full damages\" — which shows that a tam that injured a person pays full damages."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:21:1",
+     "quote": "איידי דבעי למיתני סיפא המית עבד המית בן חורין",
+     "he": "רש״י: המשנה נקטה מועד ברישא ״איידי דבעי למיתני סיפא המית עבד המית בן חורין״.",
+     "en": "Rashi: the Mishnah mentions the forewarned ox first because it wants to teach later \"killed a slave, killed a freeman.\""
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 14b:20:1",
+     "quote": "דתם אינו משלם לא כופר ולא שלשים של עבד",
+     "he": "תוספות: ״מועד אין תם לא״ על הסיפא של הסיפא; ורבי עקיבא לא חולק שתם אינו משלם לא כופר ולא שלושים של עבד.",
+     "en": "Tosafot: \"forewarned yes, tam no\" refers to the last clause; R. Akiva does not dispute that a tam pays neither ransom nor the thirty of a slave."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:19",
+     "quote": "של בעל השור והיינו כופר",
+     "he": "רבינו גרשום: ״נותן שוויו״ — של בעל השור, והיינו כופר.",
+     "en": "Rabbeinu Gershom: \"he gives its value\" — of the ox's owner, which is the ransom."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:21",
+     "quote": "אבל תם לא משלם אלא חצי נזק",
+     "he": "רבינו גרשום: ״מועד אין תם לא״ — מועד משלם נזק שלם אם חבל באדם, אבל תם לא משלם אלא חצי נזק.",
+     "en": "Rabbeinu Gershom: \"forewarned yes, tam no\" — a forewarned ox pays full damages if it injured a person, but a tam pays only half."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:24",
+     "quote": "דכתיב ובעל השור נקי",
+     "he": "רבינו גרשום: בתם לא משכחת — ״דכתיב ובעל השור נקי״.",
+     "en": "Rabbeinu Gershom: it is not found with a tam — \"as it is written, and the owner of the ox is clean.\""
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Damages to Property 11:1",
+     "quote": "וְכֹפֶר הָעֲבָדִים בֵּין גְּדוֹלִים בֵּין קְטַנִּים בֵּין זְכָרִים בֵּין נְקֵבוֹת הוּא הַקְּנָס הַקָּצוּב בַּתּוֹרָה שְׁלֹשִׁים סֶלַע כֶּסֶף יָפֶה",
+     "he": "הרמב״ם: כופר העבדים — גדולים וקטנים, זכרים ונקבות — הוא הקנס הקצוב שלושים סלע כסף.",
+     "en": "Rambam: the ransom for slaves, large or small, male or female, is the fine fixed in the Torah, thirty sela of fine silver."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Damages to Property 7:3",
+     "quote": "אִם תַּמָּה הִיא מְשַׁלֵּם חֲצִי נֵזֶק מִגּוּפָהּ וְאִם מוּעֶדֶת הִיא מְשַׁלֵּם נֵזֶק שָׁלֵם",
+     "he": "הרמב״ם: בהמה שחבלה באדם — תם משלם חצי נזק מגופה, ומועדת נזק שלם.",
+     "en": "Rambam: an animal that injured a person — a tam pays half damages from its body, a forewarned one full damages."
+    },
+    {
+     "who": {
+      "he": "טור",
+      "en": "Tur"
+     },
+     "ref": "Tur, Choshen Mishpat 405",
+     "quote": "אם תם הוא משלם חצי נזק ואם מועד נ\"ש",
+     "he": "הטור: שור שחבל באדם דינו כשור שהזיק לשור — תם חצי נזק ומועד נזק שלם.",
+     "en": "Tur: an ox that injured a person is like one that damaged an ox — a tam pays half, a forewarned one full damages."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 405:1",
+     "quote": "תם משל' חצי נזק ומועד נזק שלם",
+     "he": "השולחן ערוך: שור שחבל באדם דינו כדין שור שהזיק לשור — תם חצי נזק ומועד נזק שלם, ופטור מצער ריפוי שבת ובושת.",
+     "en": "Shulchan Arukh: an ox that injured a person is like one that damaged an ox — a tam half damages, a forewarned one full — and it is exempt from pain, healing, loss of work and shame."
+    },
+    {
+     "who": {
+      "he": "עיקר תוספות יום טוב",
+      "en": "Ikar Tosafot Yom Tov"
+     },
+     "ref": "Ikar Tosafot Yom Tov on Mishnah Arakhin 3:3:1",
+     "quote": "דְּאָמַר אַף תָּם שֶׁחָבַל בְּאָדָם מְשַׁלֵּם בַּמּוֹתָר נֶזֶק שָׁלֵם",
+     "he": "עיקר תוספות יום טוב: ״אפילו תימא רבי עקיבא״ — שאמר אף תם שחבל באדם משלם במותר נזק שלם; ומה שנקטה המשנה מועד — כי לא משכחת בתם.",
+     "en": "Ikar Tosafot Yom Tov: \"even if you say R. Akiva\" — who said that even a tam that injured a person pays the surplus in full damages; the Mishnah mentions the forewarned ox since it is not found with a tam."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    22,
+    25
+   ],
+   "he": {
+    "title": "משנה: אונס ומפתה — חמישים סלעים, בושת ופגם; ״יאמרו בעל בת מלכים חמישים״",
+    "gemara": "המשנה: האונס והמפתה את הגדולה שבכהונה ואת הקטנה שבישראל — נותן חמישים סלעים, והבושת והפגם הכול לפי המבייש והמתבייש. הגמרא: אמאי? נאמר ״חמישים סלעים״ מכל מילי! רב זעירא: יאמרו בעל בת מלכים חמישים ובעל בת הדיוטות חמישים? אביי: אם כן גם בעבד — עבד נוקב מרגלית שלושים ועבד עושה מעשה מחט שלושים? אלא אמר רב זעירא (בהמשך הסוגיה).",
+    "halakha": "הרמב״ם (נערה בתולה ב, ג): הקנס שווה בכול — חמישים כסף, בין בת כהן גדול ובין בת גר או ממזר; אבל הבושת והפגם והצער אינם שווים וצריכים שומה."
+   },
+   "en": {
+    "title": "Mishnah: the rapist and the seducer — fifty sela, shame and blemish; 'will they say: one who lay with a king's daughter pays fifty?'",
+    "gemara": "The Mishnah: one who raped or seduced the greatest of the priesthood or the least of Israel pays fifty sela, and the shame and blemish are all according to the one who shames and the one shamed. The Gemara asks: why? Let it say that the 'fifty sela' covers everything! Rav Ze'ira: would they say that one who lay with a king's daughter pays fifty and one who lay with an ordinary woman pays fifty? Abaye: then regarding a slave too — a slave who pierces a pearl is thirty and a slave doing needlework is thirty? Rather Rav Ze'ira said (continuing the sugya).",
+    "halakha": "Rambam (Virgin Maiden 2:3): the fine is the same for all — fifty silver — whether it is the daughter of a high priest or of a convert or mamzer; but the shame, blemish and pain are not equal and require assessment."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:22:1",
+     "quote": "שמין אותה כמה אדם רוצה ליתן בין שפחה בתולה לשפחה בעולה",
+     "he": "רש״י: ״פגם״ מפורש בכתובות — שמין אותה כמה אדם רוצה ליתן בין שפחה בתולה לשפחה בעולה להשיאה לעבדו.",
+     "en": "Rashi: \"blemish\" is explained in Ketubot — we appraise how much a person would give for a virgin maidservant over a non-virgin, to marry to his slave."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 14b:22:1",
+     "quote": "אומדים כמה אדם רוצה ליתן בשפחה בתולה יותר מבעולה",
+     "he": "תוספות: ״פגם״ מפורש בכתובות — אומדים כמה אדם רוצה ליתן בשפחה בתולה יותר מבעולה להשיאה לעבדו.",
+     "en": "Tosafot: \"blemish\" is explained in Ketubot — we estimate how much a person would pay for a virgin maidservant more than a non-virgin, to marry to his slave."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:23:1",
+     "quote": "ובושת ופגם לא ליתיב ליה",
+     "he": "״אמאי״: הקושיה — שהכל בחמישים סלעים ובושת ופגם לא יתן.",
+     "en": "\"Why?\" — the question: all is in the fifty sela, and he would not give shame and blemish."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 14b:24:1",
+     "quote": "אבל השתא כי יהיב בושת יש חילוק בין בת מלכים לבת הדיוטות",
+     "he": "״יאמרו בעל בת הדיוטות״ — בתמיה; אבל עכשיו, כשנותן בושת, יש חילוק בין בת מלכים לבת הדיוטות.",
+     "en": "\"Will they say…\" — a rhetorical question; but now, when he pays shame, there is a difference between a king's daughter and an ordinary woman."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 14b:24:1",
+     "quote": "ומאי שנא דהכא מזכיר בגמ' הגדולה בת מלכים ובמשנה תנא גדולה שבכהונה",
+     "he": "תוספות תמהים קצת: מדוע בגמרא מזכיר ״בת מלכים״ ובמשנה ״גדולה שבכהונה״.",
+     "en": "Tosafot are somewhat puzzled: why does the Gemara mention \"a king's daughter\" while the Mishnah says \"the greatest of the priesthood.\""
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:27",
+     "quote": "אלא ש\"מ שמוסיף לבת חשובים בושתה",
+     "he": "רבינו גרשום: ״א״כ יאמרו…״ מה בין זו לזו — אלא שמע מינה שמוסיף לבת חשובים בושתה.",
+     "en": "Rabbeinu Gershom: \"if so, will they say…\" — what difference between them? Rather we learn that the shame of daughters of important people is greater."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 14b:28",
+     "quote": "וקי\"ל דבין לזה ובין לזה שלשים ותו לא",
+     "he": "רבינו גרשום על עבד: ״וקי״ל דבין לזה ובין לזה שלושים ותו לא״.",
+     "en": "Rabbeinu Gershom on the slave: we hold that for this one and that one, thirty and no more."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Virgin Maiden 2:3",
+     "quote": "אֲבָל הַבּשֶׁת וְהַפְּגָם וְהַצַּעַר אֵינָן שָׁוִין לַכּל וּצְרִיכִין שׁוּמָא",
+     "he": "הרמב״ם: הקנס שווה בכל — חמישים כסף; אבל הבושת והפגם והצער אינם שווים ומצריכים שומה.",
+     "en": "Rambam: the fine is equal for all, fifty silver; but shame, blemish and pain are not equal and need assessment."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Virgin Maiden 2:4:1",
+     "quote": "וכל שיש לו קצבה מן התורה שוה בכל אדם",
+     "he": "הכסף משנה: ״קנס שוה בכל״ — כל שיש לו קצבה מן התורה שוה בכל אדם, ומביא את משנת ערכין י״ד ב׳.",
+     "en": "Kessef Mishneh: \"the fine is equal for all\" — anything that has a fixed amount in the Torah is equal for every person, and he cites the Mishnah in Arakhin 14b."
+    },
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Even HaEzer 177:2:1",
+     "quote": "משנה בפרק יש בערכין",
+     "he": "בית יוסף: הדין שהקנס שווה בין בת גדול שבישראל לבת קטן שבישראל — משנה בפרק ״יש בערכין״.",
+     "en": "Beit Yosef: the law that the fine is the same for the daughter of a great Israelite or a small one is a Mishnah in the chapter \"Yesh BaArakhin.\""
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Even HaEzer 177:1",
+     "quote": "דכל ענין קנס שוה בכל",
+     "he": "ערוך השולחן: האונס או המפתה משלם חמישים סלעים בין בת גדול שבישראל ובין בת קטן שבישראל, ״דכל ענין קנס שוה בכל״.",
+     "en": "Arukh HaShulchan: the rapist or seducer pays fifty sela whether the girl is the daughter of a great Israelite or a small one, \"since any fine is equal for all.\""
+    },
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubetzet"
+     },
+     "ref": "Shita Mekubetzet on Ketubot 40a:15",
+     "quote": "והיכן הוא חלוק שביניהם אצל בושת",
+     "he": "השיטה מקובצת: הם שווים לקנס אך חלוקים לבושת; והחמישים הם בלא בושת.",
+     "en": "Shita Mekubetzet: they are equal for the fine but differ for shame; and the fifty are without the shame."
+    },
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubetzet"
+     },
+     "ref": "Shita Mekubetzet on Ketubot 40b:1",
+     "quote": "ודאי לא חששה תורה לחלק בין בת מלכים לבת הדיוטות",
+     "he": "השיטה מקובצת: ״ודאי לא חששה תורה לחלק בין בת מלכים לבת הדיוטות״ — כמו שלא חששה בעבד; והגרסה ״רבי זירא״ גם בערכין.",
+     "en": "Shita Mekubetzet: the Torah surely did not concern itself to distinguish between a king's daughter and an ordinary woman, as it did not for a slave; and the reading \"R. Zeira\" is also in Arakhin."
+    }
+   ]
+  }
+ ]
+}
