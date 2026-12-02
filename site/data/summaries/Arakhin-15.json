@@ -1,0 +1,1290 @@
+{
+ "ref": "Arakhin 15",
+ "date": "2026-12-02",
+ "he": {
+  "overview": "הדף עוסק בשני נושאים: בעמוד א׳ סיום סוגיית הקנס והבושת והפגם, ומשנת המוציא שם רע, שחמור ממי שעשה מעשה, ומכאן לעשר נסיונות שניסו אבותינו במדבר שבסופם נחתם גזר דין על לשון הרע של המרגלים. בעמוד ב׳ ריכוז דברי חז״ל על כוחו של לשון הרע — הנגעים, הסקילה, גיהנם ושלוש העבירות — על תקנתו של המספר ועל גדרי לשון הרע. הראשונים והאחרונים דנים בביאור ״מה זה בושת ופגם״, במנין עשר הנסיונות, ובשאלה מה נחשב לשון הרע ומה אבק שלו.",
+  "title": "סיכום — ערכין ט״ו"
+ },
+ "en": {
+  "overview": "The daf has two parts. On amud a it closes the sugya on the fine and on shame and blemish, then the Mishnah on the slanderer, whose speech is worse than the deed, and from there the ten tests of our fathers in the wilderness, at the end of which the decree was sealed over the spies' lashon hara. Amud b gathers the Sages' teachings on the power of lashon hara — leprosy, stoning, Gehinnom and the three sins — on the remedy for the teller and on the boundaries of lashon hara. The Rishonim and Acharonim discuss what shame and blemish are, how the ten tests are counted, and what counts as lashon hara and what is merely its dust.",
+  "title": "Summary — Arakhin 15"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "פגומה"
+   ],
+   "he": {
+    "term": "פגומה ושלימה",
+    "explanation": "נערה שנבעלה שלא כדרכה נקראת פגומה, ואילו שלימה היא בתולה שלא נגעו בה. בעל פגומה ובעל שלימה משלמים שניהם קנס חמישים, אך הבושת שונה."
+   },
+   "en": {
+    "term": "Pegumah and shlemah (blemished and intact)",
+    "explanation": "A girl who was had unnaturally is called pegumah, while a shlemah is one who has not been touched. Both pay the fifty-sela fine, but the shame payment differs."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 15a:1",
+    "quote": "דליכא בושת כולי האי יהיב נ' סלעים ואילו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "בושת ופגם"
+   ],
+   "he": {
+    "term": "בושת ופגם",
+    "explanation": "תשלומים נוספים על הקנס: בושת היא עלבון הנערה ופגם הוא ירידת ערכה. הם נלמדים מ״תחת אשר ענה״."
+   },
+   "en": {
+    "term": "Boshet and pegam (shame and blemish)",
+    "explanation": "Payments in addition to the fine: boshet is her humiliation and pegam the loss in her value. They are learned from 'because he afflicted her'."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 15a:3",
+    "quote": "כגון בושת ופגם דלאו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 9,
+   "anchors": [
+    "במלאות ספקו"
+   ],
+   "he": {
+    "term": "מלאה סאתם",
+    "explanation": "הקדוש ברוך הוא אינו נפרע מאדם עד שתתמלא סאתו בעוונות; כך מבינים שהעונש במדבר נבע משעת מילוי הסאה."
+   },
+   "en": {
+    "term": "The measure is full",
+    "explanation": "God does not exact payment from a person until his measure is filled with sins."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 15a:5",
+    "quote": "כשימלא עונות כמו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 14,
+   "anchors": [
+    "עשר נסיונות"
+   ],
+   "he": {
+    "term": "עשר נסיונות",
+    "explanation": "עשר הפעמים שניסו אבותינו את הקדוש ברוך הוא, שבסופן נחתם גזר הדין. הברייתא מונה אותן: ים, מים, מן, שליו, עגל ופארן."
+   },
+   "en": {
+    "term": "The ten tests",
+    "explanation": "The ten times our fathers tested God, after which the decree was sealed. The baraita lists them: sea, water, manna, quail, calf and Paran."
+   },
+   "source": {
+    "who": {
+     "he": "מהרש״א (חידושי אגדות)",
+     "en": "Maharsha (Chidushei Agadot)"
+    },
+    "ref": "Chidushei Agadot on Arakhin 15a:5",
+    "quote": "התימה מדברי הרמב\"ם בפ\"ד דאבות"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 21,
+   "anchors": [
+    "לשון תליתאי"
+   ],
+   "he": {
+    "term": "לישנא תליתאי",
+    "explanation": "״לשון שלישית״: לשון הרע הורגת שלושה — האומר, המקבל והנאמר עליו."
+   },
+   "en": {
+    "term": "Lishna telitai (the third tongue)",
+    "explanation": "The 'third tongue': lashon hara kills three — the teller, the receiver and the one spoken about."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Human Dispositions 7:3",
+    "quote": "וְעוֹד אָמְרוּ חֲכָמִים שְׁלֹשָׁה לָשׁוֹן הָרַע הוֹרֶגֶת. הָאוֹמְרוֹ."
+   }
+  },
+  {
+   "amud": "b",
+   "line": 26,
+   "anchors": [
+    "איכא נורא בי פלניא"
+   ],
+   "he": {
+    "term": "אבק לשון הרע",
+    "explanation": "דברים שאינם לשון הרע ממש אך קרובים אליו, כמו אמירה על אדם בלשון שמרמזת לגנותו."
+   },
+   "en": {
+    "term": "Avak lashon hara (the dust of lashon hara)",
+    "explanation": "Things that are not quite lashon hara but close to it, such as saying something about a person in a way that hints at disparagement."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Human Dispositions 7:4",
+    "quote": "וְיֵשׁ דְּבָרִים שֶׁהֵן אֲבַק לָשׁוֹן הָרַע. כֵּיצַד. מִי"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    4
+   ],
+   "he": {
+    "title": "קנס, בושת ופגם: מה כלול בחמישים",
+    "gemara": "הגמרא שואלת: אילו באו על הנערה שנים, אחד שלא כדרכה ואחד כדרכה, היו אומרים ״בעל פגומה חמישים, בעל שלימה חמישים״. אביי מביא את דין העבד (שלושים) כקושיה, ולכן אומר שמלשון ״תחת אשר ענה״ משמע שיש בושת ופגם; ורבא לומד מכך שההנאה היא חמישים ועוד דבר אחר — בושת ופגם.",
+    "halakha": "הרמב״ם פוסק שהקנס שווה לכל ושהבושת והפגם דורשים שומא (הלכות נערה בתולה ב:ג)."
+   },
+   "en": {
+    "title": "Fine, shame and blemish: what the fifty covers",
+    "gemara": "The Gemara objects that if two men had relations with a girl, one unnaturally and one naturally, people would say 'he who had a blemished girl pays fifty, he who had an unblemished one pays fifty'. Abaye answers that 'because he afflicted her' implies shame and blemish are paid too; Rava learns from the verse that the fifty is for the pleasure, so there must be something else — shame and blemish.",
+    "halakha": "Rambam rules that the fine is equal for all and that shame and blemish require assessment (Virgin Maiden 2:3)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15a:1",
+     "quote": "אילו באו עליה שנים אחד שלא כדרכה - תחילה ואח\"כ בא עליה זה כדרכה דאכתי הואי בתולה ואית לה קנס [ויאמרו] זה שבעל פגומה דליכא בושת כולי האי יהיב נ' סלעים ואילו בעל בתולה שלימה לא יהיב נמי אלא חמשים",
+     "he": "רש״י מבאר שהראשון בא שלא כדרכה, והשני כדרכה כשעדיין בתולה, ולכן כל אחד משלם חמישים סלעים כקנס; אך בבושת יש הבדל, ובעל השלימה משלם דמי בושת יותר מבעל הפגומה.",
+     "en": "Rashi explains that the first had relations unnaturally and the second naturally while she was still a virgin, so each pays fifty selas as the fine; but for shame there is a difference, and the one who had the unblemished girl pays more for shame than the one who had the blemished one."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15a:3",
+     "quote": "ומדאיצטריך למכתב הכי מכלל דמיחייב מילי אחרנייתא כגון בושת ופגם דלאו קנסא דעינוי נינהו דבלאו עינוי נמי איכא בושת ופגם",
+     "he": "רש״י על ״תחת אשר ענה״: מכך שהתורה הוצרכה לכתוב כך משמע שחייב דברים אחרים, כגון בושת ופגם, שאינם קנס העינוי.",
+     "en": "Rashi on 'because he afflicted her': since the Torah needed to write it this way, he is liable for other things too, such as shame and blemish, which are not the fine for the affliction."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15a:2",
+     "quote": "מוכה שחין - דהוי פגום דומיא דנבעלה שלא",
+     "he": "רש״י: ״מוכה שחין״ הוא עבד פגום, דומה לנערה שנבעלה שלא כדרכה.",
+     "en": "Rashi: the 'boil-stricken' slave is a blemished slave, like the girl who was had unnaturally."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 15a:1",
+     "quote": "לפיכך פר\"י יאמרו בעל פגומה חמשים זהובים אותו שבעל אחריו כדרכה [בעל שלימה חמשים זהובים אותו שבעל ראשון שלא כדרכה דאז היתה שלימה מיהו לכל",
+     "he": "התוספות מביאים את פירוש ר״י: ״בעל פגומה״ הוא מי שבעל אחרי הראשון כדרכה, ו״בעל שלימה״ הוא הראשון שבעל שלא כדרכה כשהייתה עדיין שלימה, וכל אחד משלם חמישים.",
+     "en": "Tosafot bring the explanation of Rabbeinu Yitzchak: 'he who had a blemished girl' is the one who came after the first, naturally, and 'he who had an unblemished one' is the first, who came unnaturally while she was still unblemished; each pays fifty."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15a:2",
+     "quote": "אלא ודאי פגומה נותן נ' ותו לא שכבר מבויישת היא ובעל שלימה נותן נ' ובושת:",
+     "he": "רבינו גרשום: פגומה נותנת חמישים ותו לא, כי כבר מבויישת היא; ובעל שלימה נותן חמישים ובושת.",
+     "en": "Rabbeinu Gershom: a blemished girl gets fifty and no more, since she is already shamed; one who had an unblemished girl pays fifty and shame."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Virgin Maiden 2:3",
+     "quote": "קְנָס שָׁוֶה בַּכּל. אֶחָד הַבָּא עַל בַּת כֹּהֵן גָּדוֹל וְאֶחָד הַבָּא עַל בַּת גֵּר אוֹ מַמְזֵר קְנָסָהּ חֲמִשִּׁים כֶּסֶף. אֲבָל הַבּשֶׁת וְהַפְּגָם וְהַצַּעַר אֵינָן שָׁוִין",
+     "he": "הרמב״ם פוסק: הקנס שווה לכל — חמישים כסף, בין בבת כהן גדול ובין בבת גר או ממזר; אך הבושת, הפגם והצער אינם שווים וצריכים שומא.",
+     "en": "Rambam rules: the fine is the same for all, fifty silver, whether the victim is a high priest's daughter or a convert's or mamzer's; shame, blemish and pain are not equal and require assessment."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubetzet"
+     },
+     "ref": "Shita Mekubetzet on Ketubot 40b:1",
+     "quote": "והיכן הוא הפרש ש\"מ גבי בושת שזו שנפגמ' כבר אין בושתה רב כשלימה. ואפשר שזהו שכתב",
+     "he": "השיטה מקובצת (בכתובות) מביא שיש הבדל בין בעל שלימה לבעל פגומה בבושת, ״שזו שנפגמה כבר אין בושתה רב כשלימה״.",
+     "en": "Shita Mekubetzet (on Ketubot) brings that the difference between one who had an unblemished girl and one who had a blemished girl lies in shame, since one already blemished is not as shamed as an unblemished one."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Even HaEzer 177:13",
+     "quote": "בגמ' דכתובות יפרשו דלאו על שתי בתולות קאי אלא על אחת שמקודם בא עליה אחד שלא כדרכה ואח\"כ בא עליה",
+     "he": "ערוך השולחן מביא שבגמרא בכתובות מפרשים שהכוונה לבתולה אחת שנבעלה תחילה שלא כדרכה ואחר כך כדרכה, והשני חייב אף על פי שנפגמה כבר מהקודם.",
+     "en": "Arukh HaShulchan brings that the Gemara in Ketubot explains this as one virgin who was first had unnaturally and then naturally, and the second is liable even though she was already blemished by the first."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    8
+   ],
+   "he": {
+    "title": "מוציא שם רע: ״האומר בפיו חמור מן העושה מעשה״",
+    "gemara": "המשנה: המוציא שם רע על גדולה שבכהונה או על קטנה שבישראל נותן מאה סלע, ונמצא האומר בפיו חמור מן העושה מעשה. הגמרא שואלת ״ממאי״, שמא החיוב הוא משום שגרם לה מיתה; רבא עונה מהפסוק ״כי הוציא שם רע״ — על שם הרע שהוציא."
+   },
+   "en": {
+    "title": "The one who slanders a wife: speech is worse than action",
+    "gemara": "The Mishnah: one who spreads a bad name about the highest priest's daughter or the lowest Israelite's pays a hundred sela, so speech is worse than action. The Gemara asks 'how do we know', perhaps it is because he caused her death; Rava answers from the verse 'because he brought out a bad name' — for the bad name he brought out."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15a:6",
+     "quote": "- דנותן מאה סלע והעושה מעשה דאונס בתולה לא יהיב אלא נ': גזר דין -",
+     "he": "רש״י: האומר בפיו נותן מאה סלע, והעושה מעשה, האונס בתולה, אינו נותן אלא חמישים.",
+     "en": "Rashi: the speaker pays a hundred sela, while the one who acts, who rapes a virgin, pays only fifty."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15a:7",
+     "quote": "דלמא משום הכי חמיר האי לשון הרע דגרים לה ביה קטלא:",
+     "he": "רש״י על ״ממאי״: שמא החיוב הגדול הוא משום שהלשון הרע גרם לה מיתה, ולא משום חומרת הדיבור עצמו.",
+     "en": "Rashi on 'how do we know': perhaps the greater payment is because the slander caused her death, not because of the gravity of the speech itself."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15a:8",
+     "quote": "על שם רע - משום",
+     "he": "רש״י: ״על שם רע״ — משום לשון הרע בלבד.",
+     "en": "Rashi: 'for the bad name' — because of the slander alone."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15a:1",
+     "quote": "שהאומר בפיו שפלונית פגומה חמור מן הפוגמה בעצמו שזה נותן נ' שקל וזה ק':",
+     "he": "רבינו גרשום: מי שאומר בפיו שפלונית פגומה חמור ממי שפגם אותה בעצמו, שזה נותן חמישים וזה מאה.",
+     "en": "Rabbeinu Gershom: one who says that a woman is blemished is worse than the one who blemished her, since the latter pays fifty and the former a hundred."
+    },
+    {
+     "who": {
+      "he": "הלכות גדולות",
+      "en": "Halakhot Gedolot"
+     },
+     "ref": "Halakhot Gedolot 36:8",
+     "quote": "ואמר רבה אמר קרא כי הוציא שם רע על שם",
+     "he": "בעל הלכות גדולות מביא את המשנה ואת דברי רבה ״כי הוציא שם רע — על שם רע שהוציא״.",
+     "en": "Halakhot Gedolot cites the Mishnah and Rabbah's teaching: 'because he brought out a bad name' — for the bad name he brought out."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "משנה למלך",
+      "en": "Mishneh LaMelech"
+     },
+     "ref": "Mishneh LaMelech on Mishneh Torah, Virgin Maiden 3:2:1",
+     "quote": "לימוד ערוך הוא בידינו בפ\"ג דערכין (דף ט\"ו) ואהא דתנן התם נמצא",
+     "he": "המשנה למלך מעיר שהלימוד שאין חיוב מוציא שם רע בגלל גרימת מיתה ״ערוך הוא בידינו בפרק שלישי דערכין״, ותמה מדוע התוספות דחו תירוץ זה מסוגיית סנהדרין.",
+     "en": "Mishneh LaMelech remarks that the teaching that the slanderer's liability is not because he caused death is 'set out in our hands' in Arakhin chapter 3, and wonders why Tosafot rejected this answer from the sugya in Sanhedrin."
+    },
+    {
+     "who": {
+      "he": "בן יהוידע",
+      "en": "Ben Yehoyada"
+     },
+     "ref": "Ben Yehoyada on Arakhin 15a:1",
+     "quote": "דאומר שם רע בפיו חייב מאה שקלים ואונס דעשה מעשה חייב חמשים. הנה בזה",
+     "he": "בן יהוידע: האומר שם רע בפיו חייב מאה שקלים, והאונס שעשה מעשה חייב חמישים; ומכאן מבין את דברי חכמים ש״לשון הרע אחד דוחה מאה תשובות״.",
+     "en": "Ben Yehoyada: one who speaks a bad name pays a hundred shekels, while the rapist who acted pays fifty; from this he understands the sages' saying that one lashon hara pushes aside a hundred acts of repentance."
+    },
+    {
+     "who": {
+      "he": "באר מים חיים",
+      "en": "Be'er Mayim Chaim"
+     },
+     "ref": "Be'er Mayim Chaim on Chafetz Chaim, Part One, The Prohibition Against Lashon Hara, Principle 10 2:4:1",
+     "quote": "ומסקינן בגמרא שם דהעיקר מה שקנסה התורה מוציא שם רע הוא על השם רע",
+     "he": "הבאר מים חיים מציין שהגמרא מסיקה שהעיקר הוא שהתורה קנסה את המוציא שם רע על השם הרע שהוציא, ולא משום שרצה לגרום לה מיתה.",
+     "en": "Be'er Mayim Chaim notes that the Gemara concludes the Torah fined the slanderer for the bad name he put out, not because he wanted to cause her death."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    9,
+    10
+   ],
+   "he": {
+    "title": "״לא נחתם גזר דין על אבותינו אלא על לשון הרע״",
+    "gemara": "המשנה אומרת שגזר הדין במדבר נחתם על לשון הרע, שנאמר ״וינסו אותי זה עשר פעמים״. הגמרא מקשה שמא עדיין לא מלאה סאתם, כדברי רב המנונא; וריש לקיש עונה שהמילה ״זה״ מלמדת שעל זה נחתם גזר הדין."
+   },
+   "en": {
+    "title": "'The decree on our fathers was sealed only for lashon hara'",
+    "gemara": "The Mishnah says the decree in the wilderness was sealed over lashon hara, as it says 'they tested Me these ten times'. The Gemara objects that perhaps their measure had not yet been filled, as Rav Hamnuna says; Resh Lakish answers that 'this' teaches that the decree was sealed over this one."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15a:6",
+     "quote": "גזר דין - שלא ליכנס לארץ: זה עשר פעמים - גבי מרגלים",
+     "he": "רש״י: ״גזר דין״ הוא שלא ייכנסו לארץ, והפסוק ״זה עשר פעמים״ נאמר בעניין המרגלים ומשמע שעל זה נחתם.",
+     "en": "Rashi: 'the decree' is that they would not enter the Land; the verse 'these ten times' is written regarding the spies, implying that it was sealed on this."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15a:9",
+     "quote": "- כשתמלא סאתו בעונות הרבה אז יצר לו",
+     "he": "רש״י על ״במלאת ספקו יצר לו״: כשתמלא סאתו בעוונות הרבה אז תבוא עליו צרה.",
+     "en": "Rashi on 'when his measure is full': when his measure is filled with many sins, then trouble comes upon him."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15a:10",
+     "quote": "- ולאו משום צירוף דאחריני:",
+     "he": "רש״י על ״על זה נתחתם״: ולא משום צירוף של חטאים אחרים.",
+     "en": "Rashi on 'it was sealed on this': and not because of a combination of other sins."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15a:3",
+     "quote": "שעל כל אותן עשר פעמים [שנסו] שלא בטחו בהקב\"ה לא נגזרה עליהן גזרה שיפלו במדבר עד",
+     "he": "רבינו גרשום: על כל עשר הפעמים שלא בטחו בהקדוש ברוך הוא לא נגזרה גזירה שיפלו במדבר, עד שאמרו לשון הרע על הארץ.",
+     "en": "Rabbeinu Gershom: for all those ten times that they did not trust God no decree was made that they would fall in the wilderness, until they spoke lashon hara about the Land."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15a:5",
+     "quote": "כשימלא עונות כמו שמספקות המדה להכיל יצר לו.",
+     "he": "רבינו גרשום מפרש ״במלאות ספקו״: כשימלא עוונות כפי שהמידה מספקת להכיל, הקדוש ברוך הוא פורע ממנו.",
+     "en": "Rabbeinu Gershom explains 'when his measure is full': when he fills with sins as much as the measure can hold, God exacts payment from him."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "גור אריה",
+      "en": "Gur Aryeh"
+     },
+     "ref": "Gur Aryeh on Bamidbar 14:22:1",
+     "quote": "ובערכין (טו. ) מפרש רש\"י לשון אחד שהוא",
+     "he": "הגור אריה מזכיר שבערכין מפרש רש״י ״וינסו״ לשון כעס בשם יש מפרשים, אך דעתו בפסוק במדבר שהוא כמשמעו, לשון ניסיון.",
+     "en": "Gur Aryeh notes that in Arakhin Rashi explains 'they tested' as a term of anger in the name of some commentators, but his own view on the verse in Bamidbar is that it means testing."
+    },
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15a:2",
+     "quote": "מלת זה יתורא היא דריש וק\"ל:",
+     "he": "המהרש״א: המילה ״זה״ יתירה היא, וריש לקיש דורש ממנה.",
+     "en": "Maharsha: the word 'this' is superfluous, and Resh Lakish derives his teaching from it."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    11,
+    13
+   ],
+   "he": {
+    "title": "כוחו של לשון הרע: המרגלים",
+    "gemara": "ר׳ אלעזר בן פרטא: אם המוציא שם רע על עצים ואבנים נענש כך, המוציא שם רע על חברו על אחת כמה וכמה. הגמרא מקשה שמא הם נענשו משום שאמרו ״כי חזק הוא ממנו״ כלפי מעלה, ומשיבה שהם מתו על דיבת הארץ שהוציאו.",
+    "halakha": "הערוך השולחן פוסק שהמוציא שם רע נכלל במבייש בדברים ועוונו גדול יותר (חושן משפט תכ:מט)."
+   },
+   "en": {
+    "title": "The power of lashon hara: the spies",
+    "gemara": "R. Elazar ben Parta: if one who slandered wood and stones was punished so, one who slanders his fellow certainly is. The Gemara objects that perhaps they were punished for saying 'it is stronger than us' toward Heaven; it concludes that they died for the evil report of the Land they brought out.",
+    "halakha": "Arukh HaShulchan rules that the one who slanders is included in the one who shames verbally, and his sin is greater (Choshen Mishpat 420:49)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15a:7",
+     "quote": "כלפי מעלה והיינו בעל הבית שבראם:",
+     "he": "רבינו גרשום: ״ממנו״ — כלפי מעלה, והיינו בעל הבית שבראם.",
+     "en": "Rabbeinu Gershom: 'than Him' — toward Above, meaning the Master of the house who created them."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15a:6",
+     "quote": "כדכתיב ערים גדולות ובצורות בשמים וארץ אוכלת יושביה",
+     "he": "רבינו גרשום: על העצים והאבנים נאמר ״ערים גדולות ובצורות בשמים וארץ אוכלת יושביה היא״.",
+     "en": "Rabbeinu Gershom: regarding the wood and stones it is written 'great cities fortified to heaven' and 'a land that eats its inhabitants'."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 15a:12",
+     "quote": "וכן מצינו בסיפרי ולא נס ליחה אין כתיב",
+     "he": "התוספות על ״אל תקרי ממנו אלא ממנו״: כל ״ממנו״ שבתורה דגושים, ואין מחליפים ביניהם; וכן מצינו בספרי ״ולא נס ליחה״.",
+     "en": "Tosafot on 'do not read mimenu but mimenu': every 'mimenu' in the Torah has a dagesh and they are not interchanged; so too in the Sifrei 'nor had his vigor fled'."
+    },
+    {
+     "who": {
+      "he": "ספר מצוות גדול",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Negative Commandments 9:1",
+     "quote": "ואע\"פ שאין לוקין על לאו זה עון גדול הוא וגורם להרוג נפשות",
+     "he": "הסמ״ג: האיסור ״לא תלך רכיל בעמך״ אין לוקין עליו, אך עוון גדול הוא וגורם להרוג נפשות רבות מישראל; ועיקרי הלכות לשון הרע מפורשים בפרק ״יש בערכין״.",
+     "en": "Semag: the prohibition 'do not go as a talebearer among your people' carries no lashes, yet it is a great sin and causes the killing of many Jewish souls; the main laws of lashon hara are explained in our chapter in Arakhin."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15a:3",
+     "quote": "מפורש פ\"ק דסוטה:",
+     "he": "המהרש״א: ״כביכול בעל הבית אינו יכול להוציא כליו משם״ — מפורש בפרק הראשון של סוטה.",
+     "en": "Maharsha: 'as it were, the Master cannot remove His vessels from there' is explained in the first chapter of Sotah."
+    },
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Arakhin 15a:2",
+     "quote": "רש\"י ז\"ל בסוטה כתב דל\"ג ליה וכן בפירושו",
+     "he": "הפתח עינים: רש״י בסוטה כתב שאין גורסים ״אל תקרי״, וכן בפירושו לחומש; וכך ראה בשאלתות דרב אחאי גאון.",
+     "en": "Petach Einayim: Rashi in Sotah wrote that 'do not read' is not in the text, and so too in his Torah commentary, as he saw also in the She'iltot of Rav Achai Gaon."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Choshen Mishpat 420:49",
+     "quote": "המוציא שם רע על חבירו הוי בכלל המבייש בדברים בפניו ועוד גדול עון זה",
+     "he": "ערוך השולחן: המוציא שם רע על חברו הוא בכלל המבייש בדברים בפניו, ועוון זה גדול יותר ממבייש בפניו כי מפרסם את השם הרע לרבים.",
+     "en": "Arukh HaShulchan: one who slanders his fellow falls under one who shames him verbally, and this sin is greater than shaming him to his face because he publicizes the bad name to the public."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    14,
+    4
+   ],
+   "he": {
+    "title": "עשר נסיונות שניסו אבותינו",
+    "gemara": "ר׳ יהודה מונה עשרה נסיונות: שניים בים (בירידה ובעלייה), שניים במים (מרה ורפידים), שניים במן, שניים בשליו, אחד בעגל ואחד במדבר פארן. בעלייה אמרו ״כשם שאנו עולים מצד זה כך מצרים עולים מצד אחר״, והקדוש ברוך הוא ציווה את שר הים לפלוט אותם ליבשה."
+   },
+   "en": {
+    "title": "The ten tests of our fathers",
+    "gemara": "R. Yehuda lists ten tests: two at the sea (going down and coming up), two at water (Marah and Refidim), two with the manna, two with the quail, one with the calf and one in the wilderness of Paran. On coming up they said 'just as we come up on this side, so do the Egyptians on another', and God told the prince of the sea to cast them onto dry land."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 15a:16",
+     "quote": "- יש לתמוה איך היו ישראל באותו הדור כ\"כ מקטני אמנה שסברו שכך יעשה הקב\"ה נסים",
+     "he": "התוספות תמהים איך היו ישראל כל כך מקטני אמנה, ומביאים בשם ר׳ שמואל שישראל לא עברו את הים לרחבו אלא רצועה אחת לאורכו, וכך אמרו שהמצרים יעלו מצד אחר.",
+     "en": "Tosafot wonder how Israel could be so lacking in faith, and bring in the name of R. Shmuel that Israel did not cross the sea across its width but along a single strip of its length, so they thought the Egyptians would come up from another side."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 15a:17",
+     "quote": "לא קא חשיב אלא השרים של ארץ מצרים היה נתלה אחר השש מאות רכב",
+     "he": "התוספות על ״אחד ומחצה״: אף שכתוב ״כל רכב מצרים״, הגמרא מחשבת רק את השרים של ארץ מצרים התלויים אחר שש מאות הרכב.",
+     "en": "Tosafot on 'one and a half': although 'all the chariots of Egypt' is written, the Gemara counts only the officers of Egypt who depended on the six hundred chariots."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15a:8",
+     "quote": "אע\"פ שהבטיחם הקב\"ה לא תוסיפו לראותם:",
+     "he": "רבינו גרשום: ״כך מצרים עולים מצד אחר״ — אף על פי שהבטיחם הקדוש ברוך הוא.",
+     "en": "Rabbeinu Gershom: 'so the Egyptians come up from another side' — even though God had promised them."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15a:10",
+     "quote": "וקשיא לי מ\"ט לא קא חשיב מים במדבר צין:",
+     "he": "רבינו גרשום מקשה: מדוע לא מנתה הברייתא גם את המים במדבר צין.",
+     "en": "Rabbeinu Gershom asks: why does the baraita not count also the water in the wilderness of Zin."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15b:2",
+     "quote": "- כשהתחיל המן לירד היה שליו יורד עמו",
+     "he": "רש״י: ״בשליו ראשון״ — כשהתחיל המן לרדת היה שליו יורד עמו, ולאחר זמן מרובה התאוו יותר.",
+     "en": "Rashi: 'the first quail' — when the manna began to fall quail fell with it, and after a long time they craved more."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 15b:2",
+     "quote": "פירש שפסק להם השליו ראשון והאספסוף אשר בקרבו התאוו תאוה לפי שלא היה להם",
+     "he": "התוספות: לפי ר״י קרא פסק להם השליו הראשון והאספסוף התאוו תאווה כי לא היה להם שליו, וירד להם שליו שני; ורש״י מפרש שלא פסק להם.",
+     "en": "Tosafot: according to R. Yosef Kara the first quail stopped and the mixed multitude craved because they had none, and a second quail came; Rashi, however, understands that it had not stopped."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15a:8",
+     "quote": "דאלו נעשו קודם מעשה המרגלים דכתיב ביה וינסו אותי זה עשר וגו'",
+     "he": "המהרש״א: המים במרה וברפידים נמנו משום שנעשו לפני מעשה המרגלים, אך לא נמנו המים בפרשת חקת, שנעשו בשנת הארבעים.",
+     "en": "Maharsha: the water at Marah and Refidim are counted because they happened before the spies, while the water of Parashat Chukat, in the fortieth year, is not counted."
+    },
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15a:5",
+     "quote": "התימה מדברי הרמב\"ם בפ\"ד דאבות שתפס לו דרך",
+     "he": "המהרש״א תמה על הרמב״ם בפירוש אבות (פרק ד) שתפס דרך אחרת בחשבון העשרה נסיונות ולא מנה את העלייה.",
+     "en": "Maharsha is puzzled by Rambam in his commentary to Avot (ch. 4), who took a different approach to counting the ten tests and did not count the coming up."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 15a:3",
+     "quote": "ואמנם כל מ\"ש תוס' כאן אינו נכון גם",
+     "he": "היעב״ץ חולק על התוספות: כל מה שכתבו כאן אינו נכון, וגם ציור הארצות והים מתנגד למציאות.",
+     "en": "Ya'avetz disagrees with Tosafot: everything they wrote here is not correct, and their diagram of the lands and the sea contradicts reality."
+    },
+    {
+     "who": {
+      "he": "בן יהוידע",
+      "en": "Ben Yehoyada"
+     },
+     "ref": "Ben Yehoyada on Arakhin 15a:2",
+     "quote": "וקשא מהיכן נודע שנתנם פרנסה לדגים, ודילמא מעיקרא כשהטביעם היה",
+     "he": "הבן יהוידע על ״פרנסה לדגים״ של רש״י: מנין נודע שנתנם פרנסה לדגים, ושמא מלכתחילה רצה שיפליטם הים ליבשה?",
+     "en": "Ben Yehoyada on Rashi's 'food for the fish': how do we know He gave them as food to the fish, perhaps from the start He wanted the sea to cast them onto dry land?"
+    },
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Arakhin 15b:1",
+     "quote": "התוס' פירשו משם ר' יוסף קרא שפסק השליו הראשון וכו'",
+     "he": "הפתח עינים: התוספות פירשו משם ר׳ יוסף קרא, וכן דעת רבינו ישעיה מטראני והחזקוני; והרמב״ן כתב שהשליו הראשון לא היה לשובע.",
+     "en": "Petach Einayim: Tosafot explained in the name of R. Yosef Kara, and so too R. Yeshaya of Trani and the Chizkuni; Ramban wrote that the first quail was not enough to satisfy."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    5,
+    6
+   ],
+   "he": {
+    "title": "״מה יתן לך ומה יוסיף לך לשון רמיה״; המספר כאילו כפר בעיקר",
+    "gemara": "ר׳ יוחנן משם ר׳ יוסי בן זימרא: הקדוש ברוך הוא אמר ללשון שכל אברי האדם זקופים והיא מוטלת, מבפנים, ומוקפת שתי חומות — עצם ובשר. והמספר לשון הרע כאילו כפר בעיקר, שנאמר ״ללשוננו נגביר שפתינו אתנו״."
+   },
+   "en": {
+    "title": "'What shall be given you, deceitful tongue'; the teller has denied the root",
+    "gemara": "R. Yochanan in the name of R. Yosi ben Zimra: God said to the tongue that all the limbs are upright while it lies down, all are outside while it is inside, and it is surrounded by two walls, bone and flesh. One who speaks lashon hara is as if he denied the root, as it says 'with our tongue we will prevail'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15b:5",
+     "quote": "- עוד הקדוש ברוך הוא שמירה שלא תספר",
+     "he": "רש״י: ״מה יתן לך ומה יוסיף לך״ — עוד שמירה שנתן הקדוש ברוך הוא שלא תספר לשון הרע; ו״של עצם״ — שיניים.",
+     "en": "Rashi: 'what shall be given you, and what more' — a further guard God provided so that it would not speak lashon hara; 'of bone' means the teeth."
+    },
+    {
+     "who": {
+      "he": "הרי״ף",
+      "en": "Rif"
+     },
+     "ref": "Rif Shabbat 14a:1",
+     "quote": "אמר רבי יוחנן משום רבי יוסי בן זמרא מאי דכתיב (תהילים ק״כ:ג׳) מה יתן לך ומה יוסיף לך לשון רמיה",
+     "he": "הרי״ף בשבת מביא את דברי ר׳ יוחנן משם ר׳ יוסי בן זימרא על הלשון שהקיפה הקדוש ברוך הוא בשתי חומות.",
+     "en": "Rif in Shabbat cites R. Yochanan in the name of R. Yosi ben Zimra about the tongue that God surrounded with two walls."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Human Dispositions 7:3",
+     "quote": "כָּל הַמְסַפֵּר בְּלָשׁוֹן הָרַע כְּאִלּוּ כּוֹפֵר בָּעִקָּר. שֶׁנֶּאֱמַר",
+     "he": "הרמב״ם פוסק בהלכות דעות: ״כל המספר בלשון הרע כאילו כופר בעיקר״, שנאמר ״אשר אמרו ללשוננו נגביר״.",
+     "en": "Rambam rules in Hilchot De'ot: 'whoever speaks lashon hara is as if he denied the root', as it says 'who said, with our tongue we will prevail'."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:2",
+     "quote": "כוונת המזמור לפי דרש שיר המעלות אל ה' בצרתה לי וגו' הל\"ל בצרה אבל כתב בצרתה רמז על השכינה שעמנו",
+     "he": "המהרש״א מסביר את דרשת ״מה יתן לך ומה יוסיף לך״ לפי דרשת המזמור, שמדובר בגלות והשכינה עמנו בצרה, ובעלי לשון הרע מרחיקים אותה.",
+     "en": "Maharsha explains the derasha of 'what shall be given you' in light of the psalm, which speaks of exile with the Shechina in distress, and the lashon hara speakers distance it."
+    },
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:3",
+     "quote": "נסמך זה המאמר לדלעיל ללשוננו נגביר להרוס שני חומות הללו כי הנה שפתינו שהיא אחת מב'",
+     "he": "המהרש״א: המאמר ״ללשוננו נגביר״ נסמך לדברי שתי החומות — השפתיים שהן אחת החומות אתנו ומסכימות לדיבור הלשון הרע.",
+     "en": "Maharsha: the statement 'we will prevail with our tongue' follows the discussion of the two walls — the lips, one of the walls, are with us and agree to the speaking of lashon hara."
+    },
+    {
+     "who": {
+      "he": "בן יהוידע",
+      "en": "Ben Yehoyada"
+     },
+     "ref": "Ben Yehoyada on Arakhin 15b:4",
+     "quote": ". נראה לי בס\"ד נקיט לשון 'עִיקָּר' רמז",
+     "he": "הבן יהוידע על ״כופר בעיקר״: הלשון ״עיקר״ רומז לשורש השיניים, והוא דורש אותו ברמזי אותיות.",
+     "en": "Ben Yehoyada on 'denied the root': the word 'ikar' alludes to the roots of the teeth, and he expounds it through letter allusions."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    7,
+    11
+   ],
+   "he": {
+    "title": "לשון הרע ונגעים; ״זאת תהיה תורת המצורע״; הנחש ובעל הלשון",
+    "gemara": "ר׳ יוסי בן זימרא לומד מ״אותו אצמית״ ומ״לצמיתות״ שהמספר לשון הרע נגעים באים עליו, ומהמשנה שאין בין מצורע מוסגר למוחלט אלא פריעה ופרימה. ריש לקיש דורש ״זאת תהיה תורת המצורע״ — תורתו של מוציא שם רע; הנחש אומר ״מה יתרון לבעל הלשון״; והמספר מגדיל עוונות עד השמים."
+   },
+   "en": {
+    "title": "Lashon hara and leprosy; 'this shall be the law of the leper'; the snake and the master of the tongue",
+    "gemara": "R. Yosi ben Zimra learns from 'I will destroy him' and 'for ever' that afflictions come upon one who speaks lashon hara, and cites the Mishnah that the confined and the confirmed leper differ only in loosening hair and tearing clothes. Resh Lakish expounds 'this shall be the law of the leper' as the law of the slanderer; the snake asks 'what advantage has the master of the tongue'; and the teller raises his sins to heaven."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15b:8",
+     "quote": "- אלמא אצמית דמתרגם",
+     "he": "רש״י: ״אצמית״ מתורגם ״לחלוטין״, ולשון חליטה היינו צרעת.",
+     "en": "Rashi: 'atzmit' is translated as 'completely', and the term for confirmation refers to leprosy."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Defilement by Leprosy 10:10",
+     "quote": "וְאֵין בֵּין מְצֹרָע מֻסְגָּר לִמְצֹרָע מֻחְלָט לְעִנְיַן טֻמְאָה אֶלָּא פְּרִיעָה וּפְרִימָה וְתִגְלַחַת וְצִפֳּרִים שֶׁהַטָּהוֹר",
+     "he": "הרמב״ם: אין בין מצורע מוסגר למוחלט אלא פריעה ופרימה, תגלחת וציפורים — שהטהור מתוך הסגר פטור מהם והטהור מתוך החלט חייב בהם.",
+     "en": "Rambam: the only differences between the confined and the confirmed leper are loosened hair and torn clothes, shaving and the birds; one purified from confinement is exempt from them and one purified from confirmation is obligated."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 15b:9",
+     "quote": "- אמר גרסינן ולא גרסי' ואמר דהא ריש",
+     "he": "התוספות: גורסים ״אמר ריש לקיש״ בלי ״ואמר״, כי ריש לקיש לא אמר כלום לפני כן.",
+     "en": "Tosafot: the reading is 'Resh Lakish said', not 'and Resh Lakish said', because Resh Lakish said nothing earlier."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15b:4",
+     "quote": "אם ישוך הנחש בלא לחש. היינו שנושך הנחש במקום שאין שם חבר שילחשו. ואית",
+     "he": "רבינו גרשום מפרש ״בלא לחש״ שהנחש נושך במקום שאין חבר שילחש לו; ויש מפרשים שאי אפשר לו לנשוך אלא אם לחשו לו מן השמים.",
+     "en": "Rabbeinu Gershom explains 'without a charm' as the snake bites where there is no friend to whisper to it; others explain that it cannot bite unless it was whispered to from Heaven."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15b:5",
+     "quote": "דמה הנאה לבעל הלשון הרע שאומר לשון הרע הרי מצא לו חבר:",
+     "he": "רבינו גרשום: מה הנאה יש לבעל הלשון הרע שאומר לשון הרע — הרי מצא לו חבר.",
+     "en": "Rabbeinu Gershom: what benefit has the speaker of lashon hara — he has found himself a companion."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:4",
+     "quote": "ויש בהן שאפשר שיכופר גם במצורע מוסגר משא\"כ",
+     "he": "המהרש״א: אפשר שהמספר לשון הרע הוצא מכלל שבעה דברים שמביאים נגעים, כי לשון הרע דווקא במצורע מוחלט ודורש תגלחת וציפורים בטהרתו.",
+     "en": "Maharsha: perhaps the teller of lashon hara is excluded from the seven things that bring leprosy, since for lashon hara it is specifically a confirmed leper and requires shaving and birds for purification."
+    },
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:5",
+     "quote": "מדכתיב המצורע ולא כתיב הצרוע דרש",
+     "he": "המהרש״א: מכיוון שכתוב ״המצורע״ ולא ״הצרוע״ דרשו כך.",
+     "en": "Maharsha: since it is written 'hametzora' and not 'hatzaru'a', they expounded it this way."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 15b:7",
+     "quote": "ול\"נ ליישב הגירסא ואמר דר\"ל דכן אר\"ל ג\"כ דצרעת באה",
+     "he": "הרש״ש מיישב את הגרסה ״ואמר״: ריש לקיש אמר גם שצרעת באה על לשון הרע, וכך גרסו הרי״ף והרא״ש.",
+     "en": "Rashash defends the reading 'and he said': Resh Lakish also said that leprosy comes for lashon hara, and so read the Rif and Rosh."
+    },
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:7",
+     "quote": "דהיינו במי ששוכן בשמים כמ\"ש לעיל שאומרים מי אדון לנו",
+     "he": "המהרש״א על ״שתו בשמים פיהם״: הכוונה למי ששוכן בשמים, שאומרים ״מי אדון לנו״, ו״לשונם תהלך בארץ״ — באלה השוכנים בארץ, שמוציאים דיבה על שוכני עפר.",
+     "en": "Maharsha on 'they set their mouth against heaven': this refers to those who dwell in heaven, who say 'who is lord over us', and 'their tongue walks through the earth' to those who dwell on earth, who bring out slander about the dust-dwellers."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    12,
+    15
+   ],
+   "he": {
+    "title": "סקילה, ״אין אני והוא יכולים לדור בעולם״ וגיהנם",
+    "gemara": "מר עוקבא: המספר לשון הרע ראוי לסוקלו באבן, שנאמר ״אותו אצמית״ ו״צמתו בבור חיי וידו אבן בי״. והקדוש ברוך הוא אומר ״אין אני והוא יכולין לדור בעולם״ (ויש מי ששנה זאת על גסי הרוח), ואומר לגיהנם: ״אני עליו מלמעלה ואתה מלמטה, נדונהו״ — ״חצי גבור שנונים עם גחלי רתמים״."
+   },
+   "en": {
+    "title": "Stoning, 'He and I cannot dwell together' and Gehinnom",
+    "gemara": "Mar Ukva: one who speaks lashon hara deserves to be stoned, learning 'I will cut him off' from 'they cut off my life in the pit and cast a stone at me'. God says 'He and I cannot dwell in the world' (some teach this of the proud), and tells Gehinnom 'I am above him and you below, let us judge him' — 'sharp arrows of the mighty with coals of broom'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15b:13",
+     "quote": "- בהאי קרא לעיל כתיב מלשני",
+     "he": "רש״י על ״אותו לא אוכל״: באותו פסוק לעיל כתוב ״מלשני בסתר רעהו״; ״על גסי הרוח״ — כי באותו פסוק כתוב גם ״גבה עיניים״.",
+     "en": "Rashi on 'I cannot bear him': in the same verse above it is written 'who slanders his neighbor in secret'; 'of the proud' — since in that verse 'a haughty look' is also written."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15b:6",
+     "quote": "היא אבן שהניחו על פי הבור כשהשליכו לדניאל",
+     "he": "רבינו גרשום על ״וידו אבן בי״: זו האבן שהניחו על פי הבור כשהשליכו את דניאל לתוכו.",
+     "en": "Rabbeinu Gershom on 'and cast a stone at me': this is the stone placed over the mouth of the pit when Daniel was thrown into it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:8",
+     "quote": "כי ענין סיפור לה\"ר היא כזריקת אבן להזיק ברחוק כדלקמן",
+     "he": "המהרש״א: סיפור לשון הרע הוא כזריקת אבן להזיק ברחוק.",
+     "en": "Maharsha: telling lashon hara is like throwing a stone to harm from a distance."
+    },
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:10",
+     "quote": "ונראה לפרש לפי הדרש דחצי גבור היינו חיציו של הקב\"ה שמשלח נגעים",
+     "he": "המהרש״א מפרש ש״חצי גבור״ הם חיציו של הקדוש ברוך הוא ששולח נגעים בבעלי לשון הרע.",
+     "en": "Maharsha explains that 'the arrows of the mighty' are God's arrows, which send leprosy upon those who speak lashon hara."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 15b:2",
+     "quote": "נראה דצ\"ל ואר\"ח כו' בו':",
+     "he": "הרש״ש מציע לגרוס ״ואמר רב חסדא״.",
+     "en": "Rashash proposes the reading 'and Rav Chisda said'."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    16,
+    17
+   ],
+   "he": {
+    "title": "מה תקנתו של מספר לשון הרע",
+    "gemara": "ר׳ חמא בר׳ חנינא: תלמיד חכם יעסוק בתורה (״מרפא לשון עץ חיים״), ועם הארץ ישפיל דעתו (״וסלף בה שבר ברוח״). ר׳ אחא בר׳ חנינא: מי שכבר סיפר אין לו תקנה, שכבר כרתו דוד, אלא התקנה היא שלא יבוא לידי לשון הרע."
+   },
+   "en": {
+    "title": "What is the remedy for one who tells lashon hara",
+    "gemara": "R. Chama son of R. Chanina: a Torah scholar should engage in Torah ('the healing of the tongue is a tree of life'), and an ignorant man should humble himself ('perverseness in it breaks the spirit'). R. Acha son of R. Chanina: one who has already told has no remedy, for David already cut him off; the remedy is to avoid coming to lashon hara."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15b:16",
+     "quote": "- מי שסולף בה וחפץ לסלקה שלא תהא",
+     "he": "רש״י על ״וסלף בה״: מי שמסלף בה וחפץ לסלקה שלא תהיה בו עוד — ישבור רוחו.",
+     "en": "Rashi on 'perverseness in it': one who distorts it and wants to remove it from himself should break his spirit."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:11",
+     "quote": "דודאי אלו ב' עבירות גבה רוח ולה\"ר שותפין הם שכללן",
+     "he": "המהרש״א: גסות הרוח ולשון הרע שותפות הן, כי הגאווה מביאה לדבר לשון הרע על חברו, ולכן ״ישפיל דעתו״ הוא התיקון.",
+     "en": "Maharsha: pride and lashon hara are partners, since pride brings one to speak lashon hara about his fellow, so 'humbling his mind' is the remedy."
+    },
+    {
+     "who": {
+      "he": "מראית העין",
+      "en": "Marit HaAyin"
+     },
+     "ref": "Marit HaAyin on Arakhin 15b:2",
+     "quote": "אפשר דהחוטא בלשון פוגם ברוח כמו שתרגם אונקלוס ולרוח ממללא.",
+     "he": "מראית העין: החוטא בלשון פוגם ברוח, ולכן מידה כנגד מידה יהיה לו ״שבר ברוח״, שפל רוח, ויתוקן.",
+     "en": "Marit HaAyin: one who sins with speech damages the spirit, so measure for measure he will have 'a breaking of spirit', being lowly of spirit, and be corrected."
+    },
+    {
+     "who": {
+      "he": "חנוכת התורה",
+      "en": "Chanukat HaTorah"
+     },
+     "ref": "Chanukat HaTorah 114:1",
+     "quote": "והנה לכאורה קשה הא מוכרח להיות התשובה הראויה לפי ספרי המוסר תשובת",
+     "he": "חנוכת התורה מקשה: לכאורה התשובה צריכה להיות שווה, ומדוע ניתנה לתלמיד חכם תשובה אחת ולשאר אדם אחרת.",
+     "en": "Chanukat HaTorah asks: seemingly repentance should be one and the same, so why does the Gemara give the Torah scholar one remedy and others another."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    18,
+    21
+   ],
+   "he": {
+    "title": "לשון הרע כנגד שלוש עבירות; ״לישנא תליתאי״",
+    "gemara": "תנא דבי ר׳ ישמעאל: המספר לשון הרע מגדיל עוונות כנגד עבודה זרה, גילוי עריות ושפיכות דמים, שבכולן כתוב ״גדולה״ וכאן ״גדולות״. הגמרא שואלת ״אימא תרתי״ ולכן במערבא אומרים ״לישנא תליתאי קטיל תליתאי״ — הורג את המספרו, את מקבלו ואת האומרים עליו.",
+    "halakha": "הרמב״ם פוסק שהמספר לשון הרע בכלל לאו ״לא תלך רכיל״ ושהוא כנגד שלוש העבירות (הלכות דעות ז:ב–ג)."
+   },
+   "en": {
+    "title": "Lashon hara against three sins; the 'third tongue'",
+    "gemara": "The school of R. Yishmael: one who tells lashon hara raises his sins to the level of idolatry, forbidden relations and bloodshed, since for each 'great' is written and here 'great things'. The Gemara asks 'say two'; in the West they say 'the third tongue kills a third', killing the teller, the receiver and the one spoken about.",
+    "halakha": "Rambam rules that one who tells lashon hara falls under the prohibition 'do not go as a talebearer' and that it equals the three sins (De'ot 7:2–3)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15b:10",
+     "quote": "דבהני לא כתיב אלא גדולה והכא [כתיב] גדולות:",
+     "he": "רבינו גרשום: בשלוש העבירות נאמר ״גדולה״, וכאן ״גדולות״.",
+     "en": "Rabbeinu Gershom: for the three sins only 'great' (singular) is written, and here 'great things'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15b:12",
+     "quote": "שהאומר שמעו מאחד ואמרו לאחד דהוו ג' בני",
+     "he": "רבינו גרשום: ״לשון תליתאי״ — שהאומר שמע מאחד ואמר לאחד, ונמצאו שלושה בני אדם.",
+     "en": "Rabbeinu Gershom: 'the third tongue' — one who heard from one and told another, making three people."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15b:21",
+     "quote": "- זה לשון הרכיל שהיא שלישית",
+     "he": "רש״י: ״לישנא תליתאי״ הוא לשון הרכיל, שהיא שלישית בין אדם לחברו לגלות לו סוד; והורגים גם את הרכיל עצמו, כי מתוך מריבה הורגים זה את זה וגואלי הדם הורגים את הרכיל.",
+     "en": "Rashi: 'the third tongue' is the language of the talebearer, third between a man and his fellow in revealing a secret; the talebearer himself is also killed, since quarrel leads them to kill each other and blood-avengers kill the talebearer."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 15b:21",
+     "quote": "ואני מצאתי כתוב לישנא תליתאי שהקיפה הקב\"ה אחת של עצם",
+     "he": "התוספות מביאים גרסה אחרת: ״לישנא תליתאי״ — שהקיפה הקדוש ברוך הוא אחת של עצם ואחת של בשר והיא שלישית בתוכם.",
+     "en": "Tosafot bring another explanation: 'the third tongue' — God surrounded it with one wall of bone and one of flesh, and it is the third among them."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Human Dispositions 7:3",
+     "quote": "וְעוֹד אָמְרוּ חֲכָמִים שְׁלֹשָׁה לָשׁוֹן הָרַע הוֹרֶגֶת. הָאוֹמְרוֹ. וְהַמְקַבְּלוֹ. וְזֶה שֶׁאוֹמֵר עָלָיו.",
+     "he": "הרמב״ם: לשון הרע הורגת שלושה — האומרו, המקבלו וזה שנאמר עליו, והמקבלו יותר מהאומרו; והוא כנגד כל שלוש העבירות.",
+     "en": "Rambam: lashon hara kills three — the one who says it, the one who accepts it and the one it is said about, and the one who accepts it more than the one who says it; and it equals all three sins."
+    },
+    {
+     "who": {
+      "he": "ספר החינוך",
+      "en": "Sefer HaChinukh"
+     },
+     "ref": "Sefer HaChinukh 236:3",
+     "quote": "וּבְפֵרוּשׁ אָמְרוּ (ערכין טו ב) בְּלָשׁוֹן הָרַע. שֶׁמֵּמִית הָאוֹמְרוֹ וְהַמְּקַבְּלוֹ",
+     "he": "ספר החינוך מביא את דברי הגמרא בערכין שלשון הרע ממית את האומרו, את המקבלו ואת הנאמר עליו.",
+     "en": "Sefer HaChinukh brings the Gemara in Arakhin that lashon hara kills the one who says it, the one who accepts it and the one it is said about."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:12",
+     "quote": "דהא לא חייב הכתוב מיתה בעון לה\"ר כמו בג' עבירות הללו אבל אמר שלה\"ר",
+     "he": "המהרש״א: אין הכוונה שלשון הרע חמורה כשלוש עבירות, כי לא חייבה התורה מיתה בה, אלא שהיא מביאה לכמה עבירות גדולות.",
+     "en": "Maharsha: this does not mean lashon hara is as severe as the three sins, since the Torah did not make it a capital offense, but that it brings to many great sins."
+    },
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:13",
+     "quote": "עיין פירש\"י ותוספות והוא דחוק ונראה לפרש שהוא",
+     "he": "המהרש״א: פירוש רש״י ותוספות ל״לישנא תליתאי״ דחוק, ומפרש שהוא שקול כנגד שלוש העבירות.",
+     "en": "Maharsha: the explanation of Rashi and Tosafot of 'the third tongue' is forced, and he explains it as equivalent to the three sins."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 15b:4",
+     "quote": "ול\"נ לפרש עפ\"י הירושלמי דפ\"ק דפאה (וכ\"ה במ\"ר ר\"פ אמור",
+     "he": "הרש״ש מפרש על פי הירושלמי בפאה: מדוע נקרא שלישי? שהוא הורג שלושה.",
+     "en": "Rashash explains based on the Yerushalmi in Peah: why is it called 'third'? Because it kills three."
+    },
+    {
+     "who": {
+      "he": "חפץ חיים",
+      "en": "Chafetz Chaim"
+     },
+     "ref": "Chafetz Chaim, Preface 32",
+     "quote": "שעל זה אמרו חז\"ל בערכין, ששקול כנגד ג' עונות החמורות,",
+     "he": "החפץ חיים: על בעלי לשון הרע אמרו חז״ל בערכין ששקול כנגד שלוש עוונות החמורות.",
+     "en": "Chafetz Chaim: regarding masters of lashon hara our Sages said in Arakhin that it is equal to the three severe sins."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    22,
+    25
+   ],
+   "he": {
+    "title": "״מות וחיים ביד הלשון״ ו״חץ שחוט״",
+    "gemara": "ר׳ חמא בר׳ חנינא: ״מות וחיים ביד לשון״ — כשם שהיד ממיתה, כך הלשון; ואף שיד ממיתה רק בקרוב, ״חץ שחוט לשונם״ ו״שתו בשמים פיהם״ מלמדים שהלשון הורגת למרחוק. ורבא: מי שרוצה חיים — בלשונו, ומי שרוצה מיתה — בלשונו."
+   },
+   "en": {
+    "title": "'Death and life are in the hand of the tongue' and 'a sharpened arrow'",
+    "gemara": "R. Chama son of R. Chanina: 'death and life are in the hand of the tongue' — just as a hand kills, so does the tongue; though a hand kills only nearby, 'a sharpened arrow is their tongue' and 'they set their mouth against heaven' teach that the tongue kills from afar. Rava: one who wants life — through his tongue; who wants death — through his tongue."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15b:25",
+     "quote": "- יעסוק בדברי שטות",
+     "he": "רש״י: ״דבעי מיית בלישניה״ — יעסוק בדברי שטות ונבלה; ו״דבעי חיי״ — יעסוק בתורה.",
+     "en": "Rashi: 'one who wants death through his tongue' — he engages in foolish and vile words; 'one who wants life' — he engages in Torah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15b:13",
+     "quote": "דעד סוף העולם יכול להרוג בלשון",
+     "he": "רבינו גרשום על ״שתו בשמים פיהם״: עד סוף העולם יכול להרוג בלשון הרע.",
+     "en": "Rabbeinu Gershom on 'they set their mouth against heaven': to the end of the world it can kill with lashon hara."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15b:14",
+     "quote": "למקום שמגיע אגריפו:",
+     "he": "רבינו גרשום: ״בסמוך ליה״ — למקום שמגיע אגריפו (היד).",
+     "en": "Rabbeinu Gershom: 'close to it' — to the place where its fist reaches."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:14",
+     "quote": "אלא יד ממש קאמר להמית אחרים וע\"כ קאמר",
+     "he": "המהרש״א: הגמרא מבינה ״יד״ כיד ממש להמית אחרים, ולכן אף הלשון ממיתה את אחרים.",
+     "en": "Maharsha: the Gemara understands 'hand' as a real hand killing others, so the tongue too kills others."
+    },
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:15",
+     "quote": "הדרשא מיניה למה לן וכן תפרש גבי וכי",
+     "he": "המהרש״א: השאלה ״חץ שחוט לשונם למה לי״ אינה על הפסוק בעצמו אלא על הדרשה שנלמדת ממנו.",
+     "en": "Maharsha: the question 'why do I need a sharpened arrow' is not about the verse itself but about the derasha learned from it."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    26,
+    27
+   ],
+   "he": {
+    "title": "מהו לשון הרע: ״איכא נורא בי פלניא״; דבר שנאמר בפני בעליו",
+    "gemara": "רבא: לשון הרע היא למשל ״איכא נורא בי פלניא״; אביי משיב שזה רק גילוי דבר, ורבא מסביר שמדובר במי שמוציא את זה בלשון רעה — ״היכא משתכח נורא אלא בי פלניא״. רבה: דבר שנאמר בפני בעליו אין בו משום לשון הרע, ורב יוסף אומר שהוא כר׳ יוסי: ״מימי לא אמרתי דבר וחזרתי לאחורי״.",
+    "halakha": "הרמב״ם פוסק שהמספר לשון הרע בפני חברו או שלא בפניו, הרי זה לשון הרע (הלכות דעות ז:ה)."
+   },
+   "en": {
+    "title": "What is lashon hara: 'there is fire at so-and-so's house'; what is said before its subject",
+    "gemara": "Rava: lashon hara is for example 'there is fire at so-and-so's house'; Abaye replies that this is mere disclosure, and it is resolved that it means one who says it in a nasty tone — 'where is fire found but at so-and-so's'. Rabbah: what is said in front of its subject is not lashon hara, and he follows R. Yosi: 'I never said a thing and looked behind me'.",
+    "halakha": "Rambam rules that whether one tells lashon hara in his fellow's presence or not, it is lashon hara (De'ot 7:5)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15b:26",
+     "quote": "- דמשמע עשיר הוא וכל שעה מצוי אש",
+     "he": "רש״י: ״נורא בי פלניא״ — משמע שהוא עשיר ותמיד יש אש בביתו לבשל; ו״גילויי מילתא בעלמא״ — כשאינו אומר בלשון הרע אלא מגלה למי שמבקשים אור.",
+     "en": "Rashi: 'fire at so-and-so's' — implying he is rich and always has fire in his house for cooking; 'mere disclosure' — when he does not speak in lashon hara but only informs those looking for fire."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 15b:27",
+     "quote": "- שהמרגל אומרה בפני האומר עליו: וחזרתי לאחורי",
+     "he": "רש״י: ״דמיתאמרא באפי מרה״ — שהמרגל אומרה בפני האומר עליו; ״וחזרתי לאחורי״ — לראות מי עומד אחורי, שאף בפני הבעלים אני אומרה, ולכן אינו לשון הרע.",
+     "en": "Rashi: 'said before its owner' — the spy says it in front of the one he speaks about; 'I looked behind me' — to see who stands behind, since I would say it even before the owners, so it is not lashon hara."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15b:16",
+     "quote": "כששואלין ב\"א איכן נקח אש והוא אומר יש",
+     "he": "רבינו גרשום: ״איכא נורא בי פלניא״ — כששואלים היכן ניקח אש ואומר שבביתו של פלוני מתקנים כל היום מאכל.",
+     "en": "Rabbeinu Gershom: 'fire at so-and-so's' — when people ask where to take fire and he says that in so-and-so's house food is prepared all day."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 15b:17",
+     "quote": "כשהייתי אומר דבר על שום אדם לא צרכתי לחזור לאחורי ולראות שלא",
+     "he": "רבינו גרשום על ״לא אמרתי דבר וחזרתי לאחורי״: כשהייתי אומר דבר על אדם לא הייתי צריך לבדוק שלא יהיה שם בעל הדבר, כי גם אם יהיה שם לא היה חושש, שאינו משקר.",
+     "en": "Rabbeinu Gershom on 'I never said a thing and looked behind me': when I said something about a person I did not need to check that he was not there, for even if he were there I would not worry, since I am not lying."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Human Dispositions 7:5",
+     "quote": "אֶחָד הַמְסַפֵּר בְּלָשׁוֹן הָרַע בִּפְנֵי חֲבֵרוֹ אוֹ שֶׁלֹּא בְּפָנָיו, וְהַמְסַפֵּר דְּבָרִים שֶׁגּוֹרְמִים",
+     "he": "הרמב״ם: אחד המספר לשון הרע בפני חברו או שלא בפניו, וכן המספר דברים שגורמים להזיק לחברו בגופו או בממונו — הרי זה לשון הרע.",
+     "en": "Rambam: whether one tells lashon hara in front of his fellow or not in his presence, and one who tells things that cause harm to his fellow's body or money — that is lashon hara."
+    },
+    {
+     "who": {
+      "he": "אור זרוע",
+      "en": "Ohr Zarua"
+     },
+     "ref": "Ohr Zarua, Volume III, Piskei Bava Batra 219:3",
+     "quote": "אלא אימא אבק לשון הרע. כגון דאמר נורא",
+     "he": "האור זרוע (בבא בתרא): האדם אינו ניצול משלוש עבירות — הרהור עבירה, עיון תפילה ו״אבק לשון הרע״, כגון ״נורא בי פלניא״ שבערכין.",
+     "en": "Ohr Zarua (Bava Batra): a man is not spared from three sins — sinful thought, lack of concentration in prayer, and 'the dust of lashon hara', such as 'fire at so-and-so's' in Arakhin."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:16",
+     "quote": "והיינו לישנא בישא דעשיר הוא ואינו מהנה לאחרים וכן הוא",
+     "he": "המהרש״א מביא את פירוש רש״י ש״נורא בי פלניא״ משמע שהוא עשיר ואינו מהנה לאחרים, אך מפרש שלא כן אלא שהוא רעבתן.",
+     "en": "Maharsha brings Rashi's explanation that 'fire at so-and-so's' implies he is rich and does not benefit others, but he explains it differently, that the man is a glutton."
+    },
+    {
+     "who": {
+      "he": "מהרש״א (חידושי אגדות)",
+      "en": "Maharsha (Chidushei Agadot)"
+     },
+     "ref": "Chidushei Agadot on Arakhin 15b:17",
+     "quote": "לכאורה מאי ראיה מרבי יוסי דאימא ה\"ק לא",
+     "he": "המהרש״א: לכאורה מה הראיה מר׳ יוסי, ושמא כוונתו שלא אמר דבר שהוא לשון הרע שהוצרך לחזור אחור בפני הבעלים.",
+     "en": "Maharsha: on the surface what is the proof from R. Yosi, perhaps he meant he said nothing that was lashon hara requiring him to look behind before the owners."
+    },
+    {
+     "who": {
+      "he": "מראית העין",
+      "en": "Marit HaAyin"
+     },
+     "ref": "Marit HaAyin on Arakhin 15b:3",
+     "quote": "שמעתי משם הרב הגדול שארנו כמהר\"א יצחקי ז\"ל",
+     "he": "מראית העין מביא רמז לפסוק ״חם לבי בקרבי בהגיגי תבער אש״ על ״איכא נורא״, שאמירה זו היא לשון הרע.",
+     "en": "Marit HaAyin brings an allusion in the verse 'my heart was hot within me, in my meditation a fire burned' to 'there is fire', that this statement is lashon hara."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 15b:6",
+     "quote": "אנא כר\"י סבירא לי.",
+     "he": "הרש״ש: הגרסה היא ״אנא כר׳ יוסי סבירא לי״.",
+     "en": "Rashash: the reading is 'I hold like R. Yosi'."
+    }
+   ]
+  }
+ ]
+}
