@@ -1,0 +1,1367 @@
+{
+ "ref": "Arakhin 17",
+ "date": "2026-12-04",
+ "he": {
+  "overview": "דף י״ז בערכין מסיים את הפרק השלישי בדברי אגדה על ״דור לפי פרנס״ ועל תוכחה, ופותח את הפרק הרביעי, ״השג יד״. בעמוד א׳ המשנה קובעת מי מכריע מה בערכין — השג יד לפי הנודר, שנים לפי הנידר, ערכין לפי הנערך — ומשווה בין ערכין לבין קרבן מצורע, שם מדירו אינו קובע. בעמוד ב׳ הגמרא מסיימת את הדיון במצורע עני ומדירו עשיר, ועוברת למחלוקת מתי נקבעת העניות: בשעת ההערכה או בשעת הנתינה, ולשיטת רבי יהודה ״מתחילתו ועד סופו״, ולמצורע שהעשיר או העני לאחר שהביא קרבנותיו, שבו נחלקו רבי שמעון, רבי יהודה ורבי אליעזר בן יעקב. הראשונים והאחרונים דנים בעיקר בחילוק בין ערכין לקרבנות, ובשאלה כיצד נקבע ״הוא״.",
+  "title": "סיכום — ערכין י״ז"
+ },
+ "en": {
+  "overview": "Arakhin 17 closes the third chapter with aggadic material on \"generation follows leader\" and rebuke, and opens the fourth chapter, \"Hasagat Yad\". On amud a the Mishna sets who decides what in valuations — ability to pay follows the vower, years follow the one valued, amounts follow the person valued — and compares valuations to the leper's offerings, where the vower does not decide. On amud b the Gemara completes the discussion of a poor leper with a rich vower, and moves to when poverty is fixed: at the valuation or at the payment, Rabbi Yehuda's \"from beginning to end\", and a leper who grew rich or poor after bringing some offerings, where Rabbi Shimon, Rabbi Yehuda and Rabbi Eliezer ben Yaakov dispute. The Rishonim and Acharonim mainly discuss the difference between valuations and sacrifices and how the word \"he\" restricts the law.",
+  "title": "Summary — Arakhin 17"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "דּוֹר לְפִי פַּרְנָס"
+   ],
+   "he": {
+    "term": "פרנס",
+    "explanation": "מנהיג הציבור. נחלקו אם הדור משפיע על המנהיג, ואז המנהיג הוא כפי הדור, או שהמנהיג משפיע על הדור, ולכן הדור כפי המנהיג. במחלוקת זו דנה הגמרא בפסוק ״זה דור דורשיו״."
+   },
+   "en": {
+    "term": "Parnas (leader)",
+    "explanation": "The leader of the community. The dispute is whether the generation shapes its leader, so the leader matches the generation, or the leader shapes the generation, so the generation matches its leader. The Gemara discusses this on the verse \"This is the generation of those who seek Him\"."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 17a:3",
+    "quote": "כלומר כדור כן דורשיו היינו מנהיגיו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "תּוּקְפָּא וְנִיחוּתָא"
+   ],
+   "he": {
+    "term": "תוקפא וניחותא",
+    "explanation": "המחלוקת בין ״דור לפי פרנס״ ל״פרנס לפי דורו״ אינה על מעלת הדור או המנהיג, אלא על האופי: אם המנהיג קפדן או עניו, כך הקהל; או להפך, כפי אופי הדור כך מעמיד הקב״ה מנהיג."
+   },
+   "en": {
+    "term": "Tokfa and nichuta (forcefulness and gentleness)",
+    "explanation": "The dispute between \"generation follows leader\" and \"leader follows generation\" is not about whose merit, but about character: whether the leader is strict or humble, so is the congregation; or the reverse, according to the generation's character the Holy One sets a leader."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 17a:4",
+    "quote": "שאם המנהיג קפדן כך כל הקהל וכן נמי אם הוא עניו אף כולן כן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 9,
+   "anchors": [
+    "הֶשֵּׂג יָד בַּנּוֹדֵר"
+   ],
+   "he": {
+    "term": "השג יד",
+    "explanation": "יכולתו הכלכלית של המעריך בעת הערכה. התורה קבעה ערך שונה לפי השנים, אך אם המעריך עני, הוא נותן לפי מה שידו משגת, וזה נקבע לפי המעריך ולא לפי הנערך."
+   },
+   "en": {
+    "term": "Hasagat yad (ability to pay)",
+    "explanation": "The financial means of the valuer. The Torah fixed valuations by age, but if the valuer is poor he gives according to what his hand can reach, and this follows the valuer and not the one valued."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 17a:9:1",
+    "quote": "תורת דין השג יד שהעני נידון בערכין לפי השג ידו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 13,
+   "anchors": [
+    "הֶשֵּׂג יָד בַּמַּעֲרִיךְ הוּא"
+   ],
+   "he": {
+    "term": "מעריך ונודר",
+    "explanation": "״מעריך״ הוא האומר ״ערך פלוני עלי״; ״נודר״ הוא לשון הכתוב. הגמרא מסבירה שהמשנה קוראת למעריך ״נודר״ משום ששם נקט לשון הפסוק, אך הכוונה למעריך."
+   },
+   "en": {
+    "term": "Ma'arikh and noder (valuer and vower)",
+    "explanation": "The \"valuer\" is one who says \"the valuation of so-and-so is upon me\"; \"vower\" is the verse's wording. The Gemara explains that the Mishna calls the valuer a \"vower\" because it adopted the verse's language, though it means the valuer."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 17a:10",
+    "quote": "קא קרי למעריך נודר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 16,
+   "anchors": [
+    "קׇרְבָּנוֹ שֶׁל מְצוֹרָע זֶה עָלַי"
+   ],
+   "he": {
+    "term": "מדירו",
+    "explanation": "מי שאמר ״קרבנו של מצורע זה עלי״, כלומר נדר להביא קרבן במקום המצורע. הגמרא שואלת האם הולכים אחר דלותו או אחר דלות המצורע."
+   },
+   "en": {
+    "term": "Madiro (the one who vowed the offering)",
+    "explanation": "The one who said \"this leper's offering is upon me\", that is, vowed to bring the offering in place of the leper. The Gemara asks whether we follow his poverty or the poverty of the leper."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 17a:16:1",
+    "quote": "מדירו היינו זה שאמר קרבן מצורע עלי"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 4,
+   "anchors": [
+    "בָּתַר חִיּוּבָא דְּגַבְרָא אָזְלִינַן"
+   ],
+   "he": {
+    "term": "בתר חיובא דגברא",
+    "explanation": "כלל שרבי אומר: הולכים אחר מי שהוא חייב. כך מפרש רש״י את דברי רבי: כשהנערך עצמו חייב (כמו מצורע), הולכים אחר חיובו."
+   },
+   "en": {
+    "term": "Batar chiyuva d'gavra (following the person's obligation)",
+    "explanation": "A rule Rabbi states: we follow the one who is obligated. Rashi explains Rabbi's words this way: where the person valued is himself obligated (like the leper), we follow his obligation."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 17b:4:1",
+    "quote": "בתר חיובא דגברא דנערך אזלינן"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 9,
+   "anchors": [
+    "עַד שֶׁיְּהֵא בְּמָכוּתוֹ מִתְּחִלָּתוֹ וְעַד סוֹפוֹ"
+   ],
+   "he": {
+    "term": "מתחילתו ועד סופו",
+    "explanation": "דרשת רבי יהודה מ״ואם מך הוא״: כדי לשלם ערך עני צריך שיהיה עני מתחילה ועד סוף. אם העשיר בינתים אפילו חזר והעני, נותן ערך עשיר."
+   },
+   "en": {
+    "term": "\"From beginning to end\" (miteḥilato ve'ad sofo)",
+    "explanation": "Rabbi Yehuda's derivation from \"if he is poor\": to pay the poor valuation one must be poor from beginning to end. If he became rich in between, even if he became poor again, he gives the rich valuation."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 17b:15",
+    "quote": "אבל אם העשיר בינתים נותן ערך עשיר"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 13,
+   "anchors": [
+    "דָּבָר הַמְכַפֵּר"
+   ],
+   "he": {
+    "term": "דבר המכפר",
+    "explanation": "שיטת רבי שמעון בפסוק ״אשר לא תשיג ידו בטהרתו״: הדבר שמכפר על המצורע הוא החטאת, ולכן הולכים אחריה להכריע אם הוא עני או עשיר."
+   },
+   "en": {
+    "term": "Davar hamekhaper (the atoning item)",
+    "explanation": "Rabbi Shimon's reading of \"whose means do not reach for his purification\": the item that atones for the leper is the sin offering, and so we follow it to decide whether he counts as poor or rich."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 17b:22",
+    "quote": "דבר המכפר על חטא והיינו חטאת"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    7
+   ],
+   "he": {
+    "title": "דור לפי פרנס או פרנס לפי דורו; יהויקים וצדקיהו",
+    "gemara": "בסוף הפרק נאמר שפורענות מזדמנת למי שעברו עליו ארבעים יום בלא יסורין. רבי אליעזר הגדול אומר שאלמלא בא הקב״ה בדין עם האבות, לא היו יכולים לעמוד מפני התוכחה. אחר כך נחלקו רבי יהודה נשיאה ורבנן בפסוק ״זה דור דורשיו״: האם הדור כפי הפרנס או הפרנס כפי הדור. הגמרא דוחה את ההבנה שהמחלוקת היא לענין מעלה, שהרי צדקיה היה צדיק ודורו לא, ויהויקים להפך, ומסיקה שהיא לענין תוקפא וניחותא.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Does the generation follow the leader, or the leader the generation? Yehoyakim and Tzidkiyahu",
+    "gemara": "The end of the chapter says that calamity befalls one who has gone forty days without suffering. Rabbi Eliezer the Great says that had the Holy One come to judge Avraham, Yitzchak and Yaakov, they could not withstand the rebuke. Then Rabbi Yehuda Nesia and the Rabbanan dispute the verse \"This is the generation of those who seek Him\": is the generation shaped by its leader, or the leader by his generation? The Gemara rejects the idea that the dispute is about merit, since Tzidkiyahu was righteous and his generation was not, and Yehoyakim the reverse, and concludes that it concerns forcefulness and gentleness (tokfa and nichuta).",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:1:1",
+     "quote": "למי שעברו עליו ארבעים יום בלא יסורין",
+     "he": "רש״י מפרש ״פורענות מזדמנת לו״ על מי שעברו עליו ארבעים יום בלא יסורין.",
+     "en": "Rashi explains \"calamity befalls him\" as referring to one over whom forty days have passed without suffering."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:1",
+     "quote": "ואם יארע לו אחת מאלו בתוך מ' יום נצול מאותו פורענות",
+     "he": "רבינו גרשום: אם יארע לו אחד מאלו בתוך ארבעים יום, הוא ניצול מאותה פורענות.",
+     "en": "Rabbeinu Gershom: if one of these befalls him within forty days, he is spared that calamity."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:2:1",
+     "quote": "שהיה מוכיח להם מעשיהם",
+     "he": "רש״י: ״התוכחה״ היא שהקב״ה היה מוכיח אותם על מעשיהם.",
+     "en": "Rashi: the \"rebuke\" is that He would reprove them for their deeds."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:2",
+     "quote": "מלמד שבצדקה עשה את אבותיכם ולא בדין",
+     "he": "רבינו גרשום: הפסוק ״צדקות ה׳ אשר עשה אתכם ואת אבותיכם״ מלמד שהקב״ה עשה עם האבות בצדקה ולא בדין.",
+     "en": "Rabbeinu Gershom: the verse teaches that He dealt with your fathers through charity (tzedaka) and not through strict law."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:3:1",
+     "quote": "דמקיש דור לדורשיו",
+     "he": "רש״י: הפסוק ״זה דור דורשיו״ מקיש את הדור לדורשיו.",
+     "en": "Rashi: the verse \"this is the generation of its seekers\" links the generation to those who seek."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:3",
+     "quote": "כלומר כדור כן דורשיו היינו מנהיגיו",
+     "he": "רבינו גרשום מפרש: כדור כן דורשיו, והם מנהיגיו.",
+     "en": "Rabbeinu Gershom explains: as the generation, so its seekers, that is, its leaders."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:5:1",
+     "quote": "שביקש הקב\"ה להפוך מעשה בראשית בימיהם",
+     "he": "רש״י מסביר שנאמר ״בראשית״ ביהויקים וצדקיהו לפי שהקב״ה ביקש להפוך מעשה בראשית בימיהם.",
+     "en": "Rashi explains that \"reishit\" is written of Yehoyakim and Tzidkiyahu because the Holy One sought to overturn the work of creation in their days."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:4",
+     "quote": "שאם המנהיג קפדן כך כל הקהל וכן נמי אם הוא עניו אף כולן כן",
+     "he": "רבינו גרשום על ״תוקפא וניחותא״: אם המנהיג קפדן כך כל הקהל, ואם הוא עניו אף כולם כן.",
+     "en": "Rabbeinu Gershom on \"tokfa and nichuta\": if the leader is strict, so is the whole congregation, and if he is humble, so are they all."
+    },
+    {
+     "who": {
+      "he": "תשב״ץ",
+      "en": "Tashbetz"
+     },
+     "ref": "Sefer HaTashbetz, Part III 210:3",
+     "quote": "שבקש הקב\"ה להחזיר עולמו לתוהו ובוהו מפני דורו של צדקיהו",
+     "he": "התשב״ץ מביא מערכין שהקב״ה ביקש להחזיר עולמו לתוהו ובוהו מפני דורו של צדקיהו, ושהיה צדקיהו צדיק.",
+     "en": "The Tashbetz cites Arakhin that the Holy One sought to return His world to chaos because of Tzidkiyahu's generation, and takes Tzidkiyahu himself to have been righteous."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "חידושי אגדות",
+      "en": "Chidushei Agadot"
+     },
+     "ref": "Chidushei Agadot on Arakhin 17a:1",
+     "quote": "לפי פשטיה דקרא ואת אבותיכם לא קאי אאברהם יצחק ויעקב",
+     "he": "חידושי אגדות: לפי פשט הפסוק ״ואת אבותיכם״ אינו מתייחס לאברהם יצחק ויעקב, אך מכיון שהפסוק סתם דרשוהו גם עליהם.",
+     "en": "Chidushei Agadot: by the plain sense of the verse, \"and your fathers\" does not refer to Avraham, Yitzchak and Yaakov, but because the verse is unspecific they expounded it on them too."
+    },
+    {
+     "who": {
+      "he": "אור החיים",
+      "en": "Or HaChaim"
+     },
+     "ref": "Or HaChaim on Deuteronomy 33:1:11",
+     "quote": "אינם יכולים לעמוד בפניו",
+     "he": "אור החיים מביא את דברי חז״ל בערכין שאם יבוא הקב״ה לישב בדין עם האבות אינם יכולים לעמוד בפניו, ולומד מכאן שהצדיקים מועילים בכח הרחמים ולא בדין.",
+     "en": "Or HaChaim cites the saying in Arakhin that if the Holy One sat in judgment with the Patriarchs they could not stand before Him, and learns that the righteous help through the power of mercy, not by strict law."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Behar 19",
+     "quote": "דפליגי אם דור לפי פרנסו אם פרנס לפי דורו",
+     "he": "משך חכמה מביא שבערכין נחלקו אם דור לפי פרנסו או פרנס לפי דורו, לענין תוקפא וניחותא.",
+     "en": "Meshekh Chokhmah notes that in Arakhin they dispute whether the generation follows its leader or the leader his generation, regarding forcefulness and gentleness."
+    },
+    {
+     "who": {
+      "he": "חידושי אגדות",
+      "en": "Chidushei Agadot"
+     },
+     "ref": "Chidushei Agadot on Arakhin 17a:2",
+     "quote": "אם הדור עז הקב\"ה מעמיד עליהם פרנס עז",
+     "he": "חידושי אגדות מביא את פירוש רש״י: אם הדור עז, הקב״ה מעמיד עליהם פרנס עז, ואם הדור נוחים זה לזה, מעמיד פרנס שמנהיגם בנחת.",
+     "en": "Chidushei Agadot brings Rashi's explanation: if the generation is fierce, the Holy One sets over it a fierce leader, and if they are gentle with one another, a leader who guides them gently."
+    },
+    {
+     "who": {
+      "he": "חידושי אגדות",
+      "en": "Chidushei Agadot"
+     },
+     "ref": "Chidushei Agadot on Horayot 11b:4",
+     "quote": "לפי שהיו דורו של צדקיהו ראוין לגלות מיד ומפני זכות צדקיהו נצולו",
+     "he": "חידושי אגדות בהוריות, בהסתמך על סוף פרק ״יש בערכין״: דורו של צדקיהו היה ראוי לגלות מיד, ומפני זכות צדקיהו ניצלו.",
+     "en": "Chidushei Agadot on Horayot, relying on the end of this chapter of Arakhin: Tzidkiyahu's generation deserved exile at once, and they were saved because of Tzidkiyahu's merit."
+    },
+    {
+     "who": {
+      "he": "עבודת המלך",
+      "en": "Avodat HaMelekh"
+     },
+     "ref": "Avodat HaMelekh on Mishneh Torah, Repentance 3:2:1",
+     "quote": "בקש הקב\"ה להחזיר את כל העולם כולו לתהו ובהו בשביל יהויקים נסתכל בדורו ונתקררה דעתו",
+     "he": "עבודת המלך מזכיר את דברי ערכין שביקש הקב״ה להחזיר את העולם לתהו ובהו בשביל יהויקים, נסתכל בדורו ונתקררה דעתו.",
+     "en": "Avodat HaMelekh recalls the statement in Arakhin that the Holy One sought to return the whole world to chaos on account of Yehoyakim, looked at his generation, and was appeased."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    8,
+    12
+   ],
+   "he": {
+    "title": "משנה: ארבעה כללים — השג יד בנודר, השנים בנידר, הערכין בנערך, הערך בזמן הערך",
+    "gemara": "פרק רביעי נפתח במשנה הקובעת מי קובע מה: השג יד נקבע לפי הנודר (המעריך), מספר השנים לפי הנידר, סכום הערך לפי הנערך, והערך לפי זמן ההערכה. עני שהעריך עשיר נותן ערך עני, ועשיר שהעריך עני נותן ערך עשיר. בקרבנות, מי שאמר ״קרבנו של מצורע זה עלי״ מביא לפי המצורע. רבי אומר שגם בערכין כך, אלא שעני שהעריך עשיר נותן ערך עני כי העשיר אינו חייב כלום; אך עשיר שאמר ״ערכי עלי״ ועני שמע ואמר ״מה שאמר זה עלי״, נותן ערך עשיר.",
+    "halakha": "הרמב״ם פוסק שעשיר שאמר ״ערכי עלי״ ועני שמע ואמר ״מה שאמר זה עלי״ חייב בערך עשיר, ועני שהעריך עשיר חייב רק כערך עני."
+   },
+   "en": {
+    "title": "The Mishna: four rules — means follow the vower, years the one vowed, amounts the one valued, the value follows the time of valuation",
+    "gemara": "The fourth chapter opens with a Mishna that sets who determines what: ability to pay follows the one who vows (the one who values), the number of years follows the one valued, the amount follows the person valued, and the valuation follows the time it was made. A poor man who values a rich man pays the poor man's valuation, and a rich man who values a poor man pays the rich man's. With sacrifices it is not so: one who says \"the offering of this leper is upon me\" brings according to the leper. Rabbi says the same holds in valuations, but a poor man who values a rich man pays the poor valuation because the rich man owes nothing; yet a rich man who said \"my valuation is upon me\", and a poor man heard and said \"what he said is upon me\", pays the rich valuation.",
+    "halakha": "The Rambam rules that a rich man who said \"my valuation is upon me\" and a poor man who heard and said \"what he said is upon me\" owes the full rich valuation, while a poor man who valued a rich man owes only the poor valuation."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:9:1",
+     "quote": "בתר נודר אזלינן ולא בתר נידר כדמפרש לקמן",
+     "he": "רש״י: השג יד נקבע לפי הנודר ולא לפי הנידר, כפי שיבואר להלן; העני נידון בערכין לפי השג ידו.",
+     "en": "Rashi: ability to pay follows the vower and not the one vowed, as explained below; a poor person is judged in valuations by his means."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:9:2",
+     "quote": "ילד שהעריך זקן נותן ערך זקן",
+     "he": "רש״י על ״השנים בנידר״: ילד שהעריך זקן נותן ערך זקן, ואין הולכים אחר שנות הנודר.",
+     "en": "Rashi on \"the years follow the one vowed\": a child who valued an old man gives the old man's valuation, not going by the vower's years."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:9:3",
+     "quote": "זכר ונקבה בתר נערך אזיל ולא בתר מעריך",
+     "he": "רש״י על ״הערכין בנערך״: קצב הערך, זכר ונקבה, הולך אחר הנערך ולא אחר המעריך.",
+     "en": "Rashi on \"the amounts follow the one valued\": the set sum, male or female, follows the one valued and not the valuer."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:9:4",
+     "quote": "אינו נותן אלא כשעה שהעריך תחילה",
+     "he": "רש״י על ״הערך בזמן הערך״: מי שהעריך עצמו כקטן ונעשה בן עשרים לפני הנתינה אינו נותן אלא כשעה שהעריך תחילה.",
+     "en": "Rashi on \"the valuation follows the time of valuation\": one who valued himself as under twenty and reached twenty before paying gives only according to the time he first valued."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 17a:9:1",
+     "quote": "תימה אמאי לא ערבינהו בהדי הדדי",
+     "he": "תוספות תמהים מדוע לא ערבה המשנה את ״השנים״ ו״הערכין״ יחד, ולמה לא שנתה גם ״זכר נותן ערך נקבה״.",
+     "en": "Tosafot wonder why the Mishna did not combine \"the years\" and \"the amounts\" together, and why it did not also teach \"a male gives a female's valuation\"."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:6",
+     "quote": "בתר השג יד דמעריך אזלינן דהיינו נודר",
+     "he": "רבינו גרשום: הולכים אחר השג ידו של המעריך, והוא הנודר, ולא אחר הנערך.",
+     "en": "Rabbeinu Gershom: we follow the means of the valuer, who is the vower, and not those of the one valued."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:7",
+     "quote": "בתר שנים דנערך אזלינן ולא בתר מעריך",
+     "he": "רבינו גרשום: במספר השנים הולכים אחר שנות הנערך ולא אחר המעריך.",
+     "en": "Rabbeinu Gershom: as for years, we follow the years of the one valued and not the valuer."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:12:1",
+     "quote": "לא נתכוון אלא לפי מדת שנותיו של העשיר",
+     "he": "רש״י על דברי רבי: העני שהעריך את העשיר לא התכוון אלא למדת שנותיו של העשיר, ולכן נידון בהשג יד, והעשיר אינו חייב כלום כמצורע.",
+     "en": "Rashi on Rabbi's words: the poor man who valued the rich man meant only the measure of the rich man's years, so he is judged by means, and the rich man owes nothing, unlike the leper."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:12:2",
+     "quote": "דהוי חייב ערך שלם דומיא דמצורע",
+     "he": "רש״י: עשיר שאמר ״ערכי עלי״ חייב ערך שלם, בדומה למצורע.",
+     "en": "Rashi: a rich man who said \"my valuation is upon me\" owes a full valuation, like the leper."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 17a:15:1",
+     "quote": "מפי הר\"ר מנחם מיאונ\"י",
+     "he": "תוספות מביאים בשם ר׳ מנחם מיאונ״י שהמשנה מדברת בעשיר שאמר ״ערכי עלי״ ועני ששמע ואמר ״זה עלי״, ושבזה חולק רבי.",
+     "en": "Tosafot cite R. Menachem Miyoni that the Mishna refers to a rich man who said \"my valuation is upon me\" and a poor man who heard and said \"this is upon me\", and that Rabbi disagrees on this."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:6",
+     "quote": "הרי העני חייב בערך עשיר שהוא ערך שלם",
+     "he": "הרמב״ם: עשיר שאמר ״ערכי עלי״ ועני שמע ואמר ״מה שאמר זה עלי״ — העני חייב בערך עשיר, שהוא ערך שלם.",
+     "en": "Rambam: where a rich man said \"my valuation is upon me\" and a poor man heard and said \"what he said is upon me\", the poor man owes the rich valuation, which is a full valuation."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 3:6:1",
+     "quote": "אילו מתרמי בערכין דומיא דקרבנות הוי כקרבנות",
+     "he": "הכסף משנה מביא את פירוש רש״י למשנה: אילו קרה בערכין מקרה דומה לקרבנות, היה דינו כקרבנות.",
+     "en": "The Kessef Mishneh brings Rashi's comment on the Mishna: had a case like the sacrifices occurred in valuations, it would be treated like sacrifices."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    13,
+    14
+   ],
+   "he": {
+    "title": "״השג יד במעריך הוא״ — מי הוא ״הנודר״",
+    "gemara": "הגמרא מקשה: השג יד תלוי במעריך ולא בנודר, ואיך שנתה המשנה ״בנודר״? היא עונה שהמשנה לשון הכתוב נקטה: ״אשר תשיג יד הנודר יעריכנו הכהן״. ואף ״השנים בנידר״ נשנה כדי להתאים ללשון ״השג יד בנודר״, אף שהכוונה בנערך.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "\"Means follow the valuer\" — who is the \"vower\"?",
+    "gemara": "The Gemara asks: means depend on the valuer, not on the vower, so why does the Mishna say \"vower\"? It answers that the Mishna used the language of the verse: \"according to what the vower can afford, the kohen shall value him\". Likewise \"the years follow the one vowed\" was taught for symmetry with \"means follow the vower\", although it really means the one valued.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:13:1",
+     "quote": "האומר דמי עלי אין נידון בהשג יד",
+     "he": "רש״י: השג יד הוא במעריך ולא בנודר, שהאומר ״דמי עלי״ אינו נידון בהשג יד.",
+     "en": "Rashi: means apply to the one who values, not to the one who vows, since one who says \"the worth of so-and-so is upon me\" is not judged by means."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:13:2",
+     "quote": "האי דקרי למעריך הכא נודר דלישנא דקרא נקט",
+     "he": "רש״י: מה שהמשנה קוראת למעריך ״נודר״ הוא משום שנקטה לשון הכתוב.",
+     "en": "Rashi: that the Mishna calls the valuer \"vower\" is because it took the verse's wording."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:14:1",
+     "quote": "דהאומר דמי פלוני עלי אין נידון לפי מדת שנים",
+     "he": "רש״י: האומר ״דמי פלוני עלי״ אינו נידון לפי מדת שנים אלא כפי שאותו פלוני נמכר בשוק.",
+     "en": "Rashi: one who says \"the worth of so-and-so is upon me\" is not judged by years but by what that person would sell for in the market."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 17a:13:1",
+     "quote": "פי' במעריך דוקא לא בנודר",
+     "he": "תוספות: השג יד נאמר במעריך דוקא ולא בנודר, שהנדרים אינם נידונים בהשג יד.",
+     "en": "Tosafot: means apply specifically to the valuer, not to a vower, since vows are not judged by means."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:10",
+     "quote": "קא קרי למעריך נודר",
+     "he": "רבינו גרשום: המשנה שנתה ״נודר״ אחר לשון הפסוק, אך הכוונה למעריך; בנדרים כשלעצמם אין הולכים אחר השג יד אלא בערכין.",
+     "en": "Rabbeinu Gershom: the Mishna said \"vower\" following the verse, but means the valuer; in plain vows we do not go by means, only in valuations."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:11",
+     "quote": "בנודר תלה רחמנא השג יד",
+     "he": "רבינו גרשום: התורה תלתה את השג היד בנודר; אם הוא עני נותן שקל ופטור, ואם לא נתן בעניותו ויעשיר, יתן ערך שלם.",
+     "en": "Rabbeinu Gershom: the Torah tied means to the vower; if poor he gives a shekel and is exempt, and if he did not give while poor and later grows rich, he gives a full valuation."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 27:8:5",
+     "quote": "מניין להשג יד בנודר (ערכין י\"ז ע\"א) ת\"ל אשר תשיג יד הנודר",
+     "he": "אדרת אליהו: ״מניין להשג יד בנודר? תלמוד לומר אשר תשיג יד הנודר, ולא הנידר.״",
+     "en": "Aderet Eliyahu: \"From where do we know that means follow the vower? The verse says \"what the vower can afford\", and not the one vowed.\""
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    15,
+    5
+   ],
+   "he": {
+    "title": "ערכין וקרבנות: מצורע עני ומדירו עשיר, ״ואם דל הוא״ ו״ואין ידו משגת״",
+    "gemara": "הגמרא מבררת מדוע בערכין העני נידון בהשג ידו אך בקרבנות ״אינו כן״. ״בנודר תלה רחמנא״ בערכין; במצורע, ״ואם דל הוא״ מתייחס למצורע עצמו ולא למדירו. רבי יצחק מעמיד שמצורע עני מביא קרבן עני כשמדירו עני, ורב אדא בר אהבה אומר ש״ואין ידו משגת״ מרבה את הנודר. ובכל זאת מה שונה ״אבל בקרבנות אינו כן״? שני מיעוטים: אחד על מצורע עני ומדירו עני, ואחד למעט מצורע עשיר ומדירו עני. ולרבי, ש״בתר חיובא דגברא אזלינן״, ״הוא״ ממעט מצורע עני ומדירו עשיר.",
+    "halakha": "הרמב״ם: עשיר שאמר ״קרבנו של מצורע זה עלי״ והמצורע עני מביא קרבן עשיר, שיד הנודר משגת; ועני שאמר כך והמצורע עשיר מביא קרבן עשיר."
+   },
+   "en": {
+    "title": "Valuations versus sacrifices: a poor leper whose vower is rich, and \"if he is poor\" / \"his means do not reach\"",
+    "gemara": "The Gemara asks why in valuations a poor person is judged by his means, yet in sacrifices \"it is not so\". In valuations \"the Merciful One tied it to the vower\"; with a leper, \"if he is poor\" refers to the leper himself and not to the one who vowed his offering. Rabbi Yitzchak limits the case to a poor leper whose vower is also poor, and Rav Adda bar Ahava says \"and his means do not reach\" includes the vower. Still, what does \"but with sacrifices it is not so\" teach? There are two exclusions: one for a poor leper and poor vower, one to exclude a rich leper and poor vower. And according to Rabbi, who holds that \"we follow the obligation of the person\", the word \"he\" excludes a poor leper whose vower is rich.",
+    "halakha": "The Rambam: a rich man who said \"this leper's offering is upon me\" brings a rich man's offering even if the leper is poor, since the vower's means reach; and a poor man who said so when the leper is rich also brings the rich offering."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:16:1",
+     "quote": "מדירו היינו זה שאמר קרבן מצורע עלי",
+     "he": "רש״י מגדיר: ״מדירו״ הוא מי שאמר ״קרבן מצורע עלי״.",
+     "en": "Rashi defines: the \"vower\" (madiro) is the one who said \"the leper's offering is upon me\"."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:8",
+     "quote": "לא אזלינן בתר השג יד דמדיר",
+     "he": "רבינו גרשום: בקרבנות אין הולכים אחר השג ידו של המדיר אלא של הנידר, הוא המצורע.",
+     "en": "Rabbeinu Gershom: with sacrifices we do not follow the means of the vower but those of the one vowed for, the leper."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:17:1",
+     "quote": "חס רחמנא אדלות אבל אמדירו לא",
+     "he": "רש״י: ״דלמא עליה דמצורע חס רחמנא אדלות אבל אמדירו לא ואע״ג דהוי עני״ — ההשערה שהרחמים הם על המצורע ולא על מדירו.",
+     "en": "Rashi: the possibility is that the Merciful One spared the leper's poverty but not the vower's, even though the vower is poor."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:16",
+     "quote": "אבל מדירו שאמר קרבנותיו עלי אף על גב דעני הוא לא חס רחמנא עליה",
+     "he": "רבינו גרשום: ״הוא״ מורה על המצורע; מדירו שאמר ״קרבנותיו עלי״, אף שעני הוא, לא חסה עליו התורה אלא יביא קרבן עשיר.",
+     "en": "Rabbeinu Gershom: \"he\" refers to the leper; the one who said \"his offerings are upon me\", even if poor, the Torah did not spare, but he brings a rich offering."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17a:18",
+     "quote": "הא קא חזינן מדוקיא דאזיל נמי בתר מדיר כמו בערכין",
+     "he": "רבינו גרשום מבאר את קושיית הגמרא: אם מדירו עשיר מביא בעשירות אף כשהמצורע עני, נמצא שהולכים גם אחר המדיר כמו בערכין, ומהו אפוא ״אבל בקרבנות אינו כן״.",
+     "en": "Rabbeinu Gershom explains the Gemara's difficulty: if a rich vower brings a rich offering even for a poor leper, we also follow the vower, as in valuations, so what is \"with sacrifices it is not so\"?"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17a:20:1",
+     "quote": "הא בקרבנות נמי אזלת בתר נודר",
+     "he": "רש״י: קושיית הגמרא היא שגם בקרבנות הולכים אחר הנודר.",
+     "en": "Rashi: the Gemara's question is that even in sacrifices you follow the vower."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:1:1",
+     "quote": "למעוטי מדיר מדין ערכין דלא אזלינן בתר נודר",
+     "he": "רש״י על התירוץ: ״אם היה מצורע עשיר מביא קרבן עשיר ואע״ג דמדירו עני״ — כדי למעט מדיר מדין ערכין, שלא הולכים בו אחר הנודר.",
+     "en": "Rashi on the answer: \"if the leper is rich he brings a rich offering although his vower is poor\" excludes the vower from the law of valuations, in which we follow the vower."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:1",
+     "quote": "תרי מעוטי כתיבי בקרא חדא ואין ידו משגת",
+     "he": "רבינו גרשום: שני מיעוטים כתובים בפסוק, אחד ״ואין ידו משגת״ שמביא מצורע עני ומדירו עני, והשני ״ואם דל הוא״ למעט מצורע עשיר ומדירו עני.",
+     "en": "Rabbeinu Gershom: two limitations are written in the verse: \"his means do not reach\" for a poor leper and poor vower, and \"if he is poor\" to exclude a rich leper and poor vower."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:2:1",
+     "quote": "הואיל ואיתרבי נודר מואין ידו משגת",
+     "he": "רש״י: מהו שנאמר שהואיל ונודר נתרבה מ״ואין ידו משגת׳, יתרבה גם כשהמצורע עשיר והנודר עני; לזה בא ״הוא״.",
+     "en": "Rashi: one might think that since the vower was included from \"his means do not reach\", he is included even where the leper is rich and the vower poor; \"he\" teaches otherwise."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:3:2",
+     "quote": "חס רחמנא עליה ולא על מדירו",
+     "he": "רש״י על ״אם דל הוא״: התורה חסה עליו, על המצורע, ולא על מדירו.",
+     "en": "Rashi on \"if he is poor\": the Torah spared him, the leper, and not his vower."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:2",
+     "quote": "ת\"ל אם דל הוא למעוטי מדיר",
+     "he": "רבינו גרשום: ״יכול אף זה כן״ — מי שאמר קרבנו של מצורע עשיר והוא עני יביא בדלות — ״תלמוד לומר אם דל הוא״, למעט את המדיר.",
+     "en": "Rabbeinu Gershom: \"one might think this too\" — one who said the offering of a rich leper and is himself poor brings a poor offering — \"the verse says 'if he is poor'\", excluding the vower."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 17b:3:1",
+     "quote": "תימה בלאו הני טעמא דמצינו בערכין",
+     "he": "תוספות תמהים: גם בלי הטעם ״לפי שמצינו בערכין״ היה אפשר ללמוד מ״ואין ידו משגת לרבות את הנודר״; ומתרצים שבלי המצוי בערכין לא היינו דורשים כך.",
+     "en": "Tosafot wonder why, even without the reason \"because we find in valuations\", one could learn from \"his means do not reach, to include the vower\"; they answer that without the precedent in valuations we would not have expounded it so."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:4:1",
+     "quote": "בתר חיובא דגברא דנערך אזלינן",
+     "he": "רש״י על רבי: אם העשיר חייב ערך ועני אמר ״מה שאמר זה עלי״ נותן ערך עשיר, והרי הולכים אחר חיובא דגברא דנערך.",
+     "en": "Rashi on Rabbi: if a rich man is liable for a valuation and a poor man said \"what he said is upon me\", he gives the rich valuation, so we follow the obligation of the one valued."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:5:1",
+     "quote": "ולרבנן לא איצטריך למעוטי",
+     "he": "רש״י: לרבנן אין צורך למעט מצורע עני ומדירו עשיר, שהרי בערכין הולכים אחר הנודר, ובמצורע גם כן; אבל לרבי נדרש זה.",
+     "en": "Rashi: according to the Rabbanan the exclusion of a poor leper and rich vower is not needed, since in valuations we follow the vower and in the leper likewise; but Rabbi needs it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:6",
+     "quote": "למעוטי מצורע עני ומדירו עשיר",
+     "he": "רבינו גרשום: לרבי ״הוא״ ממעט מצורע עני ומדירו עשיר, שהולכים אחר מדירו ומביא בעשירות.",
+     "en": "Rabbeinu Gershom: according to Rabbi, \"he\" excludes a poor leper with a rich vower, who follows the vower and brings a rich offering."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:9",
+     "quote": "אבל אי מדירו הוא עשיר מייתי בעשירות",
+     "he": "רבינו גרשום: ״הוא״ מלמד שדלות המצורע קובעת, אבל אם מדירו עשיר מביא בעשירות.",
+     "en": "Rabbeinu Gershom: \"he\" teaches that the leper's poverty decides, but if his vower is rich he brings a rich offering."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Offerings for Those with Incomplete Atonement 5:11",
+     "quote": "הרי זה מביא על ידו קרבנות עשיר שהרי יד הנודר משגת",
+     "he": "הרמב״ם: עשיר שאמר ״קרבנו של מצורע זה עלי״ והמצורע עני מביא על ידו קרבנות עשיר, שהרי יד הנודר משגת.",
+     "en": "Rambam: a rich man who said \"this leper's offering is upon me\", where the leper is poor, brings a rich man's offerings on his behalf, since the vower's means reach."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 14:9",
+     "quote": "אם היו עשירים מביא הנודר קרבן עשיר אף על פי שהנודר עני",
+     "he": "הרמב״ם: אם המצורע או היולדת עשירים, מביא הנודר קרבן עשיר אף על פי שהנודר עני.",
+     "en": "Rambam: if the leper or the woman who gave birth is rich, the vower brings a rich offering even though the vower himself is poor."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sacrificial Procedure 14:9:1",
+     "quote": "חדא אמצורע עני ומדירו עני וחדא למעוטי מצורע עשיר ומדירו עני",
+     "he": "הכסף משנה מביא את סוגיית הגמרא בערכין ואת שני המיעוטים: אחד על מצורע עני ומדירו עני, ואחד למעט מצורע עשיר ומדירו עני.",
+     "en": "The Kessef Mishneh brings the Gemara in Arakhin and its two exclusions: one for a poor leper and poor vower, one to exclude a rich leper and poor vower."
+    },
+    {
+     "who": {
+      "he": "קרית ספר",
+      "en": "Kiryat Sefer"
+     },
+     "ref": "Kiryat Sefer on Mishneh Torah, Offerings for Those with Incomplete Atonement 5:11:1",
+     "quote": "אבל אם הוא עשיר ומצורע עני או הוא עני ומצורע עשיר מביא עליו קרבן עשיר",
+     "he": "קרית ספר: אם הנודר עשיר והמצורע עני, או הנודר עני והמצורע עשיר — מביא קרבן עשיר.",
+     "en": "Kiryat Sefer: if the vower is rich and the leper poor, or the vower poor and the leper rich, he brings a rich offering."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 14:21:1",
+     "quote": "דאזלינן בתר דידיה והוא הלא לא דל הוא",
+     "he": "תורה תמימה: כשהמצורע עשיר והנודר עני, הולכים אחר המצורע, והוא אינו דל, ולכן מביא קרבן עשיר.",
+     "en": "Torah Temimah: where the leper is rich and the vower poor, we follow the leper, who is not poor, and so he brings a rich offering."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 14:21:2",
+     "quote": "דאזלינן רק בתר דלותו של המצורע עצמו ולא של מדירו",
+     "he": "תורה תמימה: הולכים אחר דלותו של המצורע עצמו ולא של מדירו, ולא כמו בערכין שהולכים אחר המעריך.",
+     "en": "Torah Temimah: we follow the leper's own poverty and not that of the vower, unlike valuations in which we follow the valuer."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Metzora 64:1",
+     "quote": "ורבי ס\"ל דגם בערכין כן דאזלינן בתר חיובא דגברא",
+     "he": "מלבי״ם: לרבי גם בערכין הולכים אחר חיובא דגברא, ולכן עיקר המיעוט של ״הוא״ הוא עשיר שהדיר את העני.",
+     "en": "Malbim: according to Rabbi, in valuations too we follow the obligation of the person, so the main exclusion of \"he\" concerns a rich vower of a poor leper."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Metzora 27",
+     "quote": "אבל על מדירו אם הוא עשיר לא חס רחמנא",
+     "he": "משך חכמה: ״ואם דל הוא״ מתייחס למצורע שאין לו אח ורע; אבל על מדירו, אם הוא עשיר, לא חסה התורה.",
+     "en": "Meshekh Chokhmah: \"if he is poor\" refers to the leper who has no relatives; but the Torah showed no mercy on a vower who is rich."
+    },
+    {
+     "who": {
+      "he": "שורשי הים",
+      "en": "Shorshei HaYam"
+     },
+     "ref": "Shorshei HaYam on Mishneh Torah, Offerings for Unintentional Transgressions 10:6:1",
+     "quote": "אמרינן בערכין פרק השג יד כשהיה הנודר עשיר שמביא קרבן עשיר",
+     "he": "שורשי הים: בערכין, כשהנודר עשיר, הוא מביא קרבן עשיר, כי חיובו נתפס גם על קרבן עשיר.",
+     "en": "Shorshei HaYam: in Arakhin, when the vower is rich he brings a rich offering, since his obligation takes hold even for a rich offering."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    6,
+    9
+   ],
+   "he": {
+    "title": "עני והעשיר, עשיר והעני — מתי נקבעת ההשגה; שיטת רבי יהודה",
+    "gemara": "המשנה: מי שהיה עני והעשיר, או עשיר והעני, נותן ערך עשיר; ורבי יהודה אומר שגם עני שהעשיר וחזר והעני נותן ערך עשיר. בקרבנות לא כן: אפילו מת אביו והניח לו ריבוא, או ספינתו בים באה לו ברבבות, אין להקדש בהם כלום. הגמרא דורשת ״אשר תשיג יד הנודר״ לעני שהעשיר ו״על פי אשר תשיג״ לעשיר שהעני; ורבי יהודה לומד מ״ואם מך הוא״ שיהא במכותו מתחילתו ועד סופו.",
+    "halakha": "הרמב״ם פוסק שעני שהעריך והעשיר וחזר והעני נותן ערך עני, ולא כרבי יהודה."
+   },
+   "en": {
+    "title": "Poor then rich, rich then poor: when are means fixed? Rabbi Yehuda's view",
+    "gemara": "The Mishna: one who was poor and became rich, or rich and became poor, gives the rich valuation; Rabbi Yehuda says even one who was poor, became rich and became poor again gives the rich valuation. With sacrifices it is not so: even if his father died and left him a fortune, or his ship at sea arrived with riches, the Sanctuary has nothing in it. The Gemara derives \"what the vower can afford\" for one who was poor and became rich, and \"according to what he can afford\" for one who was rich and became poor; Rabbi Yehuda learns from \"if he is poor\" that he must be poor from beginning to end.",
+    "halakha": "The Rambam rules that one who valued while poor, became rich and became poor again gives the poor valuation, not following Rabbi Yehuda."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:6:1",
+     "quote": "קודם נתינה או עשיר והעני קודם נתינה נותן ערך עשיר",
+     "he": "רש״י: ״היה עני והעשיר״ הוא קודם נתינה, או עשיר והעני קודם נתינה, וכולם נותנים ערך עשיר.",
+     "en": "Rashi: \"was poor and became rich\" means before payment, or rich and became poor before payment, and all give the rich valuation."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:8:1",
+     "quote": "דמשמע בתר שעת נדר אזלינן",
+     "he": "רש״י על ״עשיר והעני — אשר תשיג יד הנודר״: משמע שהולכים אחר שעת הנדר.",
+     "en": "Rashi on \"rich and became poor — what the vower can afford\": it implies that we follow the time of the vow."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:13",
+     "quote": "משמע דבתר נתינת יד אזלינן ולא בשעת נדר והשתא הוי עשיר",
+     "he": "רבינו גרשום: ״אשר תשיג יד״ משמע שהולכים אחר נתינת היד, ולא אחר שעת הנדר, ועתה הוא עשיר.",
+     "en": "Rabbeinu Gershom: \"what he can afford\" implies we follow the giving, not the time of the vow, and now he is rich."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:14",
+     "quote": "משמע בתר פה אזלינן היינו כשעת הנדר",
+     "he": "רבינו גרשום: ״על פי אשר תשיג״ משמע שהולכים אחר הפה, כלומר שעת הנדר.",
+     "en": "Rabbeinu Gershom: \"according to what he can afford\" implies we follow the mouth, meaning the time of the vow."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:15",
+     "quote": "אבל אם העשיר בינתים נותן ערך עשיר",
+     "he": "רבינו גרשום על רבי יהודה: ״עד שיהא במכותו מתחילתו ועד סופו״, אבל אם העשיר בינתיים נותן ערך עשיר.",
+     "en": "Rabbeinu Gershom on Rabbi Yehuda: he must be poor from beginning to end, but if he became rich in between he gives the rich valuation."
+    },
+    {
+     "who": {
+      "he": "רש״י (בבא מציעא)",
+      "en": "Rashi (Bava Metzia)"
+     },
+     "ref": "Rashi on Bava Metzia 114a:7:2",
+     "quote": "אינו נידון בהשגת יד אלא נותן ערך עשיר",
+     "he": "רש״י בבבא מציעא מביא את דרשת ערכין: אם העריך עצמו עני והעשיר קודם שהעריכו כהן, אינו נידון בהשגת יד אלא נותן ערך עשיר.",
+     "en": "Rashi in Bava Metzia cites the derivation of Arakhin: if he valued himself while poor and became rich before the kohen valued him, he is not judged by means but gives the rich valuation."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:7:2",
+     "quote": "אערכין קאי ומלתא באפי נפשיה היא",
+     "he": "רש״י: ״אפילו מת אביו״ מדבר בערכין והיא הלכה בפני עצמה.",
+     "en": "Rashi: \"even if his father died\" refers to valuations and is a separate law in itself."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 17b:7:1",
+     "quote": "אפילו מת אביו שהיה גוסס",
+     "he": "תוספות מפרשים: אם אביו היה גוסס בשעת הבאת החטאת ומת קודם שהספיק להביא קרבנות, אין להקדש בהם כלום.",
+     "en": "Tosafot explain: if his father was dying at the time he brought the sin offering and died before he finished bringing his offerings, the Sanctuary has nothing in it."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:5",
+     "quote": "נותן ערך עני",
+     "he": "הרמב״ם: ״אבל אם העריך כשהוא עני והעשיר וחזר והעני נותן ערך עני״.",
+     "en": "Rambam: \"but if he valued while poor, became rich and became poor again, he gives a poor valuation.\""
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 10:10",
+     "quote": "אפילו היה מורישו גוסס הרי זה עני עד שימות מורישו",
+     "he": "הרמב״ם בקרבן עולה ויורד: אפילו היה מורישו גוסס, הרי הוא עני עד שימות מורישו.",
+     "en": "Rambam on the variable offering: even if the one he stands to inherit from is dying, he is poor until that person dies."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 3:5:1",
+     "quote": "ופסק רבינו דלא כר\"י משום דמשמע דת\"ק פליג עליה",
+     "he": "הכסף משנה: הרמב״ם פסק שלא כרבי יהודה, משום שמשמע שהתנא קמא חולק עליו.",
+     "en": "Kessef Mishneh: the Rambam ruled not like Rabbi Yehuda, since it appears the first Tanna disagrees with him."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:8:4",
+     "quote": "דמשמע בתר פה אזלינן היינו כשעת הנדר",
+     "he": "תורה תמימה: בעשיר והעני דורשים ״על פי אשר תשיג״ — הולכים אחר הפה, כשעת הנדר.",
+     "en": "Torah Temimah: for rich-then-poor they derive from \"according to what he can afford\" that we follow the mouth, the time of the vow."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Bekhukotai 21",
+     "quote": "פירוש שתשיג ידו היינו בשעת נתינה",
+     "he": "משך חכמה: ״אשר תשיג יד״ הוא בשעת נתינה, ו״על פי אשר תשיג״ הוא שהפה שנדרה השיגה, בשעת הנדר.",
+     "en": "Meshekh Chokhmah: \"what his hand can reach\" refers to the time of giving, while \"according to what he can afford\" refers to what the mouth vowed, at the time of the vow."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 7b:7",
+     "quote": "משמע דאזלינן אחר הנדר ממש",
+     "he": "רש״ש: מדרשת ״עשיר והעני״ מ״עפ״י אשר תשיג יד הנודר״ משמע שהולכים אחר שעת הנדר ממש.",
+     "en": "Rashash: from the derivation for \"rich then poor\" from \"according to what the vower can afford\", it implies we follow the time of the vow itself."
+    },
+    {
+     "who": {
+      "he": "הכתב והקבלה",
+      "en": "HaKtav VeHaKabalah"
+     },
+     "ref": "HaKtav VeHaKabalah, Leviticus 27:3:1",
+     "quote": "הדין לתת כעת מה שידו משגת ושאר הערך נשאר עליו חוב עד שיתעשר",
+     "he": "הכתב והקבלה: עשיר שהעריך והעני נותן עכשיו מה שידו משגת, ושאר הערך נשאר עליו חוב עד שיתעשר.",
+     "en": "HaKtav VeHaKabalah: a rich man who valued and then became poor gives now what he can, and the rest remains a debt until he is rich again."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on Sefer Hamitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Positive Commandments 130:1",
+     "quote": "ממתינין לו עד שימות האב ותבוא ספינתו ויתן ערך עשיר",
+     "he": "ביאור ספר המצוות לרס״ג: בערכין ממתינים לו עד שימות האב ותבוא ספינתו ויתן ערך עשיר, בניגוד לקרבן עולה ויורד.",
+     "en": "Commentary on Rasag's Sefer HaMitzvot: in valuations we wait for him until the father dies and the ship arrives, and he gives the rich valuation, unlike the variable offering."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    10,
+    15
+   ],
+   "he": {
+    "title": "מצורע שהביא קרבנותיו עני והעשיר: חטאת, אשם או צפרים",
+    "gemara": "הגמרא מקשה מ״ואם דל הוא״ — האם גם שם צריך להיות עני מתחילה ועד סוף? ועונה שלא, שכן שנינו שמצורע שהביא קרבנותיו עני והעשיר, או עשיר והעני, הכל הולך אחר חטאת (רבי שמעון), אחר אשם (רבי יהודה), אחר צפרים (רבי אליעזר בן יעקב). רב יהודה אמר רב: ושלשתן מקרא אחד דרשו, ״אשר לא תשיג ידו בטהרתו״; לרבי שמעון הוא דבר המכפר — חטאת, לרבי יהודה דבר המכשיר — אשם, ולרבי אליעזר בן יעקב הגורם לו טהרה — צפרים.",
+    "halakha": "הרמב״ם פוסק שהכל הולך אחר האשם: אם בשעת שחיטת האשם היה עשיר ישלם קרבן עשיר, ואם עני ישלם קרבן עני."
+   },
+   "en": {
+    "title": "A leper who brought his offerings and then grew rich or poor: sin offering, guilt offering, or birds",
+    "gemara": "The Gemara objects from \"if he is poor\": must he too be poor from beginning to end? It answers no, since we learned that a leper who brought his offerings while poor and then grew rich, or rich and then poor, goes after the sin offering (Rabbi Shimon), the guilt offering (Rabbi Yehuda), or the birds (Rabbi Eliezer ben Yaakov). Rav Yehuda said in Rav's name that all three expounded the same verse, \"whose means do not reach for his purification\"; Rabbi Shimon holds it is the atoning item, the sin offering; Rabbi Yehuda the item that qualifies him, the guilt offering; Rabbi Eliezer ben Yaakov the item that brings about his purity, the birds.",
+    "halakha": "The Rambam rules that everything follows the guilt offering: if he was rich at the time of slaughtering the guilt offering he completes with a rich offering, and if poor, with a poor one."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:11:2",
+     "quote": "אם הביא חטאת בהמה בעשירות מביא נמי עולת בהמה",
+     "he": "רש״י על רבי שמעון: אם הביא חטאת בהמה בעשירות מביא גם עולת בהמה, ואם הביא חטאת העוף בעניות, מביא עולה בעניות אף שהעשיר.",
+     "en": "Rashi on Rabbi Shimon: if he brought a sheep sin offering while rich he brings a sheep burnt offering too, and if he brought a bird sin offering while poor he brings the burnt offering poor, even though he became rich."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:12:1",
+     "quote": "שתי צפורין חיות שהוא מביא לצורך הזאה קודם תגלחת",
+     "he": "רש״י על רבי אליעזר בן יעקב: הצפרים הן שתי צפרים חיות שמביא לצורך הזאה קודם תגלחת; אם אז היה עני מביא בעניות, ואם עשיר מביא בעשירות.",
+     "en": "Rashi on Rabbi Eliezer ben Yaakov: the birds are the two live birds brought for sprinkling before shaving; if poor then, he brings poor, and if rich, rich."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:13:1",
+     "quote": "דגזירת הכתוב היא",
+     "he": "רש״י: ״מקרא אחד דרשו״ — שזו גזירת הכתוב.",
+     "en": "Rashi: \"they expounded one verse\" — it is a decree of the verse."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:13:2",
+     "quote": "אשר לא תשיג ידו בשעת כפרה יהא לו תורה זו של דלות",
+     "he": "רש״י על ״דבר המכפר״: משמע ״אשר לא תשיג ידו בשעת כפרה״ — יהיה לו דין עני, אף על פי שהשיגה ידו אחר כך.",
+     "en": "Rashi on \"the atoning item\": it means \"whose means do not reach at the time of atonement\" — he has the law of the poor even if his means reach later."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:14:1",
+     "quote": "אשר לא תשיג ידו בשעת טהרה תהא לו תורת עניות",
+     "he": "רש״י על רבי יהודה: ״דבר המכשיר״ — הוא האשם המכשירו לבוא במקדש ולאכול בקדשים.",
+     "en": "Rashi on Rabbi Yehuda: \"the qualifying item\" — the guilt offering, which qualifies him to enter the Temple and eat sacrificial food."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:14:2",
+     "quote": "צפרין גורמין לו טהרה שכל זמן שאינו מביא צפרין אינו יכול לגלח",
+     "he": "רש״י: הצפרים גורמות לו טהרה, שכל זמן שאינו מביא צפרים אינו יכול לגלח.",
+     "en": "Rashi: the birds bring about his purity, since as long as he does not bring birds he cannot shave."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:18",
+     "quote": "הכל הולך אחר חטאת שאם הביא חטאת העוף בדלות",
+     "he": "רבינו גרשום: ״הכל הולך אחר חטאת״ — אם הביא חטאת העוף בדלות, אף שהעשיר מביא עולת העוף, ואם חטאת בהמה בעשירות, אף שהעני מביא עולת בהמה.",
+     "en": "Rabbeinu Gershom: \"everything follows the sin offering\" — if he brought a bird sin offering while poor, even though he became rich he brings a bird burnt offering, and if a beast sin offering while rich, a beast burnt offering though he became poor."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:19",
+     "quote": "שאם הביא אשמו בעשירות אע\"ג דהעני יביא הכל בעשירות",
+     "he": "רבינו גרשום על רבי יהודה: אם הביא אשמו בעשירות, אף שהעני יביא הכל בעשירות; ואם בדלות, אף שהעשיר יביא השאר בדלות.",
+     "en": "Rabbeinu Gershom on Rabbi Yehuda: if he brought his guilt offering while rich, even if he becomes poor he brings everything as rich; and if while poor, even if he becomes rich he brings the rest as poor."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:20",
+     "quote": "הכל הולך אחר שתי צפרים",
+     "he": "רבינו גרשום על רבי אליעזר בן יעקב: הכל הולך אחר שתי הצפרים; אם הביאן בעניותו, אף שהעשיר יביא השאר בדלות.",
+     "en": "Rabbeinu Gershom on Rabbi Eliezer ben Yaakov: everything follows the two birds; if he brought them while poor, he brings the rest poor even if he became rich."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:22",
+     "quote": "דבר המכפר על חטא והיינו חטאת",
+     "he": "רבינו גרשום: ״דבר המכפר״ הוא מה שמכפר על חטא, והיינו חטאת, והכל הולך אחריו.",
+     "en": "Rabbeinu Gershom: \"the atoning item\" is what atones for sin, that is the sin offering, and everything follows it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:23",
+     "quote": "בקדשים ולחזור לאכלו היינו אשם",
+     "he": "רבינו גרשום: ״דבר המכשירו״ — לשוב לאכול בקדשים — הוא האשם.",
+     "en": "Rabbeinu Gershom: \"the item that qualifies him\" — to return to eating sacrificial food — is the guilt offering."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 17b:24",
+     "quote": "הגורם לו טהרה ומאי ניהו צפרין",
+     "he": "רבינו גרשום: ״הגורם לו טהרה״ הוא הצפרים, שנאמר ״ולקח למיטהר״.",
+     "en": "Rabbeinu Gershom: \"that which brings about his purity\" is the birds, as it says \"he shall take for the one being purified\"."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Zevachim 76a:11:1",
+     "quote": "ור' שמעון לטעמיה דאמר במס' ערכין",
+     "he": "תוספות בזבחים: רבי שמעון לטעמיה, שאמר בערכין שאפילו היה עשיר בשעה שהביא ציפורים או אשם והעני, הכל הולך אחר חטאת.",
+     "en": "Tosafot in Zevachim: Rabbi Shimon is consistent with his view in Arakhin that even if he was rich when he brought the birds or the guilt offering and then became poor, everything goes after the sin offering."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 17b:14:1",
+     "quote": "אשם אין כל עיקרו אלא להכשיר את המצורע",
+     "he": "תוספות על ״דבר המכשירו״: האשם עיקרו אינו אלא להכשיר את המצורע, שמזים עליו מדם האשם על הבהונות, ולכן קרוי ״דבר המכשירו״.",
+     "en": "Tosafot on \"the qualifying item\": the guilt offering's entire purpose is only to qualify the leper, since blood of the guilt offering is put on his digits, therefore it is called the qualifying item."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Offerings for Those with Incomplete Atonement 5:9",
+     "quote": "הכל הולך אחר האשם",
+     "he": "הרמב״ם: מצורע שהביא קרבן עני והעשיר, או עשיר והעני, קודם שיקריב קרבנותיו — הכל הולך אחר האשם.",
+     "en": "Rambam: a leper who brought a poor offering and became rich, or rich and then poor, before he offered his offerings — everything follows the guilt offering."
+    },
+    {
+     "who": {
+      "he": "תוספות הרא״ש",
+      "en": "Tosafot HaRosh"
+     },
+     "ref": "Tosafot HaRosh on Niddah 70a:4",
+     "quote": "ובמס' ערכין פרק השג יד בתר דמייתי מתניתין דפליגי בה ר' שמעון ור' יהודה",
+     "he": "תוספות הרא״ש: בערכין, אחרי שהביאו את המשנה שבה נחלקו רבי שמעון ורבי יהודה, נאמר ״ותניא רבי אליעזר בן יעקב אומר הכל הולך אחר הצפורים״.",
+     "en": "Tosafot HaRosh: in Arakhin, after citing the Mishna in which Rabbi Shimon and Rabbi Yehuda disagree, it says \"and it was taught: Rabbi Eliezer ben Yaakov says everything goes after the birds\"."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Metzora 72:1",
+     "quote": "דהכל הולך אחר חטאת דטהרתו הוא המטהרו מן העון",
+     "he": "מלבי״ם: הספרא סתם כרבי שמעון שהכל הולך אחר חטאת, שטהרתו היא המטהרו מן העון; לכן העשיר אחר הבאת החטאת יגמר כעני.",
+     "en": "Malbim: the Sifra follows Rabbi Shimon that everything goes after the sin offering, for his purification is that which purifies him from sin; so if he became rich after bringing the sin offering he completes as a poor person."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Metzora 70:1",
+     "quote": "דבין לקולא ובין לחומרא אזלינן אחר מעמדו עתה",
+     "he": "מלבי״ם: בין לקולא בין לחומרא הולכים אחר מעמדו עתה; ו״הכל הולך אחר חטאת״ היא סתמא כרבי שמעון ולא כרבי יהודה.",
+     "en": "Malbim: both for leniency and stringency we follow his present standing; and \"everything follows the sin offering\" is the unattributed view like Rabbi Shimon, not Rabbi Yehuda."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Zevachim 90b:2",
+     "quote": "ולמדנו משם דחטאתו נקראת מכפר ולא מכשיר",
+     "he": "רש״ש: מערכין ״דבר המכפר״ ו״דבר המכשיר״ למדנו שחטאתו נקראת מכפר ולא מכשיר.",
+     "en": "Rashash: from Arakhin's \"the atoning item\" and \"the qualifying item\" we learn that his sin offering is called the atoner and not the qualifier."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 17b:10",
+     "quote": "תיבת בטהרתו שבה על זאת תורת אשר בו נגע צרעת",
+     "he": "רש״ש על רש״י: המלה ״בטהרתו״ חוזרת על ״זאת תורת אשר בו נגע צרעת״, ופירושה כשבא להיטהר.",
+     "en": "Rashash on Rashi: the word \"for his purification\" refers back to \"this is the law of him who has a leprous affliction\", and means when he comes to be purified."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Nazariteship 6:11:1",
+     "quote": "דר\"ש ס\"ל גבי מצורע דאזלינן בתר חטאת",
+     "he": "צפנת פענח: מערכין י״ז ב׳ נלמד שרבי שמעון סבור במצורע שהולכים אחר החטאת.",
+     "en": "Tzafnat Pa'neach: from Arakhin 17b we learn that Rabbi Shimon holds that regarding a leper we follow the sin offering."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    16,
+    17
+   ],
+   "he": {
+    "title": "״והוא עד״ — כשר מתחילתו ועד סופו; חתנו שנעשה פסול בינתיים",
+    "gemara": "הגמרא מקשה: אם ״ואם דל הוא״ אינו צריך להיות מתחילה ועד סוף, אזי ״והוא עד״ — האם צריך להיות כשר מתחילה ועד סוף? ועונה בברייתא: מי שהיה יודע עדות עד שלא נעשה חתנו ונעשה חתנו, או פיקח ונתחרש, פתוח ונסתמא, שפוי ונשתטה — פסול; אבל אם ידע לו עדות לפני שנעשה חתנו, ונעשה חתנו ומתה בתו — כשר, והולכים אחר כשרות בתחילה ובסוף.",
+    "halakha": "השלחן ערוך: מי שהיה יודע עדות עד שלא נעשה חתנו ונעשה חתנו ומתה בתו, מאחר שתחילתו וסופו בכשרות, אף על פי שנפסל בנתיים כשר."
+   },
+   "en": {
+    "title": "\"And he is a witness\" — fit from beginning to end; a son-in-law disqualified in between",
+    "gemara": "The Gemara asks: if \"if he is poor\" need not hold from start to finish, then \"and he is a witness\" — must he be fit from beginning to end? The baraita answers: one who knew testimony before becoming his son-in-law and then became his son-in-law, or was sighted and became deaf, open-eyed and became blind, sane and became insane — is disqualified; but if he knew testimony before becoming a son-in-law, and became one, and his daughter died — he is fit, since he was fit at the beginning and at the end.",
+    "halakha": "The Shulchan Arukh: one who knew testimony before becoming his son-in-law, and became one and the daughter died, since he was fit at the beginning and end he is fit though disqualified in between."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 17b:17:1",
+     "quote": "סומא פסול לעדות דבעינן או ראה",
+     "he": "רש״י: סומא פסול לעדות, שנאמר ״או ראה״.",
+     "en": "Rashi: a blind man is disqualified from testimony, as the verse requires \"or he saw\"."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 17b:17:1",
+     "quote": "מיירי בשאין בנים לבתו",
+     "he": "תוספות: הברייתא מדברת כשאין בנים לבתו, כי לפי רבי יהודה, אם יש לה בנים ממנו הרי זה קרוב.",
+     "en": "Tosafot: the baraita speaks where the daughter had no children, because according to Rabbi Yehuda, if she has children from him he remains a relative."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Testimony 14:2",
+     "quote": "כל שתחלתו וסופו בכשרות אף על פי שנפסל בינתים כשר",
+     "he": "הרמב״ם: זה הכלל — כל שתחילתו וסופו בכשרות, אף על פי שנפסל בינתיים כשר; ואם תחילתו בפסלות, אף על פי שסופו בכשרות, פסול.",
+     "en": "Rambam: this is the rule — whoever was fit at the beginning and end is fit even if disqualified in between; but if disqualified at the start, though fit at the end, he is disqualified."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 17b:7",
+     "quote": "אבל מברייתא פריך שפיר דמכשרת אף בנפסל ביני לביני",
+     "he": "רש״ש: מהברייתא קושיית הגמרא טובה, שכן היא מכשירה אף את מי שנפסל בינתיים.",
+     "en": "Rashash: the Gemara's question from the baraita is sound, since it makes fit even one who was disqualified in between."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 33:13",
+     "quote": "מאחר שתחלתו וסופו בכשרות אע\"פ שנפסל בנתיים כשר",
+     "he": "השלחן ערוך: ידע העדות בשעה שלא היה חתנו, ונעשה חתנו ומתה בתו — מאחר שתחילתו וסופו בכשרות, אף על פי שנפסל בנתיים, כשר.",
+     "en": "Shulchan Arukh: if he knew the testimony when he was not his son-in-law, became his son-in-law and the daughter died — since he was fit at the beginning and end, he is fit though disqualified in between."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 35:13",
+     "quote": "מאחר שתחלתו וסופו בכשרות כשר",
+     "he": "השלחן ערוך: אם היה חרש, שוטה או סומא כשנמסר לו העדות ובריא בשעת העדאה או להיפך — פסולים; אבל אם היה בריא בתחילה ובסוף, אף שנחרש בנתיים — כשר.",
+     "en": "Shulchan Arukh: one who was deaf, insane or blind when told the testimony and healthy when testifying, or the reverse, is disqualified; but if healthy at both start and end, though afflicted in between, he is fit."
+    }
+   ]
+  }
+ ]
+}
