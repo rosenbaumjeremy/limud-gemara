@@ -1,0 +1,1798 @@
+{
+ "ref": "Arakhin 18",
+ "date": "2026-12-05",
+ "he": {
+  "overview": "הדף עוסק בדיני ערכין ובדיני עדות. בעמוד א׳ מסתיימת סוגיית ״כל שתחילתו וסופו בכשרות כשר״ ושבועת העדות (״והוא עד״); אחר כך עוברים לדין עני שהעשיר בקרבנות, כשאביו גוסס או כשספינתו בים; ולמשנה על ״השנים בנידר והערכין בנערך״, ״הערך בזמן הערך״ ו״יום שלשים כלמטה״ שנלמד בגזירה שוה ״שנה שנה״. בעמוד ב׳ דנים ב״עד ועד בכלל״ (חמץ, ״מראשו ועד רגליו״), בשיטת רבי אליעזר ״חדש ויום אחד״, ובדין שנים ״מעת לעת״ בקדשים, בבתי ערי חומה, בשדה אחוזה ובעבד עברי, ולמאי הלכתא (ערכין או יוצא דופן). הראשונים והאחרונים דנים בין היתר בגדר ״ספינה בים״, בטעם ״אין להקדש אלא מקומו ושעתו״, בגזירה שוה המופנית ובגדר ״מעת לעת״.",
+  "title": "סיכום — ערכין י״ח"
+ },
+ "en": {
+  "overview": "The daf deals with the laws of valuations (arakhin) and the laws of testimony. On amud a, the passage on \"fit at the beginning and the end\" and the witnesses' oath (\"and he is a witness\") concludes; then the Gemara turns to a poor person who became rich in sacrifices, when his father is dying or his ship is at sea; and to the Mishnah on \"years for the vow and valuations for the one valued\", \"the valuation at the time of the valuation\" and \"the thirtieth day is as the lower\", learned by the gezera shava \"year, year\". On amud b it discusses \"until and until included\" (chametz, \"from his head to his feet\"), Rabbi Eliezer's \"a month and a day\", and years counted \"from time to time\" for sacrifices, walled-city houses, inherited fields and the Hebrew slave, and for which halakha it was said (valuations or the yotzei dofen). The Rishonim and Acharonim discuss, among other things, the status of a \"ship at sea\", the reason for \"Temple property has only its place and time\", the mufneh gezera shava, and the nature of \"from time to time\".",
+  "title": "Summary — Arakhin 18"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "כל שתחילתו וסופו בכשרות"
+   ],
+   "he": {
+    "term": "כל שתחילתו וסופו בכשרות",
+    "explanation": "כלל בדיני עדות: מי שהיה כשר בשעת ראייה וגם בשעת הגדה כשר להעיד, גם אם נפסל בינתיים (כגון שנתרחק מקרוב). הגמרא לומדת זאת מ״או ראה... אם לא יגיד״."
+   },
+   "en": {
+    "term": "\"Fit at the beginning and at the end\"",
+    "explanation": "A rule of testimony: one who was fit at the time of seeing and also at the time of telling is fit to testify, even if he was disqualified in between (for example, a relative who became distant). The Gemara learns this from \"or he saw... if he does not tell\"."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 18a:3",
+    "quote": "בלבד שיהא ראוי בשעת ראיה ובשעת הגדה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "לא ייחד עידיו"
+   ],
+   "he": {
+    "term": "ייחוד עדים",
+    "explanation": "בשבועת העדות התובע צריך לפנות לעדיו דווקא. אם השביע את כולם בלי לייחד את עדיו, אין העדים חייבים קרבן על שכפרו."
+   },
+   "en": {
+    "term": "Singling out witnesses",
+    "explanation": "For the witnesses' oath the claimant must address his own witnesses specifically. If he adjured everyone without singling out his witnesses, the witnesses are not liable for the offering if they denied knowledge."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 18a:4:2",
+    "quote": "שהרי לא השביע אלא עדיו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "גוססין"
+   ],
+   "he": {
+    "term": "גוסס",
+    "explanation": "אדם הנוטה למות. בגמרא שואלים אם נחשב מי שאביו גוסס כמי שהניח לו אביו ריבוא ואינו עני; ומשמיעים שלא אומרים ״רוב גוססין למיתה״."
+   },
+   "en": {
+    "term": "Gosses (a dying person)",
+    "explanation": "A person near death. The Gemara asks whether one whose father is dying is treated as one whose father has already left him ten thousand, so that he is no longer poor; and it teaches that we do not say \"most dying people die\"."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 18a:6:2",
+    "quote": "כשהיה אביו גוסס - בשעה שהכהן מעריכו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "מוחכרת ומושכרת"
+   ],
+   "he": {
+    "term": "מוחכרת ומושכרת",
+    "explanation": "ספינה שנתנו אותה לאחרים בחכירה או בשכירות, כך שבעליה אינו מחזיק בגוף הספינה והסחורה אלא זכאי לשכרה בלבד."
+   },
+   "en": {
+    "term": "Muchkeret u'mushkeret (leased and rented)",
+    "explanation": "A ship given to others on lease or rental, so that its owner does not hold the ship and cargo itself but is entitled only to its rent."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 18a:7:1",
+    "quote": "ספינתו מוחכרת ביד אחרים ואין לו בתוכה כלום אלא שכרה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "מרגלית לקלים"
+   ],
+   "he": {
+    "term": "מרגלית לקלים",
+    "explanation": "כלל בהקדש וערכין: אין שמים את הנכס לפי מה שיקבל בכרך רחוק או אחרי המתנה, אלא לפי שוויו במקום ובשעה של ההקדש או הנדר."
+   },
+   "en": {
+    "term": "Marganit lekalim (a pearl with the lightweight)",
+    "explanation": "A rule for dedications and valuations: property is not valued by what it would fetch in a distant city or after waiting, but by its worth in the place and at the time of the dedication or vow."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 18a:23",
+    "quote": "אין להקדש אלא כמה שהיא שוה במקומו של מקדיש ושעתו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "ולידון בכבודו"
+   ],
+   "he": {
+    "term": "נידון בכבודו",
+    "explanation": "מי שהקדיש או העריך אבר שהנשמה תלויה בו, כגון ראשו או לבו, נותן את ערך כל האדם, כי האבר נחשב כולו."
+   },
+   "en": {
+    "term": "Nidon bikhvodo (judged by his dignity)",
+    "explanation": "One who dedicated or valued an organ on which life depends, such as the head or the heart, gives the valuation of the whole person, since the organ stands for the whole."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 18a:24",
+    "quote": "שאם אמר דמי ראשי או כבדי עלי נידון בכבודו של אבר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 16,
+   "anchors": [
+    "מופנה"
+   ],
+   "he": {
+    "term": "מופנה",
+    "explanation": "מילה או פסוק שנכתב ללא צורך בעניינו, כדי ללמד דבר אחר בגזירה שוה. גזירה שוה ״מופנית״ אין פורכים אותה."
+   },
+   "en": {
+    "term": "Mufneh (free)",
+    "explanation": "A word or verse that is written without need for its own matter, to teach something else through a gezera shava. A \"free\" gezera shava cannot be refuted."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 18a:32",
+    "quote": "האי שנה שנה דאין צריך לגופו אלא לידון בג\"ש"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 7,
+   "anchors": [
+    "מעת לעת"
+   ],
+   "he": {
+    "term": "מעת לעת",
+    "explanation": "מניין שנה מיום ושעה מסוימים עד אותו יום ואותה שעה בשנה הבאה, ולא לפי מניין שנות העולם המתחילות בתשרי."
+   },
+   "en": {
+    "term": "Me'et le'et (from time to time)",
+    "explanation": "Counting a year from a particular day and hour to the same day and hour of the next year, and not by the world's count of years that begins in Tishrei."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 18b:12:2",
+    "quote": "אותו יום ואותה שעה לשנה הבאה ולא אזלינן בתר מנין עולם"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    4
+   ],
+   "he": {
+    "title": "עד שנתרחק, ושבועת העדות: ״והוא עד״",
+    "gemara": "המשנה בפרק קובעת שמי שתחילתו וסופו בכשרות כשר, אף אם באמצע נפסל (כגון שמתה בתו ונתרחק מקרבה). הגמרא מסבירה שהתורה תלתה את העדות ״בראייה והגדה״ ולכן די בכשרות בשעת ראייה ובשעת הגדה. אחר כך שואלת למה נכתב ״והוא״ ומביאה ברייתא: אם אמר ״משביעני עליכם״ והעדים בתוך הקהל, אינם חייבים קרבן שבועת העדות, כי לא ייחד את עדיו; ואם אמר ״כל מי״ ויחד את עדיו, חייבים.",
+    "halakha": "לרמב״ם (הלכות שבועות ט׳:ט׳) אין העדים חייבים בשבועת העדות עד שהתובע ייחד אותם, ואם ייחדם בכלל אחרים חייבים."
+   },
+   "en": {
+    "title": "Until he became distant, and the oath of testimony: \"and he is a witness\"",
+    "gemara": "The Mishnah's rule is that one who is fit at the beginning and at the end is fit, even if he was disqualified in between (for example, his daughter died and he became distant from the relative). The Gemara explains that the Torah hung testimony on \"seeing and telling\", so fitness at the time of seeing and at the time of telling suffices. It then asks why \"and he\" was written and brings a baraita: if he said \"I adjure you\" and his witnesses were among the crowd, they are not liable for the oath-offering, because he did not single out his witnesses; if he singled them out, they are liable.",
+    "halakha": "According to the Rambam (Laws of Oaths 9:9), witnesses are not liable for the witnesses' oath until the claimant has singled them out, and if he singled them out among others they are liable."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:2",
+     "quote": "כל שתחלתו וסופו בכשרות כשר אע\"פ שבנתיים היה פסול",
+     "he": "רבינו גרשום מסביר שכל מי שתחילתו וסופו בכשרות כשר, אף על פי שבינתיים היה פסול.",
+     "en": "Rabbeinu Gershom explains that anyone fit at the beginning and the end is fit, even though he was disqualified in between."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:3",
+     "quote": "בלבד שיהא ראוי בשעת ראיה ובשעת הגדה אע\"ג דאיפסל בנתיים לא איכפת לן",
+     "he": "לדבריו ״בראייה והגדה תלא רחמנא״ פירושו שדי שיהיה ראוי בשעת ראייה ובשעת הגדה, ופסול בינתיים אינו מפריע.",
+     "en": "On \"the Torah hung it on seeing and telling\" he says it suffices that he be fit at the time of seeing and the time of telling; a disqualification in between does not matter."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:5",
+     "quote": "שישמע העד ביחוד קול אלה ולא שישתתפנו עם אחרים",
+     "he": "על ״והוא עד״ הוא מפרש שהעד צריך לשמוע את קול האלה בייחוד ולא יחד עם אחרים.",
+     "en": "On \"and he is a witness\" he explains that the witness must hear the voice of the oath on his own, not together with others."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:3:2",
+     "quote": "העדים קרבן שבועת העדות אם לא העידוהו",
+     "he": "רש״י מפרש ״יכול יהו חייבין״ – העדים בקרבן שבועת העדות אם לא העידוהו.",
+     "en": "Rashi explains \"perhaps they would be liable\" as: the witnesses, to the oath-of-testimony offering, if they did not testify for him."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:3:3",
+     "quote": "שהרי השביע את כולן",
+     "he": "על ״והרי לא ייחד עדיו״ כותב רש״י: שהרי השביע את כולן.",
+     "en": "On \"he did not single out his witnesses\" Rashi writes: for he adjured all of them."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:4:2",
+     "quote": "שהרי לא השביע אלא עדיו",
+     "he": "על ״והרי ייחד עדיו״ כותב רש״י: שהרי לא השביע אלא את עדיו.",
+     "en": "On \"he did single out his witnesses\" Rashi writes: for he adjured only his witnesses."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18a:2:1",
+     "quote": "וקשיא לרבי מאי דרשי רבנן",
+     "he": "התוספות מעירים שקשה לרבי מה דורשים רבנן מ״והוא״, ומשערים שאולי יש דרשה אחרת בפסוק.",
+     "en": "Tosafot note that it is difficult for Rabbi what the Rabbanan derive from \"and he\", and suggest there may be another derivation from the verse."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Oaths 9:9",
+     "quote": "מפני שלא יחד עדיו בשבועה בפני עצמן",
+     "he": "הרמב״ם פוטר את העדים משבועת העדות כשהתובע לא ייחד אותם בשבועה בפני עצמם, ומחייב אם ייחדם בכלל אחרים.",
+     "en": "The Rambam exempts witnesses from the witnesses' oath when the claimant did not single them out in an oath of their own, and obligates them if he singled them out among others."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 5:1:12",
+     "quote": "והיינו שבאותן שני הזמנים יהיה כשר להעיד ומה שבינתיים היה הפסול לא איכפת לן",
+     "he": "התורה תמימה מסביר שבשני הזמנים – ראייה והגדה – צריך שיהיה כשר להעיד, ומה שהיה פסול בינתיים אינו נחשב.",
+     "en": "Torah Temimah explains that at the two times, seeing and telling, he must be fit to testify, and what was disqualified in between does not matter."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Vayikra 297:1",
+     "quote": "שצריך שהתובע ייחד אותו ביחוד לעד",
+     "he": "המלבי״ם מביא מהספרא ומשבועות שהתובע צריך לייחד את העד ביחוד, ומציין גם לסוגייתנו בערכין.",
+     "en": "Malbim brings from the Sifra and Shevuot that the claimant must single out the witness, and also refers to our passage in Arakhin."
+    },
+    {
+     "who": {
+      "he": "חידושי הרי״ם",
+      "en": "Chiddushei HaRim"
+     },
+     "ref": "Chiddushei HaRim on Shevuot 31b:2",
+     "quote": "שאין שם עד עליו רק בשעת ראי' והגדה",
+     "he": "החידושי הרי״ם מסביר על פי הסוגיה בערכין שאין שם ״עד״ על האדם אלא בשעת ראייה והגדה.",
+     "en": "Chiddushei HaRim explains, on the basis of the passage in Arakhin, that the status of \"witness\" applies only at the time of seeing and telling."
+    },
+    {
+     "who": {
+      "he": "אור שמח",
+      "en": "Ohr Sameach"
+     },
+     "ref": "Ohr Sameach on Mishneh Torah, Divorce 1:6:1",
+     "quote": "משום דלשון עבר הוא לא איכפת בינתים",
+     "he": "האור שמח מציין לערכין שם נאמר ״או ראה״ בלשון עבר, ולכן מה שבינתיים לא איכפת.",
+     "en": "Ohr Sameach refers to Arakhin, where \"or he saw\" is in the past tense, and therefore what happens in between does not matter."
+    },
+    {
+     "who": {
+      "he": "דברי שאול",
+      "en": "Divrei Shaul"
+     },
+     "ref": "Divrei Shaul Edut BeYosef on Mishneh Torah, Testimony 9:12:1",
+     "quote": "ואני זכיתי למצוא מקורו בתוספתא שבועות",
+     "he": "בעל דברי שאול דן במקור דברי הרמב״ם וכותב שמצא את מקורם בתוספתא שבועות, ומזכיר שהכסף משנה הפנה לערכין י״ח.",
+     "en": "The author of Divrei Shaul discusses the source of the Rambam's words and writes that he found its source in the Tosefta of Shevuot, noting that the Kessef Mishneh pointed to Arakhin 18."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    8
+   ],
+   "he": {
+    "title": "עני שהעשיר: מת אביו, גוסס, וספינתו בים",
+    "gemara": "המשנה אומרת שבקרבנות עני שהעשיר אינו מביא קרבן עשיר. הגמרא שואלת על מי שמת אביו והניח לו ריבוא והעשיר, ומתרצת (רבי אבהו) שמדובר ב״מניח לו״. פשיטא! – מדובר כשהיה אביו גוסס, וצריך להשמיע שאין אומרים ״רוב גוססין למיתה״. אחר כך: ספינתו בים ובאה לו בריבואות – רב חסדא אומר שהספינה מוחכרת ומושכרת לאחרים, והשכירות אינה משתלמת אלא לבסוף. ולשאלה למה לא נחשב עשיר מגוף הספינה – זו כרבי אליעזר.",
+    "halakha": "הרמב״ם (הלכות שגגות י׳:י׳) פוסק שאפילו היה מורישו גוסס, הוא עני עד שימות מורישו; והרמב״ם (הלכות ערכין ג׳:י״ח) כותב שספן אין נותנין לו ספינתו אלא ימכור הכל."
+   },
+   "en": {
+    "title": "A poor person who became rich: his father died, a dying father, and a ship at sea",
+    "gemara": "The Mishnah says that for sacrifices, a poor person who became rich does not bring a rich person's offering. The Gemara asks about one whose father died and left him ten thousand, and answers (Rabbi Abahu) that the case is of one who \"is going to leave\" it to him. \"Obvious!\" – the case is when the father was dying, and we are taught that we do not say \"most dying people die\". Then: his ship at sea came in with thousands – Rav Chisda says the ship was leased and rented to others, and rent is paid only at the end. Why is he not rich through the ship itself? That follows Rabbi Eliezer.",
+    "halakha": "The Rambam (Laws of Offerings for Unintentional Transgressions 10:10) rules that even if the one who will bequeath to him is dying, he is poor until the bequeather dies; and the Rambam (Laws of Appraisals 3:18) writes that for a sailor they do not leave him his ship, but he must sell everything."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:8",
+     "quote": "שאם היה עני והעשיר אינו מביא קרבן עשיר",
+     "he": "רבינו גרשום מפרש ״אבל בקרבנות אינו כן״: אם היה עני והעשיר, אינו מביא קרבן עשיר.",
+     "en": "Rabbeinu Gershom explains \"but with sacrifices it is not so\": if he was poor and became rich, he does not bring a rich person's offering."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:10",
+     "quote": "משום דבקרבנות כתיב אשר לא תשיג ידו בטהרתו אי משיג בזמן טהרה אין אי לא לא",
+     "he": "הוא מבאר את ההבדל בין קרבנות לערכין: בקרבנות נאמר ״אשר לא תשיג ידו בטהרתו״ – נבדק אם משיג בזמן הטהרה; ובערכין נאמר ״כפי אשר תשיג יד הנודר״.",
+     "en": "He explains the difference between sacrifices and valuations: for sacrifices it says \"whose hand cannot afford at his purification\" – we check whether he can afford at the time of purification; for valuations it says \"according to what the vower can afford\"."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:14",
+     "quote": "וכמי דמת דמי שהגיע כבר לידו ועשיר הוא קמ\"ל",
+     "he": "על ״רוב גוססין למיתה״ הוא כותב שהיינו אומרים כאילו מת והגיע הממון לידו והוא עשיר, וקא משמע לן שלא.",
+     "en": "On \"most dying people die\" he writes that we might have said it is as if he died and the money reached his hand and he is rich, so we are taught otherwise."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:16",
+     "quote": "ועדיין לא הגיע לידו ולא הוי עשיר",
+     "he": "על ״שכירות אינה משתלמת אלא לבסוף״ הוא כותב שהשכר עדיין לא הגיע לידו ולכן אינו נחשב עשיר.",
+     "en": "On \"rent is paid only at the end\" he writes that the payment has not yet reached his hand, so he is not considered rich."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:19",
+     "quote": "אף הכא אם היה ספן נותן לו ספינתו",
+     "he": "רבינו גרשום מפרש ״רבי אליעזר היא״: כשם שאיכר נותנים לו צמדו, כך אם היה ספן נותנים לו ספינתו.",
+     "en": "Rabbeinu Gershom explains \"this is Rabbi Eliezer\": just as for a farmer they give him his team, so if he was a sailor they give him his ship."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:6:2",
+     "quote": "כשהיה אביו גוסס - בשעה שהכהן מעריכו",
+     "he": "רש״י מפרש שמדובר כשהאב גוסס בשעה שהכהן מעריכו.",
+     "en": "Rashi explains that the case is when the father was dying at the time the kohen values him."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:7:1",
+     "quote": "ספינתו מוחכרת ביד אחרים ואין לו בתוכה כלום אלא שכרה",
+     "he": "רש״י מפרש ״מוחכרת״: הספינה ביד אחרים ואין לו בה אלא את שכרה, וזהו הריבוא.",
+     "en": "Rashi explains \"leased\": the ship is in others' hands and he has in it only its rent, and that is the ten thousand."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:8:1",
+     "quote": "אם היה חמר נותן לו הכהן חמורו ואינו נוטלה להקדש",
+     "he": "רש״י מסביר שרבי אליעזר הוא שאמר בהמשך שאם היה חמר נותן לו הכהן חמורו ואינו נוטלו להקדש.",
+     "en": "Rashi explains that Rabbi Eliezer is the one who says further on that if he was a donkey-driver the kohen gives him his donkey and does not take it for the Temple."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18a:6:1",
+     "quote": "ולא נהירא דלקמן אמרינן אין בהקדש אלא מקומו ושעתו",
+     "he": "התוספות דוחים את פירוש רש״י ואומרים ״ולא נהירא״ משום שלהלן אמרו שאין בהקדש אלא מקומו ושעתו.",
+     "en": "Tosafot reject Rashi's explanation, saying \"it is not clear\", because further on they said that Temple property has only its place and its time."
+    },
+    {
+     "who": {
+      "he": "מאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Bava Batra 123b:7",
+     "quote": "אין דנין אותו בשבילם כעשיר שאינו מוחזק בה עדין",
+     "he": "המאירי לומד מסוגייתנו שאין דנים אותו כעשיר בשביל הספינה כי אינו מוחזק בה עדיין, ומוסיף ״ושמא יש להם פירוש אחר בסוגיא זו״.",
+     "en": "The Meiri learns from our passage that he is not judged rich on account of the ship because he does not yet hold it, and adds that perhaps they have another explanation of this passage."
+    },
+    {
+     "who": {
+      "he": "מגיד משנה",
+      "en": "Maggid Mishneh"
+     },
+     "ref": "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 1:7:6",
+     "quote": "ודין הספינה אף הוא פשוט לדעת ת״ק לפי שאינה כלי אומנות",
+     "he": "המגיד משנה כותב שדין הספינה פשוט לדעת התנא קמא מפני שאינה כלי אומנות, ושזה מתבאר מסוגיית פרק השג יד.",
+     "en": "The Maggid Mishneh writes that the law of the ship is simple according to the first tanna because it is not a craftsman's tool, and that this emerges from the passage in chapter \"Hasseg Yad\"."
+    },
+    {
+     "who": {
+      "he": "רדב״ז",
+      "en": "Radbaz"
+     },
+     "ref": "Teshuvot HaRadbaz Volume 6 2165:2",
+     "quote": "ספינה המפלגת בים וקרובה לסכנה הוי ראוי",
+     "he": "הרדב״ז מבחין בין פרה מושכרת לספינה: ספינה המפלגת בים וקרובה לסכנה נחשבת ״ראוי״ ולא מוחזק.",
+     "en": "The Radbaz distinguishes a rented cow from a ship: a ship sailing at sea and close to danger counts as \"something expected\", not as held."
+    },
+    {
+     "who": {
+      "he": "מגן אבות",
+      "en": "Magen Avot"
+     },
+     "ref": "Magen Avot on Avot 2:13:1",
+     "quote": "ואפי' היה אביו חולה והוא יורשו ואפילו גוסס",
+     "he": "המגן אבות כותב שעני חוטא מביא מיד עשירית האיפה ואינו ממתין שיעשיר, אפילו היה אביו חולה והוא יורשו ואפילו גוסס, ומפנה לערכין בפרק השג יד.",
+     "en": "The Magen Avot writes that a poor sinner brings the tenth of an ephah immediately and does not wait to become rich, even if his father was ill and he is his heir, even dying, and refers to Arakhin, chapter \"Hasseg Yad\"."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 10:10",
+     "quote": "אפלו היה מורישו גוסס הרי זה עני עד שימות מורישו וירשנו",
+     "he": "הרמב״ם פוסק שאפילו אם מורישו גוסס, הרי הוא עני עד שימות מורישו ויירשנו.",
+     "en": "The Rambam rules that even if the one who will bequeath to him is dying, he is poor until the bequeather dies and he inherits."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:18",
+     "quote": "היה ספן אין נותנין לו ספינתו אלא ימכר הכל",
+     "he": "הרמב״ם פוסק שספן אין נותנים לו ספינתו אלא ימכור הכל.",
+     "en": "The Rambam rules that for a sailor they do not give him his ship, but he must sell everything."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרשד״ם",
+      "en": "Maharashdam"
+     },
+     "ref": "Responsa Maharashdam, Choshen Mishpat 301:3",
+     "quote": "אין הכונה בסחורה כלל אלא בספינה ממש",
+     "he": "המהרשד״ם כותב שדברי הרמב״ם ושאר הפוסקים אינם על הסחורה אלא על הספינה ממש.",
+     "en": "The Maharashdam writes that the Rambam's words and those of the other authorities refer not to the cargo at all but to the ship itself."
+    },
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Arakhin 6:3:8",
+     "quote": "הוי סתם ואח\"כ מחלוקת דאין הלכה כסתם",
+     "he": "המלאכת שלמה מביא את כסף משנה שאף על פי שסתם לנו התנא כרבי אליעזר בפרק השג יד, הוי סתם ואחר כך מחלוקת, ואין הלכה כסתם.",
+     "en": "Melekhet Shelomoh brings the Kessef Mishneh that although the tanna stated it anonymously like Rabbi Eliezer in chapter \"Hasseg Yad\", it is an anonymous ruling followed by a dispute, and the halakha does not follow the anonymous ruling."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Vayikra 338:1",
+     "quote": "ר' יהודה למד מזה שחביבה מצוה בשעתה שאינו ממתין עד שיעשיר",
+     "he": "המלבי״ם מסביר שרבי יהודה למד מהפסוק ״ואם לא תשיג ידו״ שחביבה מצווה בשעתה ואינו ממתין עד שיעשיר, ומביא את הדברים מערכין י״ז-י״ח.",
+     "en": "Malbim explains that Rabbi Yehuda learns from the verse \"and if his hand cannot reach\" that a mitzvah is dear in its time and one does not wait until he becomes rich, and brings in the discussion from Arakhin 17–18."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh, Minchat Anee 1",
+     "quote": "והיינו ע\"כ בהי' אבי' גוסס או בספינתו מוחכרת אצל אחרים ובאה לו ברביאות",
+     "he": "המנחת חינוך מסביר שדין ״אין ממתינין לו שיעשיר ויביא כשבה״ הוא בהיה אביו גוסס או בספינתו מוחכרת אצל אחרים ובאה לו בריבואות, כמבואר בערכין י״ח.",
+     "en": "Minchat Chinukh explains that the rule \"we do not wait for him to become rich and bring a lamb\" applies where his father was dying or his ship was leased to others and came in with thousands, as in Arakhin 18."
+    },
+    {
+     "who": {
+      "he": "הכתב והקבלה",
+      "en": "HaKtav VeHaKabalah"
+     },
+     "ref": "HaKtav VeHaKabalah, Leviticus 27:8:2",
+     "quote": "ואפשר שדעת רש\"י מדאמרינן שם (דף י\"ח), הא מני ר\"א, אלמא סתם מתניתין כוותיה",
+     "he": "הכתב והקבלה מיישב מדוע רש״י כתב שמשאירים לו חמורו: ייתכן שדעתו מהאמור בערכין י״ח ״הא מני ר״א״, ומכך שסתם משנה כמותו.",
+     "en": "HaKtav VeHaKabalah explains why Rashi wrote that they leave him his donkey: perhaps his view stems from what is said in Arakhin 18, \"whose view is this? Rabbi Eliezer\", from which it appears that the anonymous Mishnah follows him."
+    },
+    {
+     "who": {
+      "he": "שואל ומשיב",
+      "en": "Shoel uMeshiv"
+     },
+     "ref": "Shoel uMeshiv Mahadura III 2:182:3",
+     "quote": "דשכירות אינה משתלמת אלא לבסוף לא נזכר מבואר בש\"ע זולת בחו\"מ",
+     "he": "בעל שואל ומשיב מציין שדין ״שכירות אינה משתלמת אלא לבסוף״ מקורו בבבא מציעא ובערכין י״ח, ובשולחן ערוך נזכר בחושן משפט.",
+     "en": "The author of Shoel uMeshiv notes that the rule \"rent is paid only at the end\" originates in Bava Metzia and in Arakhin 18, and in the Shulchan Arukh it appears in Choshen Mishpat."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Gifts to the Poor 9:14:1",
+     "quote": "ורש\"י ז\"ל ס\"ל שם דגבי ערכין צריך להמתין עד שימות",
+     "he": "הצפנת פענח מזכיר שרש״י סובר שבערכין צריך להמתין עד שימות האב, ושהיינו משום שזה בגדר חיוב.",
+     "en": "Tzafnat Pa'neach mentions that Rashi holds that for valuations one must wait until the father dies, and that this is because it is in the category of obligation."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 18a:3",
+     "quote": "לכאורה יל\"פ דסתם מתניתין היא ואליבא דכ\"ע",
+     "he": "הרש״ש מעיר על דברי התוספות ״וסוף מילתא דר״י היא״ שאפשר לפרש שזו סתם משנה ואליבא דכולי עלמא.",
+     "en": "Rashash comments on Tosafot's \"and it is the end of Rabbi Yehuda's statement\" that it can be explained as an anonymous Mishnah, according to everyone."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    9,
+    12
+   ],
+   "he": {
+    "title": "שנים בנידר, ערכין בנערך, וערך בזמן הערך; ״דמים הוקשו לערכין״",
+    "gemara": "המשנה קובעת: בנידר (״עליי״ ללא ערך) שנות המעריך הן שקובעות, ובערכין (ערך פלוני) שנות הנערך; ובזמן הערך – מי שהעריכו פחות מבן חמש או עשרים ונעשה יותר, נותן כזמן הערך. הברייתא: הקשת דמים לערכין, מרגלית לקלים, ולידון בכבודו. יכול נקיש ערכין לדמים שיתן כשעת נתינה? תלמוד לומר ״כערכך כן יקום״ – אינו נותן אלא בזמן הערך.",
+    "halakha": "הרמב״ם (הלכות ערכין וחרמין א׳:ט״ז, ג׳:א׳) פוסק שהערכין הקצובים לפי שנים הם שני הנערך ולא המעריך, ושהערך הוא בזמן הערך ולא בזמן ההעמדה בדין."
+   },
+   "en": {
+    "title": "Years for the vow and the valuation, valuation at the time of the valuation; \"you equated damim with arakhin\"",
+    "gemara": "The Mishnah rules: in a vow of damim (\"upon me\" without a figure) the years that count are those of the one who vows; in arakhin (the valuation of a specific person) they are those of the person valued; and as for the time of the valuation – if he valued someone under five or under twenty and he then passed that age, he pays by the time of the valuation. The baraita: \"You equated damim with arakhin, a pearl with the lightweight, and he is judged by his dignity.\" Perhaps we should equate arakhin to damim, so that he pays as at the time of giving? The verse says \"as your valuation, so shall it stand\" – he pays only by the time of the valuation.",
+    "halakha": "The Rambam (Laws of Appraisals and Devoted Property 1:16, 3:1) rules that the fixed valuations by age are by the years of the person valued, not of the one who values, and that the valuation is as of the time of the valuation, not the time of standing before the court."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:20",
+     "quote": "שתולין זמן השנים בנידר ולא במדיר",
+     "he": "רבינו גרשום מפרש שהשנים בנידר תולים את הזמן בנידר ולא במדיר, וממשיך במשנה: ילד שהעריך זקן וכו׳.",
+     "en": "Rabbeinu Gershom explains that for the years in a vow, the time is hung on the one who vows, not the one who causes the vow, and continues with the Mishnah: a child who valued an old man, etc."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:21",
+     "quote": "אינו נותן אלא כמה שהיה חייב ליתן בזמן שהעריך",
+     "he": "על ״הערך בזמן הערך״ הוא מפרש שמי שלא הספיק ליתן עד שעבר את הגיל נותן רק כפי שהיה חייב בזמן שהעריך.",
+     "en": "On \"the valuation at the time of the valuation\" he explains that one who did not manage to pay before the person passed the age gives only what he was obligated to give at the time he made the valuation."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:23",
+     "quote": "אין להקדש אלא כמה שהיא שוה במקומו של מקדיש ושעתו",
+     "he": "רבינו גרשום מסביר ״מרגלית לקלים״: אין שמין את המרגלית כאילו הייתה ביד עשיר, אלא כפי ששווה במקומו של המקדיש ובשעתו.",
+     "en": "Rabbeinu Gershom explains \"a pearl with the lightweight\": the pearl is not valued as if it were in the hands of a rich man, but as it is worth in the place and time of the one who dedicates it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:24",
+     "quote": "שאם אמר דמי ראשי או כבדי עלי נידון בכבודו של אבר",
+     "he": "על ״ולידון בכבודו״ הוא כותב שמי שאמר ״דמי ראשי או כבדי עליי״ נידון בכבודו של האבר ונותן דמי כולו, כי הנשמה תלויה בו.",
+     "en": "On \"and he is judged by his dignity\" he writes that one who said \"the value of my head or my liver is upon me\" is judged by the dignity of the organ and gives the value of the whole, because life depends on it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:25",
+     "quote": "שיתן כשעת נתינה כדכתיב ונתן את ערכך ביום ההוא",
+     "he": "על ״יכול נקיש ערכין לדמים״ הוא כותב שיתן כשעת נתינה, כדכתיב ״ונתן את ערכך ביום ההוא״.",
+     "en": "On \"perhaps we should equate arakhin to damim\" he writes that he would give as at the time of giving, as it is written \"and he shall give your valuation on that day\"."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:9:2",
+     "quote": "ולא אזלינן בקצב הערך בתר מעריך",
+     "he": "רש״י מפרש ״הערכין בנערך״: אין הולכים בקצב הערך אחרי המעריך.",
+     "en": "Rashi explains \"valuations follow the one valued\": we do not go by the figure of the valuation after the one who values."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:11:2",
+     "quote": "ואין להקדש אלא מקומו ושעתו",
+     "he": "רש״י מסביר ״מרגלית לקלים״: עני שהעריך עצמו ויש לו מרגלית אין ממתינים שתימכר ביוקר בכרך, ״ואין להקדש אלא מקומו ושעתו״; וכן בדמים.",
+     "en": "Rashi explains \"a pearl with the lightweight\": a poor man who valued himself and has a pearl – we do not wait for it to be sold dearly in a city, \"and the Temple has only its place and its time\"; and so too with damim."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:11:3",
+     "quote": "שאם העריך דבר שהנשמה תלויה בו כגון שאמר ערך ראשי עלי נותן ערך שלם",
+     "he": "רש״י מסביר ״ולידון בכבודו״: אם העריך דבר שהנשמה תלויה בו, כגון ״ערך ראשי עלי״, נותן ערך שלם.",
+     "en": "Rashi explains \"he is judged by his dignity\": if he valued something on which life depends, such as \"the valuation of my head is upon me\", he gives a full valuation."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:12:1",
+     "quote": "ואם אמר דמי עלי בתשרי ובניסן בא לב\"ד",
+     "he": "רש״י מפרש שבדמים פשוט שנותן כשעת נתינה, כי כעבד בשוק שמין אותו, ואם אמר ״דמי עלי״ בתשרי ובא לבית דין בניסן – שעת נתינה היא שעה שבא לבית דין.",
+     "en": "Rashi explains that for damim it is obvious that he gives as at the time of giving, because he is appraised like a slave in the market; if he said \"my value is upon me\" in Tishrei and came to court in Nisan, the time of giving is when he comes to court."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:12:2",
+     "quote": "שאם העריך עצמו בן ששים ונעשה יותר על ששים נותן ערך גדול ולא ערך זקן",
+     "he": "על ״כערכך יקום״ כותב רש״י שמי שהעריך עצמו בן ששים ונעשה יותר על ששים נותן ערך גדול ולא ערך זקן.",
+     "en": "On \"as your valuation it shall stand\" Rashi writes that one who valued himself at sixty and then passed sixty gives the larger valuation, not that of an old man."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18a:12:1",
+     "quote": "אלא ודאי שום קרא יש בו",
+     "he": "התוספות מקשים על רש״י ״מאי סברא הוא זה״ ומסיקים שאין זו סברא אלא ״ודאי שום קרא יש בו״.",
+     "en": "Tosafot challenge Rashi (\"what reasoning is this?\") and conclude that it is not reasoning but \"surely there is some verse in it\"."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 1:16",
+     "quote": "הערכין הקצובין לפי השנים הן שני הנערך ולא שני המעריך",
+     "he": "הרמב״ם פוסק שהערכין הקצובים לפי השנים הם שנות הנערך ולא שנות המעריך.",
+     "en": "The Rambam rules that valuations fixed by years follow the years of the person valued, not of the one who values."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:1",
+     "quote": "שאין הערך אלא בזמן הערך לא בזמן ההעמדה בדין",
+     "he": "הרמב״ם פוסק שהמעריך פחות מבן עשרים ולא עמד בדין עד שעבר את הגיל נותן ערך פחות מבן עשרים, כי הערך הוא בזמן הערך ולא בזמן ההעמדה בדין.",
+     "en": "The Rambam rules that one who valued someone under twenty and did not stand in court until he passed that age gives the valuation of one under twenty, because the valuation is as of the time of the valuation, not of standing in court."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 3:1:1",
+     "quote": "פחות מבן עשרים ונעשה יתר על בן כ' נותן כזמן הערך",
+     "he": "הכסף משנה מציין שמקור דין הרמב״ם במשנה בסוף פרק ד׳ בערכין: העריכו פחות מבן עשרים ונעשה יתר על בן עשרים – נותן כזמן הערך.",
+     "en": "The Kessef Mishneh notes that the source of the Rambam's law is the Mishnah at the end of chapter 4 of Arakhin: if he valued him under twenty and he became over twenty, he gives as at the time of the valuation."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:17:2",
+     "quote": "אין שמין אותה לפי המכירה בכרכים אלא לפי מכר באותה שעה לאותו מקום",
+     "he": "התורה תמימה מסביר שגם בדמים, אם אמר ״דמי מרגלית זו עליי״, אין שמין אותה לפי המכירה בכרכים אלא לפי מכר באותה שעה ובאותו מקום.",
+     "en": "Torah Temimah explains that also with damim, if he said \"the value of this pearl is upon me\", we do not value it by sale in the big cities but by sale at that time and place."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 59:1",
+     "quote": "אם נדר בדבר שהנשמה תלויה בו נותן דמי כולו",
+     "he": "המלבי״ם מפרש שהכפילות ״והיה ערכך״ באה ללמד על ״שנידון בכבודו״: אם נדר בדבר שהנשמה תלויה בו, נותן דמי כולו.",
+     "en": "Malbim explains that the repetition \"and your valuation shall be\" teaches that \"he is judged by his dignity\": if he vowed something on which life depends, he gives the value of the whole."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on Sefer Hamitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Communal Laws 14:21",
+     "quote": "דמסברא אמרינן הכי משום שאי אפשר לידע עכשיו כמה היה שוה מחיים",
+     "he": "המפרש על ספר המצוות לרס״ג מציג את שיטת רש״י שהדין נאמר מסברא, משום שאי אפשר לדעת עכשיו כמה היה שוה מחיים, ומביא שהתוספות והרא״ש סבורים שיש לכך דרשה.",
+     "en": "The commentator on Rasag's Sefer Hamitzvot presents Rashi's view that the rule is stated from reasoning, because one cannot now know what he was worth in his lifetime, and brings that Tosafot and the Rosh hold that there is a derivation for it."
+    },
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Arakhin 4:2:2",
+     "quote": "ובערכין ביאתו לכהן במקום ביאתו לב\"ד בדמים הוא",
+     "he": "התוספות יום טוב מציין שבערכין ביאת הנערך לכהן היא במקום ביאתו לבית דין בדמים.",
+     "en": "Tosafot Yom Tov notes that in arakhin the person's coming to the kohen takes the place of coming to court in damim."
+    },
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 27:8:4",
+     "quote": "מכאן ששנים בנידר וערכין בנערך",
+     "he": "אדרת אליהו מצטט את הגמרא בערכין י״ח שמ״והעריך אותו״ נלמד שהשנים בנידר והערכין בנערך.",
+     "en": "Aderet Eliyahu cites the Gemara in Arakhin 18 that from \"and he shall value him\" we learn that the years are of the one who vows and the valuations of the one valued."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 18a:4",
+     "quote": "ותמה התוי\"ט דהאי קרא לא כתיב בערכין",
+     "he": "הרש״ש מביא את תמיהת התוספות יום טוב שהפסוק ״כערכך יקום״ נאמר במקדיש שדה אחוזה ולא בערכין, ומיישב שדרשו אותו כעניין למעריך.",
+     "en": "Rashash brings Tosafot Yom Tov's question that the verse \"as your valuation it shall stand\" is written about one who dedicates an inherited field, not about valuations, and resolves that it was taken as a matter applying to the one who values."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    13,
+    17
+   ],
+   "he": {
+    "title": "״יום שלשים כלמטה״ וגזירה שוה ״שנה שנה״",
+    "gemara": "המשנה: יום שלשים כלמטה ממנו, ושנת חמש ושנת עשרים כלמטה מהן, שנאמר ״ואם מבן ששים שנה ומעלה״ – שנת ששים כלמטה ממנה, ולמדים את כולן ממנה. הגמרא (בברייתא) שואלת: ששנת ששים כלמטה היא להחמיר, האם נעשה שנת חמש ועשרים כלמטה להקל? ועונה: ״שנה״ ״שנה״ לגזירה שוה. הגמרא מסבירה שהגזירה שוה מופנית, ואם לא כן היה אפשר לפרוך, וכי ״שנה שנה יתירא כתיבי״. ושואלת אם המשנה לא כרבי, שלדעתו ״עד״ ״ועד״ בכלל.",
+    "halakha": "הרמב״ם (הלכות ערכין וחרמין א׳:ג׳) פוסק שהנערך בן שלושים יום או פחות אין לו ערך, ושמבן שלושים ואחד יום עד בן חמש שנים גמורות ערך הזכר חמישה שקלים."
+   },
+   "en": {
+    "title": "\"The thirtieth day is as below it\" and the gezera shava \"year, year\"",
+    "gemara": "The Mishnah: the thirtieth day is counted as the lower, and the fifth year and the twentieth year are counted as the lower of them, as it says \"and if from sixty years and upward\" – the sixtieth year is as the lower, and all are learned from it. The Gemara (in the baraita) asks: since the sixtieth year being counted as lower is a stringency, do we make the fifth and twentieth years lower as a leniency? It answers: \"year\", \"year\" for a gezera shava. The Gemara explains that the gezera shava is mufneh (free), otherwise one could refute it; \"year, year\" are superfluous. It then asks whether the Mishnah does not follow Rabbi, who holds that \"until\" and \"and until\" are included.",
+    "halakha": "The Rambam (Laws of Appraisals and Devoted Property 1:3) rules that one valued who is thirty days old or less has no valuation, and that from thirty-one days to five full years the male's valuation is five shekels."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:27",
+     "quote": "שאם העריך ביום שלשים כאילו העריך פחות מבן חדש ואינו נותן כלום",
+     "he": "רבינו גרשום מסביר שמי שהעריך ביום שלושים כאילו העריך פחות מבן חודש ואינו נותן כלום.",
+     "en": "Rabbeinu Gershom explains that one who valued on the thirtieth day is as if he valued one under a month, and gives nothing."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:28",
+     "quote": "מה שיעריך מבן ששים ואילך הוי כלמעלה הא שנת ששים גופה כלמטה הימנה",
+     "he": "הוא לומד מ״ומעלה״ שמה שמבן ששים ואילך הוא כלמעלה, ושנת ששים עצמה כלמטה ממנה.",
+     "en": "He learns from \"and upward\" that what is from sixty onward counts as the upper, and the sixtieth year itself as the lower."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:29",
+     "quote": "נעשה שנת חמש ושנת עשרים כלמטה הימנה להקל",
+     "he": "על שאלת הגמרא הוא כותב שהשאלה היא אם נעשה שנת חמש ושנת עשרים כלמטה להקל, כשם ששנת ששים כלמטה להחמיר.",
+     "en": "On the Gemara's question he writes that the question is whether we make the fifth and twentieth years the lower as a leniency, just as the sixtieth year is the lower as a stringency."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:30",
+     "quote": "היקישא הוא ואין משיבין על היקישא בין להקל בין להחמיר",
+     "he": "על ״שנה שנה לגזירה שוה״ הוא כותב שזו היקישא, ואין משיבים על היקישא בין להקל בין להחמיר.",
+     "en": "On \"year, year for a gezera shava\" he writes that it is a hekesh (analogy), and one does not refute a hekesh, whether for leniency or stringency."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:32",
+     "quote": "האי שנה שנה דאין צריך לגופו אלא לידון בג\"ש",
+     "he": "רבינו גרשום מפרש ״מופנה״: ה״שנה שנה״ אינו צריך לגופו אלא ללמוד בגזירה שוה, שאם לא כן יש לפרוך כפי שפרכנו במשנה.",
+     "en": "Rabbeinu Gershom explains \"mufneh\": the \"year, year\" is not needed for itself but to be learned by gezera shava, otherwise it could be refuted as we refuted it in the Mishnah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:35",
+     "quote": "דאי ר' היא הא אמר לקמן עד ועד בכלל",
+     "he": "על ״לימא מתניתין דלא כרבי״ הוא מסביר שאם המשנה כרבי, הרי הוא אומר להלן ״עד ועד בכלל״, ולא היה צריך גזירה שוה.",
+     "en": "On \"shall we say the Mishnah is not like Rabbi\" he explains that if it were like Rabbi, he says further on \"until and until are included\", and no gezera shava would be needed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:13:1",
+     "quote": "ואין ערך לפחות מבן חדש",
+     "he": "רש״י מפרש ״יום שלשים כלמטה״: אם אמר ערך קטן שהיה בן שלושים יום, לא אמר כלום, ואין ערך לפחות מבן חודש.",
+     "en": "Rashi explains \"the thirtieth day is as below\": if he said \"the valuation of a certain child\" and that child was thirty days old, he said nothing, and there is no valuation for one under a month old."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:14:1",
+     "quote": "וליותר על בן ששים אין ערך אלא ט\"ו סלעים",
+     "he": "רש״י מסביר שהקושיה היא: אם עשינו שנת ששים כלמטה להחמיר, שלפחות מבן ששים יש חמישים סלעים, וליותר מבן ששים אין ערך אלא חמישה עשר סלעים.",
+     "en": "Rashi explains that the question is: if we made the sixtieth year the lower as a stringency, since for one under sixty it is fifty sela'im, and for over sixty it is only fifteen sela'im."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:15:1",
+     "quote": "יותר גדול הוא מפחות מבן עשרים",
+     "he": "רש״י מסביר ״להקל״: ערך הנערך יותר על בן עשרים גדול יותר מפחות מבן עשרים, וכן בבן חמש.",
+     "en": "Rashi explains \"as a leniency\": the valuation of one over twenty is larger than for one under twenty, and likewise with five."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:16:2",
+     "quote": "דמצי למכתב ואם מבן ה' שנים ועד בן כ'",
+     "he": "רש״י מסביר ״שנה יתירי כתיבי״: היה אפשר לכתוב ״ואם מבן חמש שנים ועד בן עשרים״ בלי המילה ״שנה״.",
+     "en": "Rashi explains \"year is superfluous\": it could have written \"and if from five years to twenty\" without the word \"year\"."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:17:1",
+     "quote": "דאי כרבי האמר עד ועד בכלל וכיון דכתיב מבן חמש שנים ועד בן עשרים",
+     "he": "רש״י מסביר שאילו המשנה כרבי, שאמר ״עד ועד בכלל״, היינו יודעים מהכתוב ״מבן חמש שנים ועד בן עשרים״ ששנת עשרים בכלל, כלמטה.",
+     "en": "Rashi explains that if the Mishnah were like Rabbi, who said \"until and until are included\", we would know from \"from five years until twenty\" that the twentieth year is included, as the lower."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Bekhorot 49a:7:1",
+     "quote": "שכשם ששנת ששים כלמטה הימנו להחמיר אף שנת חמש ושנת עשרים כלמטה",
+     "he": "רש״י בבכורות מציין שגמרו בערכין מגזירה שוה ״שנה שנה״ שכשם ששנת ששים כלמטה להחמיר, כך שנת חמש ושנת עשרים כלמטה.",
+     "en": "Rashi in Bekhorot notes that in Arakhin they derived from the gezera shava \"year, year\" that just as the sixtieth year is as the lower for stringency, so the fifth and twentieth years are as the lower."
+    },
+    {
+     "who": {
+      "he": "ריב״א",
+      "en": "Riva"
+     },
+     "ref": "Riva on Torah, Exodus 30:12:1",
+     "quote": "דאמ' במס' ערכין גבי ערכים ששנת ששים כלמטה מדכתוב מבן ששים שנה ומעלה",
+     "he": "הריב״א מביא קושיית ר״ת הנשענת על כך שבמסכת ערכין שנת ששים כלמטה מדכתיב ״מבן ששים שנה ומעלה״.",
+     "en": "The Riva brings Rabbeinu Tam's question, which rests on the fact that in tractate Arakhin the sixtieth year is counted as the lower because it is written \"from sixty years and upward\"."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 1:3",
+     "quote": "אם היה הנערך בן שלשים יום או פחות אין לו ערך",
+     "he": "הרמב״ם פוסק שאם הנערך בן שלושים יום או פחות אין לו ערך, והאומר עליו ״ערך זה עלי״ כאומר ״ערך כלי זה עלי״ ואינו חייב כלום.",
+     "en": "The Rambam rules that if the person valued is thirty days old or less he has no valuation, and one who says \"this one's valuation is upon me\" is like one who says \"this vessel's valuation is upon me\" and is not liable at all."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 1:3:1",
+     "quote": "דרבינו פסק כסתם מתני' דפ' השג יד",
+     "he": "הלחם משנה כותב שהרמב״ם פסק כסתם משנה בפרק השג יד, ״יום שלשים כלמטה הימנו״, מגזירה שוה ״שנה שנה״.",
+     "en": "The Lechem Mishneh writes that the Rambam ruled like the anonymous Mishnah in chapter \"Hasseg Yad\", \"the thirtieth day is as the lower\", from the gezera shava \"year, year\"."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 18a:2",
+     "quote": "דבתרווייהו איכא שנה יתרא",
+     "he": "היעב״ץ מגיה ברש״י ומסביר שבשנת עשרים ובשנת ששים בשתיהן יש ״שנה״ יתירה, ולכן הגזירה שוה מופנית משני צדדים.",
+     "en": "Yaavetz emends Rashi and explains that in both the twentieth and sixtieth years there is an extra \"year\", so the gezera shava is mufneh from both sides."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 18a:6",
+     "quote": "י\"ל דשנת חמש ילפינן משנת עשרים בבמה מצינו",
+     "he": "הרש״ש מעיר על גבי בן חמש שנים שאפשר לומר ששנת חמש נלמדת משנת עשרים בבמה מצינו, ומפנה לבכורות מ״ט.",
+     "en": "Rashash remarks regarding the five-year-old that one can say the fifth year is learned from the twentieth by \"bamah matzinu\" (a general analogy), and refers to Bekhorot 49."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 60:1",
+     "quote": "ויש הבדל בלשון בין ומעלה ובין והלאה",
+     "he": "המלבי״ם מסביר שיש הבדל בין ״ומעלה״ ל״והלאה״: ״והלאה״ כולל את היום, ו״ומעלה״ מציין רק אחר הזמן, ולכן שנת ששים שייכת למטה.",
+     "en": "Malbim explains that there is a difference between \"and upward\" and \"and onward\": \"onward\" includes the day itself, while \"and upward\" refers only to after the time, so the sixtieth year belongs below."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    18,
+    4
+   ],
+   "he": {
+    "title": "״עד ועד בכלל״: חמץ, ״מראשו ועד רגליו״ ו״שקולי משקלי קראי״",
+    "gemara": "הגמרא מביאה ברייתא: ״מיום הראשון ועד יום השביעי״ – יכול ראשון ושביעי אינם בכלל, ומוכיחה מ״עד יום האחד ועשרים בערב״. רבי אומר שאין צריך, ״ראשון״ ו״שביעי״ בכלל. אפילו כרבי, ״שקולי משקלי קראי״ – הפסוקים שקולים: ״מבן חדש ועד בן חמש״ ו״מבן חמש ועד בן עשרים״ דורשים את שנת חמש גם למטה וגם למעלה, ולכן צריך גזירה שוה. ושאלה: ״מראשו ועד רגליו״ – ראשו ורגליו אינם בכלל; מנין? שאני סימנים דגופו מסימנים דראשו, או ״לכל מראה עיני הכהן״.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "\"Until\" and \"until\" included: chametz, \"from his head to his feet\", and \"the verses are balanced\"",
+    "gemara": "The Gemara brings a baraita: \"from the first day until the seventh day\" – perhaps the first and seventh are not included, and it proves otherwise from \"until the twenty-first day of the month, in the evening\". Rabbi says this is not needed: \"first\" and \"seventh\" are included. Even according to Rabbi, \"the verses are balanced\": \"from a month old until five years\" and \"from five years until twenty\" teach the fifth year both as lower and as upper, so a gezera shava is needed. And a question: \"from his head to his feet\" – his head and feet are not included; how do we know? The signs of the body differ from the signs of the head, or \"to all the sight of the kohen's eyes\".",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:18:1",
+     "quote": "מיום הראשון ואילך יהא מוזהר על חמץ ולא ראשון בכלל",
+     "he": "רש״י מפרש שהברייתא שואלת אם מיום הראשון ואילך יהיה מוזהר על חמץ, ולא הראשון בכלל.",
+     "en": "Rashi explains that the baraita asks whether from the first day onward one is warned against chametz, without the first day itself included."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18a:18:1",
+     "quote": "וי\"ל דלחיוב כרת קאמר דכרת בהאי קרא כתיב",
+     "he": "התוספות מקשים איך אפשר לומר שהראשון אינו בכלל, והלוא כתוב ״שבעת ימים תאכל מצות״, ומתרצים שהברייתא מדברת על חיוב כרת, שנאמר בפסוק זה.",
+     "en": "Tosafot ask how one can say the first is not included, since \"seven days you shall eat matzot\" is written, and answer that the baraita speaks about the liability of karet, which is written in this verse."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:2:1",
+     "quote": "אלמא יום ראשון בכלל כדכתיב ברישא דקרא בערב תאכלו מצות",
+     "he": "רש״י מסביר שמ״עד יום האחד ועשרים בערב״ למדים שיום ראשון בכלל, כפי שכתוב בתחילת הפסוק ״בערב תאכלו מצות״.",
+     "en": "Rashi explains that from \"until the twenty-first day in the evening\" we learn that the first day is included, as written at the start of the verse, \"in the evening you shall eat matzot\"."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:2",
+     "quote": "כיון דכתיב ביה מיום הראשון ועד יום השביעי תרווייהו הוו בכלל ולא איצטריך ג\"ש",
+     "he": "על דברי רבי הוא מפרש שכיוון שכתוב ״מיום הראשון ועד יום השביעי״ שניהם בכלל, ולא צריך גזירה שוה.",
+     "en": "On Rabbi's statement he explains that since it is written \"from the first day until the seventh day\", both are included, and no gezera shava is needed."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:3",
+     "quote": "שאין אנו יודעין אם נאמר עד ועד בכלל אי לא",
+     "he": "על ״שקולי משקלי קראי״ הוא כותב שאין אנו יודעים אם נאמר ״עד ועד בכלל״ או לא, ולכן צריך גזירה שוה.",
+     "en": "On \"the verses are balanced\" he writes that we do not know whether \"until\" includes the endpoint or not, and therefore a gezera shava is needed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:3:1",
+     "quote": "שקולין הן המדרשות",
+     "he": "רש״י מסביר שהמדרשות שקולות: לפי מדרשו של רבי יש להכריע שנת חמש גם כלמטה וגם כלמעלה, ולכן אילולא הגזירה שוה אין הכרעה.",
+     "en": "Rashi explains that the derivations are balanced: according to Rabbi's derivation the fifth year can be decided both as lower and as upper, so without the gezera shava there would be no decision."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:4:1",
+     "quote": "דסימני נגע שבמקום שיער נידון בשיער צהוב",
+     "he": "רש״י מסביר ״שאני סימנין דגופו מסימנין דראשו״: סימני נגע שבמקום שיער נידון בשיער צהוב, ובמקום בשר בשיער לבן ובפסיון.",
+     "en": "Rashi explains \"the signs of the body differ from the signs of the head\": signs of a lesion in a place of hair are judged by yellow hair, and in a place of flesh by white hair and spreading."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:4:2",
+     "quote": "ואינו יכול לראות בראש מפני השיער וברגל בין אצבע לאצבע",
+     "he": "על ״לכל מראה עיני הכהן״ מסביר רש״י שאינו יכול לראות בראש מפני השיער, וברגל בין אצבע לאצבע.",
+     "en": "On \"to all the sight of the kohen's eyes\" Rashi explains that he cannot see in the head because of the hair, and in the foot between toe and toe."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18b:4:1",
+     "quote": "משמע דפריחה שייך שפיר ברגל דיליף ראש מרגל",
+     "he": "התוספות מקשים שבזבחים נראה שפריחה שייכת ברגל, שהרי למדים ראש מרגל, ומביאים את הסוגיה שם.",
+     "en": "Tosafot ask that in Zevachim it appears that spreading applies to the foot, since the head is learned from the foot, and bring that passage."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:4",
+     "quote": "דסימנין דגופו נידונין בשער לבן ובפסיון וסימנים דראשו נידונין בשיער צהוב",
+     "he": "רבינו גרשום מסביר שסימני הגוף נידונים בשיער לבן ובפסיון, וסימני הראש בשיער צהוב.",
+     "en": "Rabbeinu Gershom explains that signs of the body are judged by white hair and spreading, and signs of the head by yellow hair."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:5",
+     "quote": "ואין עיני הכהן שולטות להסתכל בראיה אחת ראשו ורגליו",
+     "he": "על ״לכל מראה עיני הכהן״ הוא כותב שעיני הכהן אינן שולטות להסתכל בראייה אחת בראשו וברגליו.",
+     "en": "On \"to all the sight of the kohen's eyes\" he writes that the kohen's eyes cannot look at the head and the feet in one view."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Defilement by Leprosy 7:6",
+     "quote": "כל הראוי לטמא בנגע הבהרת מעכב ההופך כלו לבן",
+     "he": "הרמב״ם קובע שכל הראוי לטמא בנגע הבהרת מעכב את ההופך כולו לבן, ושמה שאינו ראוי אינו מעכב.",
+     "en": "The Rambam states that whatever is fit to become impure through a bright-spot lesion prevents the one turned entirely white, and what is not fit does not prevent it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Exodus 12:15:18",
+     "quote": "יכול מיום הראשון ולא הראשון בכלל, עד יום השביעי ולא שביעי בכלל",
+     "he": "התורה תמימה מביא את הברייתא על ״מיום הראשון עד יום השביעי״ ומציין שמקורה בערכין י״ח א׳.",
+     "en": "Torah Temimah brings the baraita on \"from the first day until the seventh day\" and notes that its source is Arakhin 18a."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Tazria 81:1",
+     "quote": "פי' שאין הראש והרגל בכלל",
+     "he": "המלבי״ם מסביר שבדרך כלל ״מ... עד״ כולל את שני הגבולות, אך ב״מראשו עד רגליו״ אין הראש והרגל בכלל, ומפרש את שני הטעמים בגמרא בערכין.",
+     "en": "Malbim explains that normally \"from... until\" includes both limits, but in \"from his head to his feet\" the head and feet are not included, and he interprets the two reasons in the Gemara in Arakhin."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 60:1",
+     "quote": "דעת רבי שעד בכלל, ולחכמים הדבר מסופק",
+     "he": "המלבי״ם כותב שבמקום שמצוינים שני הגבולות ״מן... עד״ דעת רבי שהעד בכלל, ולחכמים הדבר מסופק כמו שאמרו בערכין י״ח.",
+     "en": "Malbim writes that where both limits are stated, \"from... until\", Rabbi's view is that the \"until\" is included, and for the Sages it is uncertain, as said in Arakhin 18."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Even HaEzer 144:32",
+     "quote": "ובמצורע כתיב מראשו ועד רגליו ולא הוי עד ועד בכלל",
+     "he": "ערוך השולחן כותב שבמצורע נאמר ״מראשו ועד רגליו״ ולא נחשב ״עד ועד בכלל״, משום שראש הוא שם בפני עצמו, וכן רגליים.",
+     "en": "Arukh HaShulchan writes that for the leper it says \"from his head to his feet\" and it is not \"until and until included\", because the head is a separate name, and so are the feet."
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Deuteronomy 3:8:1",
+     "quote": "וסתם עד ועד בכלל",
+     "he": "בעל העמק דבר כותב ״וסתם עד ועד בכלל כדאיתא בערכין י״ח ב׳״, ומפרש לפי זה את הפסוק ״עד הר חרמון״.",
+     "en": "The author of Haamek Davar writes \"and, in general, until includes until, as stated in Arakhin 18b\", and explains the verse \"until Mount Hermon\" accordingly."
+    },
+    {
+     "who": {
+      "he": "ערוך לנר",
+      "en": "Arukh LaNer"
+     },
+     "ref": "Arukh LaNer on Rosh Hashanah 9a:4",
+     "quote": "פליגי תנאי בהכי אי אמרינן עד ועד בכלל או לא",
+     "he": "ערוך לנר מציין שבערכין י״ח נחלקו תנאים אם אומרים ״עד ועד בכלל״ או לא.",
+     "en": "Arukh LaNer notes that in Arakhin 18 tannaim disagree whether we say \"until and until included\" or not."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 13:12:7",
+     "quote": "והראש אינו ראוי לטמא בנגעים",
+     "he": "התורה תמימה מסביר שפריחת הראש אינה מעכבת, כי הראש אינו ראוי לטמא בנגעים.",
+     "en": "Torah Temimah explains that spreading of the head does not prevent, because the head is not fit to become impure through lesions."
+    },
+    {
+     "who": {
+      "he": "מעשה רקח",
+      "en": "Maaseh Rokeach"
+     },
+     "ref": "Maaseh Rokeach on Defilement by Leprosy 6:1:3",
+     "quote": "וראיתי להמל\"מ ז\"ל שהקשה על רש\"י ז\"ל בערכין דף י\"ח",
+     "he": "מעשה רקח מביא שהמשנה למלך הקשה על רש״י בערכין י״ח שפירש ״בין אצבע לאצבע דרגל אינו מעכב״.",
+     "en": "Maaseh Rokeach brings that the Mishneh LaMelech challenged Rashi in Arakhin 18 for explaining that \"between toe and toe of the foot does not prevent\"."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Chagigah 11b:2",
+     "quote": "ונראה דאפי' לרבי (בערכין יח ב) דאמר מיום הראשון וראשון בכלל מודה הכא",
+     "he": "הרש״ש כותב שאפילו רבי, שאמר בערכין י״ח ב׳ ״מיום הראשון וראשון בכלל״, מודה בחגיגה כאן, מפני ששינה הכתוב בדיבורו.",
+     "en": "Rashash writes that even Rabbi, who said in Arakhin 18b \"from the first day, and the first is included\", agrees here in Chagigah, since the verse changed its wording."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 18b:4",
+     "quote": "עי' מל\"מ רפ\"ו מהלכות ט\"צ שהשיג עליו בזה",
+     "he": "הרש״ש מעיר על רש״י ״בין אצבע לאצבע״ ומפנה אל המשנה למלך בהלכות טומאת צרעת שהשיג עליו.",
+     "en": "Rashash comments on Rashi's \"between toe and toe\" and refers to the Mishneh LaMelech in the Laws of Defilement by Leprosy, who disagreed with him."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    5,
+    6
+   ],
+   "he": {
+    "title": "רבי אליעזר: ״עד שיהיו יתירות על השנים חדש ויום אחד״",
+    "gemara": "רבי אליעזר אומר שבן חמש אינו נערך כבן חמש עד שיעברו חמש שנים וחודש ויום אחד. הברייתא מביאה את מקורו בגזירה שוה: נאמר כאן ״למעלה״ ונאמר להלן ״חדש ומעלה״; מה להלן מבן חדש ויום אחד, אף כאן מבן חדש ויום אחד. הגמרא שואלת: ואימא כמו שם יום אחד בלבד? ועונה שאילו כך, מה הועילה הגזירה שוה.",
+    "halakha": "הרמב״ם (הלכות ערכין וחרמין א׳:ג׳) פוסק ״משנכנס בשנת שש יום אחד עד שישלים שנת עשרים״ ערך הזכר עשרים שקלים."
+   },
+   "en": {
+    "title": "Rabbi Eliezer: \"until the years are exceeded by a month and a day\"",
+    "gemara": "Rabbi Eliezer says that a five-year-old is not valued as a five-year-old until five years and a month and a day have passed. The baraita brings his source in a gezera shava: here it says \"upward\" and there it says \"a month and upward\"; just as there it is from a month and a day, so here from a month and a day. The Gemara asks: but say, as there it is one day, so here one day only? It answers that if so, what would the gezera shava have achieved.",
+    "halakha": "The Rambam (Laws of Appraisals and Devoted Property 1:3) rules that from the day one enters the sixth year until he completes the twentieth year, the male's valuation is twenty shekels."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18a:31",
+     "quote": "שלעולם אינו נותן ערך בן חמש עד שיהא בן חמש ויותר על החמש חודש ויום אחד",
+     "he": "רבינו גרשום מפרש את דברי רבי אליעזר: אינו נותן ערך בן חמש עד שיהיה בן חמש ויותר על החמש חודש ויום אחד.",
+     "en": "Rabbeinu Gershom explains Rabbi Eliezer's words: one never gives the valuation of a five-year-old until he is five and over the five by a month and a day."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:6",
+     "quote": "מה להלן. חדש ויום אחד דכתיב ביה ומעלה",
+     "he": "רבינו גרשום מפרש ״מה להלן״: חודש ויום אחד, שכתוב בו ״ומעלה״.",
+     "en": "Rabbeinu Gershom explains \"just as there\": a month and a day, in which \"and upward\" is written."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:7",
+     "quote": "אף הכא נמי חד יומא שלא יהו יתירות על השנים אלא יום אחד",
+     "he": "הוא מפרש את שאלת הגמרא: כשם שם יום אחד, אף כאן שלא יהיו יתירות על השנים אלא יום אחד.",
+     "en": "He explains the Gemara's question: just as there it is one day, so here that the years should be exceeded by only one day."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18a:15:2",
+     "quote": "לעולם שנת חמש ושנת עשרים ושנת ששים כלמטה עד שתשלם כל השנה וחדש ויום א' משנה האחרת",
+     "he": "רש״י מפרש ״ר״א אומר״: שנת חמש ועשרים וששים כלמטה עד שתשלם כל השנה וחודש ויום אחד מהשנה האחרת.",
+     "en": "Rashi explains \"Rabbi Eliezer says\": the fifth, twentieth and sixtieth years are as the lower until the whole year plus a month and a day from the next year is complete."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:5:1",
+     "quote": "מה להלן חדש ויום אחד כדכתיב מבן חדש ומעלה דכבר נכנס בה חדש האחר",
+     "he": "רש״י מפרש שבלויים נאמר ״חדש ומעלה״, ״מבן חדש ומעלה״, שכבר נכנס בחודש האחר – חודש ויום אחד; כך גם כאן.",
+     "en": "Rashi explains that for the Levites \"a month and upward\" is said, \"from a month old and upward\", so that he has already entered the other month – a month and one day; so here too."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:6:2",
+     "quote": "בלא ג\"ש ידענא דחד יומא בעינן דהא ומעלה כתיב",
+     "he": "רש״י מסביר ״גזירה שוה מאי אהני לי״: גם בלי גזירה שוה אנו יודעים שיום אחד צריך, כי כתוב ״ומעלה״.",
+     "en": "Rashi explains \"what does the gezera shava achieve for me\": even without a gezera shava we know one day is needed, as \"and upward\" is written."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18b:5:1",
+     "quote": "וחפשנו אחר מקרא זה ולא מצאנוהו כ\"א ופדויו מבן חדש תפדה",
+     "he": "התוספות כותבים על הפסוק ״ופדויו מבן חדש ומעלה״: ״חפשנו אחר מקרא זה ולא מצאנוהו״ אלא ״ופדויו מבן חדש תפדה״.",
+     "en": "Tosafot write about the verse \"and its redemption from a month old and upward\": \"we searched for this verse and did not find it\" except \"and its redemption from a month old you shall redeem\"."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 1:3",
+     "quote": "משנכנס בשנת שש יום אחד עד שישלים שנת עשרים",
+     "he": "הרמב״ם פוסק שמי שנכנס בשנת שש יום אחד עד שישלים שנת עשרים ערך הזכר עשרים שקלים והנקבה עשרה שקלים.",
+     "en": "The Rambam rules that from the day he enters the sixth year until he completes the twentieth, the male's valuation is twenty shekels and the female's ten shekels."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 1:3:2",
+     "quote": "אבל רש\"י נראה דלא הוה גריס ופדויו",
+     "he": "הכסף משנה מביא את קושיית התוספות על הפסוק ״ופדויו מבן חדש ומעלה״, וכותב שנראה שרש״י לא גרס ״ופדויו״.",
+     "en": "The Kessef Mishneh brings Tosafot's question on the verse \"and its redemption from a month old and upward\", and writes that it seems Rashi did not have \"ופדויו\" in his text."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 18b:5",
+     "quote": "דכבר נכנס בהחדש",
+     "he": "הרש״ש מציין שברש״י ״דכבר נכנס בהחדש״ צריך להיות תיבה אחת.",
+     "en": "Rashash notes that in Rashi \"דכבר נכנס בהחדש\" should be read as a single word."
+    },
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Bekhorot 8:4:3",
+     "quote": "כדתנן בספ\"ד דערכין דל' יום דבכור ל' ויום אחד",
+     "he": "התוספות יום טוב מסביר שהמשנה ״בתוך ל׳ יום״ בבכור היא בתוך שלושים ויום אחד, כשנינו בסוף פרק ד׳ בערכין.",
+     "en": "Tosafot Yom Tov explains that the Mishnah's \"within thirty days\" for a firstborn means within thirty days and one day, as we learned at the end of chapter 4 of Arakhin."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    7,
+    11
+   ],
+   "he": {
+    "title": "״שנה״ שהיא ״מעת לעת״: קדשים, בתי ערי חומה, שדה אחוזה ועבד עברי",
+    "gemara": "תנו רבנן: השנה האמורה בקדשים, בבתי ערי חומה, שתי השנים שבשדה אחוזה, ושש השנים שבעבד עברי, וכן שבבן ושבבת – כולן מעת לעת. מקורות: ״כבש בן שנתו״ – שנתו שלו ולא של מנין עולם; ״עד תום שנת ממכרו״ – ממכרו שלו; ״במספר שני תבואות״ – פעמים שאדם אוכל שלוש תבואות בשתי שנים; ״שש שנים יעבד ובשביעית״ – פעמים שיעבוד גם בשביעית.",
+    "halakha": "הרמב״ם (הלכות שמיטה ויובל י״א:ט׳, י״ב:א׳; הלכות עבדים ב׳:ב׳) פוסק שאין פחות משתי שנים מעת לעת, שהמוכר בית בעיר חומה גואלו כל שנים עשר חודש מיום שמכר, ושהעבד עובד שש שנים מיום מכירתו."
+   },
+   "en": {
+    "title": "A \"year\" that is \"from time to time\": sacrifices, walled-city houses, inherited fields, and the Hebrew slave",
+    "gemara": "The Rabbis taught: the year stated for sacrifices, for houses in walled cities, the two years of an inherited field, and the six years of a Hebrew slave, and also those of a son and daughter – all are from time to time. The sources: \"a lamb of its year\" – its own year, not the world's count; \"until the end of the year of its sale\" – its sale's own; \"according to the number of crop-years\" – sometimes a person eats three crops in two years; \"six years he shall serve and in the seventh\" – sometimes he serves in the seventh too.",
+    "halakha": "The Rambam (Laws of the Sabbatical Year and Jubilee 11:9, 12:1; Laws of Slaves 2:2) rules that there are no fewer than two years counted from time to time, that one who sells a house in a walled city may redeem it for twelve months from the day of sale, and that the slave serves six years from the day of his sale."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:9",
+     "quote": "דאי למנין העולם מתשרי ועד ניסן עלתה לו שנה",
+     "he": "רבינו גרשום מסביר שהשנים הן מיום ליום ולא למניינו של עולם, שאם למניין העולם הרי מתשרי ועד ניסן עלתה לו שנה.",
+     "en": "Rabbeinu Gershom explains that the years are from day to day and not by the world's count, because by the world's count from Tishrei to Nisan would already count as a year."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:10",
+     "quote": "ואי אזלינן בתר שנים של עולם כיון שמכרה לו לפני ר\"ה כיון שהגיע ר\"ה הבאה נמצאו יוצאות ב' שנים",
+     "he": "הוא מסביר שאם הולכים אחר שנות העולם, מי שמכר שדה לפני ראש השנה, כשמגיע ראש השנה הבא נמצאות יוצאות שתי שנים.",
+     "en": "He explains that if we followed the world's years, for one who sold a field before Rosh Hashana, when the next Rosh Hashana arrives two years would be counted."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:11",
+     "quote": "דמשמע דבשביעית נמי יעבוד דוי\"ו מוסיף על ענין ראשון",
+     "he": "על ״ובשביעית״ הוא מפרש שהאות ו׳ מוסיפה על העניין הראשון, ולכן יעבוד גם בשביעית.",
+     "en": "On \"and in the seventh\" he explains that the letter vav adds to the first matter, so he serves in the seventh too."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:7:2",
+     "quote": "שהמוכר שדה אחוזה אינו רשאי לגאול עד שתהא ב' שנים ביד הלוקח",
+     "he": "רש״י מסביר ש״שתי שנים שבשדה אחוזה״ הן שהמוכר אינו רשאי לגאול עד שיהיו שתי שנים ביד הלוקח.",
+     "en": "Rashi explains that \"the two years of an inherited field\" means that the seller may not redeem until it has been two years in the buyer's hand."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:10:1",
+     "quote": "מלמד שכל תבואה שימצא באותן ב' שנים יאכל ואפי' ג'",
+     "he": "רש״י מסביר ש״שני תבואות״ מלמד שכל תבואה שימצא הלוקח באותן שתי שנים יאכל, ואפילו שלוש.",
+     "en": "Rashi explains that \"two crops\" teaches that every crop the buyer finds in those two years he eats, even three."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18b:8:1",
+     "quote": "הק' הרב שמואל בן הרב אלחנן ל\"ל קרא תיפוק ליה מסברא",
+     "he": "התוספות מביאים שרבי שמואל בן רבי אלחנן הקשה: למה צריך קרא ״כבש בן שנתו״, הרי אפשר ללמוד מסברא, ומביאים את תשובת מורו.",
+     "en": "Tosafot bring that Rabbi Shmuel ben Rabbi Elchanan asked: why is the verse \"a lamb of its year\" needed, since it could be learned by reasoning, and bring his teacher's answer."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18b:10:1",
+     "quote": "וי\"ל דשכיח טפי שלשה תבואות בב' שנים שאנו מונין מעת לעת יותר משאנו מונין לבריאת עולם",
+     "he": "התוספות מתרצים שהמצב של שלוש תבואות בשתי שנים שכיח יותר כשמונים מעת לעת מאשר כשמונים לבריאת העולם.",
+     "en": "Tosafot answer that three crops in two years is more common when we count from time to time than when we count from the world's creation."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18b:11:1",
+     "quote": "והשיב לו רשב\"ם דקרא ובשביעית גלי לן אשנה אחרונה",
+     "he": "התוספות מביאים שרבי יצחק בן רבי יום טוב הקשה שמכאן שומעים רק על השנה האחרונה, והשיב לו רשב״ם שהפסוק ״ובשביעית״ גילה על השנה האחרונה והוא הדין לשאר שנים.",
+     "en": "Tosafot bring that Rabbi Yitzchak ben Rabbi Yom Tov asked that from here we hear only about the last year, and Rashbam answered that the verse \"and in the seventh\" revealed it for the last year, and the same applies to the other years."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 1:13",
+     "quote": "שעות מונין לקדשים",
+     "he": "הרמב״ם פוסק שמונים שעות לקדשים: אם הוסיפו שעה אחת או פחתו שעה, פסולים.",
+     "en": "The Rambam rules that hours are counted for sacrifices: if they added an hour or lacked an hour, they are disqualified."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:1",
+     "quote": "הרי זה גואלה כל י\"ב חדש מיום שמכר",
+     "he": "הרמב״ם פוסק שהמוכר בית בעיר מוקפת חומה גואלו כל שנים עשר חודש מיום שמכר.",
+     "en": "The Rambam rules that one who sells a house in a walled city may redeem it for twelve months from the day he sold."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:9",
+     "quote": "אין פחות משתי שנים מעת לעת מיום המכירה",
+     "he": "הרמב״ם פוסק שהמוכר שדהו בזמן שהיובל נוהג אין גואל לפחות משתי שנים, ושאין פחות משתי שנים מעת לעת מיום המכירה.",
+     "en": "The Rambam rules that for one who sells his field when the Jubilee is in force, there is no redemption within fewer than two years, and that there are no fewer than two years, from time to time, from the day of the sale."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Slaves 2:2",
+     "quote": "עובד שש שנים מיום מכירתו",
+     "he": "הרמב״ם פוסק שעבד שמכרוהו בית דין עובד שש שנים מיום מכירתו.",
+     "en": "The Rambam rules that a slave sold by the court serves six years from the day of his sale."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sabbatical Year and the Jubilee 11:9:3",
+     "quote": "ברייתא בפרק השג יד",
+     "he": "הכסף משנה מפנה לברייתא בפרק השג יד (ערכין י״ח ב׳) כמקור לדין ״מעת לעת״, שנלמד מקרא.",
+     "en": "The Kessef Mishneh refers to the baraita in chapter \"Hasseg Yad\" (Arakhin 18b) as the source of the rule \"from time to time\", which is derived from a verse."
+    },
+    {
+     "who": {
+      "he": "משנה למלך",
+      "en": "Mishneh LaMelech"
+     },
+     "ref": "Mishneh LaMelech on Mishneh Torah, Slaves 2:2:1",
+     "quote": "דהאי שש שנים הם מיום ליום ולא שנת עולם",
+     "he": "המשנה למלך מפרש שלשון הרמב״ם ״מיום מכירתו״ אומרת ששש השנים הן מיום ליום ולא שנת עולם, ומפנה לערכין י״ח.",
+     "en": "The Mishneh LaMelech explains that the Rambam's wording \"from the day of his sale\" means that the six years are from day to day and not by the world's year, and refers to Arakhin 18."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Kedoshim 65:1",
+     "quote": "וכשלא אמר מלת שנה חשבינין שנה שלו לא שנת עולם",
+     "he": "המלבי״ם מסביר שכשלא נאמרה מילת ״שנה״ מחשבים שנה שלו ולא שנת עולם, ומפרש כך את דברי הגמרא בערכין י״ח.",
+     "en": "Malbim explains that when the word \"year\" is not stated we count its own year and not the world's year, and interprets the Gemara in Arakhin 18 this way."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 12:6:2",
+     "quote": "שנתו שלו ולא שנה של מנין עולם",
+     "he": "התורה תמימה מצטט את הברייתא ש״שנה האמורה בקדשים מעת לעת״ ושהדיוק מ״בן שנתו״, מדלא כתיב ״בן שנה״.",
+     "en": "Torah Temimah cites the baraita that \"the year stated for sacrifices is from time to time\" and that the inference is from \"a son of his year\", since \"a son of a year\" was not written."
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Leviticus 12:6:1",
+     "quote": "וכבר הקשו התוס׳ שם די״ח למ״ל קרא תיפוק ליה מתמידין ומוספין של ר״ה",
+     "he": "בעל העמק דבר מביא את קושיית התוספות בערכין י״ח ״למה לי קרא״, ומתרץ שהפסוק נכתב רק ביולדת ובכבש העומר.",
+     "en": "The author of Haamek Davar brings Tosafot's question in Arakhin 18, \"why do I need the verse\", and answers that the verse was written only for the woman after childbirth and the omer lamb."
+    },
+    {
+     "who": {
+      "he": "תשובות רבי עקיבא איגר",
+      "en": "Teshuvot Rabbi Akiva Eiger"
+     },
+     "ref": "Teshuvot Rabbi Akiva Eiger 112:3",
+     "quote": "כדדרשינן ערכין (דף י\"ח ע\"ב) שנתו ולא שנת עולם",
+     "he": "רבי עקיבא איגר כותב שמלשון ״תוך שנתה״ משמע שנתה ולא שנת עולם, כמו שדרשו בערכין י״ח ב׳ ״שנתו ולא שנת עולם״.",
+     "en": "Rabbi Akiva Eiger writes that from the phrase \"within her year\" it implies her own year and not the world's year, as they derived in Arakhin 18b \"his year, not the world's year\"."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Yoreh De'ah 267:141",
+     "quote": "זימנין דבשביעית נמי יעבוד",
+     "he": "ערוך השולחן מביא ש״שש שנים אלו הוויין מעת לעת״ ושכך דרשו חז״ל ״שש שנים יעבוד ובשביעית״ – זימנין דבשביעית נמי יעבוד.",
+     "en": "Arukh HaShulchan brings that \"these six years are from time to time\" and that the Sages derived this from \"six years he shall serve, and in the seventh\" – sometimes he serves in the seventh too."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Exodus 21:2:7",
+     "quote": "דכתיב שש שנים יעבד ובשביעית, זמנין דבשביעית נמי יעבוד",
+     "he": "התורה תמימה מצטט ״שש שנים שבעבד עברי מעת לעת, דכתיב שש שנים יעבד ובשביעית, זמנין דבשביעית נמי יעבוד״ וציין לערכין י״ח ב׳.",
+     "en": "Torah Temimah cites \"the six years of a Hebrew slave are from time to time, as written, six years he shall serve and in the seventh, sometimes he serves in the seventh too\", and notes Arakhin 18b."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 18b:8",
+     "quote": "ביאור דבריהם עי' במהרש\"א",
+     "he": "הרש״ש מעיר על דברי התוספות ״ובשביעית״ ומפנה לביאור המהרש״א בסוף פרק יוצא דופן.",
+     "en": "Rashash comments on Tosafot's words \"and in the seventh\" and refers to the Maharsha's explanation at the end of chapter \"Yotzei Dofen\"."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    12,
+    15
+   ],
+   "he": {
+    "title": "״ושבבן ושבבת״: לערכין או לפרקין דיוצא דופן",
+    "gemara": "שואלת הגמרא למאי הילכתא נאמר ״ושבבן ושבבת כולן מעת לעת״. רב גידל אמר רב: לערכין; רב יוסף: לפרקין דיוצא דופן. אביי שואל את רב יוסף אם נחלקו, והוא עונה: לא, אני אמרתי אחת והוא אמר אחת, שהרי אמר רב שהלכה בכל הפרק מעת לעת. ושואלת: למאן דאמר לערכין, למה לא יוצא דופן? דומיא דהנך דכתיבא, מה הנך כתובות בתורה, אף ערכין כתובים.",
+    "halakha": "הרמב״ם (הלכות ערכין וחרמין א׳:ד׳) פוסק שכל שנות הערכין הן מעת לעת מיום הלידה."
+   },
+   "en": {
+    "title": "\"And of the son and the daughter\": for valuations or for the ages of the \"yotzei dofen\"",
+    "gemara": "The Gemara asks for what halakha it was said \"and of a son and a daughter, all are from time to time\". Rav Gidel said in Rav's name: for valuations; Rav Yosef: for the chapter of the yotzei dofen. Abaye asks Rav Yosef whether they disagree, and he answers: no, I said one and he said one, for Rav said that the halakha throughout the chapter is from time to time. It then asks: according to the one who said \"for valuations\", why not for the yotzei dofen? Similar to these, which are written – as these are written in the Torah, so valuations are written.",
+    "halakha": "The Rambam (Laws of Appraisals and Devoted Property 1:4) rules that all the years of valuations are from time to time, from the day of birth."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:12",
+     "quote": "חמש שנים ועשרים וששים שנה האמורין בערכין כולן מעת לעת",
+     "he": "רבינו גרשום מפרש ״לערכין״: חמש שנים ועשרים וששים שנה האמורים בערכין כולם מעת לעת.",
+     "en": "Rabbeinu Gershom explains \"for valuations\": the five, twenty and sixty years mentioned in valuations are all from time to time."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:13",
+     "quote": "דמס' נדה דתנן התם בת ג' שנים ויום אחד",
+     "he": "רבינו גרשום מפרש ״פרקין דיוצא דופן״ על פי המשנה במסכת נדה: בת שלוש שנים ויום אחד, ועד בן שלוש עשרה שנה – כל אלו מעת לעת.",
+     "en": "Rabbeinu Gershom explains \"the ages of the yotzei dofen\" according to the Mishnah in tractate Niddah: a girl of three years and a day, up to a boy of thirteen – all of these are from time to time."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:15",
+     "quote": "לא פליגינן אנא אמרי משמיה דרב חדא והוא אמר חדא",
+     "he": "רבינו גרשום מפרש שרב יוסף עונה לאביי שאינם נחלקים: הוא אמר משמו של רב דבר אחד, והשני דבר אחר.",
+     "en": "Rabbeinu Gershom explains that Rav Yosef answers Abaye that they do not disagree: he said one thing in Rav's name, and the other said another."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 18b:16",
+     "quote": "כתיבי בתורה בפירוש",
+     "he": "רבינו גרשום מפרש ״דומיא דהנך״ – בתי ערי חומה, שדה אחוזה, עבד עברי וערכין – שכולם כתובים בתורה בפירוש.",
+     "en": "Rabbeinu Gershom explains \"similar to these\" – walled-city houses, inherited field, Hebrew slave and valuations – all of which are written explicitly in the Torah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:12:3",
+     "quote": "דלא אזלינן בשנת חמש ועשרים וששים בתר מנין עולם",
+     "he": "רש״י מסביר ״לערכין״: שלא הולכים בשנת חמש ועשרים וששים אחר מניין העולם.",
+     "en": "Rashi explains \"for valuations\": that we do not follow the world's count for the fifth, twentieth and sixtieth years."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:12:4",
+     "quote": "וקאמר הכא דכולהו מעת לעת שנולדו",
+     "he": "רש״י מסביר שבמסכת נדה שנינו שנות הבן והבת, והגמרא כאן אומרת שכולם מעת לעת מאז שנולדו.",
+     "en": "Rashi explains that in tractate Niddah the ages of the son and daughter were taught, and the Gemara here says that all of them are from time to time since they were born."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 18b:14:2",
+     "quote": "והנהו שנים דיוצא דופן כולהו דרבנן",
+     "he": "רש״י מפרש מדוע ערכין ולא יוצא דופן: ערכין כתובים בתורה, והשנים של יוצא דופן כולן מדרבנן.",
+     "en": "Rashi explains why valuations and not the yotzei dofen: valuations are written in the Torah, and the ages of the yotzei dofen are all rabbinic."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 18b:12:1",
+     "quote": "דכי היכי דאינו נערך בן חדש אלא אם כן יש לו חדש שלם",
+     "he": "התוספות כותבים שרבינו יצחק ילמד שבערכין צריך מעת לעת מ״בן חדש״: כשם שאינו נערך בן חודש אלא אם כן יש לו חודש שלם, כך בשאר.",
+     "en": "Tosafot write that Rabbi Yitzchak learns that for valuations \"from time to time\" is required from \"a month old\": just as one is not valued as a month old unless he has a full month, so with the others."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Niddah 48a:3:1",
+     "quote": "וי\"ל דקסבר רב תנא הוא ופליג",
+     "he": "התוספות בנדה, על ״רב גידל אמר רב לערכין״, מתרצים שרב סבור שהוא תנא ופליג.",
+     "en": "Tosafot in Niddah, on \"Rav Gidel said in Rav's name: for valuations\", answer that Rav holds that he is a tanna and disagrees."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 1:4",
+     "quote": "כל השנים האלו מעת לעת מיום הלדה",
+     "he": "הרמב״ם פוסק שכל השנים האלה הן מעת לעת מיום הלידה.",
+     "en": "The Rambam rules that all these years are from time to time from the day of birth."
+    },
+    {
+     "who": {
+      "he": "ספר החינוך",
+      "en": "Sefer HaChinukh"
+     },
+     "ref": "Sefer HaChinukh 350:3",
+     "quote": "שהם שנים הנמנים מיום ליום",
+     "he": "ספר החינוך כותב שבערכין, לפי הקבלה, השנים האמורות הן שנים הנמנות מיום ליום, כלומר מיום הלידה.",
+     "en": "Sefer HaChinukh writes that for valuations, according to tradition, the years mentioned are years counted from day to day, that is, from the day of birth."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 1:4:1",
+     "quote": "והתוס' כתבו כאן ה\"ה בכלהו בעינן מעת לעת",
+     "he": "הכסף משנה מביא ש״והתוספות כתבו כאן שהוא הדין בכולם צריך מעת לעת, שלומדים שנה מבתי ערי חומה״.",
+     "en": "The Kessef Mishneh brings that Tosafot wrote here that the same applies to all of them, that \"from time to time\" is required, learning \"year\" from walled-city houses."
+    },
+    {
+     "who": {
+      "he": "תשובות רבי עקיבא איגר",
+      "en": "Teshuvot Rabbi Akiva Eiger"
+     },
+     "ref": "Teshuvot Rabbi Akiva Eiger 112:6",
+     "quote": "דאל\"כ מאי פרכינן ערכין (דף י\"ח) ורב דאמר לערכין אמאי ל\"א לפ' יוצא דופן",
+     "he": "רבי עקיבא איגר מביא את המשנה למלך שמסוגיית ערכין י״ח מוכח שגם ביוצא דופן נדרש מעת לעת.",
+     "en": "Rabbi Akiva Eiger brings the Mishneh LaMelech's proof from the passage in Arakhin 18 that also for the yotzei dofen \"from time to time\" is required."
+    },
+    {
+     "who": {
+      "he": "גור אריה",
+      "en": "Gur Aryeh"
+     },
+     "ref": "Gur Aryeh on Shemot 30:16:1",
+     "quote": "וכדאמרינן במסכת ערכין (יח ע\"ב) דערכין הם מעת לעת",
+     "he": "הגור אריה מביא את טענת הרמב״ן שהשנים הן מיום ליום, כדאמרינן במסכת ערכין י״ח ב׳ שערכין הם מעת לעת.",
+     "en": "Gur Aryeh brings the Ramban's argument that the years are from day to day, as said in tractate Arakhin 18b that valuations are from time to time."
+    },
+    {
+     "who": {
+      "he": "מעשה רקח",
+      "en": "Maaseh Rokeach"
+     },
+     "ref": "Maaseh Rokeach on Marriage 2:21:1",
+     "quote": "וכן שבבן ושבבת כולן מעת לעת ופירש רש\"י ז\"ל מעת לעת מיום ליום",
+     "he": "המעשה רקח מביא את הברייתא ״וכן שבבן ושבבת כולן מעת לעת״ וממשיך שרש״י פירש ״מעת לעת מיום ליום ולא אמרינן למנין עולם״.",
+     "en": "Maaseh Rokeach brings the baraita \"and also those of a son and a daughter, all are from time to time\" and continues that Rashi explained \"from time to time, from day to day, and we do not say by the world's count\"."
+    }
+   ]
+  }
+ ]
+}
