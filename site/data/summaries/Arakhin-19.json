@@ -1,0 +1,1083 @@
+{
+ "ref": "Arakhin 19",
+ "date": "2026-12-06",
+ "he": {
+  "overview": "הדף פותח בסוף שמועת הערכין: מדוע ערך הזקנה יורד רק לשליש ואילו ערך הזקן יורד לפחות משליש, ומשל חזקיה על ״סבא בביתא״ ו״סבתא בביתא״. מכאן נפתח פרק ״האומר משקלי עלי״: מי שאומר ״משקלי עלי״ נותן משקלו כסף או זהב, וסתם — פוטר עצמו בכל דבר שדרכם לשקול באותו מקום, ומעשה באמה של ירמטיא. אחר כך שאלות על ״משקל ידי״, ״קומתי״ ו״מלא קומתי״ (שרביט נכפף או שאינו נכפף, לשיטת רבי עקיבא ב״לשון יתירא״) והבעיות שנשארו בתיקו. בעמוד ב׳ נדונים שיעורי ה״יד״ וה״רגל״ (עד האציל ועד הארכובה, ועד הפרק לעניין קידוש ידיים ותפילין), ובמשנה ״דמי ידי עלי״ — אומדן שווי האדם עם יד ובלא יד, ובעיות רבא באומדנא. הראשונים והאחרונים עוסקים בעיקר בפירוש ״אציל״ (אשייל״א או קוד״א), בנוסח הגמרא והתוספות, ובשאלה מדוע אין שמין באומד של נזיקין.",
+  "title": "סיכום — ערכין י״ט"
+ },
+ "en": {
+  "overview": "The daf opens with the end of the sugya on erkhin: why a woman's value falls only to a third in old age while a man's falls below a third, with Chizkiya's proverb about an old man and an old woman in the house. It then begins the chapter 'He who says: my weight is upon me': one who says 'my weight' gives his weight in silver or gold, and if he did not specify he discharges the vow with anything customarily weighed in that place, with the story of the maidservant of Yarmatya. Next come questions about 'the weight of my hand', 'my height' and 'the full measure of my height' (a bending or non-bending rod, following Rabbi Akiva's rule of the 'extra expression'), with the leftover questions unresolved (teiku). Amud b asks how far the 'hand' and the 'foot' reach (to the atzil and to the arkuva, and to the perek for sanctifying hands and for tefillin), then the mishna 'the value of my hand': appraising a person with and without the hand, and Rava's questions about the appraisal. The Rishonim and Acharonim dwell mainly on the meaning of 'atzil' (ashila or koda), on the wording of the Gemara and Tosafot, and on why the appraisal is not simply that of damages.",
+  "title": "Summary — Arakhin 19"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "פטר נפשיה בכל דהו"
+   ],
+   "he": {
+    "term": "פטר נפשיה בכל דהו",
+    "explanation": "מי שנדר ״משקלי עלי״ בלי לפרט, יוצא ידי נדרו בכל דבר שירצה לשקול. התנא של הברייתא חידש שבסתם אין חיוב זהב דווקא, אלא כל דבר שדרך לשקול."
+   },
+   "en": {
+    "term": "Patar nafshei bekhol dehu (discharges with anything)",
+    "explanation": "One who vowed 'my weight is upon me' without specifying fulfills the vow with anything he chooses to weigh. The innovation is that an unspecified vow does not oblige gold in particular, but whatever is customarily weighed."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 19a:6:1",
+    "quote": "כל מה שהוא רוצה לשקול ישקול"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "באתרא דתקלי כופרא"
+   ],
+   "he": {
+    "term": "אתרא דתקלי",
+    "explanation": "מקום שבו נוהגים לשקול סחורה מסוימת (כאן זפת, ובדברי רב פפא בצלים). כשנדר ״משקלי״ בסתם, יוצא ידי נדרו בסחורה שדרך לשקול באותו מקום."
+   },
+   "en": {
+    "term": "Atra detakli (a place where it is weighed)",
+    "explanation": "A place where a particular commodity is sold by weight (here tar, and in Rav Pappa's case onions). One who vowed 'my weight' unspecified may discharge it with a commodity sold by weight in that place."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 19a:7:2",
+    "quote": "שמוכרים זפת במשקל"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "עד מרפיקו"
+   ],
+   "he": {
+    "term": "אציל / מרפק / קוד״א",
+    "explanation": "חלק היד שבו נמדדת ״היד״ לעניין נדר ״משקל ידי״. רש״י מפרש אשייל״א (בית השחי), ותוספות מפרשים ״קוד״א״ (המרפק), על פי מקומות אחרים בש״ס."
+   },
+   "en": {
+    "term": "Atzil / marpek / koda (elbow)",
+    "explanation": "The point up to which 'the hand' is measured for a vow of 'the weight of my hand'. Rashi reads it as 'ashila' (armpit), while Tosafot read it as 'koda' (the elbow), based on other passages in the Talmud."
+   },
+   "source": {
+    "who": {
+     "he": "תוספות",
+     "en": "Tosafot"
+    },
+    "ref": "Tosafot on Arakhin 19a:5:1",
+    "quote": "לכך פירש ר\"י דהוא שקורין קוד\"א"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "נותן שרביט שאינו נכפף"
+   ],
+   "he": {
+    "term": "שרביט שאינו נכפף",
+    "explanation": "מוט עבה וקשיח, שאינו נכפף, באורך קומת האומר. ב״קומתי עלי״ לדעת רב יהודה זה הדרוש, ואילו ב״מלא קומתי״ מספיק אפילו שרביט הנכפף."
+   },
+   "en": {
+    "term": "Sharvit she'eino nikhpaf (a non-bending rod)",
+    "explanation": "A thick, rigid rod as long as the speaker's height. For 'my height' according to Rav Yehuda this is required, while for 'the full measure of my height' even a bending rod suffices."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 19a:11:1",
+    "quote": "ונותן שרביט עב שלא יוכל לכופפו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 13,
+   "anchors": [
+    "לטפויי מילתא קאתי"
+   ],
+   "he": {
+    "term": "לטפויי מילתא קאתי",
+    "explanation": "כלל פרשני של רבי עקיבא: מילה מיותרת בדברי אדם באה להוסיף ולחדש משהו. כאן ״מלא״ מיותרת, ולכן אומרים שהיא באה להבהיר את הכוונה למדת הגובה בלבד."
+   },
+   "en": {
+    "term": "Letapuyei milta katei (it comes to add)",
+    "explanation": "An interpretive principle of Rabbi Akiva: an unnecessary word in a person's speech comes to add or clarify something. Here 'full' is unnecessary, so we say it comes to make clear that he means the measure of height only."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 19a:13:2",
+    "quote": "לטפויי מילתא קאמר ולהודיעו שמשייר לעצמו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 6,
+   "anchors": [
+    "זוֹ קִיבּוֹרִית"
+   ],
+   "he": {
+    "term": "קיבורת",
+    "explanation": "הבשר התפוח של היד, שבו מניחים תפילין. הגמרא מלמדת שמן התורה ״יד״ היא כל הקיבורת, אך בנדרים הולכים אחר לשון בני אדם, שבו ״יד״ היא עד האציל."
+   },
+   "en": {
+    "term": "Kiburit (the fleshy part of the arm)",
+    "explanation": "The bulge of flesh on the arm where tefillin are placed. The Gemara teaches that by Torah law 'hand' means the whole kiburit, but in vows we follow ordinary speech, where 'hand' reaches to the atzil."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 19b:7",
+    "quote": "אלמא דעד התם קרוי יד מדאורייתא"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 14,
+   "anchors": [
+    "אוֹמֶד שֶׁל נִזָּקִין"
+   ],
+   "he": {
+    "term": "אומד של נזיקין",
+    "explanation": "שומה של נזק לגוף: שמים את הניזק כעבד הנמכר בשוק, כמה היה שווה קודם הנזק וכמה אחריו. רבא סבור שכך אומדים ב״דמי ידי עלי״, ואביי חולק."
+   },
+   "en": {
+    "term": "Omed shel nezikin (the damages estimate)",
+    "explanation": "The appraisal of a physical injury: the injured person is valued as a slave sold in the market, as he was before the injury and as he is after it. Rava thinks 'the value of my hand' is appraised so, and Abaye disagrees."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 19b:14:1",
+    "quote": "שמין אותו כעבד הנמכר בשוק כמה היה יפה קודם לכן וכמה הוא יפה עכשיו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 16,
+   "anchors": [
+    "יָדוֹ מוּכְתֶּבֶת לְרַבּוֹ רִאשׁוֹן"
+   ],
+   "he": {
+    "term": "ידו מוכתבת לרבו ראשון",
+    "explanation": "מקרה של עבד שרבו הראשון שייר לעצמו את שירות אחת מידיו. העבד עצמו שלם, אך אין ללוקח הזכות לעבודת אותה יד. כך אומדים בדמי ידי עלי: כמה שווה עבד בעל יד אחת בשימוש."
+   },
+   "en": {
+    "term": "Yado muktevet lerabo rishon (his hand is dictated to his first master)",
+    "explanation": "A slave whose first master kept for himself the service of one hand. The slave himself is whole, but the buyer has no right to that hand's work. This is how 'the value of my hand' is appraised: what a one-hand-usable slave is worth."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 19b:26",
+    "quote": "שמשמכרו רבו ראשון שייר לעצמו ידו אחת"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    2
+   ],
+   "he": {
+    "title": "ערך הזקן והזקנה: ״סבא בביתא — פאחא בביתא״",
+    "gemara": "הגמרא שואלת על לשון ״שבזכר ושבנקבה״, ובעיקר מדוע בזקנה ערך הנקבה נשאר שליש מערך הצעירה ואילו ערך הזכר יורד מתחת לשליש. חזקיה משיב בפתגם עממי: זקן בבית הוא ״פאחא״, זקנה בבית היא ״סימא״."
+   },
+   "en": {
+    "title": "The value of an old man and an old woman: 'an old man in the house is a burden'",
+    "gemara": "The Gemara asks about the wording 'of male and of female', and especially why an old woman's value remains a third of a young woman's while an old man's falls below a third. Chizkiya answers with a popular saying: an old man in the house is a 'pacha', an old woman in the house is a 'sima'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:1:1",
+     "quote": "אם זכר אם נקבה ולא כתיב בן ובת",
+     "he": "רש״י מסביר שלשון המשנה כלשון הפסוק ״אם זכר אם נקבה״, שלא נאמר בו ״בן ובת״, ואילו יוצא דופן נשנה במשנה כ״בן ובת״ ממש.",
+     "en": "Rashi explains that the mishna follows the verse, which says \"if a male, if a female\" and not \"son and daughter\", whereas the yotzei dofen is taught in the mishna as fully a son and a daughter."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19a:1",
+     "quote": "ואם נקבה היא אלא ש\"מ לפירקא דיוצא דופן קא מיירי",
+     "he": "רבינו גרשום מביא את לשון התורה ״הזכר... ואם נקבה היא״ ומסיק שהמשנה כאן עוסקת בפרק של יוצא דופן.",
+     "en": "Rabbeinu Gershom cites the Torah's \"the male... and if it is a female\" and concludes that this passage speaks of the chapter on the yotzei dofen."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:2:1",
+     "quote": "ערך ילדה שלשים שקל וערך זקנה עשרת שקלים",
+     "he": "לפי רש״י, ״קיימא אתילתא״ פירושו שערך נקבה ילדה שלושים שקל וערך זקנה עשרה שקלים, שהם שליש.",
+     "en": "Rashi: \"stands at a third\" means that a young woman's value is thirty shekels and an old woman's ten, which is a third."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:2:2",
+     "quote": "דילד חמשים שקלים וזקן ט\"ו שקלים",
+     "he": "לעומתה ערך הזקן יורד מחמישים שקלים של הילד לחמישה עשר, פחות משליש.",
+     "en": "By contrast a man falls from the fifty shekels of a young man to fifteen, which is less than a third."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19a:3",
+     "quote": "ואילו בבן ששים שנה ומעלה כתיב חמשה עשר שקל דהיינו בציר מתילתא",
+     "he": "אף רבינו גרשום מחשב כך מן הפסוקים: בן שישים ומעלה חמישה עשר שקל, והוא פחות משליש.",
+     "en": "Rabbeinu Gershom computes the same from the verses: a man of sixty and over is fifteen shekels, which is less than a third."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:2:4",
+     "quote": "מטמון שיכולה לטרוח ולעשות מלאכה בזקנותה",
+     "he": "״סימא״ לפי רש״י היא מטמון, שהזקנה עדיין יכולה לטרוח ולעשות מלאכה.",
+     "en": "\"Sima\", says Rashi, is a treasure, because an old woman can still labor and do work."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:2:3",
+     "quote": "שבר שאינו אלא למשא",
+     "he": "״פאחא״ מפורש ברש״י כשבר שאינו אלא למשא, כלומר נטל על בעליו.",
+     "en": "Rashi explains \"pacha\" as a broken thing, fit only to be carried, that is, a burden."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שד״ל",
+      "en": "Shadal"
+     },
+     "ref": "Shadal on Leviticus 27:7:1",
+     "quote": "והאשה אינה יורדת אלא עד שליש בערכה",
+     "he": "שד״ל מבאר את דברי רש״י בחומש: האיש יורד מתחת לשליש, והאשה יורדת רק עד שליש (מ־30 ל־10), ומציין שכך אמרו בש״ס בערכין.",
+     "en": "Shadal explains Rashi's comment on the Torah: a man drops below a third while a woman drops only to a third (from 30 to 10), and notes that the Talmud in Arakhin says so."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 19a:1",
+     "quote": "נראה דר\"ל או דכתיב זכר או דכתיב נקבה",
+     "he": "הרש״ש מעיר על דברי רש״י ד״ה ״שבזכר״ ומפרש שכוונתו ״או שכתוב זכר או שכתוב נקבה״.",
+     "en": "The Rashash comments on Rashi's \"shebezachar\" and reads him as meaning \"either male is written or female is written\"."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    4,
+    10
+   ],
+   "he": {
+    "title": "״משקלי עלי״ סתם: כסף או זהב, ומה שדרך לשקול במקום",
+    "gemara": "המשנה: האומר ״משקלי עלי״ נותן משקלו, אם כסף כסף ואם זהב זהב, ומעשה באמה של ירמטיא שנתנה משקל בתה זהב. רב יהודה: הכוונה כשפירש; כשלא פירש, פוטר עצמו ״בכל דהו״. רחבה: במקום שדרכם לשקול זפת — אפילו זפת; רב פפא: ובמקום שדרכם לשקול בצלים — אפילו בצלים. ״מעשה לסתור״ מתורץ: אדם חשוב נותן לפי כבודו.",
+    "halakha": "הרמב״ם (ערכים וחרמין ב:ז): עשיר מופלג שנתכוון למתנה מרובה נותן משקלו זהב, ומי שאינו מופלג נותן מדברים שדרכם להישקל באותו מקום, אפילו פירות."
+   },
+   "en": {
+    "title": "'My weight is upon me' unspecified: silver or gold, or what is weighed locally",
+    "gemara": "The mishna: one who says 'my weight is upon me' gives his weight, silver if silver, gold if gold, and it happened that the maidservant of Yarmatya gave her daughter's weight in gold. Rav Yehuda: this is when he specified; if not, he discharges the vow with 'anything'. Rachava: where tar is weighed, even tar; Rav Pappa: where onions are weighed, even onions. The 'story that contradicts' is answered: an important person gives according to his dignity.",
+    "halakha": "Rambam (Appraisals and Devoted Property 2:7): a very wealthy person who intended a generous gift gives his weight in gold; one who is not very wealthy gives things customarily weighed in that place, even fruit."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:6:1",
+     "quote": "כל מה שהוא רוצה לשקול ישקול",
+     "he": "רש״י: ״פטר נפשיה בכל דהו״ — מה שהוא רוצה לשקול, ישקול.",
+     "en": "Rashi: \"he discharges himself with anything\" — whatever he wishes to weigh, he may weigh."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19a:13",
+     "quote": "באיזה דבר שירצה שרגילין בני אדם לשוקלו",
+     "he": "רבינו גרשום מוסיף שהכוונה לדבר שרגילים לשוקלו.",
+     "en": "Rabbeinu Gershom adds that this means something people are accustomed to weigh."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:7:2",
+     "quote": "שמוכרים זפת במשקל",
+     "he": "״באתרא דתקלי כופרא״ — במקום שמוכרים זפת במשקל.",
+     "en": "\"Where tar is weighed\" — a place where tar is sold by weight."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:9:1",
+     "quote": "דאי לא פריש פטר נפשיה בכל דהו",
+     "he": "רש״י מבאר את ״מעשה לסתור״: הרישא חידשה שבלי פירוש פוטר עצמו בכל דהו, והמעשה באמה של ירמטיא שנתנה זהב נראה כסותר.",
+     "en": "Rashi explains the \"contradicting story\": the first clause taught that without specifying he discharges himself with anything, while the story of the maidservant giving gold seems to contradict it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19a:20",
+     "quote": "כי אמרה סתם לפי כבודו",
+     "he": "רבינו גרשום מיישב: כשאמרה סתם — אומדים אותה לפי כבודה.",
+     "en": "Rabbeinu Gershom resolves it: when she said it without specifying, we appraise her according to her dignity."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 19a:8:1",
+     "quote": "שדו תרי תילתי יותר מן הכרע הלכך סלקא דעתך דבטלה",
+     "he": "התוספות מקשים מדוע ״בטלה תורת משקל״, ומתרצים שבאותו מקום מוסיפים שני שלישים יותר מן ההכרע, ולכן הייתה הו״א שבטלה.",
+     "en": "Tosafot ask why one would think the \"weighing\" is voided, and answer that in that place they add two thirds above the exact weight, hence the assumption that it is voided."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 2:7",
+     "quote": "ואם אינו מופלג בעשירות נותן משקלו או משקל ידו מדברים שדרכן להשקל באותו מקום אפילו פירות",
+     "he": "הרמב״ם פוסק שמי שאינו מופלג בעשירות נותן מדברים שדרכן להישקל באותו מקום, ואילו עשיר מופלג שנתכוון למתנה מרובה — זהב.",
+     "en": "The Rambam rules that one who is not very wealthy gives from things customarily weighed in that place, while a very wealthy person who intended a generous gift gives gold."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הלחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 2:7:1",
+     "quote": "ורבינו ז\"ל לא ביאר כלל מזה והרבה סתם את דבריו וכבר תמה עליו בעל כסף משנה",
+     "he": "הלחם משנה מקשה שהרמב״ם לא ביאר דין רחבה ורב פפא, ושהכסף משנה כבר תמה על כך.",
+     "en": "The Lechem Mishneh notes that the Rambam did not explain this matter (Rachava and Rav Pappa) and that the Kesef Mishneh had already wondered at it."
+    },
+    {
+     "who": {
+      "he": "הלחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 2:7:1",
+     "quote": "הוי היכא דפירש בהדיא לכופרא נתכוונתי",
+     "he": "בתירוץ אפשרי: דברי הגמרא עוסקים כשפירש בהדיא ״לכופרא נתכוונתי״, ואילו בסתם אינו יכול לפטור עצמו בכך.",
+     "en": "As a possible answer: the Gemara speaks when he said explicitly \"I meant tar\", but if he said nothing he cannot discharge himself that way."
+    },
+    {
+     "who": {
+      "he": "ההפלאה שבערכין",
+      "en": "Hafla'ah SheBa'Arakhin"
+     },
+     "ref": "Hafla'ah ShebaArakhin on Sefer HeArukh, Letter Shin 78",
+     "quote": "ופירש רש\"י שמכי בצלים",
+     "he": "בעל ההפלאה שבערכין מצטט את הגמרא ״באתרא דשקלי שמכי פטר נפשיה אפילו בשמכי״ ואת פירוש רש״י ״בצלים״, ומעיר שלא מצא את הדין בטור ובשולחן ערוך.",
+     "en": "The Hafla'ah SheBa'Arakhin cites \"where onions are weighed he discharges with onions\" and Rashi's \"onions\", and remarks that he did not find the law in the Tur or Shulchan Arukh."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 19a:2",
+     "quote": "ויש לומר דה\"פ דהכא בתר דשקלי שדו תרי תלתא יותר",
+     "he": "הרש״ש מתקן את נוסח התוספות: ״הכא בתר דשקלי שדו תרי תלתא יותר״.",
+     "en": "The Rashash emends the text of Tosafot to read: \"here, after they weigh, they add two thirds more\"."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    5,
+    4
+   ],
+   "he": {
+    "title": "״משקל ידי עלי״: חבית מים, בשר חמור ואומדנא",
+    "gemara": "במשנה רבי יהודה: ממלא חבית מים, מכניס את היד עד מרפיקו, ושוקל בשר חמור עם עצמות וגידים ונותן עד שתתמלא; רבי יוסי: אי אפשר לכוון בשר כנגד בשר, אלא שמין את היד כמה ראויה לשקול. בברייתא: ״משקל ידי״ ו״משקל רגלי״ — היד עד האציל והרגל עד הארכובה, ובשר חמור ״זכר לדבר״ מ״אשר בשר חמורים בשרם״. רבי יהודה: ״אומדין״; רבי יוסי: עד שאומדים, ימודו את היד; ורבי יהודה: כמה שאפשר עושים.",
+    "halakha": "הרמב״ם (ערכים וחרמין ב:ה): האומר ״משקל ידי״ או ״רגלי״ — רואין כמה היא ראויה לשקול, ונותן ממון שפירש."
+   },
+   "en": {
+    "title": "'The weight of my hand is upon me': the water barrel, donkey flesh and estimation",
+    "gemara": "In the mishna Rabbi Yehuda says: he fills a barrel with water, lowers the hand to the elbow, weighs donkey flesh with bones and sinews and adds it until the barrel is full; Rabbi Yosei: one cannot match flesh to flesh, rather we appraise how much the hand ought to weigh. In the baraita, 'the weight of my hand' and 'of my foot': the hand to the atzil, the foot to the arkuva, with donkey flesh as a 'remembrance' from 'whose flesh is the flesh of donkeys'. Rabbi Yehuda: 'we estimate'; Rabbi Yosei: 'while estimating, let them measure the hand'; and Rabbi Yehuda: we do what we can.",
+    "halakha": "Rambam (Appraisals and Devoted Property 2:5): one who says 'the weight of my hand' or 'my foot' — we see how much it ought to weigh, and he gives the money he specified."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:5:3",
+     "quote": "וכשמכניסה יוצאין המים וכשמוציאה נמצאת חסירה",
+     "he": "רש״י מסביר את שיטת רבי יהודה: כשהיד נכנסת לחבית יוצאים מים, וכשמוציאה החבית חסרה, וזה הנפח של היד.",
+     "en": "Rashi explains Rabbi Yehuda's method: when the hand enters the barrel water spills, and when it is taken out the barrel is lacking, which is the volume of the hand."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:5:4",
+     "quote": "שמשקל בשר חמור כמשקל בשר אדם",
+     "he": "רש״י: משקל בשר חמור כמשקל בשר אדם, וכך משערים לפי הנפח את משקל היד.",
+     "en": "Rashi: the weight of donkey flesh equals the weight of human flesh, so the hand's weight is derived from the volume."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 19a:5:1",
+     "quote": "לכך פירש ר\"י דהוא שקורין קוד\"א",
+     "he": "התוספות חולקים על רש״י (״אשייל״א״): ״מרפיקו״ כאן הוא ״קוד״א״, שהרי בזבחים אין חוגרים במקום זיעה, ואשייל״א הוא מקום זיעה.",
+     "en": "Tosafot disagree with Rashi (ashila): \"his elbow\" here is \"koda\", since in Zevachim one may not gird at a place of sweat and the armpit is such a place."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19a:9",
+     "quote": "עד בית שחיו שהוא הכתף",
+     "he": "רבינו גרשום מבאר ״עד מרפיקו״ כ״עד בית שחיו״, הוא הכתף.",
+     "en": "Rabbeinu Gershom explains \"up to his elbow\" as \"up to his armpit\", the shoulder."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19a:12",
+     "quote": "אומדין את היד כמה היא ראויה לשקול בלא משקל",
+     "he": "רבינו גרשום מפרש את רבי יוסי: אומדים את היד כמה היא ראויה לשקול, בלי שקילה ממש.",
+     "en": "Rabbeinu Gershom explains Rabbi Yosei: we estimate how much the hand ought to weigh, without actually weighing."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 19b:3:1",
+     "quote": "דוקא נקט שוקל מעיקרא ואח\"כ מכניס אבל מכניס מעיקרא לא לפי שהמים נבלעים בבשר",
+     "he": "התוספות מביאים קושיית ר׳ אלחנן (למה לתת עוד בשר אחרי ששקל) ומביאים מר״י שיש לשקול תחילה ואחר כך להכניס, כי המים נבלעים בבשר ומכבידים אותו.",
+     "en": "Tosafot cite Rabbi Elchanan's question (why add more flesh after weighing) and Rabbi Yitzchak's answer that one must weigh first and then insert, since water is absorbed into the flesh and makes it heavier."
+    },
+    {
+     "who": {
+      "he": "הרשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Eruvin 95b:6",
+     "quote": "ועציל היינו קודא כדאמרינן במסכת סופרים",
+     "he": "הרשב״א (בעירובין) מוכיח מכאן שהעציל, שנזכר בברייתא בערכין, הוא ה״קודא״.",
+     "en": "The Rashba (in Eruvin) infers from here that the \"atzil\" mentioned in the baraita in Arakhin is the \"koda\"."
+    },
+    {
+     "who": {
+      "he": "הריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Chullin 106b:1",
+     "quote": "עד הפרק שבין קנה היד והזרוע הנקרא קוב\"דו",
+     "he": "הריטב״א (בחולין) מפרש ״עד מרפקו״ כ״עד הפרק שבין קנה היד והזרוע״, שנקרא קוב״דו.",
+     "en": "The Ritva (in Chullin) explains \"up to his elbow\" as the joint between the forearm and the upper arm, called \"cubito\"."
+    },
+    {
+     "who": {
+      "he": "הר״ש משאנץ",
+      "en": "Rash MiShantz"
+     },
+     "ref": "Rash MiShantz on Mishnah Oholot 1:8:5",
+     "quote": "פי' מרפק ואציל הכל אחד כדכתיב",
+     "he": "הר״ש משאנץ (באהלות) לומד מכאן שמרפק ואציל הכל אחד.",
+     "en": "The Rash MiShantz (on Oholot) learns from here that \"marpek\" and \"atzil\" are one and the same."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 2:5",
+     "quote": "רואין כמה היא ראויה לשקל",
+     "he": "הרמב״ם פוסק כרבי יוסי: רואים כמה היד ראויה לשקול.",
+     "en": "The Rambam rules like Rabbi Yosei: we see how much the hand ought to weigh."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 19b:1",
+     "quote": "ההוא ודאי זכר בעלמא הוא כי שם נאמר על אבר הזכר שאין בו עצם",
+     "he": "היעב״ץ מעיר על ״אע״פ שאין ראיה לדבר זכר לדבר״: זה רק זכר בעלמא, כי הפסוק נאמר על אבר הזכר שאין בו עצם.",
+     "en": "Ya'avetz comments on \"although there is no proof, a remembrance\": it is only a remembrance, since the verse speaks of the male organ, which has no bone."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 19b:2",
+     "quote": "נראה שנותן מעט מעט בהחבית עד שתתמלא",
+     "he": "הרש״ש מבאר את תוספות ״ושוקל״: נראה שנותן מעט מעט בחבית, ואם נשאר בשר יותר מן הנדרש ינכהו ממשקל הראשון.",
+     "en": "The Rashash explains Tosafot \"veshokel\": it seems he adds a little at a time to the barrel, and any excess beyond what was needed is deducted from the first weight."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    11,
+    1
+   ],
+   "he": {
+    "title": "״קומתי עלי״ ו״מלא קומתי עלי״: שרביט נכפף ושאינו נכפף",
+    "gemara": "רב יהודה: ״קומתי עלי״ — נותן שרביט שאינו נכפף; ״מלא קומתי עלי״ — שרביט הנכפף. מקשים מברייתא ששניהם שרביט שאינו נכפף. מתרצים: רב יהודה כרבי עקיבא, שדורש ״לשון יתירא״, כמו במשנת המוכר בור ודות שאינו צריך לקנות לו דרך אם אמר ״חוץ מאלו״ — כי ״לטפויי מילתא קאתי״. נשארו בתיקו: ״עומדי״, ״רחבו״, ״ישיבתו״, ״עוביו״ ו״היקפו״.",
+    "halakha": "הרמב״ם (ערכים וחרמין ב:ו): האומר ״קומתי עלי״ נותן שרביט שאינו נכפף ממין שפירש, ו״מלא קומתי״ — אפילו שרביט הנכפף. ובשאר הבעיות (ב:ח): כולן ספק, ומביא לפי ממונו עד שיאמר ״לא כך נתכוונתי״; ואם מת — היורשים נותנים הפחות שבלשונות."
+   },
+   "en": {
+    "title": "'My height is upon me' and 'the full measure of my height': a bending and a non-bending rod",
+    "gemara": "Rav Yehuda: 'my height' — he gives a rod that does not bend; 'the full measure of my height' — a rod that bends. A baraita says both are a non-bending rod. The answer: Rav Yehuda follows Rabbi Akiva, who derives from an 'extra expression', as in the mishna on one who sells a house and not the pit and cistern: he need not buy him a path if he said 'except these', since 'it comes to add'. Left unresolved (teiku): 'my standing', 'my width', 'my sitting', 'my thickness' and 'my circumference'.",
+    "halakha": "Rambam (Appraisals and Devoted Property 2:6): one who says 'my height' gives a non-bending rod of the kind he specified, and 'the full measure of my height' — even a bending rod. For the remaining questions (2:8): all are doubtful, and he brings according to his means until he says 'this is not what I meant'; if he dies, the heirs give the least of the meanings."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:11:1",
+     "quote": "ונותן שרביט עב שלא יוכל לכופפו",
+     "he": "רש״י: ״קומתי״ משמע כקומתו, לכן נותן שרביט עב שאי אפשר לכופפו.",
+     "en": "Rashi: \"my height\" implies his bodily stature, so he gives a thick rod that cannot be bent."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:11:2",
+     "quote": "לא נתכוין אלא למדת גובה קומתו ולא לעובי",
+     "he": "״מלא קומתי״ — לא נתכוון אלא למדת הגובה, ולא לעובי.",
+     "en": "\"The full measure of my height\" — he meant only the measure of height, not thickness."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19a:23",
+     "quote": "כיון דאמר מלא קומתי בלבד שיהא ארוך כמותי קאמר אפי' דקה",
+     "he": "רבינו גרשום מסכים: ב״מלא קומתי״ הכוונה שיהא ארוך כמותו, אפילו דק.",
+     "en": "Rabbeinu Gershom agrees: with \"the full measure of my height\" he means only that it be as long as he is, even if thin."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19a:30",
+     "quote": "ואיכא דאמרי איפכא קומתי עלי נותן שרביט הנכפף",
+     "he": "רבינו גרשום מביא גרסה הפוכה: ״קומתי״ — נכפף, ״מלא קומתי״ — שאינו נכפף, כי כל לשון יתירא לטפויי מילתא אתא.",
+     "en": "Rabbeinu Gershom brings the reverse version: \"my height\" — bending; \"the full measure of my height\" — non-bending, since any extra expression comes to add."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19a:13:2",
+     "quote": "לטפויי מילתא קאמר ולהודיעו שמשייר לעצמו",
+     "he": "רש״י מיישב את הדמיון לבור ודות: כשם שהמוכר שאמר ״חוץ מאלו״ בא להודיע ששייר לעצמו, כך ״מלא״ בא להודיע שאין דעתו אלא למדת הגובה.",
+     "en": "Rashi explains the comparison to the pit and cistern: just as the seller who says \"except these\" comes to inform that he retained them, so \"full\" comes to inform that he intends only the measure of height."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 19a:12:1",
+     "quote": "תימה ברייתא מאן תניה לא רבי עקיבא ולא רבנן",
+     "he": "התוספות תמהים: הברייתא (ששניהם שרביט שאינו נכפף) אינה כרבי עקיבא ואינה כרבנן — אם כן כמי היא?",
+     "en": "Tosafot wonder: the baraita (that both are a non-bending rod) is neither like Rabbi Akiva nor like the Sages — then like whom is it?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 19a:14:1",
+     "quote": "יש לפרש כל הבעיות באם תמצא לומר",
+     "he": "התוספות מפרשים שכל הבעיות של ״עומדי״, ״רחבי״ ו״ישיבתי״ הן בדרך ״אם תמצא לומר״, זו מעל זו.",
+     "en": "Tosafot explain that all the questions (my standing, my width, my sitting) are of the \"if you say\" type, one built on the other."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19b:1:1",
+     "quote": "מי הוי משמע שרביט רוחב דוגמתי או הוי משמע שרביט ארוך כמדת רחבי",
+     "he": "רש״י על ״רחבי״: האם הכוונה לשרביט ברוחב כמותו או לשרביט ארוך כמדת רחבו — נשאר בתיקו.",
+     "en": "Rashi on \"my width\": does it mean a rod of his width or a long rod of the measure of his width — left in teiku."
+    },
+    {
+     "who": {
+      "he": "הריב״ש",
+      "en": "Rivash"
+     },
+     "ref": "Teshuvot HaRivash 207:11",
+     "quote": "דדייק לישנא יתירא ואמר לגרועי שלא יתחייב אלא מלא קומה",
+     "he": "הריב״ש מביא מהרשב״א שאף לרבי עקיבא ״לשון יתירא״ אינו תמיד לטפויי: כאן ״מלא קומתי״ בא לגרוע, שלא יתחייב אלא מלא קומה.",
+     "en": "The Rivash cites the Rashba that even for Rabbi Akiva an \"extra expression\" does not always add: here \"the full measure of my height\" comes to reduce, so that he is liable only for a full height."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 2:6",
+     "quote": "אמר מלא קומתי עלי נותן אפלו שרביט שנכפף ממין שפרש",
+     "he": "הרמב״ם פוסק להלכה כפי רב יהודה: ב״מלא קומתי״ נותן אפילו שרביט הנכפף.",
+     "en": "The Rambam rules like Rav Yehuda: with \"the full measure of my height\" he gives even a bending rod."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 2:8",
+     "quote": "כל אלו ספק ומביא לפי ממונו עד שיאמר לא כך נתכוונתי",
+     "he": "הרמב״ם פוסק בשאר הבעיות שהן ספק: ״כל אלו ספק ומביא לפי ממונו״.",
+     "en": "The Rambam rules on the other questions that they are doubtful: \"all these are doubtful and he brings according to his means\"."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "אור שמח",
+      "en": "Ohr Sameach"
+     },
+     "ref": "Ohr Sameach on Mishneh Torah, Nazariteship 3:4:1",
+     "quote": "דאם אמר מלא קומתי נותן שרביט הנכפף הוא להעדיף כח בעל הלשון",
+     "he": "אור שמח (בהלכות נזירות) מדגיש שהכלל ״לטפויי״ משמש להעדיף את כוח בעל הלשון, כמו ב״מלא קומתי נותן שרביט הנכפף״.",
+     "en": "The Ohr Sameach (on the laws of nazirite) stresses that the rule \"to add\" serves to strengthen the speaker's words, as in \"the full measure of my height — he gives a bending rod\"."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Sanhedrin 81b:1",
+     "quote": "אלמא דקומתו כוללת גם עוביו",
+     "he": "הרש״ש (בסנהדרין) לומד מכאן ש״קומתו״ כוללת גם עוביו, ו״מלא קומתי״ הוא מצד לשון יתירה של ״מלא״.",
+     "en": "The Rashash (on Sanhedrin) learns from here that \"his height\" includes his thickness as well, and the \"full measure\" case is due to the extra word \"full\"."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 350:1:7",
+     "quote": "כמה אבעיות ומקצתן נפשטו באת\"ל וקצת' נשאר בספק והר\"מ השמיט כ\"ז",
+     "he": "מנחת חינוך מציין שבערכין יט יש כמה בעיות, מקצתן נפשטו ב״את״ל״ ומקצתן נשארו בספק, והרמב״ם השמיט את כל זה, וכבר עמד על כך הלחם משנה.",
+     "en": "The Minchat Chinukh notes that Arakhin 19 has several questions, some resolved through \"if you say\" and some left in doubt, and that the Rambam omitted all of this, as the Lechem Mishneh already noted."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    5,
+    12
+   ],
+   "he": {
+    "title": "עד היכן ״יד״ ו״רגל״: האציל, הפרק, הקיבורת והארכובה",
+    "gemara": "הגמרא מקשה על ״ביד עד האציל״ מקידוש ידיים ורגליים במקדש ״עד הפרק״, ומתרצת: בנדרים הולכים אחר לשון בני אדם (עד האציל), ואילו מן התורה — קיבורת כולה, כמו בתפילין (״ידך — זו קיבורית״), וקידוש ידיים ״הילכתא גמירי לה״. וברגל ״עד הארכובה״ מקשה מ״רגלים — פרט לבעלי קבין״ ומחליצה (״חלצה מן הארכובה ולמטה כשרה״): בחליצה ״מעל רגלו״ — ״מעל״ ולא ״מעל דמעל״. רב פפא: האיסתוירא יורד עד הארץ; רב אשי: כל מה שסמוך לשוק כשוק.",
+    "halakha": "הרמב״ם (ערכים וחרמין ב:ה): היד לעניין זה עד האציל והרגל עד הארכובה, שבנדרים הולכים אחר לשון בני אדם."
+   },
+   "en": {
+    "title": "How far 'hand' and 'foot' reach: the atzil, the perek, the kiburit and the arkuva",
+    "gemara": "The Gemara challenges 'the hand to the atzil' from sanctifying hands and feet in the Mikdash 'up to the perek', and answers: in vows we follow ordinary speech (to the atzil), while by Torah law it is the whole kiburit, as in tefillin ('your hand' — this is the kiburit), and the law of sanctifying hands is a received tradition. For the foot 'to the arkuva' it asks from 'feet — excluding those with a peg' and from chalitza ('if she removed it from the arkuva down it is valid'); in chalitza the verse says 'from upon his foot' — 'upon', not 'upon what is upon'. Rav Pappa: the istavira goes down to the ground; Rav Ashi: whatever is adjacent to the leg is like the leg.",
+    "halakha": "Rambam (Appraisals and Devoted Property 2:5): for this purpose the hand is up to the atzil and the foot up to the arkuva, since in vows we follow ordinary speech."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19b:5:1",
+     "quote": "עד הפרק - מקום חיבור הכף והזרוע",
+     "he": "״עד הפרק״ — מקום חיבור הכף והזרוע; לכן מן התורה ״יד״ אינה אלא עד הפרק.",
+     "en": "\"Up to the perek\" — the place where the palm and the arm join; so by Torah law \"hand\" is only up to the perek."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19b:7:2",
+     "quote": "בגובה הזרוע רחוק מן האציל מעט",
+     "he": "רש״י מפרש ״קיבורא״ כבגובה הזרוע, רחוק מעט מן האציל.",
+     "en": "Rashi explains \"kiburta\" as the height of the upper arm, a little away from the atzil."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19b:7",
+     "quote": "אלמא דעד התם קרוי יד מדאורייתא",
+     "he": "רבינו גרשום: מכאן שעד הקיבורית נקרא יד מן התורה.",
+     "en": "Rabbeinu Gershom: from here we see that up to the kiburit is called \"hand\" by Torah law."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19b:9",
+     "quote": "ועד הפרק הלכתא גמירי לה",
+     "he": "רבינו גרשום: ו״עד הפרק״ בקידוש ידיים — הלכה למשה מסיני (״הלכתא גמירי לה״).",
+     "en": "Rabbeinu Gershom: and \"up to the perek\" for sanctifying hands is a received halakha."
+    },
+    {
+     "who": {
+      "he": "ספר יראים",
+      "en": "Sefer Yereim"
+     },
+     "ref": "Sefer Yereim 399:78",
+     "quote": "אלמא קיבורת הויא למעלה מהידים וידים הוו עד המרפק דהיינו קודא בלע\"ז",
+     "he": "ספר יראים מסיק: הקיבורת היא למעלה מן הידים, והידים הן עד המרפק, ״קודא״ בלע״ז.",
+     "en": "Sefer Yereim concludes: the kiburit is above the hands, and the hands reach to the marpek, \"coude\" in the vernacular."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Menachot 37a:6:1",
+     "quote": "ומרפק הוא קודא כדמשמע במסכת ערכין",
+     "he": "התוספות (במנחות) מוכיחים מכאן, יחד עם משנת אהלות, שהמרפק הוא ה״קודא״.",
+     "en": "Tosafot (in Menachot) prove from here, together with the mishna in Oholot, that the marpek is the \"koda\"."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Pesachim 2a:8:1",
+     "quote": "אזלינן אחר לשון בני אדם כדאמרינן בערכין",
+     "he": "התוספות בפסחים מביאים את הגמרא כאן כדוגמה לכלל ״אזלינן אחר לשון בני אדם״ כשלשון בני אדם שונה מלשון המקרא.",
+     "en": "Tosafot in Pesachim cite our Gemara as an example of the rule \"we follow the language of people\" where it differs from the language of the verse."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19b:8:1",
+     "quote": "אלמא לא מיקרי רגל אלא עד פרק א' שקורין קביל\"א",
+     "he": "רש״י מפרש ״פרט לבעלי קבין״: מי שנחתך רגלו בפרק הראשון סמוך לשוק, ונותן שוקו בקב — פטור מראייה, ומכאן שלא נקרא רגל אלא עד פרק אחד.",
+     "en": "Rashi explains \"excluding those with pegs\": one whose foot was cut at the first joint near the shin and puts his shin in a peg is exempt from appearing, so \"foot\" is called so only up to one joint."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 19b:8:1",
+     "quote": "הקשה רבינו אלחנן היכי משמע מהכא דרגל קרי עד האיסתוירא",
+     "he": "התוספות מביאים קושיית ר׳ אלחנן: איך משמע שרגל נקרא עד האיסתוירא, והרי אולי הטעם שאינו יכול להישען?",
+     "en": "Tosafot cite Rabbi Elchanan's question: how does it follow that \"foot\" is called such up to the istavira — perhaps the reason is that he cannot lean on it?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 19b:10:1",
+     "quote": "לכך צריך לפרש דמיירי הכא מקשרי הרצועות של המנעל",
+     "he": "התוספות חולקים על רש״י בחליצה וגורסים שהמדובר בקשרי רצועות המנעל: קשרן מן הארכובה ולמטה — כשרה.",
+     "en": "Tosafot disagree with Rashi on chalitza and explain that it concerns the knots of the shoe straps: tied from the arkuva down, it is valid."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 2:5",
+     "quote": "עד היכן היא היד לענין זה עד האציל והרגל עד הארכבה",
+     "he": "הרמב״ם פוסק: היד לעניין זה עד האציל והרגל עד הארכובה, לפי שבנדרים הולכים אחר לשון בני אדם.",
+     "en": "The Rambam rules: for this purpose the hand is up to the atzil and the foot up to the arkuva, since in vows we follow ordinary speech."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 169:35",
+     "quote": "חלצה מן הארכובה ולמטה חליצתה כשרה מן הארכובה ולמעלה חליצתה פסולה",
+     "he": "השולחן ערוך (אבן העזר) פוסק: חלצה מן הארכובה ולמטה — כשרה, ולמעלה — פסולה.",
+     "en": "The Shulchan Arukh (Even HaEzer) rules: if she removed it from the arkuva down it is valid, from above — invalid."
+    },
+    {
+     "who": {
+      "he": "ביאור הלכה",
+      "en": "Biur Halacha"
+     },
+     "ref": "Biur Halacha 27:1:2",
+     "quote": "בערכין י\"ט ע\"ב איתא בהדיא דקיבורת כולה איקרי יד",
+     "he": "ביאור הלכה (בהלכות תפילין) מקשה על הגהת הרמ״א מדברינו: ״בערכין יט ע״ב איתא בהדיא דקיבורת כולה איקרי יד״.",
+     "en": "The Biur Halacha (on tefillin) challenges a gloss of the Rema from our passage: \"in Arakhin 19b it says explicitly that the whole kiburit is called a hand\"."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Orach Chaim 27:6",
+     "quote": "הא אמרינן בערכין (יט ב) דבדאורייתא כל הקיבורית נקראת \"יד\"",
+     "he": "ערוך השולחן מביא את הגמרא כאן כדי להבין את דעת התנא קמא ב״אין לו זרוע פטור מן התפילין״: מן התורה כל הקיבורית נקראת ״יד״.",
+     "en": "The Arukh HaShulchan cites our Gemara to understand the first tanna's \"one with no upper arm is exempt from tefillin\": by Torah law the whole kiburit is called \"hand\"."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    13,
+    16
+   ],
+   "he": {
+    "title": "״דמי ידי עלי״: אומד של נזיקין או ״ידו מוכתבת לרבו ראשון״",
+    "gemara": "המשנה: ״דמי ידי עלי״ — שמין כמה הוא שווה ביד ובלא יד; וזה חומר בנדרים מבערכין (בערכין ״ערך ידי״ לא אמר כלום). הגמרא: רבא — אומדים אומד של נזיקין; אביי דוחה: שם ״גברא זילא״, כאן ״גברא שביח״. אביי: אומדים כמה אדם רוצה לתת בעבד העושה מלאכה ביד אחת לעומת שתי ידיים; ובדחיה — ״ידו מוכתבת לרבו ראשון״.",
+    "halakha": "הרמב״ם (ערכים וחרמין ב:ג): האומר ״דמי ידי עלי״ שמין אותו כמה הוא שווה ביד וכמה בלא יד, ונותן להקדש; למשל שווה חמישים עם יד וארבעים בלעדיה — נותן עשרה."
+   },
+   "en": {
+    "title": "'The value of my hand is upon me': damages estimation or 'his hand is dictated to his first master'",
+    "gemara": "The mishna: 'the value of my hand' — we appraise how much he is worth with and without the hand; this is a stringency of vows over erkhin (in erkhin, 'the erekh of my hand' says nothing). The Gemara: Rava — we estimate as in damages; Abaye objects: there the man is 'lowly', here he is 'valued'. Abaye: we estimate how much a person would pay for a slave who works with one hand versus two; and in the rejoinder — 'his hand is dictated to his first master'.",
+    "halakha": "Rambam (Appraisals and Devoted Property 2:3): one who says 'the value of my hand is upon me' is appraised for how much he is worth with the hand and without it, and he gives that to the Temple treasury; e.g. worth fifty with it and forty without — he gives ten."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19b:13:1",
+     "quote": "דאילו אמר בערכין ערך ידי עלי ערך רגלי עלי לא אמר כלום אלא א\"כ אמר בדבר שהנשמה תלויה בה",
+     "he": "רש״י מבאר את החומר: בערכין ״ערך ידי״ אינו אומר כלום, אלא אם כן אמר על דבר שהנשמה תלויה בו.",
+     "en": "Rashi explains the stringency: in erkhin \"the erekh of my hand\" says nothing, unless said of something on which life depends."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19b:14:1",
+     "quote": "שמין אותו כעבד הנמכר בשוק כמה היה יפה קודם לכן וכמה הוא יפה עכשיו",
+     "he": "רש״י: ״אומד של נזיקין״ — כמו שאומדים אדם שקיטע לו חבירו ידו, שמין אותו כעבד הנמכר בשוק.",
+     "en": "Rashi: \"the estimate of damages\" is like one whose hand a fellow cut off: we value him as a slave sold in the market, as he was before and as he is now."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19b:15:1",
+     "quote": "שהרי רואין אותו מזולזל",
+     "he": "״התם גברא זילא הוא״ — שכבר נקטעה ידו, ושמין אותו כמזולזל; ״הכא גברא שביחא״ — ששתי ידיו שלמות.",
+     "en": "\"There the man is lowly\" — his hand is already cut and he is valued as degraded; \"here he is valued\" — both his hands are whole."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19b:23",
+     "quote": "אדם שלם הוא שאם ישומו אותו",
+     "he": "רבינו גרשום מסביר את החשש: אם נשום כקטוע תפחת הערכה וההקדש יפסיד, ולכן שמים את האדם כשהוא שלם.",
+     "en": "Rabbeinu Gershom explains the concern: if he is appraised as amputated the sum drops and the Temple treasury loses, so he is valued as a whole man."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 19b:15:1",
+     "quote": "וקשה לר\"י על פירוש זה מאי שנא מנודר",
+     "he": "התוספות: קשה לר״י על פירוש רש״י, מה שונה הדבר מ״נודר״ ש״נתן פדיון נפשו״ — כל דמיו, וכך גם בנזיקין.",
+     "en": "Tosafot: Rabbi Yitzchak finds Rashi's explanation difficult — how does it differ from a vower, who \"gives the redemption of his life\", all his value, and likewise in damages?"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19b:26",
+     "quote": "שמשמכרו רבו ראשון שייר לעצמו ידו אחת",
+     "he": "רבינו גרשום מבאר ״ידו מוכתבת לרבו ראשון״: כשמכרו הרב הראשון שייר לעצמו יד אחת לעשות בה מלאכתו, והעבד עצמו שלם.",
+     "en": "Rabbeinu Gershom explains \"his hand is dictated to his first master\": when the first master sold him he kept one hand for his own work, and the slave himself is whole."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bava Metzia 114a:5:2",
+     "quote": "דאין שמין בערכין אומד של נזקין אלא שמין אותו כאילו היתה ידו מוכתבת לרבו ראשון",
+     "he": "התוספות (בבבא מציעא) מסיקים מסוגייתנו שאין שמין אומד של נזקין אלא כאילו ידו מוכתבת לרבו ראשון.",
+     "en": "Tosafot (in Bava Metzia) conclude from our sugya that one does not appraise as in damages but as if his hand were dictated to the first master."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 2:3",
+     "quote": "שמין אותו כמה הוא שוה ביד וכמה הוא שוה בלא יד ונותן להקדש",
+     "he": "הרמב״ם פוסק כמשנה: שמין כמה הוא שווה ביד וכמה בלא יד ונותן להקדש את ההפרש.",
+     "en": "The Rambam rules as in the mishna: we appraise how much he is worth with a hand and without, and he gives the Temple treasury the difference."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "גליון הש״ס",
+      "en": "Gilyon HaShas"
+     },
+     "ref": "Gilyon HaShas on Arakhin 19b:1",
+     "quote": "מתני' זה חומר. עי' זבחים דף צד ע\"ב תוס' ד\"ה אלא",
+     "he": "גליון הש״ס מפנה על ״זה חומר״ לתוספות בזבחים צד ע״ב ד״ה ״אלא״.",
+     "en": "The Gilyon HaShas refers, on \"this is a stringency\", to Tosafot in Zevachim 94b, \"ela\"."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    17,
+    19
+   ],
+   "he": {
+    "title": "בעיות רבא: אומדנא של עשרה ושל שלושה",
+    "gemara": "רבא שואל: אמדוהו אומד של נזיקין ואמר ״דמי עלי״ — האם נאמר ״הרי אמדוהו פעם אחת״ או ״שאני אומדנא דבי עשרה מאומדנא דבי תלתא״? ואם כן — אמר ״דמי עלי״ ואמדוהו וחזר ואמר, או אמר ולא אמדוהו וחזר ואמר; ושאלות נוספות בהמשך הדף."
+   },
+   "en": {
+    "title": "Rava's questions: an appraisal of ten and of three",
+    "gemara": "Rava asks: if they appraised him as in damages and he then said 'my value is upon me', do we say 'he was already appraised once', or is an appraisal by ten different from one by three? If so — he said 'my value', they appraised him and he said it again, or he said it and they did not appraise him and he said it again; and further questions follow."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 19b:17:3",
+     "quote": "שהאומר דמי עלי נישום בעשרה",
+     "he": "רש״י: האומר ״דמי עלי״ נישום בעשרה, כדתנן בסנהדרין, ואומד של נזקין הוא בשלושה.",
+     "en": "Rashi: one who says \"my value is upon me\" is appraised by ten, as the mishna in Sanhedrin states, whereas an estimate of damages is by three."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 19b:28",
+     "quote": "מי צריך לאומדו עוד או אינו צריך",
+     "he": "רבינו גרשום מפרש את שאלת רבא: האם צריך לאומדו שוב, או אינו צריך.",
+     "en": "Rabbeinu Gershom explains Rava's question: does he need to be appraised again, or not."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 19b:17:1",
+     "quote": "אמאי אין צריך יותר מעשרה והא בית דין שקול הוא",
+     "he": "התוספות מביאים את קושיית ר׳ אלחנן: מדוע אין צריך יותר מעשרה, והרי בית דין שקול הוא, ואין בית דין שקול — מוסיפים עליהם עוד אחד.",
+     "en": "Tosafot cite Rabbi Elchanan's question: why not more than ten, since it is an evenly split court, and an evenly split court has another added?"
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 8:2:1",
+     "quote": "דהאומד הוי גדר ב\"ד",
+     "he": "הצפנת פענח (על הרמב״ם) מפנה לתוספות כאן, ״או דמוכח״, שמהם נראה שהאומד הוא בגדר בית דין.",
+     "en": "The Tzafnat Pa'neach (on the Rambam) refers to Tosafot here, \"o dimukhach\", from which it appears that the estimate is in the category of a court."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 350:1:7",
+     "quote": "ובענין השומא ששמין באומר דמי עלי מבואר בש\"ס בערכין דף י\"ט כמה אבעיות",
+     "he": "מנחת חינוך: בעניין השומה ב״דמי עלי״ מבוארות בערכין יט כמה בעיות, ומקצתן נשארו בספק.",
+     "en": "The Minchat Chinukh: on the appraisal of one who says \"my value is upon me\", the Talmud in Arakhin 19 explains several questions, some left in doubt."
+    }
+   ]
+  }
+ ]
+}
