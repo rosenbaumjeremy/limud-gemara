@@ -1,0 +1,1325 @@
+{
+ "ref": "Arakhin 20",
+ "date": "2026-12-07",
+ "he": {
+  "overview": "הדף עוסק בסוף בעיות האומדנא ב״דמי עלי״ ובמשנה על חומר ערכין מנדרים — ״אין דמים למתים״, אבר שהנשמה תלויה בו, חצי ערך, ו״ערכו של פלוני״. בעמוד א׳ הראשונים (רש״י, תוספות, רבינו גרשום) נחלקים בעיקר על ״מלוה הכתובה בתורה״ ועל עמידה בדין, ועל ר״מ וחכמים בדבר ״אין אדם מוציא דבריו לבטלה״. בעמוד ב׳ משנה חדשה על ״שור זה עולה״ מול ״שור זה עלי עולה״ — אחריות על הקרבן — ועל הקדשת דבר שלא בא לעולם, ובסוף משכיר בית שנתנגע. האחרונים (רש״ש, פני יהושע, הר המוריה) מעירים על הנוסחאות ועל ההלכה.",
+  "title": "סיכום — ערכין כ׳"
+ },
+ "en": {
+  "overview": "The daf finishes the questions on the appraisal in 'damai alai' and takes up the Mishna on the stringency of arakhin over nedarim — 'there are no damim for the dead', a limb on which life depends, half an erech, and 'the erech of X'. On amud a the Rishonim (Rashi, Tosafot, Rabbeinu Gershom) are mostly concerned with 'a loan written in the Torah', standing before the court, and R. Meir versus the Sages on 'a person does not utter words in vain'. Amud b opens a new Mishna on 'this ox is an olah' versus 'this ox is upon me as an olah' — responsibility for the offering — then sanctifying what has not yet come into the world, and ends with one who rents out a house that becomes afflicted. The Acharonim (Rashash, Penei Yehoshua, Har HaMoriyah) mainly comment on the texts and on the halakha.",
+  "title": "Summary — Arakhin 20"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "לאומדנא"
+   ],
+   "he": {
+    "term": "אומדנא",
+    "explanation": "הערכת בית דין את שווי האדם בעת שמחייבים אותו בדמים. בלי אומדנא שנעשתה לשם החיוב, אין ממש בחיוב ״דמי עלי״, ומי שמת לפני כן — יורשיו אינם נותנים."
+   },
+   "en": {
+    "term": "Umdana (appraisal)",
+    "explanation": "The court's assessment of a person's worth when it obligates him to pay damim. Without an appraisal made for the sake of the obligation, 'damai alai' has no fixed sum, and if he dies first his heirs do not pay."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 20a:6:1",
+    "quote": "אלא השתא הוא דאמדינן ואנן אומדנא בעינן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "שאין דמים למתים"
+   ],
+   "he": {
+    "term": "אין דמים למתים",
+    "explanation": "הכלל שבעליו של ״דמי עלי״ שמת — היורשים אינם נותנים, כי הדמים תלויים בשומת בית דין שלא נעשתה בחייו. הערכין, שהם קצובים, שונים."
+   },
+   "en": {
+    "term": "There are no damim for the dead",
+    "explanation": "The rule that if one who said 'damai alai' dies, the heirs do not pay, because damim depend on a court appraisal not made in his lifetime. Arakhin, being fixed, differ."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 20a:2",
+    "quote": "שאין אדם יכול לידע מאחר שמת כמה הוא שוה כשהוא חי"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "בהשג יד"
+   ],
+   "he": {
+    "term": "השג יד",
+    "explanation": "הדין בערכין שהעני נותן לפי יכולתו. בנדרים אין זה כך: אם אין לו, נותן מה שיש לו וחייב לתת את היתר כשיהיה לו."
+   },
+   "en": {
+    "term": "Hasagat yad (what one's means can reach)",
+    "explanation": "The rule in arakhin that a poor person gives according to his means. Nedarim do not work this way: if he lacks, he gives what he has and owes the rest when he can."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 20a:11:2",
+    "quote": "שאם אמר דמי עלי ואין ידו משגת יתן הכל לכשיוכל"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 13,
+   "anchors": [
+    "דמלוה כתובה בתורה"
+   ],
+   "he": {
+    "term": "מלוה הכתובה בתורה",
+    "explanation": "חוב שהתורה עצמה קבעה, כמו ערכין. שאלת הגמרא היא אם חוב כזה נגבה מן היורשים כמו חוב בשטר, והתשובה היא שמדובר כשעמד בדין."
+   },
+   "en": {
+    "term": "A loan 'written in the Torah'",
+    "explanation": "A debt the Torah itself fixed, such as arakhin. The Gemara asks whether such a debt is collected from heirs like a loan in a document; the answer is that the case is where he stood before the court."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 20a:7",
+    "quote": "דכיון שאמר ערכי עלי כבר כתוב בתורה כמה צריך ליתן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 14,
+   "anchors": [
+    "כשעמד בדין"
+   ],
+   "he": {
+    "term": "עמד בדין",
+    "explanation": "שהנידר או הנודר הובא לפני בית דין וחייבוהו לפני מותו. במקרה כזה החיוב כבר חל והיורשים נותנים."
+   },
+   "en": {
+    "term": "He stood before the court (amad badin)",
+    "explanation": "That the one vowed or vowing was brought before the court and obligated before he died. In such a case the obligation has already taken hold and the heirs pay."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 20a:14:2",
+    "quote": "וחייבוהו קודם מותו דה\"ל כמלוה בשטר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 21,
+   "anchors": [
+    "דבר שהנשמה תלויה בו"
+   ],
+   "he": {
+    "term": "דבר שהנשמה תלויה בו",
+    "explanation": "אבר שאם ינטל — החיים תלויים בו. האומר את ערכו נותן ערך כולו; הגמרא מרחיבת ל״מן הארכובה ולמעלה״."
+   },
+   "en": {
+    "term": "A thing on which life depends",
+    "explanation": "A limb whose removal threatens life. One who says its erech gives the erech of the whole person; the Gemara extends this to 'from the knee upward'."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 20a:14",
+    "quote": "שאם אמר ערך רגלי עלי מן הארכובה ולמעלה נותן ערך כולו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 27,
+   "anchors": [
+    "אין אדם מוציא דבריו לבטלה"
+   ],
+   "he": {
+    "term": "אין אדם מוציא דבריו לבטלה",
+    "explanation": "עקרון שרבי מאיר סובר: אדם שאמר ״ערך כלי״ התכוון לדמים, ולכן נותן דמיו. חכמים בברייתא אינם מקבלים זאת בחצי כלי."
+   },
+   "en": {
+    "term": "A person does not utter words in vain",
+    "explanation": "R. Meir's principle: one who said 'the erech of a vessel' meant damim, and so gives its value. The Sages in the baraita do not accept this for half a vessel."
+   },
+   "source": {
+    "who": {
+     "he": "הרא״ש",
+     "en": "Rosh"
+    },
+    "ref": "Commentary of the Rosh on Nazir 9a:2",
+    "quote": "ומפרש טעמיה משום דאין אדם מוציא דבריו לבטלה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 8,
+   "anchors": [
+    "אין אדם מקדיש דבר שלא בא לעולם"
+   ],
+   "he": {
+    "term": "אין אדם מקדיש דבר שלא בא לעולם",
+    "explanation": "הכלל שאין הקדש חל על דבר שעדיין אינו קיים. כאן הוא קשה על ״לכשיבואו דמיו יקדשו״, והגמרא מתרצת שכך סובר ר״מ."
+   },
+   "en": {
+    "term": "A person cannot sanctify what has not come into the world",
+    "explanation": "The rule that hekdesh does not take hold on what does not yet exist. Here it challenges 'when its damim come let them be sanctified', and the Gemara answers that this is R. Meir's view."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 20b:13",
+    "quote": "והיכי קדשי הני דמים לכשיבואו"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    6
+   ],
+   "he": {
+    "title": "בעיות האומדנא ופשיטתן ממשנתנו",
+    "gemara": "הגמרא מסיימת בעיות על אומדנא של האומר ״דמי עלי״: האם די באומדן אחד כשנדר בזה אחר זה, מה הדין ב״שני דמי עלי״ בבת אחת, ואם אומדנא שנעשתה מאליה מועילה. היא פושטת בעיה אחת ממשנתנו: ״דמי עלי״ ומת — לא יתנו יורשין, שאין דמים למתים. אילו אומדנא מאליה הייתה מועילה, היו נותנים, שהרי אין אדם ששווה פחות מארבעה זוזים. לפיכך אומדנא מאליה אינה אומדנא, וצריך אומדנא לשם הנדר."
+   },
+   "en": {
+    "title": "Questions on the appraisal, resolved from our Mishna",
+    "gemara": "The Gemara closes questions on the appraisal of one who says 'damai alai': is one appraisal enough if he vowed one after another, what of 'two damim' said at once, and does an appraisal made on its own count? It resolves one from our Mishna: 'damai alai' and he died, the heirs do not pay, since there are no damim for the dead. If an incidental appraisal counted, they would pay, for every man is worth at least four zuz. So an incidental appraisal is no appraisal; one made for the vow is needed."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:1:1",
+     "quote": "פי שנים בדמים יתן",
+     "he": "רש״י מפרש את הספק הראשון: אם נדר פעמיים, יתן פעמיים דמים.",
+     "en": "Rashi explains the first question: if he vowed twice, he gives damim twice."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:3:1",
+     "quote": "בלא שום צורך אלא לשום דברים בעלמא",
+     "he": "רש״י מסביר ״אמדוהו מאליו״: אמדו אותו בלי צורך, סתם בדברים בעלמא.",
+     "en": "Rashi explains 'they appraised him on their own': without any need, merely in idle talk."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:5:1",
+     "quote": "דהא אין לך אדם שאינו שוה ד' זוזי",
+     "he": "רש״י: אין אדם ששווה פחות מארבעה זוזים, ולכן אומדנא מאליה הייתה מחייבת את היורשים.",
+     "en": "Rashi: no man is worth less than four zuz, hence an incidental appraisal would have bound the heirs."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:6:1",
+     "quote": "אלא השתא הוא דאמדינן ואנן אומדנא בעינן",
+     "he": "רש״י: ״לא נחית לאומדנא״ — לא נאמד מעולם, ורק עתה אומדים אותו, ואנו צריכים אומדנא.",
+     "en": "Rashi: 'he did not descend to appraisal' — he was never appraised, only now do we appraise, and an appraisal is what we require."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:1",
+     "quote": "אמדוהו מאליו שלא אמר דמי עלי",
+     "he": "רבינו גרשום: ״אמדוהו מאליו״ — כשלא אמר ״דמי עלי״.",
+     "en": "Rabbeinu Gershom: 'they appraised him on their own' means he did not say 'damai alai'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:4",
+     "quote": "אמדוהו מאליו נחית לאומדנא. ודקדקו בו כמה היה שוה",
+     "he": "רבינו גרשום: באמדוהו מאליו נעשתה אומדנא, ובדקו כמה היה שווה.",
+     "en": "Rabbeinu Gershom: in the incidental case an appraisal did take place, and they examined what he was worth."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:5",
+     "quote": "לא נחית מעיקרא לאומדנא גמורה הלכך לא יתנו היורשין",
+     "he": "רבינו גרשום: ב״דמי עלי״ ומת, לא ירד מעיקרא לאומדנא גמורה, ולכן היורשים אינם נותנים.",
+     "en": "Rabbeinu Gershom: with 'damai alai' and he died, he did not originally descend to a complete appraisal, so the heirs do not pay."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20a:3:1",
+     "quote": "אלא שרוצה לערבה עם שאר הבעיות",
+     "he": "התוספות: ספק זה היה יכול להישאל לבדו, אלא שרצה לערבו עם שאר הבעיות.",
+     "en": "Tosafot: this question could have been asked on its own, but he wished to mix it in with the other questions."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מראית העין",
+      "en": "Marit HaAyin"
+     },
+     "ref": "Marit HaAyin on Arakhin 20a:1",
+     "quote": "שני דמי עלי וכו'",
+     "he": "מראית העין מציין על דברי הגמרא ״שני דמי עלי״ וכותב שעיין בקונטרס שלו.",
+     "en": "Marit HaAyin notes on the Gemara's 'two damim alai' that he refers to his own pamphlet on the matter."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    7,
+    10
+   ],
+   "he": {
+    "title": "משנתנו: ״אין דמים למתים״",
+    "gemara": "המשנה: האומר ״ערכי עלי״ ומת — יתנו היורשים; ״דמי עלי״ ומת — לא יתנו, שאין דמים למתים. ב״ערך ידי/רגלי״ לא אמר כלום; ב״ערך ראשי/כבדי״ נותן ערך כולו, וזה הכלל: דבר שהנשמה תלויה בו. ״ערכו של פלוני עלי״ — יתנו היורשים אם מת הנודר או הנידר; ״דמיו״ ומת הנידר — לא יתנו.",
+    "halakha": "הרמב״ם: אם עמד בדין ומת קודם שנקצבו דמיו — אין היורשים חייבים; אם קצבו דמיו ואחר כך מת — יתנו היורשים."
+   },
+   "en": {
+    "title": "The Mishna: 'there are no damim for the dead'",
+    "gemara": "The Mishna: one who says 'my erech is upon me' and dies — the heirs pay; 'my damim' and he dies — they do not, for there are no damim for the dead. 'Erech of my hand/foot' says nothing; 'erech of my head/liver' he gives the whole erech: the rule is anything on which life depends. 'The erech of X' — the heirs pay if either dies; 'the damim of X' and X died — they do not.",
+    "halakha": "Rambam: if he stood before the court and died before his damim were set, the heirs do not pay; if his damim were set and afterwards he died, the heirs pay."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:7:2",
+     "quote": "אבל דמי עלי שאינו נודר אלא מה שישומוהו ב\"ד",
+     "he": "רש״י מיישב עם ״ונתן פדיון נפשו״ בבבא קמא: ב״דמי עלי״ הוא נודר רק מה שישומוהו בית דין, והרי לא הגיע לכך, ולכן היורשים אינם נותנים.",
+     "en": "Rashi reconciles with the Bava Kamma verse: with 'damai alai' he vows only what a court would appraise, and he never reached that, so the heirs do not pay."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20a:7:1",
+     "quote": "אבל הכא אינו נודר אלא דמים שישומוהו בב\"ד",
+     "he": "התוספות: בבבא קמא שמים אחרי מיתה מגזירת הכתוב, אבל כאן הוא נודר רק דמים שישומו בבית דין.",
+     "en": "Tosafot: in Bava Kamma one appraises after death by Scriptural decree, but here he vows only damim that a court will appraise."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:2",
+     "quote": "שאין אדם יכול לידע מאחר שמת כמה הוא שוה כשהוא חי",
+     "he": "רבינו גרשום: אחרי המוות אי אפשר לדעת כמה היה שווה בחייו.",
+     "en": "Rabbeinu Gershom: after death one cannot know what he was worth while alive."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 1:23",
+     "quote": "שֶׁעֲרָכִין קְצוּבִין מִן הַתּוֹרָה וְהַדָּמִים אֵינָן קְצוּבִין",
+     "he": "הרמב״ם: ההבדל בין ערכין לדמים — הערכין קצובים מן התורה, והדמים אינם קצובים.",
+     "en": "Rambam: the difference between arakhin and damim — arakhin are fixed by the Torah, damim are not fixed."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 1:22",
+     "quote": "וְאִם קָצְבוּ דָּמָיו וְאַחַר כָּךְ מֵת יִתְּנוּ הַיּוֹרְשִׁין",
+     "he": "הרמב״ם: אם קצבו דמיו ואחר כך מת — היורשים נותנים.",
+     "en": "Rambam: if his damim were set and he died afterwards, the heirs pay."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 20a:1",
+     "quote": "ופשוט דאפי' אם המעריך אינו מך פטור",
+     "he": "הרש״ש כותב שפשוט שאפילו אם המעריך אינו מך — פטור, ומביא את רש״י במסכת עצמה.",
+     "en": "The Rashash writes that it is simple that even if the one who vows is not poor he is exempt, and relies on Rashi earlier in the tractate."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    11,
+    12
+   ],
+   "he": {
+    "title": "חומר בנדרים מבערכין: בהמה ללא השג יד",
+    "gemara": "הברייתא: חומר בנדרים — שחלים על בהמה, חיה ועוף, ואינם נידונים בהשג יד, מה שאין כן בערכין. אחר כך מובאת חומרת הערכין: ״ערכי עלי״ ומת — יתנו יורשין, ״דמי עלי״ — לא."
+   },
+   "en": {
+    "title": "Nedarim's stringency over arakhin: animals, and no hasagat yad",
+    "gemara": "The baraita: nedarim are stricter in that they apply to animals, beasts and birds and are not subject to hasagat yad, unlike arakhin. Then comes the stringency of arakhin: 'my erech' and he died — the heirs pay; 'my damim' — they do not."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:11:1",
+     "quote": "אם אמר דמי בהמתי עלי אבל ערך אינו אלא באדם",
+     "he": "רש״י: ״על בהמה״ — כשאמר דמי בהמתי עלי, אבל ערך אינו אלא באדם.",
+     "en": "Rashi: 'on an animal' — if he said 'the damim of my animal', whereas erech applies only to a person."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:11:2",
+     "quote": "שאם אמר דמי עלי ואין ידו משגת יתן הכל לכשיוכל",
+     "he": "רש״י: אם אמר ״דמי עלי״ ואין ידו משגת, יתן הכל כשיוכל.",
+     "en": "Rashi: if he said 'damai alai' and cannot afford it, he gives all of it when he is able."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:6",
+     "quote": "אלא נותן כל מה שיש לו וחוזר ונותן כשיהא לו",
+     "he": "רבינו גרשום: אינו נידון בהשג יד, אלא נותן כל מה שיש לו וחוזר ונותן כשיהיה לו.",
+     "en": "Rabbeinu Gershom: he is not judged by hasagat yad; he gives all he has and gives again when he has more."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20a:11:1",
+     "quote": "אבל הכא דאיכא רבותא דמחמיר טפי בנדרים מבערכין",
+     "he": "התוספות מתקשים למה לא שאלו ״זה חומר ותו לא״, ומתרצים שכאן יש חידוש בחומרת נדרים על ערכין ולכן התנא שייר.",
+     "en": "Tosafot ask why the Gemara did not object 'only this one stringency?', and answer that here there is a novelty in nedarim being stricter than arakhin, so the tanna omitted others."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20a:11:2",
+     "quote": "דאיכא חד מיעוטא דכתיב יעריכנו הכהן גבי ערכין",
+     "he": "התוספות: על הקושיה שדמים הוקשו לערכין לענין השג יד, יש מיעוט אחד בערכין — ״יעריכנו הכהן״.",
+     "en": "Tosafot: to the objection that damim were compared to arakhin for hasagat yad, there is one limiting expression for arakhin — 'the Kohen shall assess him'."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "a",
+   "lines": [
+    13,
+    15
+   ],
+   "he": {
+    "title": "מלוה על פה, מלוה הכתובה בתורה ו״עמד בדין״",
+    "gemara": "הגמרא שואלת: ״ערכי עלי״ ומת — יתנו יורשין, שמע מינה מלוה על פה גובה מן היורשים. מתרצת: מלוה הכתובה בתורה. ושוב: האם מלוה הכתובה בתורה ככתובה בשטר דמיא? מתרצת: כשעמד בדין. ב״דמי עלי״ שעמד בדין, מדוע אין היורשים נותנים? מחוסר אומדנא; ב״ערכי עלי״ לא חסר כלום.",
+    "halakha": "הרמב״ם: האומר ״ערכי עלי״ ומת קודם שיעמוד בדין — אין היורשים חייבים; עמד בדין ומת — יתנו היורשין."
+   },
+   "en": {
+    "title": "An oral loan, a loan 'written in the Torah', and 'he stood before the court'",
+    "gemara": "The Gemara asks: 'my erech' and he died — the heirs pay; from this, an oral loan is collected from heirs? It answers: a loan written in the Torah. Then: is a loan written in the Torah like one written in a document? It answers: here he had stood before the court. With 'damai alai' where he stood before the court, why do the heirs not pay? The appraisal is missing; with 'my erech' nothing is missing.",
+    "halakha": "Rambam: one who said 'my erech' and died before standing before the court — the heirs are not liable; if he stood before the court and died, the heirs pay."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:13:1",
+     "quote": "ופלוגתא היא בכמה דוכתי",
+     "he": "רש״י על ״מלוה על פה״: זו מחלוקת בכמה מקומות.",
+     "en": "Rashi on 'an oral loan': this is disputed in several places."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:14:1",
+     "quote": "ופלוגתא היא במס' בכורות בפ' יש בכור לנחלה",
+     "he": "רש״י על ״מלוה הכתובה בתורה״: זו מחלוקת במסכת בכורות בפרק ״יש בכור לנחלה״.",
+     "en": "Rashi on 'a loan written in the Torah': this is disputed in Bekhorot, chapter 'Yesh Bekhor'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:14:2",
+     "quote": "וחייבוהו קודם מותו דה\"ל כמלוה בשטר",
+     "he": "רש״י: ״כשעמד בדין״ — חייבוהו קודם מותו, והרי זה כמלוה בשטר.",
+     "en": "Rashi: 'he stood before the court' — they obligated him before his death, so it is like a loan with a document."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:15:2",
+     "quote": "שחייבוהו לשלם ולא הספיקו לאומדו עד שמת",
+     "he": "רש״י: ״מחסרא אומדנא״ — חייבוהו לשלם ולא הספיקו לאומדו עד שמת.",
+     "en": "Rashi: 'the appraisal is missing' — they obligated him to pay but did not manage to appraise him before he died."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:7",
+     "quote": "דכיון שאמר ערכי עלי כבר כתוב בתורה כמה צריך ליתן",
+     "he": "רבינו גרשום: כיון שאמר ״ערכי עלי״ כבר כתוב בתורה כמה צריך ליתן.",
+     "en": "Rabbeinu Gershom: once he said 'my erech', the Torah has already written how much he must give."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:9",
+     "quote": "בשעמד בדין ולא אמדוהו ומת ולא אמר כלום",
+     "he": "רבינו גרשום: ״מחוסר אומדנא״ — שעמד בדין ולא אמדוהו ומת, ולא אמר כלום.",
+     "en": "Rabbeinu Gershom: 'the appraisal is missing' — he stood before the court, was not appraised and died, and he has said nothing."
+    },
+    {
+     "who": {
+      "he": "מגדל עוז",
+      "en": "Migdal Oz"
+     },
+     "ref": "Migdal Oz on Mishneh Torah, Appraisals and Devoted Property 1:21:1",
+     "quote": "ומהדרינן הכא במאי עסקינן בשעמד בדין ואסמכיה אקרא כדאיתא בספרא",
+     "he": "מגדל עוז מביא את סוגיתנו: הגמרא מתרצת ״בשעמד בדין״ ומסמיכה על הפסוק, כמו בספרא.",
+     "en": "Migdal Oz cites our sugya: the Gemara answers 'he stood before the court' and rests it on the verse, as in the Sifra."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Kiddushin 13b:4",
+     "quote": "ערכין ונזקין אע\"פ שאינן חובה עליו אלא ממעשה עצמו",
+     "he": "הרשב״א מסביר מדוע ערכין נחשבים ״כתובה בתורה״: אף שאינם חובה עליו אלא ממעשה עצמו, התורה חייבתם.",
+     "en": "Rashba explains why arakhin count as 'written in the Torah': though they are not an obligation on him except from his own act, the Torah itself obligated them."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 1:21",
+     "quote": "עָמַד בַּדִּין וּמֵת יִתְּנוּ הַיּוֹרְשִׁין",
+     "he": "הרמב״ם: עמד בדין ומת — יתנו היורשים.",
+     "en": "Rambam: if he stood before the court and died, the heirs give."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 20a:1",
+     "quote": "והרמב\"ם בחבורו בפ\"א מה\"ע הכ\"א הצריך ג\"כ העמדה בדין אבל מטעם אחר",
+     "he": "הרש״ש: גם הרמב״ם בחיבורו (ערכין א:כא) דורש העמדה בדין, אך מטעם אחר.",
+     "en": "The Rashash: the Rambam in his Yad (Arakhin 1:21) also requires standing before the court, but for a different reason."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    16,
+    19
+   ],
+   "he": {
+    "title": "״ערך ידי ורגלי״ ו״ערך כלי״: רב גידל אמר רב",
+    "gemara": "רב גידל אמר רב: במשנה ״ערך ידי ורגלי״ — נותן דמיה. אך המשנה אומרת ״לא אמר כלום״; מתרצים: לרבנן לא אמר כלום, ולרבי מאיר נותן דמיה. ומקשים: הרי אמר זאת פעם אחת בערך כלי. מתרצים: כאן צריך לומר, כי ייתכן שיטעה וסבר שיש ״ערך ידי״ כמו ״ערך ראשי״, ולא אמר דמים.",
+    "halakha": "הרמב״ם: האומר ״ערך ידי, עיני או רגלי עלי״ — לא אמר כלום."
+   },
+   "en": {
+    "title": "'Erech of my hand/foot' and 'erech of a vessel': Rav Gidel in the name of Rav",
+    "gemara": "Rav Gidel in the name of Rav: in the Mishna's 'erech of my hand/foot' he gives its damim. But the Mishna says 'he said nothing'; answer: he said nothing according to the Rabbanan, and gives damim according to R. Meir. The Gemara objects that Rav already said this regarding 'the erech of this vessel'. It answers: here it must be stated, since he might have erred, thinking there is an 'erech of my hand' like 'erech of my head', and not meant damim.",
+    "halakha": "Rambam: one who says 'the erech of my hand, my eye or my foot is upon me' — says nothing."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:17:1",
+     "quote": "דאמרי בפ\"ק (לעיל ערכין ה.) אדם מוציא דבריו לבטלה",
+     "he": "רש״י: ״לא אמר כלום לרבנן״ — כי הם סבורים שאדם מוציא דבריו לבטלה.",
+     "en": "Rashi: 'he said nothing according to the Rabbanan' — because they hold a person may say words in vain."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:17:2",
+     "quote": "ואוקימנא בפ\"ק דאליבא דר\"מ אמרה",
+     "he": "רש״י: ״נותן דמיו״ — כבר העמדנו בפרק ראשון שרב אמרה לפי רבי מאיר.",
+     "en": "Rashi: 'he gives its damim' — we established in the first chapter that Rav said it according to R. Meir."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:19:1",
+     "quote": "והלכך לא ליתיב דמי קמ\"ל",
+     "he": "רש״י: ״אבל דמי לא קאמר״ — ולכן אפשר היה לומר שלא יתן דמים, וקא משמע לן.",
+     "en": "Rashi: 'but he did not say damim' — therefore one might say he need not give damim; hence the novelty."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:11",
+     "quote": "וידוע שאין ערך ליד וגמר ואמר לשום דמים ונותן דמיה",
+     "he": "רבינו גרשום: ר׳ מאיר סובר שאין אדם מוציא דבריו לבטלה, ויודע שאין ערך ליד, וגמר ואמר לשום דמים, ולכן נותן דמיה.",
+     "en": "Rabbeinu Gershom: R. Meir holds a person does not utter words in vain; he knows there is no erech for a hand and meant it as damim, so he gives its damim."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:12",
+     "quote": "לר\"מ דאמר בפירקין קמא המעריך פחות מבן חודש ר\"מ אומר נותן דמיו",
+     "he": "רבינו גרשום: לרבי מאיר, שאמר בפרק ראשון שהמעריך פחות מבן חודש נותן דמיו.",
+     "en": "Rabbeinu Gershom: according to R. Meir, who said in the first chapter that one who vows the erech of a child under a month gives his damim."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:13",
+     "quote": "לשום דמים לא מתכוין ולא ליתן דמיה קמ\"ל",
+     "he": "רבינו גרשום: כאן לא התכוון לשום דמים ולא ליתן דמיה, וזה החידוש.",
+     "en": "Rabbeinu Gershom: here he did not intend damim or to give its value, and that is the novelty."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Gittin 39a:1:1",
+     "quote": "ומפרש לר\"מ אליבא דר\"מ קאמר וליה לא סבירא ליה",
+     "he": "התוספות בגיטין: מה שאמר רב ״נותן דמיה״ — מפורש שאמרו לדעת ר״מ, ואילו הוא עצמו אינו סובר כך.",
+     "en": "Tosafot in Gittin: what Rav said 'he gives its damim' is explained as said according to R. Meir, while he himself does not hold so."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 2:1",
+     "quote": "אוֹ שֶׁאָמַר עֵרֶךְ יָד זֶה אוֹ עֵינוֹ עָלַי לֹא אָמַר כְּלוּם",
+     "he": "הרמב״ם פוסק: האומר ״ערך יד זה או עינו עלי״ — לא אמר כלום.",
+     "en": "Rambam rules: one who says 'the erech of this hand or its eye is upon me' — says nothing."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "a",
+   "lines": [
+    20,
+    26
+   ],
+   "he": {
+    "title": "דבר שהנשמה תלויה בו וחצי ערך",
+    "gemara": "״ערך ראשי״ ו״ערך כבידי״ — נותן ערך כולו, כי כתוב ״נפשות״. הכלל ״דבר שהנשמה תלויה בו״ בא לרבות ״מן הארכובה ולמעלה״. ״חצי ערכי״ — חצי ערכו; רבי יוסי ברבי יהודה: לוקה ונותן ערך שלם, וגזירה ״חצי ערכו״ אטו ״ערך חציו״. ״דמי חציי״ — נותן דמי כולו, כי כתוב ״נדר בערכך נפשות״.",
+    "halakha": "הרמב״ם: ״חצי ערכי עלי״ נותן חצי ערכו, ״ערך חציי עלי״ נותן ערך כולו; ״חצי דמי עלי״ חצי דמיו, ״דמי חציי״ דמי כולו."
+   },
+   "en": {
+    "title": "A thing on which life depends, and half an erech",
+    "gemara": "'Erech of my head' and 'of my liver' — he gives the whole erech, since the verse says 'nefashot'. The rule 'a thing on which life depends' includes 'from the knee upward'. 'Half my erech' — half his erech; R. Yose b. R. Yehuda: he is lashed and gives a full erech, a decree 'half his erech' because of 'erech of his half'. 'Damim of my half' — he gives the damim of the whole, for it is written 'a vow by your erech, nefashot'.",
+    "halakha": "Rambam: 'half my erech' gives half his erech, 'erech of my half' gives the whole erech; 'half my damim' half his damim, 'damim of my half' the damim of the whole."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:8:1",
+     "quote": "בערכך נפשות כתיב",
+     "he": "רש״י: ״נותן ערך כולו״ — כי ״בערכך נפשות״ כתיב.",
+     "en": "Rashi: 'he gives the whole erech' — because it is written 'in your valuation, souls'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:9:1",
+     "quote": "הוי כערך ראשי וערך כבידי דהוי דבר שהנשמה תלויה בו",
+     "he": "רש״י: ״ערך חציי עלי״ הוא כמו ערך ראשי וערך כבידי, דבר שהנשמה תלויה בו.",
+     "en": "Rashi: 'erech of my half' is like 'erech of my head' and 'of my liver', a thing on which life depends."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:9:2",
+     "quote": "הקשתה דמים לערכין לידון בכבודו",
+     "he": "רש״י: ״דמי חציי״ — כי הוקשו דמים לערכין, והדמים נידונים בכבודו.",
+     "en": "Rashi: 'damim of my half' — because damim were compared to arakhin, and damim are judged by his honor."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:25:1",
+     "quote": "הוקשו נדרים לערכין",
+     "he": "רש״י: ״נדר בערכך״ — הוקשו נדרים לערכין.",
+     "en": "Rashi: 'a vow by your erech' — vows were compared to arakhin."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:14",
+     "quote": "שאם אמר ערך רגלי עלי מן הארכובה ולמעלה נותן ערך כולו",
+     "he": "רבינו גרשום: ״לאתויי מן הארכובה ולמעלה״ — אם אמר ״ערך רגלי עלי״ מן הארכובה ולמעלה, נותן ערך כולו.",
+     "en": "Rabbeinu Gershom: 'to include from the knee upward' — if he said 'the erech of my foot' from the knee upward, he gives the whole erech."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:15",
+     "quote": "כל שישנו בערכין ישנו בדמים דהיינו נדר",
+     "he": "רבינו גרשום: כל שישנו בערכין ישנו בדמים, דהיינו נדר.",
+     "en": "Rabbeinu Gershom: whatever is in arakhin is in damim, which is nedarim."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20a:26:1",
+     "quote": "וא\"ת אמאי נקט מן הארכובה ולמעלה טפי מכל שאר י\"ח טריפות",
+     "he": "התוספות שואלים למה נאמר ״מן הארכובה ולמעלה״ דווקא ולא שאר שמונה עשרה טריפות.",
+     "en": "Tosafot ask why 'from the knee upward' is specified over any of the other eighteen terefot."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20a:26:1",
+     "quote": "לאפוקי דר\"ש דאמר (חולין דף מב:) יכולה היא ליכוות ולחיות",
+     "he": "התוספות מתרצים: יש בזה חידוש, לאפוקי מרבי שמעון שאומר שיכולה להיכוות ולחיות.",
+     "en": "Tosafot answer: there is novelty here, to exclude R. Shimon who says it can be cauterized and live."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 2:2",
+     "quote": "שֶׁאִי אֶפְשָׁר שֶׁיִּנָּטֵל חֶצְיוֹ וְיִחְיֶה",
+     "he": "הרמב״ם: ״ערך חציי״ נותן ערך כולו, שאי אפשר שייטל חציו ויחיה.",
+     "en": "Rambam: 'erech of my half' gives the whole erech, since it is impossible for half to be removed and he live."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 2:4",
+     "quote": "וְכֵן הָאוֹמֵר דְּמֵי חֶצְיִי עָלַי נוֹתֵן דְּמֵי כֻּלּוֹ",
+     "he": "הרמב״ם: האומר ״דמי חציי עלי״ נותן דמי כולו.",
+     "en": "Rambam: one who says 'the damim of my half' gives the damim of the whole."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "a",
+   "lines": [
+    27,
+    30
+   ],
+   "he": {
+    "title": "המעריך חצי ערך כלי: רבי מאיר וחכמים",
+    "gemara": "ברייתא: המעריך חצי ערך כלי — ר״מ: נותן דמיו; חכמים: לא אמר כלום. רבא חלש ואביי והרבנן שואלים: ר״מ סובר שאין אדם מוציא דבריו לבטלה, אך חכמים — אם כן גם כולו; ואם לא, גם חציו. עונים: חכמים סוברים כר״מ וגם כרבי שמעון — כולו דרכו להתנדב, פלגיה אין דרכו."
+   },
+   "en": {
+    "title": "One who vows half the erech of a vessel: R. Meir and the Sages",
+    "gemara": "A baraita: one who vows half the erech of a vessel — R. Meir: he gives its damim; the Sages: he said nothing. Rava was ill and Abaye and the rabbis asked: R. Meir holds a person does not utter words in vain; but the Sages — if so, even a whole vessel; if not, even a half. Answer: the Sages here hold like R. Meir and also like R. Shimon — a whole is a normal way to donate, a half is not."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:27:1",
+     "quote": "ואשמועינן בחציו וכ\"ש בכולו",
+     "he": "רש״י: ״ל״ש כולו ול״ש חציו״ — משמיענו בחציו וכל שכן בכולו, שאף שאין דרך להתנדב חצי דמי כלי, בכל זאת נותן.",
+     "en": "Rashi: 'whether whole or half' — it teaches about half and all the more so whole: even though donating half the value of a vessel is not the norm, he still gives."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:29:1",
+     "quote": "ומש\"ה לא פליג בכולו",
+     "he": "רש״י: ״סברי לה כר״מ״ — ולכן אינם חולקים בכולו.",
+     "en": "Rashi: 'they hold like R. Meir' — and therefore do not dispute on a whole vessel."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:30:1",
+     "quote": "ר\"ש פוטר האומר הרי עלי מנחה מן השעורין",
+     "he": "רש״י על ר׳ שמעון: הוא פוטר את האומר ״הרי עלי מנחה מן השעורין״ (מנחות קג.).",
+     "en": "Rashi on R. Shimon: he exempts one who says 'I take upon me a minchah of barley' (Menachot 103a)."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:16",
+     "quote": "כשהעריך חצי כלי אבל העריך כלי שלם נותן את דמיו",
+     "he": "רבינו גרשום: חכמים אומרים לא אמר כלום כשהעריך חצי כלי, אבל כשהעריך כלי שלם נותן דמיו.",
+     "en": "Rabbeinu Gershom: the Sages say he said nothing when he vowed half a vessel, but if he vowed a whole vessel he gives its damim."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:17",
+     "quote": "פלגיה לאו אורחא לאינדובי הלכך לא אמר כלום דסבר לה כר' שמעון",
+     "he": "רבינו גרשום: חציו אין דרכו להתנדב, ולכן לא אמר כלום, שסובר כרבי שמעון.",
+     "en": "Rabbeinu Gershom: half is not the way of donating, so he said nothing, since he holds like R. Shimon."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20a:27:1",
+     "quote": "לכך נראה לר\"י דה\"ג המעריך ערך חצי כלי",
+     "he": "התוספות: לדעת ר״י הנוסח הוא ״המעריך ערך חצי כלי״, ולכן ״פלגיה לאו אורחיה לאתנדובי״ — כי חצי כלי אין שוה כלום.",
+     "en": "Tosafot: R. Yitzchak's version reads 'one who vows the erech of half a vessel', hence 'half is not the way to donate' — a half vessel is worth nothing."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Nazir 9a:2:1",
+     "quote": "אדם יודע שאין ערך לכלי וגמר ואמר לשם דמים ונותן דמי הכלי להקדש",
+     "he": "התוספות בנזיר: לדעת ר״מ אדם יודע שאין ערך לכלי וגמר ואמר לשם דמים, ונותן דמי הכלי להקדש.",
+     "en": "Tosafot in Nazir: according to R. Meir a person knows there is no erech for a vessel and meant it as damim, and gives the vessel's value to the Temple."
+    },
+    {
+     "who": {
+      "he": "הרא״ש",
+      "en": "Rosh"
+     },
+     "ref": "Commentary of the Rosh on Nazir 9a:2",
+     "quote": "ומפרש טעמיה משום דאין אדם מוציא דבריו לבטלה",
+     "he": "הרא״ש בנזיר: ר״מ מפרש טעמו משום שאין אדם מוציא דבריו לבטלה.",
+     "en": "The Rosh in Nazir: R. Meir's reason is explained as 'a person does not utter his words in vain'."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Arakhin 20a:2",
+     "quote": "דמאי פריך הש\"ס אימא דלרבותא דר' מאיר נקט בחצי",
+     "he": "הפתח עינים מביא קושיה בשם חזון נחום: מה מקשה הש״ס — אולי נקט חצי לרבותא של ר׳ מאיר.",
+     "en": "Petach Einayim cites a question from Chazon Nachum: what does the Gemara ask — perhaps it mentioned 'half' to stress R. Meir's novelty."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    31,
+    1
+   ],
+   "he": {
+    "title": "״ערכו של פלוני״: מאי ניהו, שעמד בדין",
+    "gemara": "המשנה האחרונה: ״ערכו של פלוני עלי״ ומת הנודר — מאי ניהו? שעמד בדין, והיינו הך. הגמרא מתרצת שהסיפא (דמיו של פלוני) צריכה לה. ובעמוד ב׳: אפשר לומר שכיון שלא אמדוהו לא השתעבדו נכסים, ומשמיע לנו שכיון שעמד בדין — נשתעבדו, והאומדנא רק גילוי מילתא."
+   },
+   "en": {
+    "title": "'The erech of X': what is it — he stood before the court",
+    "gemara": "The last clause of the Mishna: 'the erech of X is upon me' and the one who vowed died — what is it? That he stood before the court; this is the same as before. The Gemara answers that the latter clause (the damim of X) needed to be taught. And on amud b: one might say that since he was not appraised, the property was not bound; it teaches that once he stood before the court the property was bound, and the appraisal is merely a revealing of the matter."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20a:31:1",
+     "quote": "היכי מיתוקמא בע\"כ כשעמד בדין קודם מותו",
+     "he": "רש״י: ״מאי ניהו״ — המשנה שאומרת יתנו היורשים מתוקמת בהכרח כשעמד בדין קודם מותו.",
+     "en": "Rashi: 'what is it' — the Mishna saying the heirs pay is perforce established where he stood before the court before he died."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20a:18",
+     "quote": "אמאי יתנו היורשין בשעמד בדין המעריך קודם שמת",
+     "he": "רבינו גרשום: מדוע יתנו היורשין — הרי זה בשעמד בדין המעריך קודם שמת.",
+     "en": "Rabbeinu Gershom: why do the heirs pay — it is where the one making the vow stood before the court before he died."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:1:1",
+     "quote": "הואיל ולא אמדו נידר בחיי נודר לא אשתעבדו נכסי דיתמי",
+     "he": "רש״י בעמוד ב׳: אולי נאמר שהואיל ולא אמדו את הנידר בחיי הנודר, לא השתעבדו נכסי היתומים.",
+     "en": "Rashi on amud b: one might say that since the subject was not appraised in the lifetime of the one vowing, the orphans' property was not bound."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:1:2",
+     "quote": "לגלות מהו חייב והואיל ונידר קיים אמדינן ליה",
+     "he": "רש״י: ״גלויי מילתא בעלמא״ — לגלות כמה הוא חייב, והואיל והנידר קיים, אומדים אותו.",
+     "en": "Rashi: 'merely a revealing' — to reveal what he owes, and since the subject is alive, we appraise him."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20b:2",
+     "quote": "ואומדנא גלוי מלתא בעלמא הוא דכל אדם יכול לאומדו אפילו אינו ב\"ד",
+     "he": "רבינו גרשום: האומדנא גילוי מילתא בעלמא, וכל אדם יכול לאומדו אפילו שאינו בית דין.",
+     "en": "Rabbeinu Gershom: the appraisal is merely a revealing, and any person may appraise him, even one who is not a court."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 20b:1",
+     "quote": "רש\"י ד\"ה מהו דתימא. דעמד בדין נודר כו'. כצ\"ל",
+     "he": "הרש״ש מתקן את גרסת רש״י ״מהו דתימא״: ״דעמד בדין נודר״.",
+     "en": "The Rashash emends Rashi's text at 'mahu detima': 'that the one who vowed stood before the court'."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    2,
+    7
+   ],
+   "he": {
+    "title": "״שור זה עולה״ מול ״שור זה עלי עולה״",
+    "gemara": "המשנה: ״שור זה עולה״ ו״בית זה קרבן״ ומת השור ונפל הבית — פטור; ״עלי״ — חייב. רבי חייא בר רב: לא שנו אלא באמר ״דמי שור זה עלי״; אבל ״שור זה עלי עולה״ — כיון שאמר ״זה״ ומת, אינו חייב באחריותו, ״עלי להביאו קאמר״. מקשים מברייתא ואומרים שגם שם ״דמי״, וגם ברישא וסיפא ״דמי״: ברישא ״יקדש השור לדמיו״, ובסיפא ״לכשיבואו דמיו יקדשו״.",
+    "halakha": "הרמב״ם: האומר ״דמי שור זה עלי עולה״ ומת השור — חייב לשלם; האומר ״הרי עלי עולה על מנת שלא אתחייב באחריותה״ — אינו חייב באחריותה."
+   },
+   "en": {
+    "title": "'This ox is an olah' versus 'this ox is upon me as an olah'",
+    "gemara": "The Mishna: 'this ox is an olah' and 'this house is a korban' and the ox died and the house fell — exempt; 'upon me' — liable. R. Chiyya bar Rav: this was taught only where he said 'the damim of this ox are upon me'; but if he said 'this ox is upon me as an olah', since he said 'this' and it died, he is not liable for its safety — 'upon me to bring it' is what he meant. An objection from a baraita is answered: there too he said 'damim'; both the first and last clauses of the baraita say 'damim': the first, 'let the ox be sanctified for its value'; the last, 'when its damim come, let them be sanctified'.",
+    "halakha": "Rambam: one who says 'the damim of this ox are upon me as an olah' and the ox died — is liable to pay; one who says 'I take it upon me as an olah on condition that I not be responsible' is not responsible."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:3:1",
+     "quote": "אלא דאמר דמי עלי דאם אבד השור הדמים לא אבדו",
+     "he": "רש״י: חייב לשלם רק כשאמר ״דמי עלי״, כי אם אבד השור — הדמים לא אבדו.",
+     "en": "Rashi: he pays only if he said 'damim alai', for if the ox is lost, the damim are not lost."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:3:2",
+     "quote": "לטרוח עד שיתקרב",
+     "he": "רש״י: ״עלי להביאו״ — לטרוח עד שיתקרב.",
+     "en": "Rashi: 'upon me to bring it' — to toil until it is offered."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:5:1",
+     "quote": "ועלי אטורח הבאה קאי",
+     "he": "רש״י: כשאמר ״זה״ — ״עלי״ קאי על טורח ההבאה, ולא על אחריות.",
+     "en": "Rashi: when he says 'this', 'alai' refers to the toil of bringing, not to responsibility."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:6:3",
+     "quote": "אם נמכר השור וקדשו הדמים ואבדו חייב באחריותו",
+     "he": "רש״י: ״חייב באחריות דמיו״ — אם נמכר השור וקדשו הדמים ואבדו, חייב באחריותו.",
+     "en": "Rashi: 'liable for the safety of its damim' — if the ox was sold and its damim became sacred and were lost, he is liable."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:7:2",
+     "quote": "נמצא שלא הקדיש כלום",
+     "he": "רש״י: בסיפא ״לכשיבואו דמיו יקדשו״ — כיון שמת השור ולא בא לכלל דמים, נמצא שלא הקדיש כלום.",
+     "en": "Rashi: in the last clause 'when its damim come' — since the ox died and never reached damim, he has sanctified nothing."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20b:4",
+     "quote": "שהרי אמר זה ולא קבל עליו אחריותו",
+     "he": "רבינו גרשום: פטור מלשלם, שהרי אמר ״זה״ ולא קיבל עליו אחריותו.",
+     "en": "Rabbeinu Gershom: exempt from paying, for he said 'this' and did not accept responsibility."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20b:5",
+     "quote": "קיבל עליו אחריותו וחייב לשלם",
+     "he": "רבינו גרשום: באמר ״עלי״ — קיבל עליו אחריותו וחייב לשלם.",
+     "en": "Rabbeinu Gershom: if he said 'alai', he accepted responsibility and is liable to pay."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20b:11",
+     "quote": "וכיון דאמר לדמיו היינו דאמר מת או נגנב חייב באחריותו",
+     "he": "רבינו גרשום: ברישא, כיון שאמר ״יקדש השור״ השור קדוש, וכיון שאמר ״לדמיו״ — מת או נגנב חייב באחריותו.",
+     "en": "Rabbeinu Gershom: in the first clause, since he said 'let the ox be sanctified' it is sacred, and since he said 'for its damim' — if it died or was stolen he is liable for it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20b:12",
+     "quote": "כיון דלא אמר יקדש השור לפיכך לא קדש ואין חייב באחריותו",
+     "he": "רבינו גרשום: בסיפא, כיון שלא אמר ״יקדש השור״ — לא קדש, ואין חייב באחריותו.",
+     "en": "Rabbeinu Gershom: in the last clause, since he did not say 'let the ox be sanctified', it is not sacred and he is not liable for it."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20b:3:1",
+     "quote": "ואור\"י דכולה מתני' בין רישא בין סיפא מיירי דאמר דמי",
+     "he": "התוספות: ר״י מפרש שכל המשנה, רישא וסיפא, עוסקת כשאמר ״דמי״.",
+     "en": "Tosafot: R. Yitzchak explains that the whole Mishna, first and last clause, deals with one who said 'damim'."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20b:4:1",
+     "quote": "אלמא לא אמרינן עלי להביאו קאמר",
+     "he": "התוספות על הברייתא: הרי לא אמרו ״עלי להביאו קאמר״, וקשיא לרבי חייא, והוא משנה בשביל דמי.",
+     "en": "Tosafot on the baraita: evidently we do not say 'upon me to bring it', which challenges R. Chiyya, and the answer is that it speaks of 'damim'."
+    },
+    {
+     "who": {
+      "he": "הראב״ד",
+      "en": "Ra'avad"
+     },
+     "ref": "Hasagot HaRa'avad Gittin 21a:1",
+     "quote": "ובבהמה טהורה אינו כן שאם אמר שור זה יקדש דמיו הוא עצמו קדוש ומועלין בו",
+     "he": "הראב״ד: בבהמה טהורה, אם אמר ״שור זה יקדש דמיו״ — הוא עצמו קדוש ומועלין בו, והביא את סוגיתנו.",
+     "en": "Ra'avad: with a kosher animal, if he said 'this ox, let its value be sanctified', the animal itself is sacred and me'ilah applies, citing our sugya."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 14:6",
+     "quote": "הָאוֹמֵר דְּמֵי שׁוֹר זֶה עָלַי עוֹלָה וּדְמֵי בַּיִת זֶה עָלַי קָרְבָּן וּמֵת הַשּׁוֹר וְנָפַל הַבַּיִת חַיָּב לְשַׁלֵּם",
+     "he": "הרמב״ם פוסק: האומר ״דמי שור זה עלי עולה ודמי בית זה עלי קרבן״ ומת השור ונפל הבית — חייב לשלם.",
+     "en": "Rambam rules: one who says 'the damim of this ox are upon me as an olah, and of this house as a korban', and the ox died and the house fell — is liable to pay."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 14:5",
+     "quote": "שֶׁהַנּוֹדֵר אִם הִפְרִישׁ קָרְבָּנוֹ וְאָבַד אוֹ נִגְנַב חַיָּב בְּאַחֲרָיוּתוֹ",
+     "he": "הרמב״ם בהבדל נדרים לנדבות: הנודר שהפריש קרבנו ואבד או נגנב — חייב באחריותו.",
+     "en": "Rambam on the difference between vows and freewill offerings: one who vowed and set aside his offering which was lost or stolen is liable for it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Bava Kamma 76b:1",
+     "quote": "משמע להדיא דשור זה עולה ובית זה ונפל שווין לגמרי",
+     "he": "הפני יהושע: מדברי התוספות בערכין משמע להדיא ש״שור זה עולה״ ו״בית זה״ שווים לגמרי.",
+     "en": "Penei Yehoshua: from Tosafot in Arakhin it is explicit that 'this ox' and 'this house' are exactly alike."
+    },
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Sacrificial Procedure 14:6:1",
+     "quote": "אבל באומר שור זה עלי עולה ומת פטור",
+     "he": "ההר המוריה על דברי הרמב״ם: ״חייב לשלם״ כך בערכין כ׳ ב׳, אבל באומר ״שור זה עלי עולה״ ומת — פטור.",
+     "en": "Har HaMoriyah on the Rambam: 'is liable to pay' follows Arakhin 20b, but one who says 'this ox is upon me as an olah' and it died is exempt."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 20b:2",
+     "quote": "גמרא דקתני סיפא דמי שור זה עלי עולה השור חולין",
+     "he": "הרש״ש מתקן את הגרסה בגמרא: ״דקתני סיפא דמי שור זה עלי עולה השור חולין״, וכן בתוספות ד״ה והא.",
+     "en": "The Rashash corrects the Gemara's text: 'which the last clause teaches: the damim of this ox are upon me as an olah, the ox is chullin', and so in Tosafot s.v. veha."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    8,
+    9
+   ],
+   "he": {
+    "title": "״אין אדם מקדיש דבר שלא בא לעולם״: כמאן",
+    "gemara": "הגמרא שואלת על הקדש ״לכשיבואו דמיו״: הרי אין אדם מקדיש דבר שלא בא לעולם! אמר רב יהודה אמר רב: הא מני — רבי מאיר, שאמר אדם מקדיש דבר שלא בא לעולם. איכא דאמרי: רב פפא לאביי, או רמי בר חמא לרב חסדא: כמאן? כר״מ. אמר לו: ואלא כמאן?"
+   },
+   "en": {
+    "title": "'A person cannot sanctify what has not yet come into the world': according to whom",
+    "gemara": "The Gemara asks about sanctifying 'when its damim come': a person cannot sanctify what has not yet come into the world! Rav Yehuda in the name of Rav: who is this? R. Meir, who said a person can sanctify what has not yet come into the world. Some say it was Rav Pappa to Abaye, or Rami bar Chama to Rav Chisda: like whom? Like R. Meir. He said: then like whom?"
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20b:13",
+     "quote": "והיכי קדשי הני דמים לכשיבואו",
+     "he": "רבינו גרשום: איך קדושים הדמים ״לכשיבואו״, הרי אין אדם מקדיש דבר שלא בא לעולם.",
+     "en": "Rabbeinu Gershom: how are these damim sanctified 'when they come', given that a person cannot sanctify what has not come into the world."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20b:14",
+     "quote": "דאמר אדם מקדיש דבר שלא בא לעולם",
+     "he": "רבינו גרשום: ״ר׳ מאיר היא״ — שאמר אדם מקדיש דבר שלא בא לעולם.",
+     "en": "Rabbeinu Gershom: 'it is R. Meir' — who said a person may sanctify what has not come into the world."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:8:1",
+     "quote": "דתניא הרי את מקודשת לי לאחר שאתגייר",
+     "he": "רש״י: ״ר״מ היא״ — מברייתא: ״הרי את מקודשת לי לאחר שאתגייר״ ר״מ אומר מקודשת.",
+     "en": "Rashi: 'it is R. Meir' — from the baraita 'you are betrothed to me after I convert', R. Meir says she is betrothed."
+    },
+    {
+     "who": {
+      "he": "מרדכי",
+      "en": "Mordechai"
+     },
+     "ref": "Mordechai on Bava Batra 8:10",
+     "quote": "הא דקתני המשכיר בית לחבירו ונתנגע כו' עד דאמר לכשיבא שכרו יקדש ומוקי לה דוקא אליבא דר\"מ",
+     "he": "המרדכי מביא את סוגיתנו: ההקדש ״לכשיבא שכרו יקדש״ מוקם דווקא כר״מ.",
+     "en": "Mordechai cites our sugya: sanctifying 'when its rent comes' is explained only according to R. Meir."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "b",
+   "lines": [
+    10,
+    10
+   ],
+   "he": {
+    "title": "משכיר בית לחבירו ונתנגע",
+    "gemara": "יש מי ששונה את סוגיית ההקדש על הברייתא: המשכיר בית לחבירו ונתנגע, אף על פי שחלטו כהן, אומר לו ״הרי שלך לפניך״; נתצו — חייב להעמיד לו בית."
+   },
+   "en": {
+    "title": "One who rents a house to another and it becomes afflicted",
+    "gemara": "Some teach the above on this baraita: one who rents a house to another and it becomes afflicted — even if a Kohen declared it conclusively impure, he may say 'here is yours before you'; if it was torn down, he must provide a house."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:10:2",
+     "quote": "אומר לו משכיר לשוכר הרי שלך לפניך",
+     "he": "רש״י: כל זמן שלא נתצו, אומר המשכיר לשוכר ״הרי שלך לפניך״, שהרי הבית שהשכיר קיים.",
+     "en": "Rashi: as long as it was not torn down, the landlord tells the renter 'here is yours before you', since the house he rented still exists."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 20b:10:3",
+     "quote": "משום מזליה דמשכיר הוא שנחשד על הגזל או על צרות העין",
+     "he": "רש״י: כשנתצו חייב המשכיר להעמיד בית אחר, משום מזליה של המשכיר, שנחשד על גזל או צרות עין.",
+     "en": "Rashi: when torn down, the landlord must provide another house, owing to the landlord's fortune — he is suspected of theft or stinginess."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 20b:15",
+     "quote": "ברשות השוכר אע\"פ שחלטו הכהן ואסור בהנאה",
+     "he": "רבינו גרשום: ״ונתנגע״ — ברשות השוכר, אף על פי שחלטו הכהן והוא אסור בהנאה.",
+     "en": "Rabbeinu Gershom: 'and became afflicted' — in the renter's possession, even though the Kohen declared it conclusive and it is forbidden for benefit."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 20b:10:1",
+     "quote": "דמהכא משמע דבית מנוגע המוחלט מותר בהנאה",
+     "he": "התוספות: מכאן משמע שבית מנוגע מוחלט מותר בהנאה, ולכן אומר לו ״הרי שלך לפניך״.",
+     "en": "Tosafot: from here it appears that a conclusively afflicted house is permitted for benefit, therefore he says 'here is yours before you'."
+    },
+    {
+     "who": {
+      "he": "ר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Ketubot 24a:1",
+     "quote": "וי\"ל דההיא במשכיר בית סתם עסקינן ומש\"ה מצי מקדיש ליה מהשתא",
+     "he": "הר״ן בכתובות: בסוגיה בערכין מדובר במשכיר בית סתם, ולכן יכול להקדיש מעכשיו.",
+     "en": "The Ran in Ketubot: the sugya in Arakhin speaks of one who rented an unspecified house, therefore he can sanctify it from now."
+    },
+    {
+     "who": {
+      "he": "הריב״ש",
+      "en": "Rivash"
+     },
+     "ref": "Teshuvot HaRivash 355:3",
+     "quote": "דהקדש מפקיע מידי שעבוד ואפי' הקדש דמים",
+     "he": "הריב״ש מביא את תירוץ ר״ת על ההקדשה בסוגיית ערכין: הקדש מפקיע מידי שעבוד, ואפילו הקדש דמים.",
+     "en": "The Rivash cites R. Tam's answer on the sanctifying in our sugya: hekdesh removes a lien, even hekdesh of value."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 20b:10",
+     "quote": "דאי אמרינן דבית הנחלט אסור בהנאה",
+     "he": "הרש״ש מתקן את גרסת התוספות: ״דאי אמרינן דבית הנחלט אסור בהנאה״.",
+     "en": "The Rashash emends Tosafot's text: 'for if we say a conclusively afflicted house is forbidden for benefit'."
+    }
+   ]
+  }
+ ]
+}
