@@ -1,0 +1,1268 @@
+{
+ "ref": "Arakhin 21",
+ "date": "2026-12-08",
+ "he": {
+  "overview": "הדף עוסק ברובו בשני נושאים: בעמוד א׳ הסיום של הדיון בהקדש בית משכיר (המעילה של השוכר, ״לכשיבא שכרו יקדש״ ושיטת רבי מאיר) ומשנה חדשה — ״חייבי ערכין ממשכנים אותן״, חטאות ואשמות אין ממשכנים, עולות ושלמים ממשכנים, ו״כופין עד שיאמר רוצה אני״. בגמרא רב פפא (נזיר, יולדת, מצורע) ודברי שמואל ועולא על דעת המתכפר בשעת הפרשה ובשעת כפרה. בעמוד ב׳: ״המוסר מודעא על הגט״ של רב ששת, ומשנה חדשה (פרק ״שום היתומים״) על שום היתומים והקדש והכרזה בבוקר ובערב. הראשונים והאחרונים דנים בעיקר בדין הקדש משכיר, בטעם הכפייה בקרבנות, בדעת בשעת הפרשה ובשעת כפרה, בביטול המודעא, ובהכרזה על מכירת קרקע.",
+  "title": "סיכום — ערכין כ״א"
+ },
+ "en": {
+  "overview": "The daf mostly takes up two subjects. On amud a it ends the discussion of consecrating a rented house (the tenant's me'ilah, 'when its rent comes it will be consecrated', and Rabbi Meir's view) and moves to a new Mishna: those liable for arakhin are pledged, chatat and asham are not, olot and shelamim are, and 'we compel until he says I am willing'. In the Gemara, Rav Papa (nazir, yoledet, metzora) and Shmuel and Ulla on the knowledge of the one atoning at designation and at atonement. On amud b: Rav Sheshet on one who gave a moda'a against a get, and a new Mishna (chapter 'Shum HaYetomim') on the appraisal for orphans and for Hekdesh and the announcement morning and evening. The Rishonim and Acharonim mainly discuss consecrating a rented house, the reason for compulsion with offerings, knowledge at designation and at atonement, cancelling a moda'a, and the announcement before selling land.",
+  "title": "Summary — Arakhin 21"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "במעילה קאי"
+   ],
+   "he": {
+    "term": "מעילה",
+    "explanation": "הנאה מהקדש בלא פדיון. מי שנהנה מדבר שהוקדש חייב קרבן ומשלם קרן וחומש, והדבר יוצא לחולין. בסוגיה נדון אם השוכר שדר בבית שהוקדש מועל."
+   },
+   "en": {
+    "term": "Me'ilah",
+    "explanation": "Benefiting from Hekdesh without redemption. One who benefits from a consecrated thing owes a korban and pays principal plus a fifth. The sugya asks whether a tenant living in a house that was consecrated commits me'ilah."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 21a:5",
+    "quote": "נפק ליה שכר לחולין דמשום הכי חייב קרבן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "שלא בא לעולם"
+   ],
+   "he": {
+    "term": "דבר שלא בא לעולם",
+    "explanation": "דבר שאינו קיים עדיין, כגון שכר שיבוא בעתיד. רבי מאיר סובר שאדם מקדיש דבר כזה, ולכן ״לכשיבא שכרו יקדש״ מועיל לשיטתו."
+   },
+   "en": {
+    "term": "Davar shelo ba la'olam (a thing not yet in the world)",
+    "explanation": "Something that does not yet exist, such as rent that will come in future. Rabbi Meir holds that a person can consecrate such a thing, so 'when its rent comes it will be consecrated' works according to him."
+   },
+   "source": {
+    "who": {
+     "he": "מאירי",
+     "en": "Meiri"
+    },
+    "ref": "Meiri on Nedarim 46a:12",
+    "quote": "ולדעת ר' מאיר שאמר אדם מקדיש דבר שלא בא לעולם"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "ממשכנין אותן"
+   ],
+   "he": {
+    "term": "ממשכנין",
+    "explanation": "בית דין לוקח משכון מחייב כדי לאלצו לתת מה שחייב. במשנה: מי שמשכנים אותו ומי שלא, לפי הסיבה שמא ישהה."
+   },
+   "en": {
+    "term": "Mamashkenin (pledging)",
+    "explanation": "The court takes a pledge from one who owes, to compel him to give what he owes. The Mishna distinguishes those who are pledged from those who are not, according to whether he may delay."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 21a:5:1",
+    "quote": "הלכך ממשכנין אותן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "רוצה אני"
+   ],
+   "he": {
+    "term": "״רוצה אני״",
+    "explanation": "הצהרה שבה המחויב אומר שהוא מסכים. כופים אותו עד שיאמר, ובכך הקרבן או הגט נעשה ברצונו."
+   },
+   "en": {
+    "term": "'Ratzeh ani' (I am willing)",
+    "explanation": "A statement in which the obligated person says he agrees. We compel him until he says it, so the offering or the get is done of his will."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 21a:12",
+    "quote": "כופין אותו עד שיאמר רוצה אני וכשר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 10,
+   "anchors": [
+    "למקראה הקדימה הכתוב"
+   ],
+   "he": {
+    "term": "למקראה הקדימה הכתוב",
+    "explanation": "הכתוב הקדים עניין אחד לחברו לצורך הקריאה בלבד ולא לצורך סדר ההקרבה או הדין."
+   },
+   "en": {
+    "term": "'Limikra'ah hikdimah hakatuv'",
+    "explanation": "The verse put one matter before another for the sake of reading only, not for the order of offering or for the law."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 21a:10:2",
+    "quote": "שתהא נקראת במקרא תחילה ולא שתקרב תחילה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 3,
+   "anchors": [
+    "בשעת כפרה"
+   ],
+   "he": {
+    "term": "שעת הפרשה ושעת כפרה",
+    "explanation": "שני רגעים בקרבן: ההפרשה, שבה מייחד את הבהמה, והכפרה, שבה היא מוקרבת. הגמרא מבררת באיזה מהם נדרשת דעת המתכפר."
+   },
+   "en": {
+    "term": "Sha'at hafrashah and sha'at kapparah",
+    "explanation": "Two moments in an offering: designation, when the animal is set aside, and atonement, when it is offered. The Gemara asks at which of them the knowledge of the one atoning is required."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 21b:3:1",
+    "quote": "דהא הודיעו בשעת הפרשה ואירצי שנתרצה בדבר"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 9,
+   "anchors": [
+    "מסר מודעא"
+   ],
+   "he": {
+    "term": "מודעא",
+    "explanation": "הודעה בפני עדים שמעשה שיעשה אחר כך נעשה באונס. במסירת מודעא על הגט, הגט שאחר כך אינו מועיל עד שיבטלה."
+   },
+   "en": {
+    "term": "Moda'a (protest)",
+    "explanation": "A declaration before witnesses that an act to be done later is done under duress. If a moda'a was given about a get, the get that follows does not work until he cancels it."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 21b:11",
+    "quote": "שהיו אונסין אותו לתת גט ואמר לעדים הוו עדים שאנוס אני"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    2
+   ],
+   "he": {
+    "title": "המשכיר בית והקדישו",
+    "gemara": "הברייתא: ״המשכיר בית לחבירו והקדישו — הדר בו מעלה שכר להקדש״. הגמרא מקשה: אם השוכר הקדישו, כיצד יכול להקדיש בית שאינו ברשותו, והרי ״איש כי יקדיש ביתו״ — מה ביתו ברשותו, אף כל ברשותו. לכן מפרשים שהמשכיר הקדישו. אך אז השוכר שדר בו נמצא במעילה, וכיון שמעל, השכר יוצא לחולין — והקושיה היא איך הוא מעלה שכר להקדש.",
+    "halakha": "הרמב״ם פוסק שהמשכיר בית לחבירו והקדישו — הרי זה קודש, ואם דר בו השוכר מעל."
+   },
+   "en": {
+    "title": "One who rented out a house and then consecrated it",
+    "gemara": "The baraita: if a landlord consecrates a rented house, the tenant who lives in it pays rent to Hekdesh. The Gemara asks: if the tenant consecrated it, how can he, when Scripture says 'a man who consecrates his house' — as his house is in his own possession, so everything he consecrates must be in his possession. So it must be the landlord who consecrated it. But then the tenant living there commits me'ilah, and once he has done so the rent goes out to chullin — so how does he pay rent to Hekdesh?",
+    "halakha": "The Rambam rules that one who rented a house to another and then consecrated it: it is consecrated, and if the tenant lived in it he committed me'ilah."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:5",
+     "quote": "נפק ליה שכר לחולין דמשום הכי חייב קרבן",
+     "he": "רבינו גרשום מסביר שהשכר יוצא לחולין, ולכן השוכר חייב קרבן.",
+     "en": "Rabbeinu Gershom explains that the rent goes out to chullin, which is why the tenant owes a korban."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21a:2:1",
+     "quote": "כיון דמעל נפיק ליה לחולין",
+     "he": "רש״י מגיה את הגרסה ללא המילה ״שכר״: משנהנה מתשמיש הבית ומעל, יצא הבית לחולין.",
+     "en": "Rashi emends the text, omitting the word 'rent': once he benefited from the use of the house and committed me'ilah, the house goes out to chullin."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 21a:1:1",
+     "quote": "תימה דהכא משמע דמשכיר יכול להקדיש ביתו אחר שהשכירו",
+     "he": "התוספות תמהים: כאן משמע שהמשכיר יכול להקדיש ביתו אחר שהשכירו, ובכתובות מוכח אחרת לגבי משכון.",
+     "en": "Tosafot are puzzled: here it implies that a landlord can consecrate his house after renting it out, while Ketubot implies otherwise for a pledged field."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 21a:2:2",
+     "quote": "שכר הבית נפיק לחולין",
+     "he": "התוספות מפרשים שדווקא שכר הבית יוצא לחולין, ולא הבית עצמו כפירוש רש״י.",
+     "en": "Tosafot explain that it is the rent of the house that goes out to chullin, not the house itself as in Rashi's reading."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bava Metzia 73b:1:4",
+     "quote": "אין השוכר רשאי לדור בו יותר ואם דר בו מעל",
+     "he": "התוספות בבבא מציעא מביאים סוגיה זו: אם הקדיש המשכיר את הבית, אין השוכר רשאי לדור בו עוד, ואם דר בו מעל.",
+     "en": "Tosafot in Bava Metzia cite this sugya: if the landlord consecrated the house, the tenant may no longer live in it, and if he did, he committed me'ilah."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 6:30",
+     "quote": "הַמַּשְׂכִּיר בַּיִת לַחֲבֵרוֹ וְחָזַר וְהִקְדִּישׁוֹ הֲרֵי זֶה קֹדֶשׁ וּפָקְעָה הַשְּׂכִירוּת",
+     "he": "הרמב״ם: המשכיר בית וחזר והקדישו — הרי זה קודש, והשכירות פקעה.",
+     "en": "The Rambam: one who rented out a house and then consecrated it — it is holy and the lease lapses."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubetzet"
+     },
+     "ref": "Shita Mekubetzet on Ketubot 59b:1",
+     "quote": "לכשאפדנה ממך קדוש קדשה משמע לכאורה דוקא דאמר לכשאפדנה ממך",
+     "he": "השיטה מקובצת בכתובות עוסק בקושיית התוספות מהמשכון: משמע שדוקא באומר ״לכשאפדנה ממך״ ההקדש חל.",
+     "en": "The Shita Mekubetzet on Ketubot takes up the question Tosafot raise from the pledge: it implies that the consecration takes effect only when he says 'when I redeem it from you'."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:14:3",
+     "quote": "וכל מעיין יראה כי הסוגיא בכללה תמוהה וכמו שתמהו התוס'",
+     "he": "התורה תמימה: כל מעיין יראה שהסוגיה כולה תמוהה, כפי שתמהו התוספות.",
+     "en": "Torah Temimah: any student will see that the whole sugya is puzzling, as Tosafot found it."
+    },
+    {
+     "who": {
+      "he": "יצחק ירנן",
+      "en": "Yitzchak Yeranen"
+     },
+     "ref": "Yitzchak Yeranen on Mishneh Torah, Appraisals and Devoted Property 6:30:1",
+     "quote": "ונראה לענ\"ד דסוגיית ערכין ודאי אתיא כרב",
+     "he": "יצחק ירנן על דברי הרמב״ם כותב שנראה לו שסוגיית ערכין היא כשיטת רב.",
+     "en": "Yitzchak Yeranen, on the Rambam, writes that it seems to him that the Arakhin sugya follows Rav."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    3,
+    4
+   ],
+   "he": {
+    "title": "״לכשיבא שכרו יקדש״ ודבר שלא בא לעולם",
+    "gemara": "הגמרא מציעה שהמקדיש אמר ״לכשיבא שכרו יקדש״. על כך מקשה: אין אדם מקדיש דבר שלא בא לעולם. רב יהודה אמר רב משיב שזו שיטת רבי מאיר, שאדם מקדיש דבר שלא בא לעולם. בלשון אחרת מוסרת הגמרא את השאלה ״כמאן?״ ותשובתה ״ואלא כמאן?!״."
+   },
+   "en": {
+    "title": "'When its rent comes it will be consecrated' and a thing not yet in the world",
+    "gemara": "The Gemara suggests that the one consecrating said: 'when its rent comes it shall be consecrated'. It objects: a person cannot consecrate something that has not yet come into the world. Rav Yehuda in the name of Rav answers that this follows Rabbi Meir, who holds that a person can consecrate a thing not yet in the world. In the other version, the question 'according to whom?' is answered 'and according to whom else?!'"
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21a:3:1",
+     "quote": "השכר והבית לא הקדיש",
+     "he": "רש״י: במקרה של ״לכשיבא שכרו יקדש״ — השכר הוא שהוקדש, והבית לא הוקדש.",
+     "en": "Rashi: in the case of 'when its rent comes it will be consecrated', the rent was consecrated and the house was not."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:6",
+     "quote": "לכשיבואו דמיו יקדשו לא מעל שוב דלא הקדיש בית אלא שכירות הקדיש",
+     "he": "רבינו גרשום: כשאמר ״לכשיבואו דמיו יקדשו״ — לא מעל עוד, כי לא הקדיש את הבית אלא את השכירות.",
+     "en": "Rabbeinu Gershom: when he said 'when its money comes it will be consecrated' there is no further me'ilah, since he consecrated not the house but the rent."
+    },
+    {
+     "who": {
+      "he": "מאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Nedarim 46a:12",
+     "quote": "ופרשוה באומר לכשיבוא שכרו יקדש ולדעת ר' מאיר שאמר אדם מקדיש דבר שלא בא לעולם",
+     "he": "המאירי מביא שהסוגיה בערכין מפורשת באומר ״לכשיבוא שכרו יקדש״ ולדעת רבי מאיר, שאדם מקדיש דבר שלא בא לעולם.",
+     "en": "The Meiri says the Arakhin sugya is explained as one who says 'when its rent comes it will be consecrated', and according to Rabbi Meir, who holds that a person can consecrate a thing not yet in the world."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מעשה רקח",
+      "en": "Maaseh Rokeach"
+     },
+     "ref": "Maaseh Rokeach on Appraisals and Devoted Property 1:3:2",
+     "quote": "משום דבעיקר מחלוקת ר\"מ ורבנן חזינן לרב דאייתי דברי ר\"מ כדאיתא בסוגיין דערכין",
+     "he": "מעשה רקח: במחלוקת רבי מאיר וחכמים רואים שרב מביא את דברי רבי מאיר, כמו שמובא בסוגיה בערכין.",
+     "en": "Maaseh Rokeach: in the dispute of Rabbi Meir and the Sages we see that Rav cites the words of Rabbi Meir, as appears in our sugya in Arakhin."
+    },
+    {
+     "who": {
+      "he": "אור שמח",
+      "en": "Ohr Sameach"
+     },
+     "ref": "Ohr Sameach on Mishneh Torah, Sales 22:10:1",
+     "quote": "אין אדם מקנה דשלב\"ל היינו היכי דמזכה לו מעכשיו",
+     "he": "אור שמח מבאר: ״אין אדם מקנה דשלב״ל״ הוא כשמזכה לו מעכשיו.",
+     "en": "Ohr Sameach explains that 'a person cannot transfer what is not yet in the world' refers to where he gives it to him from now."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 21a:1",
+     "quote": "ואמרי לה רמי בר חמא לר\"ח",
+     "he": "הרש״ש מציין שיש לגרוס כאן ״ואמרי לה רמי בר חמא לרב חסדא״ כמו לעיל.",
+     "en": "The Rashash notes that the text here should read 'and some say Rami bar Chama to Rav Chisda', as above."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    6
+   ],
+   "he": {
+    "title": "המשנה: ממשכנין חייבי ערכין, עולות ושלמים, ולא חטאות ואשמות",
+    "gemara": "המשנה: חייבי ערכין ממשכנים אותם; חייבי חטאות ואשמות אין ממשכנים; חייבי עולות ושלמים ממשכנים. אף שאין מתכפר לו עד שיתרצה, ״לרצונו״, כופים אותו עד שיאמר ״רוצה אני״. וכן בגיטי נשים כופים אותו עד שיאמר ״רוצה אני״.",
+    "halakha": "הרמב״ם פוסק שכל חייבי עולות ושלמים ממשכנים אותם, ושחייבי ערכין ממשכנים אותם; ובגט — בית דין מכים אותו עד שיאמר ״רוצה אני״ והגט כשר."
+   },
+   "en": {
+    "title": "The Mishna: pledges are taken for arakhin, olot and shelamim, but not chatat or asham",
+    "gemara": "The Mishna: those liable for arakhin are pledged; those liable for chatat and asham offerings are not pledged; those liable for olot and shelamim are pledged. Although atonement does not take effect for him until he is willing, as it says 'lirtzono', we compel him until he says 'I am willing'. And so too with divorce documents: we compel him until he says 'I am willing'.",
+    "halakha": "The Rambam rules that all who are liable for olot and shelamim are pledged, and so are those liable for arakhin; and in a get, the court beats him until he says 'I am willing' and the get is valid."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:7",
+     "quote": "דכיון דלאו לכפרה אתו",
+     "he": "רבינו גרשום: בערכין ממשכנים, כי אינם באים לכפרה.",
+     "en": "Rabbeinu Gershom: for arakhin we pledge, since they do not come for atonement."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:8",
+     "quote": "דכיון דלכפרת עצמו הן זהיר להביאן",
+     "he": "רבינו גרשום: בחטאות ואשמות אין ממשכנים, כי הם לכפרתו של עצמו והוא זהיר להביאם.",
+     "en": "Rabbeinu Gershom: for chatat and asham we do not pledge, since they are for his own atonement and he is careful to bring them."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:10",
+     "quote": "לא כפרה ממש אלא אע\"פ שאין מתקבלין לרצון עד שיתרצה להביאן מעצמו",
+     "he": "רבינו גרשום: ״מתכפר״ אינו כפרה ממש, אלא שהקרבנות אינם מתקבלים לרצון עד שיתרצה להביאם מעצמו.",
+     "en": "Rabbeinu Gershom: 'atones' here is not atonement itself, but that the offerings are not accepted for favor until he is willing to bring them of himself."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:12",
+     "quote": "כופין אותו עד שיאמר רוצה אני וכשר",
+     "he": "רבינו גרשום: אף שגט מעושה פסול, כופים אותו עד שיאמר ״רוצה אני״ והגט כשר.",
+     "en": "Rabbeinu Gershom: although a coerced get is invalid, we compel him until he says 'I am willing' and it is valid."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21a:5:1",
+     "quote": "הואיל ולאו חובה היא עליה לא חשיב לה כפרה ואתי לשהויי",
+     "he": "רש״י: בשלמים, הואיל ואינם חובה, אין הוא רואה בהם כפרה ובא לשהות — ולכן ממשכנים.",
+     "en": "Rashi: with shelamim, since they are not an obligation, he does not see them as atonement and may delay — so we pledge."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Rosh Hashanah 6a:7:1",
+     "quote": "כל מצות עשה נמי כופין",
+     "he": "תוספות בראש השנה: כל מצוות עשה כופים עליהן.",
+     "en": "Tosafot in Rosh Hashanah: for every positive commandment too, we compel."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Rosh Hashanah 6a:3",
+     "quote": "אי בשעבר על בל תאחר אפילו חטאות ואשמות נמי",
+     "he": "הרשב״א שואל: באיזה מקרה — אם עבר על ״בל תאחר״, אפילו חטאות ואשמות ממשכנים.",
+     "en": "The Rashba asks: in which case? If he transgressed 'do not delay', even chatat and asham are pledged."
+    },
+    {
+     "who": {
+      "he": "ר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Rosh Hashanah 1b:6",
+     "quote": "דכיון דאיהו מחוסר כפרה עליה רמיא",
+     "he": "הר״ן מסביר שחייבי חטאות אינם ממשכנים כי הוא מחוסר כפרה והדבר מוטל עליו.",
+     "en": "The Ran explains that those liable for chatat are not pledged because he lacks atonement and the matter rests on him."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 14:17",
+     "quote": "כָּל חַיָּבֵי עוֹלוֹת וּשְׁלָמִים מְמַשְׁכְּנִין אוֹתָם",
+     "he": "הרמב״ם: כל חייבי עולות ושלמים ממשכנים אותם.",
+     "en": "The Rambam: all who are liable for olot and shelamim are pledged."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:14",
+     "quote": "חַיָּבֵי עֲרָכִין וְדָמִים מְמַשְׁכְּנִין אוֹתָן",
+     "he": "הרמב״ם: חייבי ערכין ודמים ממשכנים אותם.",
+     "en": "The Rambam: those liable for arakhin and damim are pledged."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Divorce 2:20",
+     "quote": "בֵּית דִּין שֶׁל יִשְׂרָאֵל בְּכָל מָקוֹם וּבְכָל זְמַן מַכִּין אוֹתוֹ עַד שֶׁיֹּאמַר רוֹצֶה אֲנִי וְיִכְתֹּב הַגֵּט וְהוּא גֵּט כָּשֵׁר",
+     "he": "הרמב״ם בהלכות גירושין: בית דין של ישראל מכים אותו עד שיאמר ״רוצה אני״, וכותב את הגט והוא גט כשר.",
+     "en": "The Rambam in Hilchot Gerushin: a Jewish court beats him until he says 'I am willing', and he writes the get and it is valid."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "לחם שמים",
+      "en": "Lechem Shamayim"
+     },
+     "ref": "Lechem Shamayim on Mishnah Shekalim 1:3:9",
+     "quote": "לאחר שעברו עליהן ג' רגלים מכיון דחזינן להו דפשעו",
+     "he": "לחם שמים: חייבי חטאות ואשמות ממשכנים לאחר שעברו עליהם שלוש רגלים, כיון שרואים שפשעו.",
+     "en": "Lechem Shamayim: those liable for chatat and asham are pledged after three festivals have passed, since we see they were negligent."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Nedarim 4a:5",
+     "quote": "לכאורה קשה דאדרבה איפכא תנינא בערכין",
+     "he": "הרש״ש בנדרים מעיר שלכאורה קשה, שבערכין שנינו להיפך.",
+     "en": "The Rashash in Nedarim remarks that at first sight it is difficult, since in Arakhin we learned the opposite."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 1:3:7",
+     "quote": "אבל החייב חטאת ואשם אין כופין משום דכיון דלכפרה באים לא משהי הבעלים עצמם להביא",
+     "he": "התורה תמימה: חייב חטאת ואשם אין כופים אותו, כי הם באים לכפרה והבעלים עצמם אינם משהים להביאם.",
+     "en": "Torah Temimah: one liable for chatat or asham is not compelled, since they come for atonement and the owners themselves do not delay bringing them."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 1:3:7",
+     "quote": "כי באמת כל איש מישראל רוצה בפנימיות נפשו לקיים מצות התורה",
+     "he": "התורה תמימה מסביר ״כופין עד שיאמר רוצה אני״: באמת כל איש מישראל רוצה בפנימיות נפשו לקיים מצוות התורה.",
+     "en": "Torah Temimah explains 'we compel until he says I am willing': in truth every Jew wants, in his inner self, to fulfil the Torah's commandments."
+    },
+    {
+     "who": {
+      "he": "עין התכלת",
+      "en": "Ein HaTekhelet"
+     },
+     "ref": "Ein HaTekhelet, First Article 41:85",
+     "quote": "לפי שידוע שנפש ישראל חפץ בהבאת קרבן נדרו ונדבתו",
+     "he": "עין התכלת: ידוע שנפש ישראל חפצה בהבאת קרבן נדרו ונדבתו.",
+     "en": "Ein HaTekhelet: it is known that the soul of Israel desires to bring its vow and freewill offering."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    7,
+    11
+   ],
+   "he": {
+    "title": "דברי רב פפא: פעמים שחטאות ממשכנים ועולות לא — נזיר, יולדת ומצורע",
+    "gemara": "רב פפא אומר: פעמים שחייבי חטאות ממשכנים וחייבי עולות אין ממשכנים. חטאת נזיר ממשכנים, כי אם גילח על אחד משלשת הקרבנות יצא, ואם נזרק עליו אחד מן הדמים הותר לשתות יין ולטמא למתים — פשע בה ולא מביא. עולת יולדת אין ממשכנים; ולשאלה ״מאי ניהו דאקדמיה קרא״ מביאה הגמרא את דברי רבא: ״למקראה הקדימה הכתוב״. לבסוף: בעולת מצורע, שמעכבת כמו חטאתו ואשמו לפי ר׳ ישמעאל בנו של ר׳ יהודה בן ברוקא."
+   },
+   "en": {
+    "title": "Rav Papa: sometimes chatat is pledged and olah is not — nazir, yoledet and metzora",
+    "gemara": "Rav Papa says: sometimes those liable for chatat are pledged and those liable for olot are not. The nazir's chatat is pledged: since if he shaved on any of the three offerings he is done, and once one of the blood-sprinklings is made he may drink wine and become impure to the dead — he is negligent and does not bring it. For a woman after childbirth, the olah is not pledged; to the objection 'what makes it first in the verse?' the Gemara cites Rava: 'the verse put it first for reading'. Finally: the olah of a metzora, which holds him back like his chatat and asham, according to Rabbi Yishmael son of Rabbi Yehuda ben Berokah."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:13",
+     "quote": "הלכך אם גילח על העולה צריך למשכנו להביא חטאת",
+     "he": "רבינו גרשום: אם גילח על העולה, צריך למשכנו להביא חטאת.",
+     "en": "Rabbeinu Gershom: if he shaved on the olah, we must pledge him to bring the chatat."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:14",
+     "quote": "שאינה יכולה להביא חטאתה עד שתביא עולתה קודם",
+     "he": "רבינו גרשום: בעולת יולדת — היא אינה יכולה להביא את חטאתה עד שתביא את עולתה קודם.",
+     "en": "Rabbeinu Gershom: for the yoledet's olah — she cannot bring her chatat until she first brings her olah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21a:9:1",
+     "quote": "דלא משתריא בקדשים עד דמתיא לה",
+     "he": "רש״י: יולדת אינה מותרת בקדשים עד שמביאה את עולתה.",
+     "en": "Rashi: the yoledet is not permitted to eat sacred food until she brings it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21a:10:2",
+     "quote": "שתהא נקראת במקרא תחילה ולא שתקרב תחילה",
+     "he": "רש״י מפרש ״למקראה הקדימה״: שתהא נקראת במקרא תחילה, ולא שתקרב תחילה.",
+     "en": "Rashi explains 'put first for reading': that it be read first in the verse, and not that it be offered first."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:16",
+     "quote": "לקרות העולה קודם לחטאת הקדימה הכתוב אבל להקרבה לא אקדמה",
+     "he": "רבינו גרשום: הכתוב הקדים את העולה לקריאה בלבד ולא להקרבה.",
+     "en": "Rabbeinu Gershom: the verse put the olah first for reading only, not for offering."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Zevachim 90a:18:1",
+     "quote": "שיקדיש העולה קודם החטאת",
+     "he": "התוספות בזבחים מביאים את רבינו חיים: ״למקראה״ — שיקדיש את העולה קודם החטאת.",
+     "en": "Tosafot in Zevachim bring Rabbeinu Chaim: 'for reading' — that he consecrate the olah before the chatat."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 21a:2",
+     "quote": "תמוה מאד דהא כיון דאינו מעכבו לשום דבר מדוע לא ימנע מלשהות אותו",
+     "he": "הרש״ש תמה על הסבר התוספות יום טוב: אם אינו מעכבו לשום דבר, מדוע לא ימנע מלשהות אותו.",
+     "en": "The Rashash finds the Tosafot Yom Tov's explanation very puzzling: if it holds him back from nothing, why would he not refrain from delaying it?"
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Numbers 6:13:2",
+     "quote": "על חטאות נזיר ממשכנים אחר שאין מעכבו מלשתות",
+     "he": "המלבי״ם: על חטאות נזיר ממשכנים, אחר שאין מעכבו מלשתות יין.",
+     "en": "The Malbim: for the nazir's chatot we pledge, since it does not hold him back from drinking wine."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Nazariteship 8:2:1",
+     "quote": "עולת יולדת כיון דאינו מעכב צריכה היא להפריש",
+     "he": "צפנת פענח: עולת יולדת, כיון שאינה מעכבת, צריכה היא להפריש.",
+     "en": "Tzafnat Pa'neach: the yoledet's olah, since it does not hold her back, she must separate it."
+    },
+    {
+     "who": {
+      "he": "כלי חמדה",
+      "en": "Keli Chemdah"
+     },
+     "ref": "Keli Chemdah on Torah, Tazria 3:5",
+     "quote": "ותמהו בתוס' מהא דמבואר בערכין",
+     "he": "כלי חמדה: התוספות תמהו מהמבואר בערכין על הסבר רבינו חיים ל״למקראה״.",
+     "en": "Keli Chemdah: Tosafot were puzzled, from what is explained in Arakhin, at Rabbeinu Chaim's explanation of 'for reading'."
+    },
+    {
+     "who": {
+      "he": "תועפות ראם",
+      "en": "Toafot Re'em"
+     },
+     "ref": "Toafot Re'em 462:2",
+     "quote": "כך עולתו עכבתו",
+     "he": "תועפות ראם מציין שפסק ר״פ הוא בעולת מצורע, שעולתו מעכבתו.",
+     "en": "Toafot Re'em notes that Rav Papa's conclusion is about the metzora's olah, which holds him back."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    12,
+    8
+   ],
+   "he": {
+    "title": "״יקריב אותו״ ו״לרצונו״: דעת בשעת הפרשה ובשעת כפרה",
+    "gemara": "הברייתא: ״יקריב אותו״ — מלמד שכופים אותו; ״לרצונו״ — כופים עד שיאמר ״רוצה אני״. שמואל: עולה צריכה דעת. הגמרא מבררת שהחידוש הוא כשהפריש לו חברו. מקשים מברייתא: ״חטאתו ואשמו של פלוני עלי״ — לדעת יצא, שלא לדעת לא יצא, ואילו בעולה ושלמים בין כך ובין כך יצא. שמואל: ההיא בשעת כפרה, ושמואל אומר בשעת הפרשה. עולא חולק: חטאת צריכה דעת בשעת הפרשה ועולה לא, אך בשעת כפרה שתיהן צריכות. רב פפא: המתניתות אינן קשות זו על זו, וגם לאמוראים — שמואל ועולא ודאי חולקים."
+   },
+   "en": {
+    "title": "'Yakriv oto' and 'lirtzono': knowledge at the time of designation and at the time of atonement",
+    "gemara": "The baraita: 'he shall bring it' teaches that we compel him; 'of his own will' — we compel him until he says 'I am willing'. Shmuel: an olah requires knowledge (da'at). The Gemara explains that the novelty is where his fellow designated it for him. The objection from a baraita: 'the chatat and asham of so-and-so are upon me' — if with his knowledge he is done, without his knowledge not; while for olah and shelamim either way he is done. Shmuel: that one is at the time of atonement, and I speak of the time of designation. Ulla disagrees: chatat requires knowledge at designation and olah does not, but at the time of atonement both do. Rav Papa: the baraitot do not conflict, and for the Amoraim too — Shmuel and Ulla surely disagree."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:18",
+     "quote": "המביא עולה צריך להביאה לרצונו",
+     "he": "רבינו גרשום: המביא עולה צריך להביאה לרצונו.",
+     "en": "Rabbeinu Gershom: one who brings an olah must bring it of his own will."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21a:21",
+     "quote": "דבעינן למישייליה דזמנין דלא ניחא ליה לאיניש",
+     "he": "רבינו גרשום: צריך לשאול אותו, כי לפעמים אינו נוח לאדם.",
+     "en": "Rabbeinu Gershom: we must ask him, since sometimes it is not agreeable to a person."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21a:14:1",
+     "quote": "וקאמר שמואל דבעינן שיודיע את המתכפר",
+     "he": "רש״י: שמואל אומר שצריך להודיע למתכפר.",
+     "en": "Rashi: Shmuel says the one atoning must be informed."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 21b:8:1",
+     "quote": "משום דלא ניחא ליה לאיניש להתכפר במילתא דלא דידיה",
+     "he": "התוספות לרבינו יצחק מבארים: דעתו של שמואל בשעת הפרשה, כי אין נוח לאדם להתכפר בדבר שאינו שלו.",
+     "en": "Tosafot, following Rabbeinu Yitzchak, explain Shmuel's requirement at designation: it is not agreeable to a person to be atoned for with something not his own."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21b:3:1",
+     "quote": "דלא בעינן דעת בעלים בשעת הקרבה תניא דהא הודיעו בשעת הפרשה",
+     "he": "רש״י: הברייתא אומרת שאין צריך דעת הבעלים בשעת הקרבה, כי הודיעו בשעת הפרשה.",
+     "en": "Rashi: the baraita says the owner's knowledge is not required at the time of offering, since he was informed at designation."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 21b:3:1",
+     "quote": "דשמואל מיירי בשעת הפרשה דקאי אמתני'",
+     "he": "התוספות: שמואל מדבר בשעת הפרשה, כי הוא עומד על המשנה.",
+     "en": "Tosafot: Shmuel speaks of the time of designation, since he stands on the Mishna."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21b:4:1",
+     "quote": "דאיהו אמר איפכא",
+     "he": "רש״י: עולא אומר להיפך משמואל.",
+     "en": "Rashi: Ulla says the opposite of Shmuel."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 14:10",
+     "quote": "אִם רָצָה אוֹתוֹ פְּלוֹנִי הֲרֵי זֶה מְנִיחוֹ לְהַקְרִיבָן עַל יָדוֹ וּמִתְכַּפֵּר לוֹ",
+     "he": "הרמב״ם: האומר ״חטאתו ועולתו של פלוני עלי״ — אם רצה אותו פלוני, מניחו להקריבן על ידו ומתכפר לו.",
+     "en": "The Rambam: one who says 'so-and-so's chatat and olah are upon me' — if so-and-so was willing, he lets him offer them through him and he is atoned."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Nedarim 35b:2",
+     "quote": "הכל צריכין דעת חוץ ממחוסר כפרה",
+     "he": "הרשב״א מזכיר את דברי רבי יוחנן: הכל צריכים דעת חוץ ממחוסר כפרה.",
+     "en": "The Rashba cites Rabbi Yochanan: all require knowledge except one lacking atonement."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "לחם שמים",
+      "en": "Lechem Shamayim"
+     },
+     "ref": "Lechem Shamayim on Mishnah Shekalim 1:3:8",
+     "quote": "דלכ\"ע בשעת הפרשה בעינן דעת מתכפר",
+     "he": "לחם שמים: בסוף ״האומר משקלי עלי״ מסקנה שלכולי עלמא בשעת הפרשה צריך דעת המתכפר.",
+     "en": "Lechem Shamayim: at the end of Arakhin 'ha'omer mishkali' the conclusion is that, according to all, at the time of designation the knowledge of the one atoning is required."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Vows 6:5:1",
+     "quote": "אך זה תליא בהך דערכין דף כ\"א אם צריך דעת",
+     "he": "צפנת פענח: הדבר תלוי בסוגיה בערכין כ״א אם צריך דעת.",
+     "en": "Tzafnat Pa'neach: this depends on the sugya in Arakhin 21 as to whether knowledge is required."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 1:3:7",
+     "quote": "הו\"ל לכתוב להיפך לרצונו יקריב אותו",
+     "he": "התורה תמימה: אילו כוונת הכתוב הייתה ״לרצונו״ בלבד, היה לו לכתוב להיפך — ״לרצונו יקריב אותו״.",
+     "en": "Torah Temimah: had the verse meant only 'of his will', it should have written the reverse — 'of his will he shall bring it'."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    9,
+    11
+   ],
+   "he": {
+    "title": "המוסר מודעא על הגט",
+    "gemara": "רב ששת: מי שמסר מודעא על הגט — מודעיו מודעא. הגמרא: פשיטא? אלא מדובר שעשאוהו ונתרצה, ושואלת מהו שנאמר שביטל את מודעיו; משמיעה שלא. ״אם כן, לתני עד שיתן״ — מה פירוש ״עד שיאמר״? עד שמבטל את מודעיו.",
+    "halakha": "השולחן ערוך: צריך שיבטל כל מודעה קודם שיתן הגט; ומצווה על כל בית דין לכופו לגרש ולבטל את המודעא."
+   },
+   "en": {
+    "title": "One who gave a moda'a (protest) against the get",
+    "gemara": "Rav Sheshet: one who gave a moda'a about a get — his moda'a is a moda'a. The Gemara: that is obvious? It is needed where they compelled him and he became willing; one might say he cancelled his moda'a, so it teaches that he did not. 'If so, let it say until he gives' — what is 'until he says'? Until he cancels his moda'a.",
+    "halakha": "The Shulchan Arukh: he must cancel every moda'a before giving the get; and it is a mitzvah for every court to compel him to divorce and cancel the moda'a."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21b:11",
+     "quote": "שהיו אונסין אותו לתת גט ואמר לעדים הוו עדים שאנוס אני",
+     "he": "רבינו גרשום: היו אונסים אותו לתת גט, ואמר לעדים ״הוו עדים שאנוס אני״.",
+     "en": "Rabbeinu Gershom: they were coercing him to give a get, and he said to witnesses 'be witnesses that I am coerced'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21b:13",
+     "quote": "לא צריכא דעשויה אחרי המודעה ואירצי ושתק ונתן בשתיקה",
+     "he": "רבינו גרשום: נעשה הגט אחרי המודעא, והוא נתרצה ושתק ונתן בשתיקה.",
+     "en": "Rabbeinu Gershom: the get was done after the moda'a, and he agreed, stayed silent, and gave it in silence."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21b:16",
+     "quote": "דבטיל למודעיה ויאמר רוצה אני",
+     "he": "רבינו גרשום: ״עד שיאמר״ — שיבטל את מודעיו ויאמר ״רוצה אני״.",
+     "en": "Rabbeinu Gershom: 'until he says' — that he cancel his moda'a and say 'I am willing'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21b:10:3",
+     "quote": "דא\"כ ליתני כופין אותו עד שיתן",
+     "he": "רש״י: אילו היה מועיל בסתם נתינה, היה צריך לשנות ״כופין אותו עד שיתן״.",
+     "en": "Rashi: if mere giving were enough, the Mishna would have had to teach 'we compel him until he gives'."
+    },
+    {
+     "who": {
+      "he": "רי״ף",
+      "en": "Rif"
+     },
+     "ref": "Rif Gittin 16b:6",
+     "quote": "א\"ר ששת האי מאן דמסר מודעא אגיטי מודעיה מודעא",
+     "he": "הרי״ף מביא את דברי רב ששת מערכין.",
+     "en": "The Rif cites Rav Sheshet's statement from Arakhin."
+    },
+    {
+     "who": {
+      "he": "רא״ש",
+      "en": "Rosh"
+     },
+     "ref": "Rosh on Gittin 4:6:1",
+     "quote": "אמר רב ששת האי מאן דמסר מודעא אגיטא מודעיה מודעא",
+     "he": "הרא״ש מביא את דברי רב ששת מסוף ערכין.",
+     "en": "The Rosh cites Rav Sheshet's statement from the end of Arakhin."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 21b:9:1",
+     "quote": "לפיכך נהגו העולם לבטל כל מודעי ומודעי",
+     "he": "התוספות: לפיכך נהגו העולם לבטל כל מודעא ומודעא.",
+     "en": "Tosafot: therefore the world is accustomed to cancel every moda'a."
+    },
+    {
+     "who": {
+      "he": "מגיד משנה",
+      "en": "Maggid Mishneh"
+     },
+     "ref": "Maggid Mishneh on Mishneh Torah, Divorce 6:20:2",
+     "quote": "ובאר רבינו בכאן שמסירת המודעא הוא שאומר שהגט שיכתוב בטל הוא",
+     "he": "המגיד משנה: הרמב״ם מבאר שמסירת מודעא היא שאומר שהגט שיכתוב בטל.",
+     "en": "The Maggid Mishneh: the Rambam explains that giving a moda'a is saying that the get he will write is void."
+    },
+    {
+     "who": {
+      "he": "מאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Kiddushin 12b:5",
+     "quote": "המוסר מודעא על הגט שהיא מודעא כמו שהתבאר במסכת ערכין",
+     "he": "המאירי: המוסר מודעא על הגט — היא מודעא, כמו שהתבאר במסכת ערכין.",
+     "en": "The Meiri: one who gives a moda'a on a get — it is a moda'a, as explained in Arakhin."
+    },
+    {
+     "who": {
+      "he": "ריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Kiddushin 50a:2",
+     "quote": "אם מסר מודעה אגיטא לא מהני גיטא עד דמבטל ליה למודעה",
+     "he": "הריטב״א: אם מסר מודעא על הגט, אין הגט מועיל עד שמבטל את המודעא.",
+     "en": "The Ritva: if he gave a moda'a on the get, the get does not work until he cancels the moda'a."
+    },
+    {
+     "who": {
+      "he": "ספר התשב״ץ",
+      "en": "Sefer HaTashbetz"
+     },
+     "ref": "Sefer HaTashbetz, Part I 1:10",
+     "quote": "שכיון שאמר הריני מבטל כל מודעא שמסרתי יועיל",
+     "he": "התשב״ץ: כיון שאמר ״הריני מבטל כל מודעא שמסרתי״ — יועיל.",
+     "en": "The Tashbetz: once he says 'I cancel every moda'a I gave', it is effective."
+    },
+    {
+     "who": {
+      "he": "טור",
+      "en": "Tur"
+     },
+     "ref": "Tur, Even HaEzer 134",
+     "quote": "צריך שיבטל כל מודעא קודם שיתן הגט",
+     "he": "הטור: צריך שיבטל כל מודעא קודם שיתן הגט.",
+     "en": "The Tur: he must cancel every moda'a before giving the get."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Even HaEzer 134:1:1",
+     "quote": "תנן בגיטי נשים כופין אותו עד שיאמר רוצה אני ובגמרא א\"ר ששת האי מאן דמסר מודעא אגיטא מודעיה מודעא",
+     "he": "הבית יוסף מביא את המשנה ואת דברי רב ששת כמקור לדין הטור.",
+     "en": "The Beit Yosef cites the Mishna and Rav Sheshet's statement as the source of the Tur's law."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 134:1",
+     "quote": "צריך שיבטל כל מודעה קודם שיתן הגט",
+     "he": "השולחן ערוך: צריך שיבטל כל מודעה קודם שיתן הגט.",
+     "en": "The Shulchan Arukh: he must cancel every moda'a before giving the get."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 134:5",
+     "quote": "ומצוה על כל ב\"ד שבכל מקום ובכל זמן לכופו לגרש לבטל המודעא",
+     "he": "השולחן ערוך: מצווה על כל בית דין בכל מקום ובכל זמן לכופו לגרש ולבטל את המודעא.",
+     "en": "The Shulchan Arukh: it is a mitzvah for every court in every place and time to compel him to divorce and cancel the moda'a."
+    },
+    {
+     "who": {
+      "he": "באר הגולה",
+      "en": "Be'er HaGolah"
+     },
+     "ref": "Be'er HaGolah on Shulchan Arukh, Even HaEzer 134:11",
+     "quote": "עד שיאמר רוצה אני היינו שיבטל המידעא",
+     "he": "באר הגולה: ״עד שיאמר רוצה אני״ — היינו שיבטל המודעא בפירוש.",
+     "en": "Be'er HaGolah: 'until he says I am willing' means that he cancels the moda'a explicitly."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Even HaEzer 134:7",
+     "quote": "דרוצה אני אינו מועיל במסירת מודעא",
+     "he": "ערוך השולחן: בגמרא בסוף ערכין מבואר ש״רוצה אני״ אינו מועיל במסירת מודעא.",
+     "en": "Arukh HaShulchan: it is clear in the Gemara at the end of Arakhin that 'I am willing' does not help once a moda'a was given."
+    },
+    {
+     "who": {
+      "he": "מעשה רקח",
+      "en": "Maaseh Rokeach"
+     },
+     "ref": "Maaseh Rokeach on Levirate Marriage and Release 4:25:1",
+     "quote": "וס\"ל לרבינו דה\"ה לחליצה",
+     "he": "מעשה רקח: הרמב״ם סובר שהדין כך גם לחליצה.",
+     "en": "Maaseh Rokeach: the Rambam holds that the same applies to chalitzah."
+    },
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Even HaEzer 169:25:1",
+     "quote": "ואם יאמר שרוצה לחלוץ יאמרו לו לבטל כל מודעות שמסר",
+     "he": "הבית יוסף: אם יאמר שרוצה לחלוץ — יאמרו לו לבטל כל מודעות שמסר.",
+     "en": "The Beit Yosef: if he says he wants to perform chalitzah, they tell him to cancel every moda'a he gave."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    13,
+    17
+   ],
+   "he": {
+    "title": "שום היתומים והקדש — הכרזה שלושים ושישים יום, בבוקר ובערב",
+    "gemara": "המשנה: שום היתומים — שלושים יום, ושום ההקדש — שישים יום, ומכריזים בבוקר ובערב. הגמרא, בשם רב יהודה אמר רב: בשעת הוצאת פועלים ובשעת הכנסת פועלים, שיש מי שנוח לו לקנות וישלח את הפועלים לראות, וכן שיזכור לשאול. הברייתא אומרת כן. המכריז אומר ״שדה פלוני בסימניה ובמצריה, כך היא יפה וכך שומא, כל הרוצה לקחת יבוא ויקח על מנת ליתן לאשה כתובתה ולבעל חוב חובו״, כי יש נוח לו בבעל חוב שמיקל בזוזי, ויש בכתובה שהיא נוטלת על יד על יד.",
+    "halakha": "השולחן ערוך: שמים את הקרקע ואחר כך מכריזים עליה שלושים יום רצופים; ואם לא רצופים, שישים יום בשני וחמישי; ומכריזים בבוקר ובערב."
+   },
+   "en": {
+    "title": "Appraisal for orphans and for Hekdesh — announcing for thirty and sixty days, morning and evening",
+    "gemara": "The Mishna: the appraisal for orphans is thirty days, for Hekdesh sixty days, and they announce morning and evening. The Gemara, in the name of Rav Yehuda quoting Rav: when the workers go out and when the workers come in — someone may want to buy and send the workers to look at it, or may remember to ask them. A baraita says the same. The announcer says: 'the field of so-and-so, with its boundaries, is this good and appraised so; whoever wants may come and buy on condition to pay the wife her ketubah and the creditor his debt', since one prefers a creditor, who is lenient about the coins, and another prefers a wife, who takes her payment bit by bit.",
+    "halakha": "The Shulchan Arukh: they appraise the land and then announce it for thirty consecutive days; if not consecutive, sixty days on Mondays and Thursdays; and they announce morning and evening."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21b:18",
+     "quote": "כשנצרכין ב\"ד למכור מנכסי יתומים",
+     "he": "רבינו גרשום: כשצריכים בית דין למכור מנכסי יתומים, צריך לשומם ולהכריז שלושים יום.",
+     "en": "Rabbeinu Gershom: when the court needs to sell from orphans' property, it must appraise it and announce it for thirty days."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21b:19",
+     "quote": "כשרוצין לפדות שדה הקדש",
+     "he": "רבינו גרשום: ״שום ההקדש״ — כשרוצים לפדות שדה הקדש.",
+     "en": "Rabbeinu Gershom: 'the appraisal of Hekdesh' — when they wish to redeem a Hekdesh field."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 21b:24",
+     "quote": "דשקלה על יד על יד כשהיא צריכה להוציא ולא בבת אחת",
+     "he": "רבינו גרשום: האשה נוטלת על יד על יד כשהיא צריכה להוציא, ולא בבת אחת.",
+     "en": "Rabbeinu Gershom: the wife takes her payment bit by bit as she needs to spend, not all at once."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21b:13:1",
+     "quote": "ב\"ד היורדים לנכסי יתומים למוכרן להגבות לבעל חוב שמין את הקרקע ומכריזין ל' יום",
+     "he": "רש״י: בית דין היורדים לנכסי יתומים למוכרם להגבות לבעל חוב — שמים את הקרקע ומכריזים שלושים יום.",
+     "en": "Rashi: a court that goes down to the orphans' property to sell it for a creditor appraises the land and announces for thirty days."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21b:13:2",
+     "quote": "גזבר המוכר קרקע של הקדש",
+     "he": "רש״י: ״שום ההקדש״ — גזבר המוכר קרקע של הקדש.",
+     "en": "Rashi: 'the appraisal of Hekdesh' — the treasurer selling land of Hekdesh."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 21b:17:2",
+     "quote": "ואיכא לוקח דניחא ליה לפרוע לבעל חוב דמיקל בזוזי שנוטל זוזים שבורים וחסרים",
+     "he": "רש״י: יש לוקח שנוח לו לפרוע לבעל חוב שמיקל בזוזים, שנוטל זוזים שבורים וחסרים.",
+     "en": "Rashi: there is a buyer who prefers to pay a creditor, who is lenient about coins, taking broken and short coins."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 21b:13:1",
+     "quote": "וא\"ת אמאי נקט יתומים אפי' כ\"ע נמי",
+     "he": "התוספות שואלים: למה נקטה המשנה יתומים — אפילו כל אדם צריך שומת בית דין.",
+     "en": "Tosafot ask: why does the Mishna mention orphans — even for anyone the court's appraisal is needed."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 21b:15:1",
+     "quote": "ורב יהודה מפרש ערב תחילה ואחר כך בקר",
+     "he": "התוספות מעירים שרב יהודה מפרש תחילה ערב ואחר כך בוקר, לא כסדר המשנה.",
+     "en": "Tosafot note that Rav Yehuda explains evening first and then morning, not as in the Mishna's order."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 21b:16:1",
+     "quote": "ואם המלוה רוצה לעכב בכך ששמו ב\"ד אין צריך להכריז",
+     "he": "התוספות: אם המלווה רוצה לעכב את השדה בסכום ששמו בית דין, אין צריך להכריז.",
+     "en": "Tosafot: if the creditor wishes to keep the field at what the court appraised, there is no need to announce."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 12:8",
+     "quote": "כְּשֶׁנִּזְקָקִין בֵּית דִּין לְנִכְסֵי יְתוֹמִים לִמְכֹּר שָׁמִין אֶת הַקַּרְקַע וְאַחַר כָּךְ מַכְרִיזִין עָלֶיהָ שְׁלֹשִׁים יוֹם",
+     "he": "הרמב״ם: כשנזקקין בית דין לנכסי יתומים למכור, שמים את הקרקע ואחר כך מכריזים עליה שלושים יום.",
+     "en": "The Rambam: when a court turns to orphans' property to sell, it appraises the land and then announces it for thirty days."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:27",
+     "quote": "מַכְרִיזִין עָלֶיהָ שִׁשִּׁים יוֹם רְצוּפִין בַּבֹּקֶר בִּשְׁעַת הַכְנָסַת פּוֹעֲלִים",
+     "he": "הרמב״ם: על שדה הקדש מכריזים שישים יום רצופים, בבוקר בשעת הכנסת פועלים.",
+     "en": "The Rambam: for a Hekdesh field they announce sixty consecutive days, in the morning when the workers go in."
+    },
+    {
+     "who": {
+      "he": "תוספות רי״ד",
+      "en": "Tosafot Rid"
+     },
+     "ref": "Tosafot Rid on Ketubot 100b:1",
+     "quote": "ב\"ד שמכרו שלא בהכרזה נעשו כמי שטעה בדבר משנה וחוזרין",
+     "he": "תוספות רי״ד: בית דין שמכרו שלא בהכרזה נחשבים כטועים בדבר משנה והמכר חוזר.",
+     "en": "Tosafot Rid: a court that sold without announcement is as one who erred in a Mishna and the sale is undone."
+    },
+    {
+     "who": {
+      "he": "טור",
+      "en": "Tur"
+     },
+     "ref": "Tur, Choshen Mishpat 109",
+     "quote": "כשבאין למכור מנכסי היתומים שמים ב\"ד הקרקע ואח\"כ מכריזין אותו שלשים יום רצופים",
+     "he": "הטור: כשבאים למכור מנכסי יתומים, שמים בית דין את הקרקע ואחר כך מכריזים שלושים יום רצופים.",
+     "en": "The Tur: when they come to sell orphans' property, the court appraises the land and then announces it thirty consecutive days."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 109:1",
+     "quote": "כשבאים למכור מנכסי יתומים שמין ב\"ד הקרקע ואח\"כ מכריזין עליה שלשים יום רצופים",
+     "he": "השולחן ערוך: כשבאים למכור מנכסי יתומים, שמים בית דין את הקרקע ואחר כך מכריזים עליה שלושים יום רצופים.",
+     "en": "The Shulchan Arukh: when they come to sell orphans' property, the court appraises the land and then announces it thirty consecutive days."
+    },
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Even HaEzer 104:1:1",
+     "quote": "ב\"ד שמוכרין להגבות לאלמנה כתובתה אין מוכרין אלא בהכרזה",
+     "he": "הבית יוסף: בית דין שמוכרים להגבות לאלמנה כתובתה אין מוכרים אלא בהכרזה.",
+     "en": "The Beit Yosef: a court that sells to collect a widow's ketubah sells only with announcement."
+    },
+    {
+     "who": {
+      "he": "ב״ח",
+      "en": "Bach"
+     },
+     "ref": "Bach, Choshen Mishpat 103:8:1",
+     "quote": "דעת הרמב\"ם דמדתנן בערכין שום היתומים שלשים יום אלמא דוקא ביתומים",
+     "he": "הב״ח: דעת הרמב״ם שמדברי המשנה בערכין ״שום היתומים שלשים יום״ משמע שדווקא ביתומים.",
+     "en": "The Bach: the Rambam's view is that from the Mishna in Arakhin 'the appraisal of orphans thirty days' it follows that it applies specifically to orphans."
+    },
+    {
+     "who": {
+      "he": "פרישה",
+      "en": "Prisha"
+     },
+     "ref": "Prisha, Choshen Mishpat 109:1:1",
+     "quote": "וכתבו שם התוס' דכן הדין נמי בכ\"ע",
+     "he": "הפרישה: התוספות כתבו שכך הדין גם בכל אדם.",
+     "en": "The Prisha: Tosafot wrote that the same law applies to anyone."
+    },
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubetzet"
+     },
+     "ref": "Shita Mekubetzet on Ketubot 100b:1",
+     "quote": "שום הקדש כגון ערכין ופדיון שדה מקנה של הקדש",
+     "he": "השיטה מקובצת: ״שום הקדש״ — כגון ערכין ופדיון שדה מקנה של הקדש.",
+     "en": "The Shita Mekubetzet: 'the appraisal of Hekdesh' — such as arakhin and the redemption of a purchased field of Hekdesh."
+    },
+    {
+     "who": {
+      "he": "ביאור הגר״א",
+      "en": "Beur HaGra"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 74:16",
+     "quote": "איכא דניחא ליה באשראי דשקיל",
+     "he": "הגר״א: מראש פרק ״שום היתומים״ — יש מי שנוח לו באשראי.",
+     "en": "The Gra: from the start of the chapter 'Shum HaYetomim' — there is one who prefers credit."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Choshen Mishpat 103:1",
+     "quote": "ואם נותנים כפי השומא או יותר מוכרין להם",
+     "he": "ערוך השולחן: אם הלוקחים נותנים לפי השומא או יותר, מוכרים להם.",
+     "en": "Arukh HaShulchan: if the buyers offer the appraised price or more, they sell to them."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Bava Batra 169a:3",
+     "quote": "אולי צ\"ל בערכין והוא בפ' שום היתומים",
+     "he": "הרש״ש: אולי צריך לגרוס ״בערכין״, והוא בפרק ״שום היתומים״.",
+     "en": "The Rashash: perhaps the text should read 'in Arakhin', in the chapter 'Shum HaYetomim'."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 21b:2",
+     "quote": "כל הרוצה ליקח יבוא ויקח על מנת ליתן לאשה כתובתה",
+     "he": "הגהות יעב״ץ מתקן את נוסח הגמרא בדברי המכריז: ״כל הרוצה ליקח יבוא ויקח על מנת ליתן לאשה כתובתה...״.",
+     "en": "The Ya'avetz's glosses correct the Gemara's text in the announcer's words: 'whoever wants to buy may come and buy on condition to give a woman her ketubah...'."
+    }
+   ]
+  }
+ ]
+}
