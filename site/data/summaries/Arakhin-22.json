@@ -1,0 +1,1266 @@
+{
+ "ref": "Arakhin 22",
+ "date": "2026-12-09",
+ "he": {
+  "overview": "הדף עוסק בנכסי יתומים: כמה זמן שמים ומכריזים לפני מכירתם, ומתי בית דין נזקקים להם. בעמוד א הגמרא מבררת את משך ההכרזה (שלושים או ששים יום), את דברי רב אסי ורבי יוחנן, את הקושיות מהמשנה, ואת הכתובה לגרושה משום חינא; ורב נחמן, רב פפא ורב הונא בריה דרב יהושע נחלקים אם הטעם הוא מצוה או צררי. בעמוד ב חוזרים על הקושיות, ורבא אומר משום שובר, ופוסק את דין ״תנו״, שדה זו ומנה זו, ואפוטרופוס. הראשונים והאחרונים דנים בהלכה כמי, ובהבדל בין מלווה על פה לשטר.",
+  "title": "סיכום — ערכין כ״ב"
+ },
+ "en": {
+  "overview": "The daf deals with orphans' property: how long it is appraised and proclaimed before sale, and when the court proceeds against it. On amud a the Gemara clarifies the length of proclamation (thirty or sixty days), the views of Rav Assi and R. Yochanan, the challenges from the mishna, and a ketubah for a divorcee because of chinah; Rav Nachman, Rav Papa and Rav Huna son of Rav Yehoshua differ whether the reason is a mitzva or a pledge. On amud b the challenges are repeated, Rava says 'because of a receipt', and rules on 'give', 'this field and this maneh', and the apotropos. The Rishonim and Acharonim discuss whom the halakha follows, and the difference between an oral loan and a document.",
+  "title": "Summary — Arakhin 22"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "שום היתומים"
+   ],
+   "he": {
+    "term": "שום והכרזה",
+    "explanation": "לפני שמוכרים נכסי יתומים בית דין שמים את הקרקע ואחר כך מכריזים עליה כדי שיבואו קונים. הברייתא קובעת שלושים יום לרבי מאיר ושישים יום בשיטות אחרות, והסוגיה מבררת את משך ההכרזה."
+   },
+   "en": {
+    "term": "Shum and hakhraza (appraisal and proclamation)",
+    "explanation": "Before orphans' property is sold, the court appraises the land and then proclaims it so that buyers come. The baraita sets thirty days according to R. Meir and sixty in other views, and the sugya clarifies how long the proclamation lasts."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 22a:4:1",
+    "quote": "בא להכריז רצופין שלשים יום בין יתומין בין הקדש:"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "רבית אוכלת בהן"
+   ],
+   "he": {
+    "term": "רבית אוכלת בהן",
+    "explanation": "נכסי יתומים שחייבים לגוי מעות ברבית. הרבית גדלה על הנכסים, ולכן לפי רב אסי נזקקים לנכסי היתומים ומוכרים אותם גם בעודם קטנים."
+   },
+   "en": {
+    "term": "Ribit okhelet bahen (interest eating into the estate)",
+    "explanation": "Orphans' property owes a gentile money with interest. The interest keeps growing against the estate, so according to Rav Assi the court proceeds against it and sells it even while they are minors."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 22a:6:2",
+    "quote": "שהיו מחוייבין לעובד כוכבים מעות ברבית:"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "משום מזוני"
+   ],
+   "he": {
+    "term": "מזונות האלמנה",
+    "explanation": "אלמנה שלא גבתה כתובתה ניזונת מנכסי היתומים. כל זמן שהכתובה לא נגבית נמשכים המזונות, ולכן רבי יוחנן מוסיף את כתובת האשה למקרים שנזקקים בהם."
+   },
+   "en": {
+    "term": "The widow's maintenance",
+    "explanation": "A widow who has not collected her ketubah is maintained from the orphans' estate. As long as the ketubah is uncollected, the maintenance continues, so R. Yochanan adds a woman's ketubah to the cases where the court proceeds."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 22a:6:3",
+    "quote": "דכל זמן שאינה גובה כתובתה נזונית משלהם והוי"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 23,
+   "anchors": [
+    "משום חינא"
+   ],
+   "he": {
+    "term": "חינא",
+    "explanation": "חן. תקנה לגבות כתובה מנכסי יתומים גם לגרושה, כדי שהנשים ימצאו חן בעיני הגברים וינשאו, ולכן לא תלויה בהפסד מזונות."
+   },
+   "en": {
+    "term": "Chinah (grace)",
+    "explanation": "A rationale for collecting a ketubah from orphans' property even for a divorcee, so that women are appealing to men and can marry; it does not depend on loss of maintenance."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 22a:23:2",
+    "quote": "כדי שימצאו האנשים חן בעיני הנשים וינשאו להן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 25,
+   "anchors": [
+    "צררי אתפסיה"
+   ],
+   "he": {
+    "term": "צררי אתפסיה",
+    "explanation": "חשש שהאב נתן למלווה משכון או כסף ושווה כסף בחייו, ולכן ייתכן שהחוב כבר נפרע. זהו הטעם של רב הונא בריה דרב יהושע לכך שאין נזקקים לנכסי יתומים."
+   },
+   "en": {
+    "term": "Tzerari itpasei (pledged security)",
+    "explanation": "The concern that the father gave the creditor a pledge or valuables during his life, so the debt may already have been repaid. This is Rav Huna son of Rav Yehoshua's reason that the court does not proceed against orphans' property."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 22a:25:2",
+    "quote": "נתן לבעל חובו מעות או כסף וזהב במשכון בשעת"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 26,
+   "anchors": [
+    "שמתוה ומית בשמתיה"
+   ],
+   "he": {
+    "term": "שמתוהו ומת בשמתיה",
+    "explanation": "בית דין נידו את הלווה על שלא פרע, והוא מת בנידוי. במקרה כזה אין לחשוש שהתפיס צררי, ולכן נזקקים לנכסי היתומים."
+   },
+   "en": {
+    "term": "Shamtuhu u-met be-shamteih (banned and died in the ban)",
+    "explanation": "The court placed the debtor in ban for not paying, and he died in the ban. In that case there is no worry that he gave a pledge, so the court proceeds against the orphans' property."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 22a:26:1",
+    "quote": "ב\"ד לאביהן על שאינו פורע לזה חובו ומת"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 8,
+   "anchors": [
+    "משום שובר"
+   ],
+   "he": {
+    "term": "שובר",
+    "explanation": "שטר ראיה שהלווה פרע. החשש הוא שהיה לאב שובר שפרע את החוב, והיתומים אינם יודעים היכן הוא; זה טעמו של רבא."
+   },
+   "en": {
+    "term": "Shover (receipt)",
+    "explanation": "A document proving the debt was repaid. The concern is that the father held a receipt for payment, and the orphans do not know where it is; this is Rava's reason."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 22b:8:2",
+    "quote": "שמא שובר היה לאביהם על השטר הזה שפרעו ויתומים"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 11,
+   "anchors": [
+    "אפוטרופוס"
+   ],
+   "he": {
+    "term": "אפוטרופוס",
+    "explanation": "אדם שבית דין ממנה לטפל בענייני יתומים קטנים. הוא טוען בשמם ובוחר חלק יפה כדי שהמלווה יגבה מהזיבורית."
+   },
+   "en": {
+    "term": "Apotropos (court-appointed guardian)",
+    "explanation": "A person the court appoints to handle minors' affairs. He argues on their behalf and chooses a good portion so that the creditor collects from the poorest quality."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 22b:11:3",
+    "quote": "ליתומין לברור להן חלק יפה ולהגבות"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    5
+   ],
+   "he": {
+    "title": "משך השומא וההכרזה – שלושים או ששים יום",
+    "gemara": "הברייתא: שום היתומים שלושים יום ושום ההקדש ששים לרבי מאיר; רבי יהודה – ששים ותשעים; וחכמים – ששים בשניהם. רב חסדא אמר משם אבימי שההלכה ששים ליתומים. רב נחמן בר יצחק שואל את רבי חייא בר אבין איך זה כרבי מאיר, ומתברר שרב חסדא העיד שכשמכריזים ברצף – שלושים יום, ואם מכריזים רק בשני ובחמישי – ששים יום, אף שהם רק שמונה עשר יום, כי כשהדבר נמשך שומעים אנשים.",
+    "halakha": "בשולחן ערוך: מכריזים שלושים יום רצופים, ואם מכריזים רק בשני ובחמישי – ששים יום."
+   },
+   "en": {
+    "title": "How long the appraisal and proclamation last – thirty or sixty days",
+    "gemara": "The baraita: for orphans' property the appraisal period is thirty days and for Hekdesh sixty, according to R. Meir; R. Yehudah says sixty and ninety; the Sages say sixty for both. Rav Chisda said in Avimi's name that the halakha is sixty days for orphans. Rav Nachman bar Yitzchak presses R. Chiyya bar Avin on how this fits R. Meir, and it emerges that Rav Chisda's tradition is: proclaiming on consecutive days takes thirty days, but proclaiming only on Mondays and Thursdays takes sixty, even though that is only eighteen days, since when the matter drags on people hear of it.",
+    "halakha": "In the Shulchan Arukh: they proclaim for thirty consecutive days, or, if only on Mondays and Thursdays, for sixty days."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:4:1",
+     "quote": "בא להכריז רצופין שלשים יום בין יתומין בין הקדש:",
+     "he": "רש״י מסביר שאם מכריזים ברצף – שלושים יום, וכך לגבי יתומים והקדש כאחד.",
+     "en": "Rashi explains that if one proclaims on consecutive days it is thirty days, for orphans and Hekdesh alike."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:4:2",
+     "quote": "שהם ימי הדין הוי השום ששים יום וימי הכרזה שמונה עשר יום צא",
+     "he": "רש״י מחשב שבשני וחמישי ששים הימים כוללים שמונה עשר ימי הכרזה.",
+     "en": "Rashi computes that when proclaiming on Mondays and Thursdays, the sixty days contain eighteen days of proclamation."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:3",
+     "quote": "הכי כיצד כשתתחיל למנות מיום שני ס' יום הם ח' שבועות וד'",
+     "he": "רבינו גרשום מחשב כיצד ששים יום מתחילים ביום שני מסתכמים בשמונה עשר יום.",
+     "en": "Rabbeinu Gershom works out how sixty days beginning on a Monday add up to eighteen days of proclamation."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:4",
+     "quote": "דהני תמניסר עד ס' יום שמעי אינשי]:",
+     "he": "רבינו גרשום: שמונה עשר הימים נפרשים על פני ששים יום, ובמשך הזמן שומעים אנשים.",
+     "en": "Rabbeinu Gershom: the eighteen days are spread across sixty days, and over that time people hear."
+    },
+    {
+     "who": {
+      "he": "הרי״ף",
+      "en": "Rif"
+     },
+     "ref": "Rif Ketubot 58b:3",
+     "quote": "בשעת הוצאת פועלים דאי איכא דניחא ליה למזבן אמר זילו סיירו לה ניהלי ובשעת",
+     "he": "הרי״ף מביא שמכריזים בבוקר ובערב, בהכנסת פועלים ובהוצאתם, כדי שמי שרוצה יוליך את הפועלים לראות.",
+     "en": "The Rif brings that they proclaim in the morning and evening, when workers go in and out, so that a buyer can send workers to inspect the field."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 12:8",
+     "quote": "ואחר כך מכריזין עליה שלשים יום רצופין או ששים יום שני וחמישי.",
+     "he": "הרמב״ם פוסק: שמים את הקרקע ואחר כך מכריזים שלושים יום רצופים או ששים יום בשני ובחמישי.",
+     "en": "The Rambam rules: they appraise the land and then proclaim thirty consecutive days, or sixty days on Mondays and Thursdays."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 109:1",
+     "quote": "ואח\"כ מכריזין עליה שלשים יום רצופים ואם אין מכריזין רצופים אלא בכל שני וחמישי יכריזו ס' יום שני",
+     "he": "השולחן ערוך פוסק כך: שלושים יום רצופים, ואם לא – ששים יום בשני ובחמישי.",
+     "en": "The Shulchan Arukh rules likewise: thirty consecutive days, or else sixty days on Mondays and Thursdays."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 22a:5",
+     "quote": "הכאות גדולות. ובסוטה (יג) העתיק רש\"י טובי. ויתפרש הרבה:",
+     "he": "הרש״ש מעיר על פירוש רש״י ל״קולפי טאבי״ שבסוטה הוא מעתיק ״טובי״.",
+     "en": "The Rashash notes, on Rashi's explanation of 'kulfei tavei', that in Sotah Rashi cites it as 'tovei'."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 22a:6",
+     "quote": "ברש\"י מנחות (ז) מוכח דשנה לו ברייתא בלשון זה:",
+     "he": "הרש״ש מעיר שמרש״י במנחות מוכח שהוא שנה לו את הברייתא בלשון זו.",
+     "en": "The Rashash notes that from Rashi in Menachot it is evident that he learned the baraita in this wording."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Choshen Mishpat 109:1",
+     "quote": "שלשים יום רצופים כדי שיתפרסם הדבר ויקפצו עליה קונים ויעלוה",
+     "he": "ערוך השולחן מסביר שההכרזה היא כדי שהדבר יתפרסם ויקפצו קונים וירימו את המחיר.",
+     "en": "The Arukh HaShulchan explains that the proclamation is so that the matter becomes known and buyers jump in and raise the price."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    6,
+    7
+   ],
+   "he": {
+    "title": "אין נזקקין לנכסי יתומים – רב אסי ורבי יוחנן",
+    "gemara": "רב יהודה אמר רב אסי: אין נזקקים לנכסי יתומים אלא אם רבית אוכלת בהם. רבי יוחנן מוסיף: או לשטר שיש בו רבית או לכתובת אשה משום מזונות. רב אסי אינו מביא כתובה כי תיקנו חכמים מעשה ידיה תחת מזונותיה, ורבי יוחנן משיב שלפעמים אין מעשה ידיה מספיק.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "We do not proceed against orphans' property – Rav Assi and R. Yochanan",
+    "gemara": "Rav Yehudah said in Rav Assi's name: the court does not proceed against orphans' property unless interest is eating into it. R. Yochanan adds: or for a document that bears interest, or for a woman's ketubah because of maintenance. Rav Assi omits the ketubah because the Sages made her handiwork stand in place of her maintenance; the other answers that sometimes it does not suffice.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:6:2",
+     "quote": "שהיו מחוייבין לעובד כוכבים מעות ברבית:",
+     "he": "רש״י: רבית אוכלת – כשהיו חייבים לגוי מעות ברבית.",
+     "en": "Rashi: 'interest eating' – when they owe a gentile money with interest."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:6:3",
+     "quote": "דכל זמן שאינה גובה כתובתה נזונית משלהם והוי",
+     "he": "רש״י: כל זמן שהאלמנה לא גבתה כתובתה היא ניזונת מהיתומים, וזה הפסד להם.",
+     "en": "Rashi: as long as she has not collected her ketubah she is maintained from the orphans' estate, which is their loss."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:7",
+     "quote": "לפרוע כתובת אשת אביהן שכל זמן שלא גבתה כתובה ניזונת מן היתומים",
+     "he": "רבינו גרשום מפרש שמדובר בפרעון כתובת אשת אביהם, שכל זמן שלא גבתה ניזונת מהיתומים.",
+     "en": "Rabbeinu Gershom: this is to pay the ketubah of the orphans' father's wife, who until she collects is maintained by them."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:9",
+     "quote": "זימנין דלא ספקה מלאכת' כנגד מזונותיה ונפסדין",
+     "he": "רבינו גרשום: נזקקים לכתובה כי לפעמים מלאכתה אינה מספיקה למזונותיה והיתומים מפסידים.",
+     "en": "Rabbeinu Gershom: we proceed for the ketubah because sometimes her work does not cover her maintenance and the orphans lose."
+    },
+    {
+     "who": {
+      "he": "הרי״ף",
+      "en": "Rif"
+     },
+     "ref": "Rif Ketubot 58b:4",
+     "quote": "כתובת אשה הא תקינו רבנן מעשה ידיה במזונותיה",
+     "he": "הרי״ף מביא את תשובת רב אסי שחכמים תיקנו מעשה ידיה במזונותיה.",
+     "en": "The Rif brings Rav Assi's answer that the Sages made her handiwork stand against her maintenance."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Ketubot 87a:5:2",
+     "quote": "וקשה דמשמע הא לשאר צרכי היתומין מכריזין והא ליתא מדפריך בריש פרק",
+     "he": "תוספות בכתובות מקשים על פירוש רש״י שמכריזים גם לשאר צורכי יתומים, מדברי הגמרא כאן.",
+     "en": "Tosafot in Ketubot object to Rashi's reading that they proclaim for the orphans' other needs, from this passage."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "a",
+   "lines": [
+    8,
+    20
+   ],
+   "he": {
+    "title": "הקושיות על רב אסי והתירוצים – בעל חוב גוי, כתובה וחייב מודה",
+    "gemara": "מהמשנה ״שום היתומים שלושים יום ומכריזים בבוקר ובערב״ מקשים על רב אסי: אם בבעל חוב גוי – הוא לא יאות להמתין; אם ישראל שאוכל רבית – לא מניחים; ואם לא אוכל – כיצד נזקקים? לרבי יוחנן מועמדת המשנה בכתובת אשה, ורב אסי משיב שגם הוא אינו מיושב, ומתרץ שמדובר בתובעת כתובתה בבית דין. מתרצים עוד: גוי שקיבל עליו דיני ישראל, ולבסוף – כשחייב מודה.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "The challenges to Rav Assi and the answers – a gentile creditor, a ketubah, and a debtor who admitted",
+    "gemara": "From the mishna 'the appraisal of orphans is thirty days and they proclaim morning and evening' the Gemara challenges Rav Assi: if it is a gentile creditor, he will not comply; if a Jewish creditor who takes interest, we would not allow it; and if no interest is involved, why proceed? R. Yochanan can place the mishna with a woman's ketubah, but Rav Assi answers that this does not sit well even on his view, and resolves it as a woman suing for her ketubah in court. Further answers: a gentile who accepted Jewish law, and finally, a case where the debtor admitted.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:8:1",
+     "quote": "דשקיל רבית ולהכי נזקקין:",
+     "he": "רש״י: גוי שנוטל רבית – ולכן נזקקים לנכסי היתומים.",
+     "en": "Rashi: a gentile who takes interest – therefore we proceed against the estate."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:8:2",
+     "quote": "להמתין ימי הכרזתינו בלא רבית:",
+     "he": "רש״י: ״מי צאית״ – להמתין את ימי ההכרזה בלי רבית.",
+     "en": "Rashi: 'will he comply?' – to wait out our days of proclamation without interest."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 22a:8:1",
+     "quote": "ממילתיה דרב אסי גופיה הוה מצי למיפרך דאמר דאין",
+     "he": "תוספות שואלים למה הקשו ממשנה ולא מדברי רב אסי עצמו, ומתרצים שאפשר להעמיד את דבריו כשהמלווה לא תבע.",
+     "en": "Tosafot ask why the Gemara challenged from the mishna rather than from Rav Assi's own words, and answer that his statement can be placed where the creditor made no claim."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:10:1",
+     "quote": "דכיון דשוב אין לה מזונות לא מפסדי יתומים מידי",
+     "he": "רש״י: תובעת כתובתה בבית דין מאבדת את מזונותיה, ולכן היתומים לא מפסידים מההמתנה.",
+     "en": "Rashi: a woman who sues for her ketubah in court loses her maintenance, so the orphans lose nothing by the wait."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:11:3",
+     "quote": "מזדקקינן לה לבסוף -",
+     "he": "רש״י: מאחר שנזקקו לה בתחילת התביעה, נזקקים גם בסוף להגבות לה כתובתה.",
+     "en": "Rashi: since we proceeded at the start of her claim, we proceed at the end to let her collect her ketubah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:20:1",
+     "quote": "בשעת מיתה הודה אביהם:",
+     "he": "רש״י: ״כשחייב מודה״ – כשהאב הודה בשעת מיתתו.",
+     "en": "Rashi: 'when the debtor admits' – when the father admitted at the time of his death."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:14",
+     "quote": "אמאי מכריזין יתנו כתובתה לאלתר ותסתלק ממזונות השתא",
+     "he": "רבינו גרשום מסביר את קושיית רב אסי: למה מכריזים, שיתנו לה כתובתה מיד ותסתלק מהמזונות.",
+     "en": "Rabbeinu Gershom explains Rav Assi's objection: why proclaim – let them pay her ketubah at once so she stops drawing maintenance."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:13",
+     "quote": "אמאי נזקקין למכור הא אין רבית איכא",
+     "he": "רבינו גרשום: לרב אסי קשה למה נזקקים למכור כשאין רבית אוכלת בהם.",
+     "en": "Rabbeinu Gershom: Rav Assi has a difficulty – why do we proceed to sell when no interest is eating into the estate?"
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "a",
+   "lines": [
+    21,
+    23
+   ],
+   "he": {
+    "title": "כתובה לגרושה מנכסי יתומים – משום חינא",
+    "gemara": "מר אגבי כתובה לגרושה מנכסי יתומים. רבינא מקשה מדברי רב אסי ורבי יוחנן, ואפילו רבי יוחנן אמר רק באלמנה שמפסידה מזונות. עונה אמימר: את דברי רבי יוחנן שנינו ״משום חינא״.",
+    "halakha": "הרמב״ם פוסק שאשה שתבעה כתובתה, אלמנה או גרושה, נזקקים לה משום חן האשה; אך אם נישאה ואחר כך תבעה – אין נזקקים עד שיגדלו היתומים."
+   },
+   "en": {
+    "title": "A ketubah for a divorcee from orphans' property – because of chinah",
+    "gemara": "Marimar had a divorcee collect her ketubah from orphans' property. Ravina objects from Rav Assi and R. Yochanan, noting that even R. Yochanan said it only for a widow, who loses maintenance. The answer: R. Yochanan's statement was taught 'because of chinah' (her grace/appeal).",
+    "halakha": "The Rambam rules that a woman who claims her ketubah, widow or divorcee, is dealt with because of the woman's chen; but if she married and then claimed, the court does not proceed until the orphans grow up."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:23:2",
+     "quote": "כדי שימצאו האנשים חן בעיני הנשים וינשאו להן והלכך אפילו",
+     "he": "רש״י: תקנה זו כדי שיימצאו האנשים חן בעיני נשיהם וינשאו להן, ולכן גם גרושה.",
+     "en": "Rashi: this is so that men find favor in women's eyes and marry them, hence also a divorcee."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:30",
+     "quote": "כדי שידעו הנשים שיש להן כתובה מן היתומים אפילו",
+     "he": "רבינו גרשום: כדי שידעו הנשים שיש להן כתובה מהיתומים אפילו אחרי גירושין, ויתרצו לבעליהן.",
+     "en": "Rabbeinu Gershom: so women know they have a ketubah from the orphans even after divorce, and be agreeable to their husbands."
+    },
+    {
+     "who": {
+      "he": "הרי״ף",
+      "en": "Rif"
+     },
+     "ref": "Rif Ketubot 58b:5",
+     "quote": "פירוש כשתטול כתובתה יהא לה חן ותנשא אר\"נ",
+     "he": "הרי״ף מפרש ״חינא״ – כשתיטול כתובתה יהיה לה חן ותינשא.",
+     "en": "The Rif explains 'chinah': when she takes her ketubah she will have appeal and be able to marry."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 12:3",
+     "quote": "נזקקין משום חן האשה כדי שיהיה לה כלום שתנשא בו האשה",
+     "he": "הרמב״ם: נזקקים משום חן האשה, כדי שיהיה לה מה שתינשא בו לאחר.",
+     "en": "The Rambam: we proceed because of the woman's chen, so she has something with which to marry someone else."
+    },
+    {
+     "who": {
+      "he": "מגיד משנה",
+      "en": "Maggid Mishneh"
+     },
+     "ref": "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 12:4:1",
+     "quote": "ואפילו בגרושה יש משום חינא",
+     "he": "המגיד משנה מסביר שמשום חינא נזקקים אפילו לגרושה.",
+     "en": "The Maggid Mishneh explains that because of chinah we proceed even for a divorcee."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Ketubot 94a:5",
+     "quote": "דנזקקין לכתובת אשה משום חינא כדמסקינן התם אליבא דר' יוחנן דמשום חינא מתני לה",
+     "he": "פני יהושע: לפי מסקנת סוגיית ערכין, רבי יוחנן שנה זאת משום חינא, ואין הבדל בין אלמנה לגרושה.",
+     "en": "Penei Yehoshua: according to the conclusion in Arakhin, R. Yochanan taught this because of chinah, with no difference between widow and divorcee."
+    },
+    {
+     "who": {
+      "he": "הגר״א",
+      "en": "Vilna Gaon"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Even HaEzer 95:3",
+     "quote": "ואף דמוסיף שם משום חינא היינו משום גרושה אבל פשיטא דקיימא טעמי",
+     "he": "הגר״א: החינא נאמר לגרושה, אך הטעם של מזונות עדיין קיים באלמנה.",
+     "en": "The Vilna Gaon: the chinah reason is for the divorcee, but the maintenance reason still stands for the widow."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    24,
+    27
+   ],
+   "he": {
+    "title": "רב נחמן, רב פפא ורב הונא בריה דרב יהושע – מדוע אין נזקקים",
+    "gemara": "רב נחמן אמר שמתחילה לא נזקק לנכסי יתומים, ואחר ששמע מרב הונא בשם רב ״יתמי דאכלי דלאו דידהו ליזלו בתר שבקייהו״ – נזקק. הטעם הקודם: לרב פפא – פריעת בעל חוב מצוה והיתומים אינם בני מצוה; לרב הונא בריה דרב יהושע – ״אימר צררי אתפסיה״. ההבדל ביניהם: חייב מודה, או ששמתוהו ומת בשמתיה. שלחו מתם שבשמתוהו ומת בשמתיה נזקקים, והלכה כרב הונא בריה דרב יהושע.",
+    "halakha": "הרמב״ם והשולחן ערוך: מלווה על פה נגבית מן היורשים רק באחד משלושה: חייב מודה וציווה בחוליו, הלוואה לזמן שלא הגיע, או שנידוהו ומת בנידויו."
+   },
+   "en": {
+    "title": "Rav Nachman, Rav Papa and Rav Huna son of Rav Yehoshua – why the court does not proceed",
+    "gemara": "Rav Nachman said that at first he would not proceed against orphans' property, but after hearing from Rav Huna in Rav's name 'orphans who eat what is not theirs, let them go after their predecessors' he did. The earlier reason: for Rav Papa, repaying a creditor is a mitzva and orphans are not obligated in mitzvot; for Rav Huna son of Rav Yehoshua, 'perhaps the father pledged security (tzerari)'. The difference: a debtor who admitted, or one who was put in ban and died in it. They sent from there that when he was banned and died in the ban, we proceed, and the halakha follows Rav Huna son of Rav Yehoshua.",
+    "halakha": "The Rambam and Shulchan Arukh: an oral loan is collected from heirs only in one of three cases: the debtor admitted and commanded while ill, the loan was for a set term not yet due, or he was put in ban and died in it."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:24:1",
+     "quote": "ימותו כאביהם שהניח להם ממון זה:",
+     "he": "רש״י: ״ליזלו בתר שבקייהו״ – שימותו כאביהם שהניח להם ממון זה.",
+     "en": "Rashi: 'let them go after their predecessors' – let them die like their father who left them this money."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:31",
+     "quote": "שהיה מקללן שלא יאריכו ימים אלא",
+     "he": "רבינו גרשום: רב הונא היה מקלל אותם שלא יאריכו ימים.",
+     "en": "Rabbeinu Gershom: he would curse them that they should not live long."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:32",
+     "quote": "כדי למונען מאיסורא:",
+     "he": "רבינו גרשום: רב נחמן נזקק כדי למנוע אותם מאיסור.",
+     "en": "Rabbeinu Gershom: Rav Nachman proceeds in order to keep them from a prohibition."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:25:1",
+     "quote": "דקטנים הן אלא ימתין עד שיגדילו:",
+     "he": "רש״י: היתומים קטנים, ולכן ימתין המלווה עד שיגדילו.",
+     "en": "Rashi: the orphans are minors, so the creditor waits until they grow up."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:25:2",
+     "quote": "נתן לבעל חובו מעות או כסף וזהב במשכון בשעת",
+     "he": "רש״י: ״צררי אתפסיה״ – האב נתן לבעל חובו כסף וזהב במשכון בשעת מיתה ולא הספיק לקבל את השטר.",
+     "en": "Rashi: 'he gave him security' – the father gave his creditor money or gold as a pledge at the time of death and did not manage to take back the note."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:26:1",
+     "quote": "ב\"ד לאביהן על שאינו פורע לזה חובו ומת",
+     "he": "רש״י: בשמתוהו ומת בנידויו אין לחשוש לצררי כי לא היה פורע אלא בבית דין כדי שיתירו נידויו.",
+     "en": "Rashi: where he was banned and died in the ban, there is no concern of pledge, since he would repay only in court to have the ban lifted."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22a:27:2",
+     "quote": "דהיכא דלא שמתוה חייש לצררי:",
+     "he": "רש״י: ״והלכתא כרב הונא״ – שכשלא שמתוהו חוששים לצררי.",
+     "en": "Rashi: 'the halakha follows Rav Huna' – that where he was not banned we do worry about a pledge."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22a:35",
+     "quote": "ומאן דאמר משום צררי כיון דמודה ליכא למימר",
+     "he": "רבינו גרשום: למי שאומר משום צררי – כשחייב מודה אין לחשוש לצררי.",
+     "en": "Rabbeinu Gershom: for the one who says 'because of pledges' – when the debtor admits there is no concern of a pledge."
+    },
+    {
+     "who": {
+      "he": "הרי״ף",
+      "en": "Rif"
+     },
+     "ref": "Rif Ketubot 58b:6",
+     "quote": "והלכתא כרב הונא בריה דרב יהושע (ערכין",
+     "he": "הרי״ף פוסק כרב הונא בריה דרב יהושע.",
+     "en": "The Rif rules like Rav Huna son of Rav Yehoshua."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 22a:24:1",
+     "quote": "והלכה כרב נחמן בדיני דנזקקין לנכסי יתומים",
+     "he": "תוספות: ההלכה כרב נחמן בדיני – שנזקקים לנכסי יתומים.",
+     "en": "Tosafot: the halakha follows Rav Nachman in monetary law – that we do proceed against orphans' property."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Ketubot 86a:10:1",
+     "quote": "ואפ\"ה אין נפרעין מנכסי יתומים קטנים דלאו בני מיעבד מצוה נינהו אבל מנכסי יתומין",
+     "he": "תוספות בכתובות: דברי רב פפא נאמרו בדאיכא אחריות נכסים, ואף כך אין נפרעים מקטנים אך מגדולים נפרעים.",
+     "en": "Tosafot in Ketubot: Rav Papa's statement was said where there is liability on the property, and even so we do not collect from minors, though from adults we do."
+    },
+    {
+     "who": {
+      "he": "רשב״ם",
+      "en": "Rashbam"
+     },
+     "ref": "Rashbam on Bava Batra 174a:15:1",
+     "quote": "אימור צררי אתפסיה אביהם למלוה בחייו לפטור את",
+     "he": "הרשב״ם: טעם רב הונא – שמא האב התפיס צררי למלווה בחייו.",
+     "en": "The Rashbam: Rav Huna's reason – perhaps the father gave the creditor a pledge during his lifetime."
+    },
+    {
+     "who": {
+      "he": "יד רמה",
+      "en": "Yad Ramah"
+     },
+     "ref": "Yad Ramah on Bava Batra 174b:5",
+     "quote": "דכי אמרינן אין נזקקין לנכסי יתומים הני מילי במלוה על פה,",
+     "he": "היד רמה מסביר שרב פפא ורב הונא אמרו ״אין נזקקין״ במלווה על פה, אבל במלווה בשטר נזקקים.",
+     "en": "The Yad Ramah explains that Rav Papa and Rav Huna said 'we do not proceed' about an oral loan, but for a loan by document we do."
+    },
+    {
+     "who": {
+      "he": "יד רמה",
+      "en": "Yad Ramah"
+     },
+     "ref": "Yad Ramah on Bava Batra 174b:24",
+     "quote": "שלחו מתם היכא דשמתוה ומית בשמתיה הלכתא",
+     "he": "היד רמה: ״שלחו מתם״ – שבשמתוהו ומת בשמתיה ההלכה כרב הונא שהיתומים חייבים.",
+     "en": "The Yad Ramah: the message from there – where he was banned and died in the ban, the halakha follows Rav Huna that the orphans are liable."
+    },
+    {
+     "who": {
+      "he": "הר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Ketubot 45b:3",
+     "quote": "מצוה עליו לפרוע ולאמת דבריו דכתיב הין",
+     "he": "הר״ן: פריעת בעל חוב מצוה – מצווה עליו לפרוע ולאמת דבריו, שנאמר ״הין צדק״.",
+     "en": "The Ran: repaying a creditor is a mitzva – he is obligated to pay and to keep his word, as it says 'a just hin'."
+    },
+    {
+     "who": {
+      "he": "המאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Ketubot 86a:6",
+     "quote": "מצוה זו כופין עליה",
+     "he": "המאירי: אף לדעה שפריעת בעל חוב מצוה, כופים עליה ובית דין יורדים לנכסיו.",
+     "en": "The Meiri: even on the view that repaying a creditor is a mitzva, we compel it and the court proceeds against his property."
+    },
+    {
+     "who": {
+      "he": "המאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Bava Batra 174b:1",
+     "quote": "מלוה על פה אינה נגבית מן היורשים אפילו גדולים",
+     "he": "המאירי: מלווה על פה אינה נגבית מהיורשים, אפילו גדולים, אלא באחד משלוש דרכים.",
+     "en": "The Meiri: an oral loan is not collected from heirs, even adults, except in one of three ways."
+    },
+    {
+     "who": {
+      "he": "הרא״ש",
+      "en": "Rosh"
+     },
+     "ref": "Teshuvot HaRosh 85:8:1",
+     "quote": "בית דין מעמידין אפוטרופוס ליתומים ואפילו הם קטנים ויורדין",
+     "he": "הרא״ש בתשובה: במלווה שאין לחשוש לפרעון או לצררי, בית דין מעמידים אפוטרופוס אפילו לקטנים ומגבים למלווה.",
+     "en": "The Rosh in a responsum: where there is no concern of repayment or pledge, the court appoints an apotropos even for minors and collects for the creditor."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 11:6",
+     "quote": "אין ההלואה שעל פה נגבית מן היורשין אלא באחד משלשה דברים אלו.",
+     "he": "הרמב״ם: הלוואה על פה נגבית מהיורשים באחד משלושה – חייב מודה, זמן שלא הגיע, או שנדוהו ומת בנדויו.",
+     "en": "The Rambam: an oral loan is collected from heirs in one of three – the debtor admitted, the term has not arrived, or he was banned and died in the ban."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הפלאה",
+      "en": "Hafla'ah"
+     },
+     "ref": "Haflaah on Ketubot 107a:2",
+     "quote": "דרש\"י ז\"ל פירוש בערכין ר\"פ שום היתומים דלשון צררי אתפסיה היינו שנתן בידה למשכון ובטחון ולא לפרעון.",
+     "he": "ההפלאה מביא ש״צררי אתפסיה״ ברש״י הוא שנתן למשכון ובטחון ולא לפרעון.",
+     "en": "The Hafla'ah brings that in Rashi, 'tzerari itpasei' means he gave it as pledge and security, not as repayment."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 22a:9",
+     "quote": "תמוה דהא בסוף הסוגיא אסיקו רבא ורב אשי דאין",
+     "he": "הרש״ש מקשה על תוספות שפסקו כרב נחמן, שבסוף הסוגיה מסקו רבא ורב אשי שאין נזקקים.",
+     "en": "The Rashash objects to Tosafot ruling like Rav Nachman, since at the end of the passage Rava and Rav Ashi conclude that we do not proceed."
+    },
+    {
+     "who": {
+      "he": "פרישה",
+      "en": "Prisha"
+     },
+     "ref": "Prisha, Choshen Mishpat 108:1:1",
+     "quote": "בפ' שום היתומים ובפ' ג\"פ דף קע\"ד אמרי' דאין נזקקים לנכסי יתומים",
+     "he": "הפרישה מציין שבפרק שום היתומים ובגט פשוט מובא טעם רב פפא שהיתומים אינם בני מצוה.",
+     "en": "The Prisha notes that in Shum HaYetomim and Gittin Pashut the reason of Rav Papa is given – that orphans are not obligated in mitzvot."
+    },
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubetzet"
+     },
+     "ref": "Shita Mekubetzet on Ketubot 86a:14",
+     "quote": "פירשו במסכת ערכין בפרק שום היתומים פריעת בעל חוב מצוה",
+     "he": "השיטה מקובצת: פירשו בערכין שפריעת בעל חוב מצוה, שנאמר ״הין צדק״.",
+     "en": "The Shita Mekubetzet: they explained in Arakhin that repaying a creditor is a mitzva, from 'a just hin'."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 108:1",
+     "quote": "אלא בא' מג' דרכים ואלו הם כשחייב מודה בהן וצוה בחוליו שיש לפלוני חוב",
+     "he": "השולחן ערוך: מלווה על פה נגבית מהיורשים רק באחד משלושה דרכים, בראשונה כשחייב מודה וציווה בחוליו.",
+     "en": "The Shulchan Arukh: an oral loan is collected from heirs only in one of three ways, the first being a debtor who admitted and commanded while ill."
+    },
+    {
+     "who": {
+      "he": "חכמת שלמה",
+      "en": "Chokhmat Shlomo"
+     },
+     "ref": "Chokhmat Shlomo on Bava Batra 174b:2",
+     "quote": "אבל רש\"י פי' בפ' שום היתומים דשלחו מתם קאי על",
+     "he": "חכמת שלמה: רש״י פירש בשום היתומים ש״שלחו מתם״ נאמר על שמתוהו ומת בשמתא.",
+     "en": "Chokhmat Shlomo: Rashi explained in Shum HaYetomim that 'they sent from there' refers to one who was banned and died in the ban."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    1,
+    7
+   ],
+   "he": {
+    "title": "המשנה והברייתא לפי רב הונא ולפי רב פפא",
+    "gemara": "שוב מקשים ממשנת ״שום היתומים״ ומברייתת ״על מנת ליתן לאשה כתובתה ולבעל חוב חובו״. לרב הונא בריה דרב יהושע מעמידים בשחייב מודה; לרב פפא קשה, והוא משיב: כתובה משום חינא, ובעל חוב – גוי שקיבל עליו דיני ישראל, וקיבל לזו ולא לזו.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "The mishna and baraita according to Rav Huna and according to Rav Papa",
+    "gemara": "Again the Gemara challenges from the mishna on 'shum hayetomim' and the baraita 'on condition to give the woman her ketubah and the creditor his debt'. For Rav Huna son of Rav Yehoshua it is placed where the debtor admitted; for Rav Papa it is hard, and he answers: the ketubah is because of chinah, and the creditor is a gentile who accepted Jewish law, accepting this but not that.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22b:1:1",
+     "quote": "דלא בעי למינטר עד דגדלי",
+     "he": "רש״י: גוי שאינו רוצה להמתין עד שיגדלו – ״מי צאית״ להמתין ימי ההכרזה?",
+     "en": "Rashi: a gentile who does not want to wait until they grow up – will he comply with waiting out the days of proclamation?"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22b:1",
+     "quote": "מוקים לה בשחייב מודה. משום הכי מזדקקינן דלא אתפשי",
+     "he": "רבינו גרשום: לרב הונא מעמידים בחייב מודה, ולכן נזקקים כי לא התפיס צררי.",
+     "en": "Rabbeinu Gershom: for Rav Huna it is placed where the debtor admitted, so we proceed since no pledge was given."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22b:2",
+     "quote": "דאמר יתמי לאו בני מעבד מצוה אמאי מזדקקינן:",
+     "he": "רבינו גרשום: לרב פפא, שאומר שהיתומים אינם בני מצוה, קשה למה נזקקים.",
+     "en": "Rabbeinu Gershom: for Rav Papa, who says orphans are not obligated in mitzvot, it is hard – why do we proceed?"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22b:3",
+     "quote": "וקביל עליו לדון בדיני ישראל להכרזה]:",
+     "he": "רבינו גרשום: בבעל חוב גוי שקיבל עליו לדון בדיני ישראל לענין ההכרזה.",
+     "en": "Rabbeinu Gershom: a gentile creditor who accepted to be judged by Jewish law regarding the proclamation."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bava Batra 174b:4:1",
+     "quote": "אלא לרב פפא היכי משכחת לה",
+     "he": "תוספות בבבא בתרא: לרב הונא משכחים בשחייב מודה, אך לרב פפא קשה כיצד מוצאים זאת.",
+     "en": "Tosafot in Bava Batra: for Rav Huna it is found where the debtor admitted, but for Rav Papa it is hard how to find it."
+    },
+    {
+     "who": {
+      "he": "המאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Bava Batra 174b:10",
+     "quote": "ובסוגיא שבערכין פרק שום היתומים תמצא ביאור הסוגיאות עולה",
+     "he": "המאירי: בעיון בסוגיה זו ובסוגיית ערכין, תמצא שהביאור עולה יפה לשיטתו.",
+     "en": "The Meiri: on studying this passage and the one in Arakhin, you will find the explanation works well on his approach."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubetzet"
+     },
+     "ref": "Shita Mekubetzet on Bava Batra 174b:2",
+     "quote": "ודבר של טעם הוא שהרי מלוה בשטר גובה מנכסים משועבדים אף",
+     "he": "השיטה מקובצת מביא נימוק שמלווה בשטר גובה מנכסים משועבדים אף שאין מצוה על הלקוחות.",
+     "en": "The Shita Mekubetzet brings the reasoning that a loan by document is collected from encumbered property even though the buyers have no mitzva to repay."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    8,
+    10
+   ],
+   "he": {
+    "title": "רבא – משום שובר; הנפרע שלא בפניו",
+    "gemara": "רבא אומר שאין נזקקים משום שובר. רב הונא בריה דרב יהושע מקשה: אם חוששים לשובר, הרי ״הנפרעת שלא בפניו״ נפרעת בשבועה. רבי יצחק נפחא אמר שזה רק בכתובה משום חינא, אך רב נחמן אמר: גם בעל חוב, ״שלא יהא כל אחד נוטל מעותיו של חברו ויושב לו במדינת הים״.",
+    "halakha": "הרמב״ם והשולחן ערוך: מלווה שבא להיפרע שלא בפני הלווה – ישבע ויטול, ואין חוששים לשובר."
+   },
+   "en": {
+    "title": "Rava – because of a receipt; collecting in the debtor's absence",
+    "gemara": "Rava says the court does not proceed because of a possible receipt (shover). Rav Huna son of Rav Yehoshua objects: if we worry about a receipt, then 'a woman who collects in his absence collects only with an oath'. R. Yitzchak Nappacha said that applies only to a ketubah because of chinah, but Rav Nachman said even to a creditor, 'so that each person not take his neighbor's money and go live overseas'.",
+    "halakha": "The Rambam and Shulchan Arukh: a creditor who comes to collect in the debtor's absence swears and collects, and we do not worry about a receipt."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22b:8:2",
+     "quote": "שמא שובר היה לאביהם על השטר הזה שפרעו ויתומים",
+     "he": "רש״י: ״משום שובר״ – שמא היה לאביהם שובר שפרע את השטר, והיתומים אינם יודעים היכן הוא.",
+     "en": "Rashi: 'because of a receipt' – perhaps their father had a receipt that he paid this note and the orphans do not know where it is."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22b:9:1",
+     "quote": "אבל בעל חוב ימתין עד שיחזור:",
+     "he": "רש״י: בית דין יורדים לנכסי אדם שלא בפניו רק בכתובת אשה משום חינא, אבל בעל חוב ימתין עד שיחזור.",
+     "en": "Rashi: the court proceeds against a man's property in his absence only for a woman's ketubah because of chinah, but a creditor waits until he returns."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22b:4",
+     "quote": "שמא שובר היה ביד לוה שפרוע שטרו של מלוה",
+     "he": "רבינו גרשום: רב נחמן חשש שמא היה ללווה שובר שפרוע, ואבד.",
+     "en": "Rabbeinu Gershom: Rav Nachman worried that the debtor had a receipt of payment, now lost."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22b:7",
+     "quote": "הנפרע שלא בפניו אמרינן לא חיישינן לשובר כדאמרי' טעמא",
+     "he": "רבינו גרשום: בנפרע שלא בפניו לא חוששים לשובר מטעם שנאמר, אך בשאר המקרים חוששים.",
+     "en": "Rabbeinu Gershom: for one who collects in absence we do not worry about a receipt for the reason stated, but elsewhere we do."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 22b:8:1",
+     "quote": "היכא שמסר שטרותיו לאדם אחד בפני עדים ואמר דאין לו",
+     "he": "תוספות מציינים נפקא מינה בין רב הונא לרבא: כשמסר שטרותיו לאדם בפני עדים, אין לחשוש לשובר אך יש לחשוש לצררי.",
+     "en": "Tosafot give a practical difference between Rav Huna and Rava: where he handed his notes to someone before witnesses, there is no worry of a receipt but there is of a pledge."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 22b:8:2",
+     "quote": "משום שלא יהא כל אחד ואחד נוטל מעותיו של חבירו",
+     "he": "תוספות: משום צררי אין למנוע פרעון שלא בפניו, כדי שלא יהא כל אחד נוטל מעות חברו ויושב במדינת הים.",
+     "en": "Tosafot: one should not block collection in absence on account of a pledge, so that everyone not take his neighbor's money and settle overseas."
+    },
+    {
+     "who": {
+      "he": "הרי״ף",
+      "en": "Rif"
+     },
+     "ref": "Rif Ketubot 48b:3",
+     "quote": "וקיימא לן כרב נחמן דהילכתא כוותיה בדיני ועוד",
+     "he": "הרי״ף: קיימא לן כרב נחמן, שהלכה כמותו בדיני ממונות.",
+     "en": "The Rif: we hold like Rav Nachman, whose view is the halakha in monetary law."
+    },
+    {
+     "who": {
+      "he": "הרא״ש",
+      "en": "Rosh"
+     },
+     "ref": "Rosh on Ketubot 9:27:1",
+     "quote": "מעשים בכל יום שאין מוכרים שלא בפני בעל חוב",
+     "he": "הרא״ש מביא את רבינו חננאל שבפועל לא מוכרים שלא בפני בעל חוב.",
+     "en": "The Rosh brings Rabbeinu Chananel that in practice they do not sell in the creditor's absence."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 13:1",
+     "quote": "ואין חוששין לשובר. ודין זה תקנת חכמים הוא כדי שלא יהיה כל אחד",
+     "he": "הרמב״ם: ואין חוששים לשובר – תקנת חכמים שלא ינעלו דלת בפני לווים.",
+     "en": "The Rambam: we do not worry about a receipt – a rabbinic enactment so that the door is not locked before borrowers."
+    },
+    {
+     "who": {
+      "he": "הטור",
+      "en": "Tur"
+     },
+     "ref": "Tur, Choshen Mishpat 106",
+     "quote": "כתב ר\"ח שאין נזקקין לו שאין נפרעין כלל שלא בפניו אפי' בשבועה אבל רב",
+     "he": "הטור מביא מחלוקת: רבינו חננאל – אין נפרעים שלא בפניו כלל; הרי״ף – גובים בשבועה, והרא״ש הסכים.",
+     "en": "The Tur brings a dispute: Rabbeinu Chananel – no collection in absence at all; the Rif – they collect with an oath, and the Rosh agreed."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 106:1",
+     "quote": "מגבין לו חובו מיד אחר שישבע המלוה ויטול בין מהמקרקעי (רשב\"א) בין מהמטלטלים ואין חוששין לשובר ואם",
+     "he": "השולחן ערוך: המלווה נשבע ונוטל, ואין חוששים לשובר.",
+     "en": "The Shulchan Arukh: the creditor swears and collects, and we do not worry about a receipt."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הגר״א",
+      "en": "Vilna Gaon"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 106:8",
+     "quote": "ואין חוששין לשובר. ערכין כ\"ב",
+     "he": "הגר״א מציין שמקור הדין ״ואין חוששין לשובר״ הוא בערכין כב ב.",
+     "en": "The Vilna Gaon points to Arakhin 22b as the source of the law 'we do not worry about a receipt'."
+    },
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Ketubot 94a:3",
+     "quote": "דהתם לא איירי אלא בבע\"ח או בגרושה דכיון",
+     "he": "פני יהושע: סוגיית ערכין בנוגעת לבעל חוב או גרושה, שבהם חוששים לפרעון ולכן חשש השובר שייך.",
+     "en": "Penei Yehoshua: the Arakhin passage deals with a creditor or divorcee, where payment is a concern, so the receipt concern applies."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    11,
+    13
+   ],
+   "he": {
+    "title": "הלכתא של רבא – נזקקים ומעמידים אפוטרופוס",
+    "gemara": "רבא אמר: הלכה – אין נזקקים לנכסי יתומים; אם אמר ״תנו״ – נזקקים. ״שדה זו״ ו״מנה זו״ – נזקקים ואין מעמידים אפוטרופוס; ״שדה״ סתם ו״מנה״ סתם – נזקקים ומעמידים. אמרי נהרדעי: בכולם נזקקים ומעמידים אפוטרופוס, חוץ מנמצאת שדה שאינה שלו, שאין מחזיקים עדים בשקרנים. רב אשי: בעלמא אין נזקקים, ואם נזקקים – מעמידים אפוטרופוס כנהרדעי.",
+    "halakha": "הרמב״ם: אם ציווה ״תנו מנה״ נזקקים אחרי שמעמידים אפוטרופוס; אם אמר ״מנה זה״ או ״שדה זו״ – אין צריך. נמצאת קרקע שאינה שלהם – נזקקים ומעמידים אפוטרופוס לטעון."
+   },
+   "en": {
+    "title": "Rava's halakha – when the court proceeds and appoints an apotropos",
+    "gemara": "Rava said: the halakha is that we do not proceed against orphans' property; if the father said 'give', we do. 'This field' or 'this maneh' – we proceed and do not appoint an apotropos; an unspecified 'field' or 'maneh' – we proceed and appoint one. The people of Nehardea say: in all cases we proceed and appoint an apotropos, except where a field was found that is not his, since we do not brand witnesses as liars. Rav Ashi: ordinarily we do not proceed, and if we do, we appoint an apotropos as the Nehardeans say.",
+    "halakha": "The Rambam: if he commanded 'give a maneh' the court proceeds after appointing an apotropos; if he said 'this maneh' or 'this field', none is needed. Where land that is not theirs is found, we proceed and appoint an apotropos to argue."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22b:11:2",
+     "quote": "אם אמר תנו שדה זו לפלוני בחובו או",
+     "he": "רש״י: באומר ״תנו שדה זו״ או ״מנה זו״ נזקקים, ואין צריך להעמיד אפוטרופוס.",
+     "en": "Rashi: where he said 'give this field' or 'this maneh' we proceed and need not appoint an apotropos."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22b:11:3",
+     "quote": "ליתומין לברור להן חלק יפה ולהגבות",
+     "he": "רש״י: באומר ״שדה סתם״ מעמידים אפוטרופוס שיבחר להם חלק יפה וישלם מהזיבורית.",
+     "en": "Rashi: where he said an unspecified field, we appoint an apotropos to choose a good portion for them and pay from the poorest quality."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 22b:12:2",
+     "quote": "דאחזוקי סהדי המעידים על הגזילה בשקרי לא מחזקינן:",
+     "he": "רש״י: בנמצאת שדה שאינה שלו אין צריך אפוטרופוס, כי לא מחזיקים עדים בשקרנים.",
+     "en": "Rashi: where a field is found that is not his, no apotropos is needed, since we do not brand the witnesses as liars."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 22b:10",
+     "quote": "נזקקין ומעמידין אפוטרופוס ליתומים שיטעון שמא לא אמר על",
+     "he": "רבינו גרשום: בשדה סתם מעמידים אפוטרופוס שיטען שמא לא אמר על שדה זו אלא על אחרת.",
+     "en": "Rabbeinu Gershom: for an unspecified field we appoint an apotropos to argue that perhaps he did not mean this field but another."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 22b:11:3",
+     "quote": "כיון דאמר שדה זו ומנה זו אין צריך להעמיד אפוטרופוס לידע",
+     "he": "תוספות: באומר ״שדה זו ומנה זו״ אין צריך אפוטרופוס, שהאפוטרופוס מעמידים לברר אם פרע או שיש שובר.",
+     "en": "Tosafot: where he said 'this field and this maneh' no apotropos is needed, since the apotropos is appointed to find out whether he paid or there is a receipt."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 22b:13:1",
+     "quote": "בהא לא סבירא לן כרבא אלא מוקמינן אפוטרופוס",
+     "he": "תוספות: במקום שנזקקים, כגון שדה זו ומנה זו – לא קיימא לן כרבא אלא מעמידים אפוטרופוס כנהרדעי.",
+     "en": "Tosafot: where we do proceed, such as 'this field and this maneh', we do not follow Rava but appoint an apotropos as the Nehardeans say."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 12:5",
+     "quote": "צוה המורישן ואמר תנו מנה לפלוני נזקקין אחר שמעמידין",
+     "he": "הרמב״ם: אם ציווה ״תנו מנה לפלוני״ נזקקים אחרי שמעמידים אפוטרופוס; ״מנה זה״ – אין צריך אפוטרופוס.",
+     "en": "The Rambam: if he commanded 'give a maneh to so-and-so' we proceed after appointing an apotropos; 'this maneh' – no apotropos is needed."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 12:6",
+     "quote": "נמצאת קרקע שאינה שלהן אלא טען הטוען שהיא גזל ביד",
+     "he": "הרמב״ם: בנמצאת קרקע שאינה שלהם, נזקקים ומעמידים אפוטרופוס לטעון ולדון.",
+     "en": "The Rambam: where land is found that is not theirs, we proceed and appoint an apotropos to argue and litigate."
+    },
+    {
+     "who": {
+      "he": "המאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Bava Batra 174b:1",
+     "quote": "והשניה שהיתה ההלואה תוך זמנה שחזקה",
+     "he": "המאירי: שלוש הדרכים שמלווה על פה נגבית – חייב מודה, תוך זמן ההלוואה, או שנדוהו ומת בנדויו.",
+     "en": "The Meiri: the three ways an oral loan is collected – the debtor admitted, within the loan's term, or he was banned and died in the ban."
+    },
+    {
+     "who": {
+      "he": "יד רמה",
+      "en": "Yad Ramah"
+     },
+     "ref": "Yad Ramah on Bava Batra 174b:24",
+     "quote": "וכל שכן בשחייב מודה.",
+     "he": "היד רמה: אם בשמתוהו ומת בשמתיה היתומים חייבים, כל שכן בשחייב מודה.",
+     "en": "The Yad Ramah: if where he was banned and died in the ban the orphans are liable, all the more so where the debtor admitted."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 110:4",
+     "quote": "ולהרמב\"ם בזו אין צריך להעמיד אפוטרופוס יורש גדול שנתן",
+     "he": "השולחן ערוך: באומר ״תנו מנה זו״ או ״שדה זו״ נזקקים; ולהרמב״ם בזה אין צריך אפוטרופוס.",
+     "en": "The Shulchan Arukh: where he said 'give this maneh' or 'this field' we proceed; and according to the Rambam no apotropos is needed here."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 110:5",
+     "quote": "נזקקים להם ואם נמצאת גזולה מחזירים אותה לבעליה ולהרמב\"ם",
+     "he": "השולחן ערוך: בנמצאת קרקע גזולה נזקקים ומחזירים לבעליה; ולרמב״ם מעמידים להם אפוטרופוס לטעון.",
+     "en": "The Shulchan Arukh: where stolen land is found we proceed and return it to its owner; the Rambam requires an apotropos to argue."
+    },
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Choshen Mishpat 110:9:1",
+     "quote": "אמר רבא הלכתא אין נזקקין לנכסי יתומים ואם אמר תנו נזקקין שדה זו",
+     "he": "בית יוסף מביא שהרי״ף והרא״ש כתבו את הלכת רבא: אין נזקקים, ואם אמר ״תנו״ – נזקקים.",
+     "en": "The Beit Yosef notes that the Rif and Rosh wrote Rava's halakha: we do not proceed, and if he said 'give' we do."
+    },
+    {
+     "who": {
+      "he": "הגר״א",
+      "en": "Vilna Gaon"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 110:28",
+     "quote": "ושטר שיש בו רבית כיון שהוא מקויים א\"צ לאפטרופס דהראב\"ד אזיל",
+     "he": "הגר״א מסביר שלשיטת הראב״ד בשטר מקויים אין צריך אפוטרופוס.",
+     "en": "The Vilna Gaon explains that according to the Ra'avad, with a validated document no apotropos is needed."
+    }
+   ]
+  }
+ ]
+}
