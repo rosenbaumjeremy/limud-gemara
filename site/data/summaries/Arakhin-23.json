@@ -1,0 +1,1114 @@
+{
+ "ref": "Arakhin 23",
+ "date": "2026-12-10",
+ "he": {
+  "overview": "הדף עוסק במשנה ובגמרא על חשש קנוניא בגירושין: מי שהקדיש את נכסיו ועליו כתובת אשה, או ערב לכתובה, האם צריך להדיר את אשתו הנאה כשהוא מגרשה, שמא יגרש כדי שתגבה מן ההקדש או מן הערב ויחזירנה. בעמוד א נחלקו ר׳ אליעזר ור׳ יהושע, והגמרא קושרת זאת לדברי רב הונא בשכיב מרע, לנדר על דעת רבים, ולמחלוקת בית שמאי ובית הלל בהקדש טעות; ואחר כך עצת אביי לרב הונא. בעמוד ב דנה הגמרא בערב וקבלן לכתובה ובלוקח, ואחר כך במשנה על הקדש כתובה ובעל חוב (״הפודה פודה״), ובמשנה על מה שמשאירים לחייבי ערכין. הראשונים והאחרונים דנים בשאלה אם נשאלים על הקדש, ובשאלה אם הקדש מפקיע שעבוד, ובהלכה בערב ולקוחות.",
+  "title": "סיכום — ערכין כ״ג"
+ },
+ "en": {
+  "overview": "The daf takes up a Mishnah and Gemara on the fear of collusion in divorce: one who consecrated his property while owing a ketubah, or a guarantor of one, must the husband vow off benefit from his wife when he divorces her, lest he divorce so that she collects from the treasury or the guarantor and then take her back. On amud a R. Eliezer and R. Yehoshua differ, and the Gemara ties this to Rav Huna on a dying man, to a vow at the public's insistence, and to Beit Shammai and Beit Hillel on a consecration in error; then comes Abaye's advice to Rav Huna. On amud b the Gemara treats a guarantor, a kabbalan and a buyer, then the Mishnah on consecration, ketubah and creditor ('whoever redeems redeems') and the Mishnah on what is left to those liable for valuations. The Rishonim and Acharonim discuss whether a consecration can be annulled, whether consecration cancels a prior lien, and the halakha for guarantors and buyers.",
+  "title": "Summary — Arakhin 23"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "קינוניא"
+   ],
+   "he": {
+    "term": "קנוניא",
+    "explanation": "ערמה: שני צדדים מתכוונים בהסכמה לעשות מעשה שנראה אמיתי כדי להוציא ממון. כאן החשש הוא שהבעל יגרש את אשתו כדי שתגבה כתובתה מן ההקדש או מן הערב, ואחר כך יחזירנה ויאכלו יחד את הממון."
+   },
+   "en": {
+    "term": "Kinunya (collusive scheme)",
+    "explanation": "A scheme in which two parties agree to stage a transaction that looks genuine in order to extract money. Here the worry is that a husband will divorce his wife so that she collects her ketubah from the Temple treasury or from a guarantor, and then take her back so that they enjoy the money together."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 23a:1:1",
+    "quote": "דשמא משום ערמה מגרש לה שתגבה כתובתה מן ההקדש"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 4,
+   "anchors": [
+    "אין אדם חוטא ולא לו"
+   ],
+   "he": {
+    "term": "אין אדם חוטא ולא לו",
+    "explanation": "כלל של חזקה: אדם אינו עושה מעשה פסול ומסכן את עצמו כשאין לו בכך רווח. לכן שכיב מרע, שהולך למות, לא יטען חוב כוזב על ההקדש לטובת אחר, ונאמן."
+   },
+   "en": {
+    "term": "Ein adam chote velo lo (no one sins without gain)",
+    "explanation": "A presumption: a person does not commit a wrong when he gains nothing from it. So a dying man, who is about to die, would not falsely claim a debt against the Temple treasury for someone else's benefit, and he is believed."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 23a:4:3",
+    "quote": "להרויח בשביל אחר לא יחטא"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "על דעת רבים"
+   ],
+   "he": {
+    "term": "נדר על דעת רבים",
+    "explanation": "נדר שנודר אדם מפני שהרבים דרשו ממנו לנדור. נדר כזה אין לו הפרה, ולכן נדרו של הבעל לא להנות מאשתו שהוא נודר לפי דרישת הרבים אינו בטל, ומועיל להרתיע מקנוניא. בהגדרה זו נחלקו הלשונות בגמרא בין ״ברבים״ ל״על דעת רבים״."
+   },
+   "en": {
+    "term": "Neder al da'at rabbim (a vow taken at the public's insistence)",
+    "explanation": "A vow a person takes because the public demanded that he take it. Such a vow cannot be annulled, so the husband's vow not to benefit from his wife, taken at the public's insistence, stays in force and deters collusion. The Gemara's versions turn on the difference between a vow 'in public' and one 'at the public's insistence'."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 23a:6:1",
+    "quote": "שאומרים לו נדור"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 8,
+   "anchors": [
+    "בשאלה דהקדש"
+   ],
+   "he": {
+    "term": "שאלה על הקדש",
+    "explanation": "הכוונה להתרת הקדש אצל חכם בטענה ״לא הקדשתי אילו ידעתי״. מחלוקת ר׳ אליעזר ור׳ יהושע נתלית בשאלה אם אפשר להישאל על הקדש. אם אפשר, אין צורך לחשוש לקנוניא, כי הבעל יכול להתיר את ההקדש בלי לגרש."
+   },
+   "en": {
+    "term": "She'elah al hekdesh (annulling a consecration before a sage)",
+    "explanation": "Having a sage release a consecration on the claim 'I would not have consecrated had I known'. R. Eliezer and R. Yehoshua are taken to differ on whether this is possible. If it is, there is no need to fear collusion, since the husband could undo the consecration without divorcing."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 23a:8:1",
+    "quote": "ר\"א סבר אין נשאלין על ההקדש לחכם"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 10,
+   "anchors": [
+    "הקדש טעות"
+   ],
+   "he": {
+    "term": "הקדש טעות",
+    "explanation": "הקדש שהוקדש בטעות, כגון שאמר ״שור לבן היוצא מביתי הקדש״ ויצא שחור. בית שמאי: הקדש טעות הוא הקדש, ולכן אין שאלה. בית הלל: אינו הקדש."
+   },
+   "en": {
+    "term": "Hekdesh to'ut (consecration made in error)",
+    "explanation": "A consecration made by mistake, as when someone says 'the white ox that leaves my house is consecrated' and a black one comes out. Beit Shammai: a consecration in error is a valid consecration, so there is no annulment. Beit Hillel: it is not a consecration."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 23a:10:1",
+    "quote": "כגון שור לבן היוצא מביתי הקדש ונמצא שחור"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 1,
+   "anchors": [
+    "קבלן הוה"
+   ],
+   "he": {
+    "term": "קבלן",
+    "explanation": "מי שמקבל על עצמו את החוב כחוב שלו, ולא רק כערב: ״תן לו ואני קבלן״. הקבלן חייב אפילו אם אין ללוה נכסים, בניגוד לערב המשועבד רק מכוח הלוה. ערב של כתובה, שעשה מצוה בלבד ולא נתן כלום, אינו משתעבד."
+   },
+   "en": {
+    "term": "Kabbalan (one who assumes the debt himself)",
+    "explanation": "Someone who takes the debt on himself as his own, not merely as a guarantor: 'give to him and I am the kabbalan'. He is liable even if the borrower has no assets, unlike an arev, whose liability rests on the borrower's. A guarantor for a ketubah, who did a mitzvah and gave nothing, is not bound."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 23b:1:1",
+    "quote": "והיינו קבלן שנושא ונותן ביד"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 8,
+   "anchors": [
+    "הפודה פודה"
+   ],
+   "he": {
+    "term": "הפודה פודה (פדיון בדינר)",
+    "explanation": "נכסים שהקדישם בעל חוב או בעל כתובת אינם נגבים מן ההקדש; מי שרוצה פודה אותם בדבר מועט כדי לשלם לאשה ולבעל החוב. רבי אבהו אומר: הדינר בא כדי שלא יאמרו שהקדש יוצא בלא פדיון."
+   },
+   "en": {
+    "term": "Hapodeh podeh (redemption for a token sum)",
+    "explanation": "Property consecrated by a debtor or husband cannot be collected from the Temple treasury directly; whoever wishes redeems it for a small sum in order to pay the wife and the creditor. R. Abbahu says the dinar is there so that people will not say that consecrated property leaves the treasury without redemption."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 23b:8:2",
+    "quote": "בעלים פודין אותן מן ההקדש בזול בדינר או בדבר מועט"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 12,
+   "anchors": [
+    "ממשכנין"
+   ],
+   "he": {
+    "term": "ממשכנין",
+    "explanation": "נטילת משכון בעל כורחו של החייב: חייבי ערכין אינם מוסרים מרצונם, והגזבר נוטל מנכסיהם. המשנה קובעת מה משאירים לו: מזון ל־30 יום, כסות ל־12 חדש, מיטה, סנדלים ותפילין, וכלי אומנות."
+   },
+   "en": {
+    "term": "Memashkenin (taking a pledge by force)",
+    "explanation": "Seizing property from a debtor against his will: those liable for valuations do not hand it over willingly, and the treasurer takes it from their property. The Mishnah fixes what is left to him: thirty days' food, twelve months' clothing, a bed, sandals and tefillin, and tools of his trade."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 23b:12:1",
+    "quote": "גזבר נכנס לבתיהן ונוטל בעל כרחן"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    2
+   ],
+   "he": {
+    "title": "המקדיש נכסיו ועליו כתובת אשה: ״ידור הנאה״",
+    "gemara": "המשנה: מי שהקדיש את נכסיו וחבה כתובה לאשתו, כשיגרשנה ר׳ אליעזר אומר שידור הנאה ממנה, ור׳ יהושע אומר שאין צריך. כך אמר רשב״ג גם על ערב לכתובה. טעם הדבר: שמא יעשה קנוניא, יגרש כדי שתגבה מן ההקדש או מן הערב ויחזירנה. הגמרא שואלת במה נחלקו, ומסבירה שר׳ אליעזר סבור שאדם עושה קנוניא על ההקדש, ור׳ יהושע שאינו עושה.",
+    "halakha": "הרמב״ם (הל׳ אישות י״ז:י) פוסק שהמקדיש נכסיו וגירש ידירנה הנאה ואחר כך תיפרע מן הפודה; והשולחן ערוך (אה״ע ק״ב:ז) שאין גובה מן הערב עד שיַדירנה על דעת רבים."
+   },
+   "en": {
+    "title": "One who consecrates his property while owing his wife a ketubah: 'he must vow off benefit'",
+    "gemara": "The Mishnah: if a man consecrated his property while owing his wife a ketubah, R. Eliezer says that when he divorces her he must vow not to benefit from her, and R. Yehoshua says this is unnecessary. Rashbag says the same of a guarantor for the ketubah. The reason: he may stage a divorce so that she collects from the treasury or the guarantor, and then take her back. The Gemara asks what they dispute: R. Eliezer holds that a person will stage a scheme against the treasury, and R. Yehoshua holds he will not.",
+    "halakha": "Rambam (Hilkhot Ishut 17:10) rules that a man who consecrated his property and divorced must vow off benefit, and only then does she collect from the redeemer; the Shulchan Arukh (EH 102:7) rules that she does not collect from the guarantor until the husband vows off benefit at the public's insistence."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23a:1:1",
+     "quote": "ידור שלא יחזירנה לעולם דשמא משום ערמה מגרש לה שתגבה כתובתה מן ההקדש ויחזירנה",
+     "he": "מפרש שהנדר בא שלא יחזירנה לעולם, מחשש שמגרש בערמה כדי שתגבה מן ההקדש ותחזור אליו.",
+     "en": "He explains that the vow is meant to ensure he never takes her back, for fear that he is divorcing by a ruse so she can collect from the treasury and return to him."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23a:2",
+     "quote": "דחיישינן שמא בתחבולה עשה את זה שבשביל כך הוא מגרשה",
+     "he": "הוא חושש שמא בתחבולה מגרשה כדי שתגבה כתובתה מן ההקדש, ואחר כך יחזירנה ויאכלו את הנכסים יחד.",
+     "en": "He fears that he is divorcing her by a stratagem so she can collect from the treasury, after which he would take her back and they would eat the property together."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23a:4",
+     "quote": "והיה בעלה מגרשה כדי שתחזור על הערב לתובעו כתובתה",
+     "he": "בערב לכתובה: הערב נעשה ערב בשעת הנישואין, והחשש שהבעל יגרש כדי שהאשה תגבה מן הערב.",
+     "en": "In the guarantor case the guarantor stood surety at the wedding, and the worry is that the husband will divorce so that she can claim from the guarantor."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 23a:1:1",
+     "quote": "כיון דחיישינן שמא עשה קינוניא על ההקדש או על הערב",
+     "he": "מקשה למה צריך הבעל לידור, והרי אינו רוצה בגביית האשה מן ההקדש. מתרץ שכיון שחוששים לקנוניא על ההקדש או הערב, ראוי שידור כדי שלא תועיל לו כוונתו להערים.",
+     "en": "He asks why the husband must vow, since he does not want her to collect from the treasury; he answers that, since a scheme against the treasury or the guarantor is feared, it is fitting that he vow so that his scheming intent will not help him."
+    },
+    {
+     "who": {
+      "he": "ר״י אלפסי",
+      "en": "Rif"
+     },
+     "ref": "Rif Ketubot 58b:2",
+     "quote": "הערב לאשה בכתובתה ורצה בעלה לגרשה ידירנה הנאה",
+     "he": "מביא את המשנה בערכין להלכה: בערב לכתובה, אם רצה הבעל לגרש ידירנה הנאה.",
+     "en": "He cites the Mishnah in Arakhin for practical halakha: with a guarantor for a ketubah, if the husband wishes to divorce her he must vow off benefit."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Marriage 17:10",
+     "quote": "וְכֵן הַמַּקְדִּישׁ נְכָסָיו וְגֵרֵשׁ אֶת אִשְׁתּוֹ יַדִּירֶנָּה הֲנָאָה וְאַחַר כָּךְ תִּפָּרַע מִן הַפּוֹדֶה",
+     "he": "פוסק שהמקדיש נכסיו וגירש אשתו ידירנה הנאה, ורק אחר כך תיפרע מן הפודה.",
+     "en": "He rules that one who consecrated his property and divorced his wife must vow off benefit, and only afterward is she paid by the redeemer."
+    },
+    {
+     "who": {
+      "he": "המגיד משנה",
+      "en": "Maggid Mishneh"
+     },
+     "ref": "Maggid Mishneh on Mishneh Torah, Marriage 17:9:3",
+     "quote": "ידירנה הבעל הנאה על דעת רבים נדר שאין לו הפרה",
+     "he": "מביא את פירוש רש״י: הבעל מדיר אותה על דעת רבים, בנדר שאין לו הפרה.",
+     "en": "He cites Rashi's explanation: the husband vows off benefit at the public's insistence, a vow that cannot be annulled."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Even HaEzer 102:17:1",
+     "quote": "רש\"י פירש ידירנה הנאה ע\"ד רבים שאין לו הפרה",
+     "he": "מביא שרש״י פירש ״ידירנה הנאה״ כנדר על דעת רבים שאין לו הפרה, ופשוט שגם אם לא הדירה בשעת הגירושין ידירנה כשתתבענו.",
+     "en": "He notes that Rashi explains 'he must vow off benefit' as a vow at the public's insistence that cannot be annulled, and that it is plain he may vow later, when she claims her ketubah, even if he did not at the divorce."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 102:7",
+     "quote": "לא תפרע מן הערב עד שידירנה בעלה הנאה על דעת רבים",
+     "he": "הערב לאשה שגירשה בעלה ואין לבעל נכסים: אין היא נפרעת מן הערב עד שידירנה בעלה הנאה על דעת רבים.",
+     "en": "Where the husband divorced her and has no assets, she is not paid by the guarantor until he vows off benefit at the public's insistence."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Choshen Mishpat 255:3",
+     "quote": "אינה גובה עד שידירנה הנאה שמא קנוניא עשו על ההקדש",
+     "he": "מביא את הרמב״ם: המקדיש כל נכסיו ואחר כך גירש אשתו אינה גובה עד שידירנה הנאה, שמא עשו קנוניא על ההקדש.",
+     "en": "He cites the Rambam: one who consecrated all his property and then divorced his wife, she does not collect until he vows off benefit, lest they colluded against the treasury."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    3,
+    8
+   ],
+   "he": {
+    "title": "דברי רב הונא בשכיב מרע, ונדר על דעת רבים: האם ״כתנאי״?",
+    "gemara": "הגמרא מקשה מדברי רב הונא: שכיב מרע שהקדיש כל נכסיו ואמר ״מנה לפלוני בידי״ נאמן, כי אין אדם עושה קנוניא על ההקדש. אם כן, ר׳ אליעזר ור׳ יהושע חלוקים בבריא בלבד, אבל בשכיב מרע דברי הכל נאמן, שאין אדם חוטא ולא לו. לישנא אחרינא: נחלקו בנדר שהודר ברבים אם יש לו הפרה. ולפי ״איבעית אימא״: נחלקו בנדר על דעת רבים. לבסוף מסיקה הגמרא שנחלקו בשאלה של הקדש.",
+    "halakha": "הרמב״ם (הל׳ ערכין ז׳:יט): חולה שהקדיש כל נכסיו ואמר בשעה שהקדיש ״מנה לפלוני בידי״ נאמן."
+   },
+   "en": {
+    "title": "Rav Huna on a dying man, and a vow at the public's insistence: do the Tannaim really differ?",
+    "gemara": "The Gemara objects from Rav Huna: a dying man who consecrated all his property and said 'a maneh is owed to X' is believed, since a person does not stage a scheme against the treasury. So R. Eliezer and R. Yehoshua differ only about a healthy man; for a dying man all agree he is believed, for no one sins without gain. Another version: they differ over a vow taken in public and whether it can be annulled; and on a further 'if you wish': over a vow taken at the public's insistence. The Gemara concludes they differ on annulling a consecration.",
+    "halakha": "Rambam (Hilkhot Arakhin 7:19): an ill person who consecrated all his property and said at that time 'a maneh is owed to X' is believed."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23a:4:3",
+     "quote": "ר\"א סבר כיון דמדרינן ליה ברבים שלא יחזירנה שוב אין לו הפרה",
+     "he": "בלישנא של נדר ברבים: ר׳ אליעזר סבור שכיון שמדירים אותו ברבים שלא יחזירנה, אין לנדר הפרה ולכן מועיל.",
+     "en": "On the 'public vow' version: R. Eliezer holds that since they make him vow publicly never to take her back, the vow cannot be annulled and so it works."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23a:8:1",
+     "quote": "ר\"א סבר אין נשאלין על ההקדש לחכם ואפילו אומר לו לחכם לא לדעת כן נדרתי",
+     "he": "ר׳ אליעזר סבור שאין נשאלין על ההקדש אצל חכם, ולכן הבעל נקלע ללא פתרון ועושה קנוניא; ור׳ יהושע סבור שנשאלין.",
+     "en": "R. Eliezer holds that one cannot be released from a consecration before a sage, so the husband sees no way out and schemes; R. Yehoshua holds that one can."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 23a:3:1",
+     "quote": "וי\"ל דקינוניא זוטרתי כגון להפטר עצמו משבועה בריא עושה קינוניא להקדש",
+     "he": "מיישב: קנוניא קטנה, כמו להיפטר משבועה, גם הבריא עושה על ההקדש; ולכן הראיה מרב הונא מכל שכן, שאפילו בקנוניא קלה אינו עושה בשכיב מרע.",
+     "en": "He resolves it: a minor scheme, such as avoiding an oath, even a healthy person will carry out against the treasury; hence Rav Huna's case proves all the more that a dying man would not make even a minor scheme."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 23a:5:1",
+     "quote": "דאין צריך לפרט הנדר כי אם הלשון שנדר בו",
+     "he": "בלישנא של הפרה: אין צריך לפרט לחכם את הסיבה שנדר, אלא רק את לשון הנדר, ולכן החכם לא ימנע מלהתיר.",
+     "en": "On the annulment version: one need not tell the sage why he vowed, only the wording of the vow, so the sage will not refrain from releasing it."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 23a:8:1",
+     "quote": "דלא חיישינן דמשום קינוניא לגבות מן ההקדש הוא מגרשה",
+     "he": "לר׳ יהושע יש שאלה, ולכן לא חוששים שמגרש משום קנוניא על ההקדש. ויש לתמוה, שהרי כבית הלל הקדש טעות אינו הקדש, אם כן מדוע אמר רב הונא שהבריא עושה קנוניא.",
+     "en": "For R. Yehoshua there is annulment, so we do not suspect that he divorces as a scheme against the treasury. He then raises a difficulty: we follow Beit Hillel, so why did Rav Huna say a healthy man schemes?"
+    },
+    {
+     "who": {
+      "he": "הר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Ketubot 58b:1",
+     "quote": "ר\"א סבר אין שאלה בהקדש וחייש לקנוניא",
+     "he": "מסביר שר׳ אליעזר סבור שאין שאלה בהקדש וחושש לקנוניא, ור׳ יהושע שיש שאלה ואין לחשוש; ומתמיה על הרמב״ם שפסק כר׳ אליעזר.",
+     "en": "He explains that R. Eliezer holds there is no annulment of consecration and fears collusion, while R. Yehoshua holds there is, and is puzzled that the Rambam ruled like R. Eliezer."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 7:19",
+     "quote": "שֶׁאֵין אָדָם עוֹשֶׂה עָרְמָה עַל הַהֶקְדֵּשׁ בִּשְׁעַת מִיתָתוֹ",
+     "he": "פוסק שחולה שהקדיש נכסיו ואמר ״מנה לפלוני בידי״ נאמן, שאין אדם עושה ערמה על ההקדש בשעת מיתתו.",
+     "en": "He rules that a sick man who consecrated and said 'a maneh is owed to X' is believed, since no one schemes against the treasury at the moment of death."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Bava Batra 174b:2",
+     "quote": "אפילו בריא נמי שהקדיש ואמר מנה פלוני בידי נאמן מגואי בעי מיתשיל עליה",
+     "he": "בבבא בתרא מקשה על הסבר אחד: אילו אפשר להישאל, אפילו בריא היה נאמן מדין מיגו; ומכאן מוכיח שרב הונא מדבר כשאי אפשר להישאל, כגון על דעת רבים.",
+     "en": "In Bava Batra he argues against one explanation: if release were possible, even a healthy man would be believed by a migo; so Rav Huna must be speaking where release is impossible, such as a vow at the public's insistence."
+    },
+    {
+     "who": {
+      "he": "נמוקי יוסף",
+      "en": "Nimukei Yosef"
+     },
+     "ref": "Nimukei Yosef on Bava Batra 82a:3",
+     "quote": "אלא בדלא אפשר בשאלה כגון שהקדיש על דעת רבים או שבאו נכסים ליד הגזבר",
+     "he": "הגמרא של רב הונא אינה אלא כשאי אפשר בשאלה, כגון שהקדיש על דעת רבים או שבאו הנכסים ליד הגזבר.",
+     "en": "Rav Huna's ruling applies only where annulment is not possible, such as a consecration at the public's insistence or after the property reached the treasurer."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 23a:2",
+     "quote": "ערמה קלה היא דאינו מפסיד להקדש ממון רק שבועת חבירו",
+     "he": "מבאר את תירוץ התוספות: ערמה קלה היא, שאינה מפסידה ממון להקדש אלא פוטרת משבועה; אבל בגירושין הערמה גורמת הפסד ממון להקדש.",
+     "en": "He explains the Tosafot answer: it is a light ruse, costing the treasury no money but only sparing someone an oath; by contrast, in the divorce the ruse causes the treasury a monetary loss."
+    },
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 7:17:1",
+     "quote": "דקנוניא דרב הונא הוי זוטרתי להפטר משבועה ובקל יבא אדם לעשותה",
+     "he": "מביא את חילוק התוספות: קנוניא של רב הונא היא קטנה, להיפטר משבועה, ואדם עושה אותה בקלות, אך קנוניא של הקדש חמורה ואינו עושה.",
+     "en": "He brings the Tosafot distinction: Rav Huna's scheme is minor, to avoid an oath, and a person would readily do it, whereas a scheme against the treasury is graver."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Choshen Mishpat 255:3",
+     "quote": "דלאו בכל עת מזדמן חכם ועוד דאחר שבא ליד הגזבר",
+     "he": "מתרץ מדוע אין נאמן במיגו שיכול להישאל: לא בכל עת מזדמן חכם, ואחר שבא ליד הגזבר אפשר שאין שאלה מועילה.",
+     "en": "He answers why the man is not believed by a migo that he could have sought release: a sage is not always at hand, and once it reached the treasurer annulment may not help."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    9,
+    10
+   ],
+   "he": {
+    "title": "מחלוקת ר׳ אליעזר ור׳ יהושע היא מחלוקת בית שמאי ובית הלל",
+    "gemara": "ברייתא: דברי ר׳ אליעזר ור׳ יהושע הם דברי בית שמאי ובית הלל. בית שמאי: הקדש טעות הוא הקדש, ולכן אין שאלה ויש לידור. בית הלל: הקדש טעות אינו הקדש, ולכן אפשר להישאל ואין צריך."
+   },
+   "en": {
+    "title": "R. Eliezer and R. Yehoshua mirror Beit Shammai and Beit Hillel",
+    "gemara": "A baraita: the dispute of R. Eliezer and R. Yehoshua is the dispute of Beit Shammai and Beit Hillel. Beit Shammai: a consecration in error is a consecration, so there is no annulment and he must vow. Beit Hillel: a consecration in error is not one, so annulment is possible and the vow is unnecessary."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23a:9:2",
+     "quote": "מחלוקת ר\"א ורבי יהושע היינו נמי מחלוקת ב\"ש וב\"ה",
+     "he": "מסביר שמחלוקת ר׳ אליעזר ור׳ יהושע היא אותה מחלוקת של בית שמאי ובית הלל.",
+     "en": "He explains that the dispute of R. Eliezer and R. Yehoshua is the same as that of Beit Shammai and Beit Hillel."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23a:16",
+     "quote": "ור' יהושע סבר אינו צריך להדירה שאין אדם יכול לשאל על הקדש",
+     "he": "מבאר שר׳ יהושע סבור שאין אדם יכול להישאל על הקדש, ולכן אינו צריך להדירה; לדבריו ר׳ אליעזר סבור שאפשר להישאל, ולכן ידירנה.",
+     "en": "He explains that R. Yehoshua holds that one cannot be released from a consecration, so no vow is needed; on his account R. Eliezer holds one can, and so requires the vow."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23a:18",
+     "quote": "כר' אליעזר ונשאלין הלכך ידירנה",
+     "he": "לפי גרסתו מקביל בית הלל לר׳ אליעזר, שנשאלין ולכן ידירנה, ובית שמאי לר׳ יהושע.",
+     "en": "In his reading Beit Hillel parallel R. Eliezer (one may be released, so he must vow) and Beit Shammai parallel R. Yehoshua."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 23a:8:1",
+     "quote": "דקי\"ל כבית הלל דהקדש בטעות לא הוי הקדש",
+     "he": "מעיר: קיי״ל כבית הלל שהקדש בטעות אינו הקדש.",
+     "en": "He notes that we follow Beit Hillel, that a consecration in error is not a consecration."
+    },
+    {
+     "who": {
+      "he": "הר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Ketubot 58b:1",
+     "quote": "ומשמע דקיימא לן כר' יהושע",
+     "he": "מסיק שנראה שקיי״ל כר׳ יהושע, אלא שהרמב״ם פסק כר׳ אליעזר.",
+     "en": "He concludes that it appears we follow R. Yehoshua, yet the Rambam ruled like R. Eliezer."
+    },
+    {
+     "who": {
+      "he": "סמ״ג",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Negative Commandments 242:1",
+     "quote": "כן נשאלין על נדרי הקדש",
+     "he": "פוסק שכשם שנשאלין על נדרי איסור, כן נשאלין על נדרי הקדש, כבית הלל.",
+     "en": "He rules that just as one may be released from prohibitory vows, so too from consecration vows, following Beit Hillel."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Pesachim 48a:4",
+     "quote": "ור\"א ס\"ל דאין שאלה בהקדש כדאמרינן בערכין",
+     "he": "מציין שר׳ אליעזר סבור שאין שאלה בהקדש כמבואר בערכין, אך יש בערכין גם אוקימתא אחרת.",
+     "en": "He notes that R. Eliezer holds there is no annulment of consecration, as stated in Arakhin, though Arakhin also has another answer."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Choshen Mishpat 255:3",
+     "quote": "דודאי הלכה כר\"י אלא משום דלאו בכל פעם אפשר לישאל החמירו חז\"ל",
+     "he": "מיישב את הרמב״ם: הלכה כר׳ יהושע, אלא שלא בכל פעם אפשר להישאל, ולכן החמירו חכמים.",
+     "en": "He reconciles the Rambam: the halakha is like R. Yehoshua, but since release is not always possible the Sages were strict."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    11,
+    15
+   ],
+   "he": {
+    "title": "עצת אביי לרב הונא, ו״רשע ערום״",
+    "gemara": "משה בר עצרי ערב לכלתו, ורב הונא בנו תלמיד חכם והיה דחוק. אביי הציע שיגרש אשתו, תגבה כתובתה מאביו, ויחזירנה. רבא הקשה שהרי שנינו ״ידור הנאה״; ותירץ אביי שלא כל מגרש בבית דין, ושנתגלה שרב הונא כהן. נשאלת קושיה: אביי עצמו קרא ״רשע ערום״ למי שמשיא עצה למכור בנכסים. נדחה: בנו שאני, ותלמיד חכם שאני.",
+    "halakha": "השולחן ערוך (אה״ע ק״ב:ז): אסור להשיאו עצה שיגרשנה כדי שתגבה מן הערב; אבל אם האב ערב לכלתו, הבן תלמיד חכם והשעה דחוקה, מותר להשיאו עצה זו."
+   },
+   "en": {
+    "title": "Abaye's advice to Rav Huna, and the 'cunning wicked man'",
+    "gemara": "Moshe bar Atzri was a guarantor for his daughter-in-law's ketubah, and his son Rav Huna was a Torah scholar in need. Abaye suggested he divorce his wife, claim her ketubah from his father, and take her back. Rava objected that we learned 'he must vow off benefit'; Abaye answered that not everyone divorces before a court, and in the end it emerged that Rav Huna was a kohen. Another objection: Abaye himself called one who advises selling property 'a cunning wicked man'. Resolved: a son is different, and a Torah scholar is different.",
+    "halakha": "Shulchan Arukh (EH 102:7): one may not advise him to divorce so that she collects from the guarantor; but if a father guaranteed his daughter-in-law's ketubah, the son is a scholar and the hour presses, one may give this advice."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23a:12:1",
+     "quote": "שיאמרו לו דור הנאה ילך בצנעה ויגרשנה",
+     "he": "מפרש תירוץ אביי: לא כל המגרש בבית דין, אלא ילך בצנעה ויגרש בלי שיאמרו לו שידור.",
+     "en": "Explaining Abaye's answer: not everyone divorces before a court; he can go quietly and divorce without being told to vow."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23a:12:2",
+     "quote": "רב הונא ואי הוה מגרשה לא מצי לאהדורה",
+     "he": "מפרש שרב הונא היה כהן, ואם היה מגרש לא היה יכול להחזירה.",
+     "en": "He explains that Rav Huna was a kohen, so if he divorced her he could not take her back."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23a:13:1",
+     "quote": "וה\"נ הוי רשע ערום",
+     "he": "מסביר את קושיית ״רשע ערום״ מדין נכסים שניתנו לראשון ואחריו לשני: המשיא עצה לראשון למכור הוא רשע ערום, וכן כאן.",
+     "en": "He explains the 'cunning wicked man' objection from the case of property given to one man and after him to another: the one who advises the first to sell is a cunning wicked man, and so here."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23a:21",
+     "quote": "ג' הדיוטות יכול לגרש שאינן יודעין שצריך להדירה",
+     "he": "מפרש ״אטו כל דמגרש בבי דינא מגרש״: אפילו בפני שלשה הדיוטות אפשר לגרש, והם אינם יודעים שצריך להדירה.",
+     "en": "He explains 'does everyone divorce in court?': one may divorce even before three laymen, who do not know the husband must be made to vow."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23a:24",
+     "quote": "דסוף דבר ראוי הוא ליורשו",
+     "he": "מסביר ״בריה שאני״: בן ראוי בסוף לרשת את אביו, ולכן העצה אינה כרשע ערום.",
+     "en": "He explains 'a son is different': a son will in the end inherit his father, so the advice is not that of a cunning wicked man."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23a:25",
+     "quote": "דמצוה להשיאו עצה כדי שיהו לו נכסים ויעסוק בתורה",
+     "he": "מסביר ״צורבא מרבנן שאני״: מצוה להשיאו עצה כדי שיהיו לו נכסים ויעסוק בתורה.",
+     "en": "He explains 'a Torah scholar is different': it is a mitzvah to advise him so that he has means and can study Torah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 102:7",
+     "quote": "אם האב ערב לכלתו בעד בנו והבן ת\"ח והשעה דחוקה לו",
+     "he": "פוסק שמותר להשיא עצה זו כשהאב ערב לכלתו, הבן תלמיד חכם והשעה דחוקה לו.",
+     "en": "He rules that this advice is allowed where the father is guarantor for his daughter-in-law, the son is a scholar and the hour presses."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 248:3",
+     "quote": "וכל המשיא עצה לראשון למכור נקרא רשע",
+     "he": "פוסק שהמשיא עצה לראשון למכור נקרא רשע, כמו בגמרא.",
+     "en": "He rules that one who advises the first recipient to sell is called wicked, as in the Gemara."
+    },
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Arakhin 23a:1",
+     "quote": "הש\"ס קרי בחיל דאין סדור הגט ונתינתו טעון ב\"ד של שלשה",
+     "he": "מעיר שמהגמרא ״אטו כל המגרש בבי דינא מגרש״ נראה שסידור הגט ונתינתו טעון בית דין של שלשה, ומדון בהנהגת הדורות.",
+     "en": "He notes that from 'does everyone divorce in court?' it appears that writing and delivering a get requires a court of three, and discusses actual practice."
+    },
+    {
+     "who": {
+      "he": "נודע ביהודה",
+      "en": "Noda BiYehudah"
+     },
+     "ref": "Noda BiYehudah II, Even HaEzer 114:7",
+     "quote": "שאינה ראיה מכרעת כלל",
+     "he": "דן בראיה מכאן שגט טעון בית דין, ואומר שאינה ראיה מכרעת כלל.",
+     "en": "He discusses the proof from here that a get requires a court, and says it is not a decisive proof at all."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    15,
+    7
+   ],
+   "he": {
+    "title": "ערב וקבלן לכתובה, ודין הלקוחות",
+    "gemara": "הגמרא מקשה שערב לכתובה אינו משתעבד, ומתרצת שמשה בר עצרי היה קבלן. ומיישבת גם לפי מי שאומר שקבלן משתעבד רק אם יש ללוה נכסים: רב הונא היה לו ואבד, או שאב משעבד עצמו לבנו. ״ערב כתובה״ אינו משתעבד כלל, כי מצוה עשה ולא חיסר כלום. אדם שמכר נכסיו וגירש: ״לוקח מהו״? נהרדעי: מה ששנינו שנינו, ומה שלא שנינו לא שנינו; כי הלוקח הפסיד לעצמו, שידע שעל כל אחד כתובה.",
+    "halakha": "הרמב״ם (אישות י״ז:י): המגרש אשתו ובאה לטרוף מן הלקוחות, אין מחייבין אותו להדירה; והשולחן ערוך (אה״ע ק״ב:ט): מן הלקוחות גובה אפילו בלא הדירה."
+   },
+   "en": {
+    "title": "Guarantor and kabbalan for a ketubah, and the case of buyers",
+    "gemara": "The Gemara objects that a guarantor for a ketubah is not bound, and answers that Moshe bar Atzri was a kabbalan. It also accommodates the view that a kabbalan is bound only if the borrower has assets: Rav Huna had assets and lost them, or a father binds himself for his son. A ketubah guarantor is not bound at all, since he performed a mitzvah and caused no loss. A man sold his property and divorced: 'what of a buyer?' The Nehardeans: what we learned we learned, what we did not, we did not; the buyer harmed himself, knowing that every man's property carries a ketubah.",
+    "halakha": "Rambam (Hilkhot Ishut 17:10): where a divorced wife comes to seize from buyers, he is not made to vow; Shulchan Arukh (EH 102:9): she collects from buyers even without a vow."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23b:1:2",
+     "quote": "אי לית ליה נכסי ללוה בשעת הלואה לא משתעבד ערב באמירתו",
+     "he": "מפרש שאם אין ללוה נכסים בשעת ההלואה, הערב אינו משתעבד באמירתו, כי אין לו ממה להיפרע מן הלוה.",
+     "en": "He explains that if the borrower had no assets at the time of the loan, the guarantor is not bound by his word, since he would have nothing from which to recoup."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23b:3:2",
+     "quote": "דמצוה קא עביד לזווגם ולא מידי מחסר לה דהא לא יהיבא זוזי",
+     "he": "מסביר ״ערב דכתובה לא משתעבד״: מצוה עשה לזווגם ולא חיסר מאומה, שהרי לא נתנה האשה כסף.",
+     "en": "He explains why a ketubah guarantor is not bound: he did a mitzvah by pairing them and caused no loss, since she gave no money."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23b:5:2",
+     "quote": "מי חיישינן לקנוניא שלאחר שתטרוף זו קרקע מן הלוקח יחזירנה וידור הנאה",
+     "he": "מסביר ״לוקח מהו״: האם חוששים לקנוניא שאחר שתטרוף מן הלוקח יחזירנה.",
+     "en": "He explains 'what of a buyer?': do we fear a scheme whereby after she seizes land from the buyer he takes her back."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23b:1",
+     "quote": "שהתפיסה לה בעלה כתובה בשעת נשואיה והיא נתנה לחמיה",
+     "he": "מפרש ״קבלן הוה״: הבעל נתן לה כתובה בשעת הנישואין והיא נתנה לחמיה, או שהחם אמר ״תן לבעליך ואני קבלן״.",
+     "en": "He explains 'he was a kabbalan': the husband's ketubah was given at the wedding and she gave it to her father-in-law, or the father-in-law said 'give to your husband and I am kabbalan'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23b:15",
+     "quote": "מידע ידע דנכסיו משועבדין לכתובת אשתו",
+     "he": "מסביר את טעם הלוקח: כל נשוי יודע שנכסיו משועבדים לכתובת אשתו, ולכן הלוקח שלא מדעת אשתו אינו מדיר.",
+     "en": "He explains the buyer's rationale: every married man knows his property is bound to his wife's ketubah, so a buyer who purchased without her knowledge is not made to vow."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 23b:5:1",
+     "quote": "אבל אם היה המכר קודם הרבה מן הגירושין שגירשה לאחר זמן לא היינו חוששין מן הקנוניא",
+     "he": "מסביר שהחשש היה כשמכר וגירש מיד; אבל אם המכירה קדמה הרבה לגירושין אין חוששים לקנוניא.",
+     "en": "He explains that the worry arises where he sold and divorced at once; if the sale long preceded the divorce, no scheme is feared."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Marriage 17:9",
+     "quote": "וְקַבְּלָן שֶׁל כְּתֻבָּה חַיָּב לְשַׁלֵּם אַף עַל פִּי שֶׁלֹּא קָנוּ מִיָּדוֹ",
+     "he": "פוסק שקבלן של כתובה חייב אף בלי קנין, והערב לאשה פטור, אלא אם היה אביו.",
+     "en": "He rules that a kabbalan for a ketubah is liable even without a kinyan, while a guarantor for a wife is exempt unless he is the husband's father."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Marriage 17:10",
+     "quote": "אֵין מְחַיְּבִין אוֹתוֹ לְהַדִּירָהּ אֶלָּא נִשְׁבַּעַת וְטוֹרֶפֶת",
+     "he": "המגרש ובאה לטרוף מן הלקוחות אין מחייבים אותו להדירה; נשבעת וטורפת, כי הלקוחות הפסידו לעצמם.",
+     "en": "When a divorced wife comes to seize from buyers, he is not made to vow; she swears and seizes, since the buyers harmed themselves."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Bava Batra 174b:1",
+     "quote": "אבל בבא ליפרע מן הלקוחות נפרעת ואין מדירה הנייה",
+     "he": "פוסק שהערב והקדש מדירים, אבל כשבאה להיפרע מן הלקוחות נפרעת ואין מדירה.",
+     "en": "He holds that for a guarantor and for the treasury the husband vows, but when she comes to be paid from buyers she is paid and he does not vow."
+    },
+    {
+     "who": {
+      "he": "נמוקי יוסף",
+      "en": "Nimukei Yosef"
+     },
+     "ref": "Nimukei Yosef on Bava Batra 80b:5",
+     "quote": "אבל אם באה לגבות מן הלקוחות לא ידירנה הנאה דאינהו אפסידו אנפשייהו",
+     "he": "מסכם: הדירה רק בגביה מערב או מהקדש, ובגביה מלקוחות אין; וכן הלכה.",
+     "en": "He summarizes: the vow applies only in collecting from a guarantor or the treasury; from buyers it does not, and so is the halakha."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 102:6",
+     "quote": "הערב לאשה בעיקר כתובה או בתוספת אינו מתחייב אפי' בקנין",
+     "he": "הערב לאשה בעיקר הכתובה או בתוספת אינו מתחייב אפילו בקנין, אבל לכלתו מתחייב.",
+     "en": "A guarantor to a wife for the principal ketubah or its addition is not bound even with a kinyan, but for his daughter-in-law he is."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 102:9",
+     "quote": "אבל מן הלקוחות גובה אפי' בלא הדירה",
+     "he": "מן הלקוחות גובה אפילו בלא הדירה, ואם תרצה להחזירה אחר כך תחזור.",
+     "en": "From buyers she collects even without the vow, and if he later wishes to take her back he may."
+    },
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Even HaEzer 102:17:1",
+     "quote": "ערב נמי מצוה עביד ולא מידי חסרה משמע דדוקא בעיקר הכתובה ותוספת",
+     "he": "מדייק שהפטור של ערב לכתובה הוא דוקא בעיקר הכתובה ובתוספת, ולא בנדוניה.",
+     "en": "He infers that the guarantor's exemption applies specifically to the principal ketubah and its addition, not to the dowry."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    8,
+    11
+   ],
+   "he": {
+    "title": "הקדש, כתובה ובעל חוב: ״אלא הפודה פודה״",
+    "gemara": "המשנה: המקדיש נכסיו ויש עליו כתובת אשה ובעל חוב, אין האשה גובה מן ההקדש ולא בעל חוב, אלא הפודה פודה על מנת ליתן. אם הקדיש תשעים מנה וחובו מאה, מוסיף עוד דינר ופודה. הגמרא: למה ״הפודה פודה״? שלא יאמרו הקדש יוצא בלא פדיון. המשנה כרבנן ולא כרשב״ג, ורבנן שיעורם עד פלגא.",
+    "halakha": "הרמב״ם (הל׳ ערכין ז׳:יד): ההקדש מפקיע את השעבוד שקדם; וכשימכור ההקדש ויצא לחולין, גובין מן הפודה."
+   },
+   "en": {
+    "title": "Consecration, ketubah and creditor: 'whoever redeems redeems'",
+    "gemara": "The Mishnah: if one consecrated his property while owing a ketubah and a debt, neither the wife nor the creditor collects from the treasury; rather, whoever redeems it redeems it on condition of paying them. If he consecrated ninety manehs and owed a hundred, the creditor adds a dinar and redeems. The Gemara: why say 'whoever redeems'? So that people will not say consecrated property leaves without redemption. The Mishnah is not like Rashbag, and the Rabbis' limit is half.",
+    "halakha": "Rambam (Hilkhot Arakhin 7:14): consecration cancels the prior lien, and when the treasury sells it and it becomes ordinary, they collect from the redeemer."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23b:8:2",
+     "quote": "בעלים פודין אותן מן ההקדש בזול בדינר או בדבר מועט",
+     "he": "מפרש שלא חל ההקדש על הנכסים המשועבדים, והפדיון בדבר מועט הוא רק משום גזירה.",
+     "en": "He explains that the consecration does not take hold on the encumbered property; the token redemption is only a precaution."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23b:9:1",
+     "quote": "תשקול אשה ובעל חוב בלא פדיון דהא לא חל הקדש עלייהו ואין אדם מקדיש דבר שאינו שלו",
+     "he": "שואל למה צריך פדיון, ומשיב שהאשה ובעל חוב היו יכולים לקחת בלי פדיון, כי אין אדם מקדיש דבר שאינו שלו.",
+     "en": "He asks why redemption is needed, since the wife and creditor could take without it, for a person cannot consecrate what is not his."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23b:10:1",
+     "quote": "ואי לאו דחובו יותר מהקדישו לאו אדעתא דהכי אוזפיה",
+     "he": "בלשון הראשון: אם החוב יותר מההקדש, המלוה לא הלווה על דעת הנכסים האלה ולכן אינו גובה.",
+     "en": "In his first reading: if the debt exceeds the consecration, the lender did not lend relying on that property, so he does not collect."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 23b:8:2",
+     "quote": "לכן נראה לפרש שהלוה יוסיף להלוות עוד דינר ופודה הנכסים האלו כדי ליתן לאשה כתובתה ולבעל חוב חובו",
+     "he": "חולק על רש״י: המלוה אינו פודה בעצמו; הלוה מוסיף להלוות דינר ופודה את הנכסים.",
+     "en": "He disagrees with Rashi: the creditor does not redeem himself; rather the borrower adds a dinar of debt and redeems the property."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 23b:9:1",
+     "quote": "ואין צריכין פדיון אלא משום דר' אבהו",
+     "he": "מסביר שרש״י למד מכאן שהקדש מפקיע שעבוד רק בקדושת הגוף, כי כאן אין צריכים פדיון אלא משום דברי ר׳ אבהו.",
+     "en": "He explains that Rashi learns from here that consecration cancels a lien only for intrinsic sanctity, since here redemption is needed only because of R. Abbahu's reason."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 23b:11:1",
+     "quote": "אבל בתוספתא דמכילתין משמע כלישנא בתרא דתני בהדיא ואם לאו אין הקדשו כלום",
+     "he": "מביא שמהתוספתא נראה כלישנא בתרא של רש״י, שהקדשו אינו כלום אם חובו מרובה.",
+     "en": "He notes the Tosefta of this tractate supports Rashi's second reading, that if the debt exceeds, the consecration is nothing."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23b:16",
+     "quote": "דאין אדם מקדיש דבר שאינו שלו",
+     "he": "מפרש שאין האשה יכולה לגבות מן ההקדש, והקדש לא חל על הנכסים כי אין אדם מקדיש דבר שאינו שלו.",
+     "en": "He explains that she cannot collect from the treasury, and the consecration does not take hold because a person cannot consecrate what is not his."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23b:21",
+     "quote": "עד שיהא ההקדש אפילו כנגד מחצית חובו",
+     "he": "מסביר ״עד פלגא״: עד שההקדש אפילו כנגד מחצית החוב.",
+     "en": "He explains 'up to half': so long as the consecration is at least half of the debt."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 7:14",
+     "quote": "שֶׁהַהֶקְדֵּשׁ מַפְקִיעַ הַשִּׁעְבּוּד שֶׁקָּדַם",
+     "he": "מבאר שההקדש מפקיע את השעבוד, ולכן אין גובים מן ההקדש עצמו.",
+     "en": "He explains that consecration cancels the prior lien, so they cannot collect from the treasury itself."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 7:16",
+     "quote": "אֵין פּוֹדִין אוֹתָהּ עַל מְנָת לִתֵּן הַחוֹב אוֹ הַכְּתֻבָּה אֶלָּא פּוֹדִין אוֹתָהּ סְתָם",
+     "he": "כשהחוב כפל דמי השדה, פודים אותה סתם ולא על מנת לתת.",
+     "en": "When the debt is double the field's value, it is redeemed plainly, not on condition of paying."
+    },
+    {
+     "who": {
+      "he": "הר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Nedarim 86b:2:1",
+     "quote": "רבינו תם זכרונו לברכה חולק עליו שאפילו הקדש דמים מפקיע מידי שעבוד",
+     "he": "מביא את רש״י שהקדש מפקיע שעבוד רק בקדושת הגוף, ור״ת חולק.",
+     "en": "He cites Rashi that consecration cancels a lien only with intrinsic sanctity, and Rabbeinu Tam disagrees."
+    },
+    {
+     "who": {
+      "he": "המאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Ketubot 59b:1",
+     "quote": "ויש אומרים מכח קושיא זו שהקדש מפקיע שעבוד בכל מטלטלין",
+     "he": "מזכיר מי שלומד מכאן שהקדש מפקיע שעבוד גם במטלטלין שאינם בקדושת הגוף, ומעיין בפירוש הסוגיה.",
+     "en": "He mentions those who learn from here that consecration cancels a lien even on movables not capable of intrinsic sanctity, then examines the passage."
+    },
+    {
+     "who": {
+      "he": "רש״י על התורה",
+      "en": "Rashi on the Torah"
+     },
+     "ref": "Rashi on Leviticus 27:8:3",
+     "quote": "וישאיר לו כדי חייו",
+     "he": "מפרש בפסוק ״על פי אשר תשיג״ שישאיר לו כדי חייו, כדוגמת מה ששנינו בערכין כ״ג.",
+     "en": "On the verse 'according to what he can afford' he explains that he leaves him what he needs to live, as in Arakhin 23."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubbetzet"
+     },
+     "ref": "Shita Mekubbetzet on Nedarim 86b:1",
+     "quote": "דינר זה שלא יאמרו הקדש יוצא בלא פדיון אלמא לא מפקע מידי שעבוד",
+     "he": "מביא ראיה מערכין שהקדש דמים אינו מפקיע שעבוד, שהרי צריך פדיון משום ״הקדש יוצא בלא פדיון״.",
+     "en": "He brings proof from Arakhin that monetary consecration does not cancel a lien, since a redemption is needed to avoid 'consecration leaving without redemption'."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 23b:4",
+     "quote": "והנה זה תלוי בהא דאין אונאה לקרקעות עד פלגא",
+     "he": "מבאר שהשיעור ״עד פלגא״ תלוי בדין אונאת קרקעות.",
+     "en": "He explains that the 'up to half' measure depends on the law of overreaching in land."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Choshen Mishpat 255:3",
+     "quote": "דמהקדש עצמו אסרו חכמים לגבות בכל ענין כדי שלא יתראה כמוציא מהקדש לחול",
+     "he": "מבאר שמן ההקדש עצמו אסרו חכמים לגבות בכל אופן כדי שלא יראה כמוציא מהקדש לחולין.",
+     "en": "He explains that the Sages forbade collecting from the treasury itself in every case so it should not look like removing consecrated property to ordinary use."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    12,
+    14
+   ],
+   "he": {
+    "title": "חייבי ערכין: מה משאירים להם",
+    "gemara": "המשנה: חייבי ערכין ממשכנים, אבל נותנים לו מזון שלשים יום, כסות שנים עשר חודש, מיטה מוצעת, סנדלים ותפילין; לא לאשתו ובניו. לאומן שני כלי אומנות מכל מין, לחרש שני מעצדין ושתי מגרות, ור׳ אליעזר: לאיכר צמדו, לחמר חמורו. אם יש מין אחד מרובה ואחד מועט, אין מוכרים מהמרובה ולוקחים מהמועט. והמקדיש נכסיו, מעלין לו תפיליו.",
+    "halakha": "הרמב״ם (הל׳ ערכין ג׳:טו): נותנים לו מזון שלשים יום וכסות שנים עשר חדש, לו לבדו."
+   },
+   "en": {
+    "title": "Those liable for valuations: what is left to them",
+    "gemara": "The Mishnah: those liable for valuations are pledged against, yet one leaves them thirty days' food, twelve months' clothing, a made bed, sandals and tefillin; not for his wife and children. A craftsman keeps two tools of each kind, a carpenter two adzes and two saws; R. Eliezer: a farmer keeps his yoke, a donkey-driver his donkey. If he has many of one kind and few of another, he is not told to sell the many and buy the few. And for one who consecrated his property, his tefillin are raised, i.e. redeemed.",
+    "halakha": "Rambam (Hilkhot Arakhin 3:15): he is given thirty days' food and twelve months' clothing, for himself alone."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23b:12:1",
+     "quote": "גזבר נכנס לבתיהן ונוטל בעל כרחן",
+     "he": "מפרש ״ממשכנין״: הגזבר נכנס לבתיהם ונוטל בעל כרחם, ומשאירים להם מעות לקנות מזון, כסות, מיטה ותפילין.",
+     "en": "He explains 'pledged against': the treasurer enters their houses and takes by force, leaving them money to buy food, clothing, a bed and tefillin."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23b:14:1",
+     "quote": "כגון ג' מעצדים ומגירה אחת נותן שנים מן המרובה והשלישית לגזבר",
+     "he": "מדגים: אם יש שלשה מעצדים ומגירה אחת, נותן לו שנים מן המרובה והשלישי לגזבר.",
+     "en": "He illustrates: with three adzes and one saw, two of the many are left to him and the third goes to the treasurer."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 23b:14:4",
+     "quote": "מעלין לו תפיליו ופודה אותן",
+     "he": "מפרש ״מעלין לו תפיליו״ שפודה אותן, כי תפילין בכלל נכסיו.",
+     "en": "He explains that 'his tefillin are raised' means he redeems them, since tefillin are among his property."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23b:25",
+     "quote": "אין אומרים ימכור מן המעצרין שיש לו הרבה ויקח לו מן המועט",
+     "he": "מבאר שאין אומרים לו למכור מן המרובה כדי לקנות מן המועט, כדי שיהיו לו שתי מגירות.",
+     "en": "He explains that we do not tell him to sell from the many to buy from the few so that he has two saws."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 23b:27",
+     "quote": "נוטלין ממנו תפיליו שאף הן קרוי נכסים",
+     "he": "מפרש ״מעלין לו תפיליו״: נוטלים ממנו תפילין, שהן נקראות נכסים.",
+     "en": "He explains 'his tefillin are raised': they take his tefillin, for they too are called property."
+    },
+    {
+     "who": {
+      "he": "ר״י אלפסי",
+      "en": "Rif"
+     },
+     "ref": "Rif Bava Metzia 69b:4",
+     "quote": "ואם מך הוא מערכך פירוש החייהו מערכך",
+     "he": "מביא את מקור הדין בפסוק ״ואם מך הוא מערכך״: החייהו מערכך.",
+     "en": "He gives the source in the verse 'if he is poorer than your valuation': let him live from his valuation."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:15",
+     "quote": "וְנוֹתְנִין לוֹ מְזוֹן שְׁלֹשִׁים יוֹם וּכְסוּת שְׁנֵים עָשָׂר חֹדֶשׁ לוֹ לְבַדּוֹ",
+     "he": "פוסק מזון שלשים יום וכסות שנים עשר חדש לו לבדו.",
+     "en": "He rules thirty days' food and twelve months' clothing for himself alone."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:17",
+     "quote": "אֵין מוֹכְרִין מִן הַמְרֻבֶּה וְלוֹקְחִין לוֹ מִן הַמּוּעָט",
+     "he": "פוסק שאין מוכרים מן המרובה ולוקחים לו מן המועט.",
+     "en": "He rules that they do not sell from the many and buy for him from the few."
+    }
+   ],
+   "acharonim": []
+  }
+ ]
+}
