@@ -1,0 +1,1250 @@
+{
+ "ref": "Arakhin 24",
+ "date": "2026-12-11",
+ "he": {
+  "overview": "דף כ״ד עוסק בסוף פרק ״שום היתומים״ ובתחילת פרק ״אין מקדישין״. בעמוד א׳ נדרשות דרשות על ״ואם מך הוא מערכך״ — מה משאירים לנערך ומה לא (אשתו ובניו, כלי אומנות, תפילין), ובמשנה על בגדי אשתו ובניו ועל הכלל ״אין להקדש אלא מקומו ושעתו״. אחר כך מתחילה משנה חדשה על שדה אחוזה לפני היובל ואחריו, ומחלוקת רב ושמואל בהקדש בשנת היובל עצמה, שנמשכת לעמוד ב׳ עם טעמי רב ושמואל (״משנת היובל״, ״אחר אחר״), דעת רבי בחשבון הסלע והפונדיון, ו״אחר היובל״. הראשונים והאחרונים דנים בעיקר בשאלה אם שנת החמישים עולה לכאן ולכאן, ובהלכה לפי הרמב״ם.",
+  "title": "סיכום — ערכין כ״ד"
+ },
+ "en": {
+  "overview": "Daf 24 closes the chapter \"Shom HaYetomim\" and opens the chapter \"Ein Makdishin.\" Amud a derives laws from \"and if he is poorer than your assessment\" — what is left for the person assessed and what is not (his wife and children, tools of trade, tefillin), then the Mishnah on the wife's and children's clothing and the rule \"the treasury has only its place and its time.\" A new Mishnah then begins on an ancestral field before and after the Jubilee, and the dispute of Rav and Shmuel about consecration in the Jubilee year itself, which continues into amud b with the reasons of Rav and Shmuel (\"from the year,\" \"after after\"), Rabbi's view on the sela and pundion arithmetic, and the meaning of \"after the Jubilee.\" The Rishonim and Acharonim mainly discuss whether the fiftieth year counts both ways, and the ruling according to Rambam.",
+  "title": "Summary — Arakhin 24"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "החייהו מערכך"
+   ],
+   "he": {
+    "term": "החייהו מערכך",
+    "explanation": "הדרשה מ״ואם מך הוא מערכך״: משאירים לנערך מן הערך כדי חייו, ולכן אין לוקחים ממנו הכול כשאין ידו משגת."
+   },
+   "en": {
+    "term": "Hachayehu me'erkekha (\"let him live from your assessment\")",
+    "explanation": "The derivation from \"and if he is poorer than your assessment\": enough is left to the person assessed for him to live on, so everything is not taken from him when he cannot afford it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 24a:1:1",
+    "quote": "הוא יהיה קיים מערכך"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "לאושולי"
+   ],
+   "he": {
+    "term": "אושולי",
+    "explanation": "השאלת כלים בין בעלי מלאכה: מי שיש לו מעצד נוסף משאיל אותו ומקבל מגירה תמורתו. הגמרא דנה האם מי שהיה לו יותר כלים ונשארו לו פחות מוסיפים לו."
+   },
+   "en": {
+    "term": "Ushuli (lending tools)",
+    "explanation": "Reciprocal lending of tools between craftsmen: one who has an extra adze lends it and receives a saw in return. The Gemara asks whether one who had more tools and now has fewer is given more."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 24a:5:1",
+    "quote": "מעצד יתירה לאשולי הוו מושלי ליה מגירות"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 9,
+   "anchors": [
+    "אין להקדש אלא מקומו ושעתו"
+   ],
+   "he": {
+    "term": "מקומו ושעתו",
+    "explanation": "כלל בדיני ערכין והקדש: מעריכים את הנכס כפי שוויו במקום ובזמן שהוא נמצא בו, ואין ממתינים להעלותו למקום יקר או לזמן יקר."
+   },
+   "en": {
+    "term": "Mekomo vesha'ato (its place and its time)",
+    "explanation": "A rule in appraisals and consecrations: property is valued at what it is worth in the place and at the time it is in, without waiting to take it to a dearer place or time."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 24a:9:5",
+    "quote": "אלא לפי שעתו שמין אותו וכן פרה וכן מרגלית בכפר אין שמין אותה אלא לפי מקומה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 10,
+   "anchors": [
+    "שלא ישהה מרגלית לקלים"
+   ],
+   "he": {
+    "term": "מרגלית לקלים",
+    "explanation": "מי שהעריך את עצמו והוא עני ויש לו מרגלית: מחשבים אותה כפי שוויה במקומה, ולא משהים אותה עד שתימכר ביוקר, ולכן הוא נידון בהשג יד."
+   },
+   "en": {
+    "term": "Margalit lakalim (a pearl for the poor)",
+    "explanation": "One who assessed himself and is poor and owns a pearl: it is valued at its worth in its place, not held until it sells for more, and so he is judged by what he can afford."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 24a:10",
+    "quote": "ואין אומרים ישהוה עד שתמכר ביוקר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 14,
+   "anchors": [
+    "ליגאל בגירוע"
+   ],
+   "he": {
+    "term": "גירוע",
+    "explanation": "הפחתה בפדיון שדה אחוזה: כשמקדיש שנים רבות לפני היובל פודים לפי השנים הנותרות עד היובל ולא בחמישים סלעים שלמים."
+   },
+   "en": {
+    "term": "Geiru'a (reduction)",
+    "explanation": "The reduction in redeeming an ancestral field: when it was consecrated several years before the Jubilee, it is redeemed according to the years remaining until the Jubilee and not at the full fifty selas."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 24a:14:1",
+    "quote": "והיינו גירוע שאינו נותן חמשים סלעים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 18,
+   "anchors": [
+    "נכנסין ולא נותנין"
+   ],
+   "he": {
+    "term": "נכנסין ולא נותנין",
+    "explanation": "שיטת ר׳ שמעון: ביובל שדה שהוקדשה ולא נפדתה — הכהנים נכנסים אליה ואינם נותנים דמים להקדש, והיא שלהם. לר׳ יהודה הם נותנים דמיה."
+   },
+   "en": {
+    "term": "Nikhnasin velo notnin (they enter and do not pay)",
+    "explanation": "Rabbi Shimon's view: at the Jubilee a consecrated field that was not redeemed — the kohanim enter it without paying the treasury, and it is theirs. According to Rabbi Yehudah they pay its value."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 24a:23",
+    "quote": "נכנסין לתוכה ולא נותנין דמיה להקדש אלא שלהן תהא"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 7,
+   "anchors": [
+    "וראשון בכלל"
+   ],
+   "he": {
+    "term": "עד ועד בכלל",
+    "explanation": "כלל דרשה של רבי: כשכתוב ״עד״ (או ״מ…״), הגבול עצמו כלול. לפי זה ״מיום הראשון״ — הראשון בכלל; ולכן ״משנת היובל״ — שנת היובל בכלל."
+   },
+   "en": {
+    "term": "Ad ve'ad bikhlal (\"until\" includes the endpoint)",
+    "explanation": "A rule of Rabbi's derivation: when it says \"until,\" the endpoint itself is included. So \"from the first day\" includes the first, and likewise \"from the year of the Jubilee\" includes the Jubilee year."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 24b:7",
+    "quote": "דאית ליה עד ועד בכלל"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 9,
+   "anchors": [
+    "שנת חמשים עולה לכאן ולכאן"
+   ],
+   "he": {
+    "term": "שנת חמישים עולה לכאן ולכאן",
+    "explanation": "לר׳ יהודה שנת היובל נחשבת גם ליובל שעבר וגם ליובל הבא, וכך מתיישב החשבון של סלע ופונדיון לכל שנה בפדיון שדה אחוזה."
+   },
+   "en": {
+    "term": "Shenat chamishim olah lekhan ulekhan (the fiftieth year counts both ways)",
+    "explanation": "According to Rabbi Yehudah the Jubilee year counts both toward the past Jubilee and toward the next, which affects the arithmetic of a sela and a pundion per year in redeeming an ancestral field."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 24b:9:1",
+    "quote": "שנת היובל היא מיובל שעבר ומונין אותה שנה אחת ליובל הבא"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    2
+   ],
+   "he": {
+    "title": "״ואם מך הוא מערכך״ — ״החייהו מערכך״, ולא אשתו ובניו",
+    "gemara": "הגמרא דורשת מן הכתוב ״ואם מך הוא מערכך״ שמשאירים לנערך כדי חייו (״החייהו מערכך״). המשנה שלפניה אמרה שאין משאירים לו מזון לאשתו ובניו, והגמרא שואלת מה הטעם ועונה שהכתוב אמר ״הוא מערכך״ ולא אשתו ובניו."
+   },
+   "en": {
+    "title": "\"If he is poorer than your assessment\" — \"let him live from your assessment,\" but not his wife and children",
+    "gemara": "The Gemara derives from the verse \"and if he is poorer than your assessment\" that something is left for the one assessed to live on (\"let him live from your assessment\"). The Mishnah before it said that nothing is left for his wife and children, and the Gemara explains that the verse says \"he,\" and not his wife and children, \"from your assessment.\""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:1",
+     "quote": "תן לו חיותו מערכך",
+     "he": "רבינו גרשום מפרש ״החייהו מערכך״: תן לו את חיותו מתוך הערך.",
+     "en": "Rabbeinu Gershom explains \"let him live from your assessment\" as: give him his sustenance out of the assessment."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:1:1",
+     "quote": "הוא יהיה קיים מערכך",
+     "he": "רש״י מפרש שהדרשה ״החייהו״ באה לומר שהוא עצמו יתקיים מתוך הערך.",
+     "en": "Rashi explains that the derivation \"let him live\" means that he himself is to be sustained from the assessment."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Bava Metzia 113b:5:5",
+     "quote": "משייר לו כדי חייו ונוטל השאר",
+     "he": "רש״י בבבא מציעא מביא דרשה זו על הגזבר שמשכן את הנודר ומשייר לו כדי חייו ונוטל את השאר.",
+     "en": "Rashi in Bava Metzia cites this derivation for the treasurer who takes a pledge from the vower: he leaves him enough to live on and takes the rest."
+    },
+    {
+     "who": {
+      "he": "נימוקי יוסף",
+      "en": "Nimukei Yosef"
+     },
+     "ref": "Nimukei Yosef on Bava Metzia 69a:22",
+     "quote": "כשהכהן מעריכו משייר לו כדי חייו אם אין ידו משגת",
+     "he": "הנימוקי יוסף כותב שכשהכהן מעריך את הנודר ואין ידו משגת, משאיר לו כדי חייו.",
+     "en": "Nimukei Yosef writes that when the kohen assesses a vower who cannot afford it, he leaves him enough to live on."
+    },
+    {
+     "who": {
+      "he": "ספר החינוך",
+      "en": "Sefer HaChinukh"
+     },
+     "ref": "Sefer HaChinukh 350:7",
+     "quote": "הַפֵּרוּשׁ הַמְּקֻבָּל (ערכין כד א) הַחֲיֵהוּ מֵעֶרְכֶּךָ",
+     "he": "ספר החינוך מציין ש״החייהו מערכך״ הוא הפירוש המקובל לכתוב ״ואם מך הוא מערכך״ (ערכין כ״ד א).",
+     "en": "Sefer HaChinukh notes that \"let him live from your assessment\" is the received explanation of \"and if he is poorer than your assessment\" (Arakhin 24a)."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הפרישה",
+      "en": "Prisha"
+     },
+     "ref": "Prisha, Choshen Mishpat 97:41:1",
+     "quote": "ע\"פ אשר תשיג יד הנודר לפי מה שיש לו יסדרהו לשייר לו כדי חייו",
+     "he": "הפרישה מציין שרש״י בפירוש החומש לומד זאת מסוף הכתוב ״על פי אשר תשיג יד הנודר״ — לפי מה שיש לו מסדרים אותו ומשיירים לו כדי חייו.",
+     "en": "The Prisha notes that Rashi's Torah commentary learns this from the end of the verse, \"according to what the vower can afford\": according to what he has, he is arranged for and left enough to live on."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:8:1",
+     "quote": "החייהו מערכך כדודרשינן ואם מך הוא תעשה לו הויה וחיות מדמי הערך",
+     "he": "התורה תמימה מביא את הברייתא ומסביר שדרשת ״ואם מך הוא״ היא שעושים לו קיום וחיות מדמי הערך.",
+     "en": "Torah Temimah brings the baraita and explains that the derivation from \"if he is poorer\" is that he is given sustenance and life out of the assessment money."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:8:1",
+     "quote": "אך א\"כ הוא קשה למה אצטריך המעוט הוא, ואולי הוא מגזה\"כ",
+     "he": "התורה תמימה מקשה על החיוב במזונות אשתו: למה צריך מיעוט ״הוא״? ומעלה שאולי זו גזירת הכתוב, וכותב ״וצ״ע״.",
+     "en": "Torah Temimah raises a difficulty about the husband's duty to feed his wife: why is the exclusion \"he\" needed? He suggests it may be a scriptural decree, and adds that this requires further study."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    3,
+    5
+   ],
+   "he": {
+    "title": "רבי אליעזר: איכר נותן לו צמדו; כלי אומנות והשאלת מעצדים",
+    "gemara": "רבי אליעזר אומר שאיכר מקבל חזרה את צמד הבקר שלו, והחכמים חולקים: אלו אינם כלי אומנות אלא נכסים. אחר כך הגמרא דנה במי שיש לו שני כלים ממין אחד: פשיטא שנשאר לו מה שהיה לו, ובא לומר שאף שבעבר היה משאיל ועכשיו אין מי שישאיל לו, גם אז לא מוסיפים לו.",
+    "halakha": "הרמב״ם (הל׳ ערכין וחרמין ג׳:י״ח) פוסק שחמר או איכר אין נותנים לו את בהמתו."
+   },
+   "en": {
+    "title": "Rabbi Eliezer: a farmer keeps his yoke; tools of the trade and lending",
+    "gemara": "Rabbi Eliezer says a farmer is given back his yoke of oxen, and the Rabbis disagree: these are not tools of a trade but property. The Gemara then discusses a man who has only one kind of tool: obviously what sufficed until now suffices now; the teaching is that even though he used to lend and borrow and now no one lends to him, nothing further is added for him.",
+    "halakha": "Rambam (Hilkhot Arakhin 3:18) rules that a donkey-driver or farmer is not given his animal."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:2",
+     "quote": "קסברי הני נכסים נינהו ואין נותנין לו",
+     "he": "רבינו גרשום מסביר שהחכמים סוברים שצמד הבקר הוא נכסים ואין נותנים אותו לנערך.",
+     "en": "Rabbeinu Gershom explains that the Rabbis hold the yoke of oxen to be ordinary property, so it is not given back to the one assessed."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:18",
+     "quote": "הָיָה חַמָּר אוֹ אִכָּר אֵין נוֹתְנִין לוֹ בְּהֶמְתּוֹ",
+     "he": "הרמב״ם פוסק שחמר או איכר אין נותנים לו את בהמתו, אף אם אין לו מזונות אלא ממנה; וספן אין נותנים לו ספינתו.",
+     "en": "Rambam rules that a donkey-driver or farmer is not given his animal, even if he has no livelihood except from it; and a sailor is not given his ship."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:3",
+     "quote": "דהוו ליה הרבה מעצדין דהוה מצי לאושולי",
+     "he": "רבינו גרשום מפרש שבעבר היו לו הרבה מעצדים ויכול היה להשאיל, ועכשיו יש לו שניים בלבד.",
+     "en": "Rabbeinu Gershom explains that he used to have many adzes and could lend them out, whereas now he has only two."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:5:1",
+     "quote": "מעצד יתירה לאשולי הוו מושלי ליה מגירות",
+     "he": "רש״י מפרש: מי שהיה לו מעצד נוסף היו משאילים לו מגירות תמורתו.",
+     "en": "Rashi explains: those who had an extra adze lent him saws in exchange."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "a",
+   "lines": [
+    6,
+    7
+   ],
+   "he": {
+    "title": "תפילין של המקדיש ושל המוכר נכסיו",
+    "gemara": "המשנה אומרת שהמקדיש את נכסיו מעלים לו את תפיליו. אדם שמכר את נכסיו בא לפני רב יימר והוא אמר להסיר לו את התפילין. הגמרא שואלת מה חידש, הרי זו המשנה, ועונה: הייתי אומר שבהקדש דעתו על מצווה ולכן לא התכוון לתפילין, אבל במכירה אדם אינו מוכר את מצוות גופו — לכן בא ללמד שדין מכירה כדין הקדש."
+   },
+   "en": {
+    "title": "The tefillin of one who consecrated or sold his property",
+    "gemara": "The Mishnah says that when a man consecrates his property, his tefillin are taken off him. A man who had sold his property came before Rav Yeimar, who said to remove his tefillin. The Gemara asks what this teaches, since it is the Mishnah, and answers: one might have said that in consecration he intended a mitzvah and so did not mean the tefillin, whereas in a sale a person does not sell a mitzvah of his own body — so we are taught that a sale is like consecration."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:6:1",
+     "quote": "חלצו לו תפילין מראשו עד שיפדם בדמים",
+     "he": "רש״י מפרש ״סלקו ליה תפילין״: חולצים לו את התפילין מראשו עד שיפדה אותם בדמים.",
+     "en": "Rashi explains \"remove his tefillin\": they take the tefillin off his head until he redeems them with money."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:7:1",
+     "quote": "דיהיבנא לבדק הבית הילכך אכל נכסיה הוה דעתיה",
+     "he": "רש״י מפרש ״מצווה קא עבידנא״ — אני נותן לבדק הבית, ולכן דעתו היתה על כל נכסיו.",
+     "en": "Rashi explains \"I am doing a mitzvah\": he gives to the Temple fund, so his intention covered all his property."
+    },
+    {
+     "who": {
+      "he": "יד רמה",
+      "en": "Yad Ramah"
+     },
+     "ref": "Yad Ramah on Bava Batra 62a:7",
+     "quote": "דאפי' בלישנא דנכסיו סתמא תפילי נמי מקרו נכסי",
+     "he": "היד רמה מביא את מעשה רב יימר ומסיק שגם בלשון ״נכסיו״ סתם נקראים התפילין נכסים.",
+     "en": "Yad Ramah brings the case of Rav Yeimar and concludes that even in the plain wording \"his property,\" tefillin are called property."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Arakhin 24a:1",
+     "quote": "ואמוראי בתראי מקשו עלה מאי קמ\"ל כלומר מאן דמסדר האי עובדא בהדי המימרות",
+     "he": "פתח עינים מקשה מדוע שואלים ״מאי קמ״ל״ על דיין שפוסק מה שבמשנה, ומתרץ שהמעשה נסדר בש״ס בין המימרות ולכן שואלים מה בא ללמד.",
+     "en": "Petach Einayim asks why the Gemara asks \"what does this teach\" about a judge ruling what the Mishnah says, and answers that the story was arranged in the Talmud among the sayings, so the later Amoraim ask what it comes to teach."
+    },
+    {
+     "who": {
+      "he": "בן יהוידע",
+      "en": "Ben Yehoyada"
+     },
+     "ref": "Ben Yehoyada on Arakhin 24a:1",
+     "quote": "והכונה דזה המוכר בא לפני רב יימר וסיפר לו מעשה שעשה שמכר נכסיו",
+     "he": "בן יהוידע מסביר שהמוכר רק סיפר לרב יימר מה שעשה ולא בא לדין, ורב יימר רצה להודיע שגם התפילין בכלל נכסיו.",
+     "en": "Ben Yehoyada explains that the seller came only to tell Rav Yeimar what he had done, not for a judgment, and Rav Yeimar wished to make known that the tefillin too are included in his property."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 24a:1",
+     "quote": "כיון דבאמירתו נכללו גם המה. דברים שבלב אינם דברים",
+     "he": "הרש״ש כותב שכיוון שבאמירתו נכללו גם התפילין, ״דברים שבלב אינם דברים״, ולכן גם במכירה הדין כך.",
+     "en": "Rashash writes that since the tefillin were included in his words, \"matters in the heart are not matters,\" and so too in a sale the law is the same."
+    },
+    {
+     "who": {
+      "he": "אור שמח",
+      "en": "Ohr Sameach"
+     },
+     "ref": "Ohr Sameach on Mishneh Torah, Sales 21:18:1",
+     "quote": "אבל ספר תורה ודאי כיון דאסור למכור אף לצורך חייו",
+     "he": "האור שמח מביא את הגמרא כאן ומבחין: ספר תורה ודאי אסור למכור אף לצורך חייו, ולכן לא התכוון למוכרו.",
+     "en": "Ohr Sameach cites this Gemara and distinguishes: a Torah scroll may certainly not be sold even for one's living, so he surely did not mean to sell it."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    8,
+    8
+   ],
+   "he": {
+    "title": "בגדי אשתו ובניו, צבע וסנדלים שקנה לשמם",
+    "gemara": "המשנה: המקדיש נכסיו וכן המעריך עצמו — אין לו בכסות אשתו ובניו, ולא בצבע שצבע לשמם ולא בסנדלים חדשים שקנה לשמם."
+   },
+   "en": {
+    "title": "His wife's and children's clothing, dye and new sandals bought for them",
+    "gemara": "The Mishnah: whether one consecrates his property or assesses himself, the treasury has no claim on his wife's or children's clothing, on dye he dyed for them, or on new sandals he bought for them."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:8:1",
+     "quote": "לא בכסות אשתו - שאינו שלו",
+     "he": "רש״י מפרש שאין להקדש חלק בכסות אשתו כי אינה שלו.",
+     "en": "Rashi explains that the treasury has no claim on his wife's clothing because it is not his."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:5",
+     "quote": "לא כסות אשתו ובניו. אע\"ג דעדיין לא לבשו",
+     "he": "רבינו גרשום מוסיף שדין זה נאמר אף שהבגדים עדיין לא לבשו.",
+     "en": "Rabbeinu Gershom adds that this applies even though they have not yet worn the clothes."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:8:3",
+     "quote": "דעדיין לא נעלום הרי הן בחזקתן משעת לקיחה",
+     "he": "רש״י מפרש שסנדלים חדשים שעדיין לא נעלו הם בחזקת אשתו ובניו משעת הקנייה.",
+     "en": "Rashi explains that new sandals not yet worn are already the family's from the moment of purchase."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:14",
+     "quote": "וְאֵין מוֹכְרִין לֹא כְּסוּת אִשְׁתּוֹ וְלֹא כְּסוּת בָּנָיו",
+     "he": "הרמב״ם פוסק שאין מוכרים כסות אשתו ובניו וגם המקדיש כל נכסיו לא הקדיש אותם.",
+     "en": "Rambam rules that the wife's and children's clothing is not sold, and one who consecrates all his property did not consecrate these."
+    },
+    {
+     "who": {
+      "he": "נימוקי יוסף",
+      "en": "Nimukei Yosef"
+     },
+     "ref": "Nimukei Yosef on Bava Kamma 5a:9",
+     "quote": "דהא איהו גופיה לית ליה זכותא בגוייהו",
+     "he": "הנימוקי יוסף מביא את משנתנו בשם הרמ״ה כראיה שהאב עצמו אין לו זכות בבגדי בניו.",
+     "en": "Nimukei Yosef brings our Mishnah, in the name of the Rama, as proof that the father himself has no right in his children's clothing."
+    },
+    {
+     "who": {
+      "he": "נימוקי יוסף",
+      "en": "Nimukei Yosef"
+     },
+     "ref": "Nimukei Yosef on Bava Kamma 5a:9",
+     "quote": "דוקא בגדים של חול אבל בגדים של רגל ושל שבת שמין",
+     "he": "הנימוקי יוסף מביא שהרי״ף פסק שדין זה רק בבגדי חול, ובגדי יום טוב ושבת נשומים.",
+     "en": "Nimukei Yosef brings that the Rif ruled this applies only to weekday garments, while holiday and Sabbath garments are assessed."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Even HaEzer 73:10:1",
+     "quote": "כתב הרשב\"א בתשובה על מי שלוה על כסות אשתו ואבדם בקוביא",
+     "he": "הבית יוסף מביא תשובת הרשב״א על מי שלווה על כסות אשתו, ובה הוא מציין את משנתנו.",
+     "en": "Beit Yosef brings a responsum of the Rashba about a man who borrowed against his wife's clothing, in which our Mishnah is cited."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    9,
+    10
+   ],
+   "he": {
+    "title": "״אין להקדש אלא מקומו ושעתו״ — עבדים, פרה ומרגלית",
+    "gemara": "המשנה: אף שעבדים נמכרים בכסותם לשבח, ופרה שממתינים לה ליום השוק ומרגלית שמעלים לכרך משובחות — אין להקדש אלא מקומו ושעתו. הברייתא דורשת מ״ונתן את ערכך ביום ההוא״ שלא ישהה מרגלית לקלים, ומ״קודש לה׳״ שהקדשות סתם הן לבדק הבית.",
+    "halakha": "הרמב״ם (הל׳ ערכין וחרמין ג׳:י״ט) פוסק שאין שומעים לתגרים שאומרים שהנכס ישביח, אלא מוכרים הכול במקומו ובשעתו."
+   },
+   "en": {
+    "title": "\"The treasury has only its place and its time\" — slaves, cow and pearl",
+    "gemara": "The Mishnah: even though slaves are sold with their clothing for a gain, and a cow that is held until market day and a pearl that is taken to the city would be worth more — the treasury has only its place and its time. The baraita derives from \"and he shall give your assessment on that day\" that a pearl is not held for the poor man, and from \"holy to the Lord\" that unspecified consecrations go to the Temple fund.",
+    "halakha": "Rambam (Hilkhot Arakhin 3:19) rules that merchants who say the property will gain value are not heeded; everything is sold in its place and time."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:9",
+     "quote": "כל אלו אין מזיזין אותן ממקומן להוליכן למקום היוקר",
+     "he": "רבינו גרשום מפרש שכל אלה אינם מוזזים ממקומם להוליכם למקום שבו הם יקרים.",
+     "en": "Rabbeinu Gershom explains that none of these is moved from its place to be taken to where it is worth more."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:9:3",
+     "quote": "שדרך סוחרים לבא שם",
+     "he": "רש״י מפרש ״לכרך״ — מקום שבו דרך סוחרים לבוא.",
+     "en": "Rashi explains \"to the city\": the place where merchants customarily come."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:10:1",
+     "quote": "לא ישהנה לו גיזבר לומר העלה אותה לכרך",
+     "he": "רש״י מפרש שהגזבר אינו משהה את המרגלית של העני לומר שיעלה אותה לכרך.",
+     "en": "Rashi explains that the treasurer does not hold the poor man's pearl, saying to take it up to the city."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:10",
+     "quote": "ואין אומרים ישהוה עד שתמכר ביוקר",
+     "he": "רבינו גרשום מפרש שאין אומרים שישהה את המרגלית עד שתימכר ביוקר ולכן לא יידון בהשג יד.",
+     "en": "Rabbeinu Gershom explains that we do not say he should hold the pearl until it sells at a high price and so not be judged by what he can afford."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 3:19",
+     "quote": "אֵין שׁוֹמְעִין לָהֶן. אֶלָּא כֵּיצַד עוֹשִׂין. מוֹכְרִין הַכּל בִּמְקוֹמוֹ וּבִשְׁעָתוֹ",
+     "he": "הרמב״ם פוסק שאין שומעים לתגרים, אלא מוכרים הכול במקומו ובשעתו.",
+     "en": "Rambam rules that the merchants are not heeded, and everything is sold in its place and time."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 24a:9:1",
+     "quote": "וי\"ל דהכא מיירי במטלטלין … דאין מכריזין על אלו שמא יגנבו",
+     "he": "התוספות מקשים מדוע צריך להמתין ששים יום להכרזת שום ההקדש, ומתרצים שכאן מדובר במטלטלין שאין מכריזים עליהם שמא יגנבו, ובקרקעות ממתינים.",
+     "en": "Tosafot ask why the treasury's appraisal must wait sixty days, and answer that here it speaks of movables, which are not announced lest they be stolen, while for land one waits."
+    },
+    {
+     "who": {
+      "he": "הרא״ש",
+      "en": "Rosh"
+     },
+     "ref": "Rosh on Kiddushin 1:17:1",
+     "quote": "מדאורייתא אין להקדש אלא מקומו ושעתו",
+     "he": "הרא״ש בקידושין מביא את הכלל שמן התורה אין להקדש אלא מקומו ושעתו, ושם הוא מצוטט לענייני קידושין.",
+     "en": "The Rosh in Kiddushin cites the principle that by Torah law the treasury has only its place and its time, there in connection with betrothal."
+    },
+    {
+     "who": {
+      "he": "הר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Kiddushin 6a:6",
+     "quote": "אלמא אין לממון אלא מקומו ושעתו כדאמרינן בערכין",
+     "he": "הר״ן בקידושין מביא את הכלל כפי שנאמר בערכין: אין לממון אלא מקומו ושעתו.",
+     "en": "The Ran in Kiddushin cites the rule as stated in Arakhin: property has only its place and its time."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bava Metzia 114a:5:1",
+     "quote": "מנין שלא ישהא מרגלית לקלים",
+     "he": "תוספות בבבא מציעא מביאים את דרשת הגמרא כאן: מנין שאין משהים מרגלית לקלים.",
+     "en": "Tosafot in Bava Metzia cite this Gemara's derivation: from where do we know a pearl is not held for the poor?"
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 3:20:1",
+     "quote": "על מתני' דקאמרה אין להקדש אלא מקומו ושעתו",
+     "he": "הלחם משנה מציין שהדין בהמתנה ששים יום בקרקעות הוא כדברי התוספות על משנתנו.",
+     "en": "Lechem Mishneh notes that the sixty-day wait for land follows what Tosafot wrote on our Mishnah."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:23:4",
+     "quote": "ולהכי רק בקרקעות משהין ששים יום מלמכרן ומכריזין",
+     "he": "התורה תמימה מסביר שרק בקרקעות משהים ששים יום ומכריזים, כי ערכן אינו משתנה כמטלטלין.",
+     "en": "Torah Temimah explains that only for land does one wait sixty days and announce, since its value does not change as movables' does."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    12,
+    14
+   ],
+   "he": {
+    "title": "אין מקדישין לפני היובל פחות משתי שנים; ״אין מחשבין חדשים להקדש״",
+    "gemara": "המשנה: אין מקדישין שדה לפני היובל פחות משתי שנים, ולא גואלין אחר היובל פחות משנה; ואין מחשבין חדשים להקדש אבל הקדש מחשב חדשים. הגמרא מקשה מברייתא שמקדישין בין לפני היובל בין לאחריו, ומתרצת בשם רב ושמואל שהכוונה: אין מקדישין כדי לגאול בגירוע פחות משתי שנים, ולכן יחוס אדם על נכסיו ולא יקדיש פחות משתי שנים.",
+    "halakha": "הרמב״ם (הל׳ ערכין וחרמין ד׳:ט׳) פוסק שאין ראוי להקדיש שדה לפני היובל בפחות משתי שנים, ואם הקדישה היא מקודשת ואינה נפדית בגירעון כסף."
+   },
+   "en": {
+    "title": "One may not consecrate less than two years before the Jubilee; \"months are not counted for the treasury\"",
+    "gemara": "The Mishnah: one may not consecrate a field less than two years before the Jubilee, nor redeem after the Jubilee for less than a year; months are not counted in favor of the treasury, but the treasury counts months. The Gemara objects from a baraita that one may consecrate before or after the Jubilee, and Rav and Shmuel answer: one may not consecrate in order to redeem at a reduction less than two years before — so a person should spare his property and not consecrate less than two years before.",
+    "halakha": "Rambam (Hilkhot Arakhin 4:9) rules that it is not fitting to consecrate a field less than two years before the Jubilee; if one did, it is consecrated and cannot be redeemed at a reduction of money."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:12:1",
+     "quote": "דכתיב במקדיש שדה אחוזה על פי שנים הנותרות ואין שנים פחות משתים",
+     "he": "רש״י מפרש שהטעם הוא שנאמר ״על פי השנים הנותרות״ ואין ״שנים״ פחות משתיים.",
+     "en": "Rashi explains the reason: it is written \"according to the years that remain,\" and \"years\" is no fewer than two."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:12:4",
+     "quote": "ואי לא חשבת אותן חדשים שיצאו ה\"ל שתי שנים לפני היובל",
+     "he": "רש״י מסביר את ״הקדש מחשב חדשים״ בעזרת הדוגמה בגמרא: אם לא חושבים את החודשים שיצאו יש שתי שנים לפני היובל.",
+     "en": "Rashi explains \"the treasury counts months\" through the Gemara's example: if the months that passed are not counted, there are two years before the Jubilee."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:14:1",
+     "quote": "והמקדיש שתי שנים לפני היובל פודה אותה בשני סלעים ושני פונדיונין כדכתיב על פי השנים הנותרות",
+     "he": "רש״י מפרש שהמקדיש שתי שנים לפני היובל פודה בשני סלעים ושני פונדיונים לפי השנים הנותרות.",
+     "en": "Rashi explains that one who consecrates two years before the Jubilee redeems with two sela'im and two pundions, according to the remaining years."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:14",
+     "quote": "דעצה טובה קמ\"ל שיהא אדם חס על נכסיו",
+     "he": "רבינו גרשום מפרש שהמשנה באה ללמד עצה טובה: שיחוס אדם על נכסיו.",
+     "en": "Rabbeinu Gershom explains that the Mishnah teaches good advice: that a person should spare his property."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 24a:14:1",
+     "quote": "שיהא אדם חס על נכסיו ואל יקדיש פחות משתי שנים לפני היובל",
+     "he": "התוספות מסבירים שהתנא בא ללמד שיחוס אדם על נכסיו ולא יקדיש פחות משתי שנים לפני היובל, כי אז אין גירעון וגואל בחמישים שלמים.",
+     "en": "Tosafot explain that the Tanna comes to teach that a person should spare his property and not consecrate less than two years before the Jubilee, since then there is no reduction and he redeems at the full fifty."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Leviticus 27:18:2",
+     "quote": "וְהַבָּא לִגְאֹל, יִתֵּן סֶלַע וּפֻנְדְּיוֹן לְכָל שָׁנָה",
+     "he": "רש״י בפירושו לתורה מחשב: הבא לגאול נותן סלע ופונדיון לכל שנה לשנים הנותרות עד היובל.",
+     "en": "Rashi on the verse calculates: one who redeems gives a sela and a pundion for each year of the years remaining until the Jubilee."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:8",
+     "quote": "לְפִי שֶׁאֵין מְחַשְּׁבִין חֳדָשִׁים לַהֶקְדֵּשׁ",
+     "he": "הרמב״ם פוסק שאין מחשבים חדשים להקדש, כי נאמר ״על פי השנים הנותרות״.",
+     "en": "Rambam rules that months are not counted for the treasury, because it says \"according to the remaining years.\""
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Arakhin 7:1:2",
+     "quote": "ופירוש דהר\"ב אליבא דרב דפליג אדשמואל מסקינן ליה",
+     "he": "תוספות יום טוב על המשנה מציין שפירוש הר״ב ״לאחר היובל״ נקבע לפי רב החולק על שמואל.",
+     "en": "Tosafot Yom Tov on the Mishnah notes that Rabbi Ovadiah's explanation of \"after the Jubilee\" is established according to Rav, who disagrees with Shmuel."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    15,
+    4
+   ],
+   "he": {
+    "title": "המקדיש שדהו בשנת היובל עצמה: רב ושמואל",
+    "gemara": "רב אומר שהשדה קדושה ונותנים חמישים, ושמואל אומר שאינה קדושה כלל. רב יוסף מקשה על שמואל: שמואל נחלק על רב לענין מכירה מקל וחומר (ומה מכורה כבר יוצאת עכשיו… אינה נמכרת), אבל כאן אין ק״ו, שהרי הכהנים נכנסים ונותנים דמיה (ר׳ יהודה). והגמרא עונה ששמואל כר׳ שמעון (נכנסין ולא נותנין). רב משיב שסוף סוף לבעלים לא חוזרת. טעם רב: ״ואם משנת היובל״ ושנת היובל בכלל; ושמואל: ״משנת״ — מן השנה שאחר היובל; ו״אחר היובל״ — אחר אחר.",
+    "halakha": "הרמב״ם (הל׳ ערכין וחרמין ד׳:י׳) פוסק כשמואל: שדה שהוקדשה בשנת היובל עצמה אינה מקודשת."
+   },
+   "en": {
+    "title": "One who consecrates his field in the Jubilee year itself: Rav and Shmuel",
+    "gemara": "Rav says the field is consecrated and one gives fifty; Shmuel says it is not consecrated at all. Rav Yosef objects: Shmuel's dispute with Rav about sale rests on a kal vachomer (if what was sold already leaves now, shall it not be unsold?), but here there is no such argument, since the kohanim enter and pay its value (Rabbi Yehudah). The Gemara answers that Shmuel follows Rabbi Shimon (they enter and do not pay). Rav replies that after all it does not return to the owners. Rav's reason: \"if from the year of the Jubilee,\" and the Jubilee year is included; Shmuel: \"from the year\" means from the year after the Jubilee; and \"after the Jubilee\" means after that.",
+    "halakha": "Rambam (Hilkhot Arakhin 4:10) rules like Shmuel: a field consecrated in the Jubilee year itself is not consecrated."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:19",
+     "quote": "רב אמר קדושה. ואם בא לפדותה נותן נ' שקל כולן",
+     "he": "רבינו גרשום: רב אומר שהשדה קדושה, ואם בא לפדותה נותן חמישים שקל שלמים.",
+     "en": "Rabbeinu Gershom: Rav says the field is consecrated, and one who comes to redeem it gives fifty shekels in full."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:17:1",
+     "quote": "הרי אותן הקדושות כבר אין יוצאין מיד הקדש ביובל בלא פדיון",
+     "he": "רש״י מפרש את קושיית רב יוסף: הקדושות אינן יוצאות מיד הקדש ביובל בלא פדיון, ולכן אין ק״ו.",
+     "en": "Rashi explains Rav Yosef's objection: consecrated fields do not leave the treasury at the Jubilee without redemption, so there is no kal vachomer."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:23",
+     "quote": "שמואל כר' שמעון סבירא ליה דאמר נכנסין לתוכה ולא נותנין דמיה להקדש",
+     "he": "רבינו גרשום מסביר ששמואל סובר כר׳ שמעון, שהכהנים נכנסים ואינם נותנים דמים להקדש.",
+     "en": "Rabbeinu Gershom explains that Shmuel holds like Rabbi Shimon: the kohanim enter and do not give its value to the treasury."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24a:18:1",
+     "quote": "הילכך איכא למימר ק\"ו קדושה כבר יוצאה עכשיו אינה קדושה אינו דין שלא תקדש",
+     "he": "רש״י: לפי ר׳ שמעון יש מקום לק״ו — קדושה שכבר יוצאת עכשיו אינה קדושה, אינו דין שלא תקדש.",
+     "en": "Rashi: according to Rabbi Shimon the kal vachomer works — a consecration that already leaves now is not in effect, so it should not take effect at all."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24b:1:1",
+     "quote": "אמר לך לרבי שמעון לאו יציאה היא דסוף סוף לבעלים מי הדרא",
+     "he": "רש״י מפרש את תשובת רב: גם לרבי שמעון אין זו יציאה, שהרי לבעלים אינה חוזרת.",
+     "en": "Rashi explains Rav's reply: even according to Rabbi Shimon this is not a true release, since it does not return to the owners."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24b:1",
+     "quote": "אפי' לר' שמעון מי קא הדרא לבעלים לכהנים",
+     "he": "רבינו גרשום: אפילו לר׳ שמעון השדה אינה חוזרת לבעלים אלא יוצאת לכהנים, ולכן אפשר שהיא הקדש.",
+     "en": "Rabbeinu Gershom: even according to Rabbi Shimon the field does not return to the owners but goes to the kohanim, so it may still be consecrated."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 24b:1:1",
+     "quote": "וכיון דלא הדר תו לבעלים תו לא מקדישין כדין שדה אחוזה",
+     "he": "התוספות מסבירים שרב סותר את הק״ו ואומר שכיוון שאינה חוזרת לבעלים, אין מקדישים כדין שדה אחוזה.",
+     "en": "Tosafot explain that Rav refutes the kal vachomer, saying that since it does not return to the owners, one does not consecrate it as an ancestral field."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24b:4",
+     "quote": "אם משנת היובל משמע משנה שאחר היובל ולא יובל עצמה",
+     "he": "רבינו גרשום מביא את טענת שמואל: ״משנת היובל״ משמעו מן השנה שאחר היובל ולא היובל עצמו.",
+     "en": "Rabbeinu Gershom brings Shmuel's claim: \"from the year of the Jubilee\" means from the year after the Jubilee, not the Jubilee itself."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24b:4:3",
+     "quote": "אבל אקדשה בשתא דבתר יובל ליכא גירוע",
+     "he": "רש״י מפרש ״אחר אחר״: שתיים או שלוש שנים אחר היובל יש גירוע, אבל בשנה שאחר היובל אין גירוע.",
+     "en": "Rashi explains \"after after\": two or three years after the Jubilee there is a reduction, but in the year right after the Jubilee there is none."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 24b:2:1",
+     "quote": "דאי אמרת משנת היובל שנה שאחר היובל כמו שמואל",
+     "he": "התוספות מביאים דיון מדוע הוצרך רב לפרש את טעמו, ומבררים מה היה הדין לשיטת שמואל לגבי שנת היובל עצמה.",
+     "en": "Tosafot discuss why Rav needed to state his reason, and clarify what the law would be in Shmuel's view for the Jubilee year itself."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:19",
+     "quote": "הַכֹּהֲנִים נוֹתְנִין אֶת דָּמֶיהָ וְתִהְיֶה אֲחֻזָּה לָהֶם",
+     "he": "הרמב״ם פוסק כרבי יהודה: שדה שלא נפדתה — הכהנים נותנים דמיה והיא אחוזה להם.",
+     "en": "Rambam rules like Rabbi Yehudah: for a field not redeemed, the kohanim give its value and it becomes theirs."
+    },
+    {
+     "who": {
+      "he": "הרמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Bava Batra 102b:3",
+     "quote": "ובפלוגתא דרב ושמואל גרסינן התם בשנת היובל עצמה … לשון תורה לחוד ולשון חכמים לחוד",
+     "he": "הרמב״ן מבחין בגרסת הברייתא בבבא בתרא: בפלוגתא של רב ושמואל גורסים ״שנת היובל עצמה״, ובלשון חכמים ״שנת היובל״ סתם היא השנה שאחר היובל — ״לשון תורה לחוד ולשון חכמים לחוד״.",
+     "en": "Ramban distinguishes the text in Bava Batra: in the dispute of Rav and Shmuel the text reads \"the Jubilee year itself,\" while in the Sages' language \"the Jubilee year\" alone is the year after the Jubilee — \"the language of the Torah is one thing and the language of the Sages another.\""
+    },
+    {
+     "who": {
+      "he": "הרשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Bava Batra 102b:2",
+     "quote": "ובפלוגתא דרב ושמואל גרסינן בשנת היובל משמע",
+     "he": "הרשב״א מבחין כך גם הוא בין שנת היובל סתם לבין ״שנת היובל עצמה״ שבפלוגתא דרב ושמואל.",
+     "en": "The Rashba likewise distinguishes between \"the Jubilee year\" alone and \"the Jubilee year itself\" of the dispute of Rav and Shmuel."
+    },
+    {
+     "who": {
+      "he": "רשב״ם",
+      "en": "Rashbam"
+     },
+     "ref": "Rashbam on Bava Batra 102b:10:1",
+     "quote": "ולא גרסינן בשנת היובל דפלוגתא דאמוראי היא בערכין",
+     "he": "הרשב״ם כותב שאין גורסים כאן ״בשנת היובל״, כי זו מחלוקת אמוראים בערכין.",
+     "en": "Rashbam writes that one does not read \"in the Jubilee year\" there, because that is a dispute of Amoraim in Arakhin."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Kiddushin 61a:1:1",
+     "quote": "ובהא פליגי רב ושמואל במסכת ערכין … חד אמר אינה קדושה כל עיקר וחד אמר קדוש ויוצא",
+     "he": "התוספות בקידושין מציינים שבשנת היובל עצמה נחלקו רב ושמואל בערכין: אחד אומר שאינה קדושה כלל, והשני שקדושה ויוצאת.",
+     "en": "Tosafot in Kiddushin note that Rav and Shmuel dispute the Jubilee year itself in Arakhin: one says it is not consecrated at all, the other that it is consecrated and leaves."
+    },
+    {
+     "who": {
+      "he": "הרשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Kiddushin 60b:8",
+     "quote": "בשנת היובל עצמו פלוגתא דרב ושמואל היא בערכין",
+     "he": "הרשב״א בקידושין אף הוא מציין שבשנת היובל עצמו זו מחלוקת רב ושמואל בערכין.",
+     "en": "The Rashba in Kiddushin likewise notes that for the Jubilee year itself this is the dispute of Rav and Shmuel in Arakhin."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 4:10:1",
+     "quote": "והשתא איכא לאתמוהי על רבינו ז״ל דפסק לקמן בפ' זה כר״י דאמר נכנסין לתוכה ונותנין דמיה",
+     "he": "הלחם משנה מקשה על הרמב״ם: הוא פסק כשמואל כאן, ובהמשך כרבי יהודה (נכנסין ונותנין), בעוד ששמואל כר׳ שמעון — ואחר כך מתרץ בשם התוספות.",
+     "en": "Lechem Mishneh asks about Rambam: he ruled like Shmuel here, but later like Rabbi Yehudah (they enter and pay), while Shmuel follows Rabbi Shimon — and then answers on the basis of Tosafot."
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Leviticus 27:17:1",
+     "quote": "ולמ״ד שנת חמשים עולה לכאן ולכאן ע״כ צ״ל דהמקדיש ביובל קדוש",
+     "he": "העמק דבר קושר את הדין לשאלה אם שנת החמישים עולה לכאן ולכאן: מי שסובר כך חייב לומר שהמקדיש ביובל קדוש.",
+     "en": "Haamek Davar ties the law to whether the fiftieth year counts for both: one who holds so must say that one who consecrates in the Jubilee is consecrated."
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Leviticus 27:17:1",
+     "quote": "והרמב״ם פסק כחכמים לענין חשבון היובל מש״ה פסק כאן כשמואל",
+     "he": "העמק דבר מסביר שהרמב״ם פסק כחכמים לגבי חשבון היובל ולכן פסק כשמואל.",
+     "en": "Haamek Davar explains that Rambam ruled like the Sages on the counting of the Jubilee, and therefore like Shmuel."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:18:1",
+     "quote": "וקיי\"ל כשמואל בדיני",
+     "he": "התורה תמימה כותב שקיימא לן כשמואל בדיני.",
+     "en": "Torah Temimah writes that the halakha follows Shmuel in monetary law."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    5,
+    10
+   ],
+   "he": {
+    "title": "תשובות רב: ״רבנן היא״, רבי ופונדיון, ״עולה לכאן ולכאן״",
+    "gemara": "מהברייתא ״בשנת היובל עצמה לא יקדיש ואם הקדיש אינה קדושה״ מתרץ רב שאינה קדושה בגירוע אלא נותנים חמישים, ושהמשנה ״אין מקדישין פחות משתי שנים״ היא כרבנן, ואילו הוא כרבי שאומר ״ראשון״ וראשון בכלל. מקשים: אם כרבי, מה עניין פונדיון? ומשיבים שרבי כר׳ יהודה ששנת החמישים עולה לכאן ולכאן. ולשמואל — רבי כרבנן, שאם כר׳ יהודה היה צריך סלע ושני פונדיונות."
+   },
+   "en": {
+    "title": "Rav's answers: \"it is the Rabbis,\" Rabbi and the pundion, \"it counts both ways\"",
+    "gemara": "From the baraita \"in the Jubilee year itself one may not consecrate, and if one did it is not consecrated,\" Rav explains that it is not consecrated at a reduction but one gives fifty, and that the Mishnah \"one may not consecrate less than two years\" follows the Rabbis, while he follows Rabbi, who says \"first\" and the first is included. The Gemara asks: if like Rabbi, what is the pundion for? And answers that Rabbi follows Rabbi Yehudah that the fiftieth year counts both ways. According to Shmuel, Rabbi follows the Rabbis, since if he followed Rabbi Yehudah a sela and two pundions would be needed."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24b:5:1",
+     "quote": "שהרי יש כאן יובל שלם",
+     "he": "רש״י מפרש שלא קדושה בגירוע, כי נשאר כאן יובל שלם.",
+     "en": "Rashi explains that it is not consecrated at a reduction, because a full Jubilee remains."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24b:6",
+     "quote": "דלית להו עד ועד בכלל וקא דרשי ואם משנת ולא שנת ממש",
+     "he": "רבינו גרשום מפרש שהמשנה היא כרבנן, שאין להם ״עד ועד בכלל״, ולכן דורשים ״משנת״ ולא שנה עצמה.",
+     "en": "Rabbeinu Gershom explains that the Mishnah follows the Rabbis, who do not hold \"until, and until is included,\" so they read \"from the year\" as not the year itself."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24b:7:2",
+     "quote": "ולשמואל אפילו לרבי אינה קדושה דכי אמר רבי מיום הראשון וראשון בכלל",
+     "he": "רש״י מוסיף שלפי שמואל אפילו רבי מודה שבשנת היובל אינה קדושה, כי רבי אמר ״וראשון בכלל״ רק היכן שכתוב ״עד״.",
+     "en": "Rashi adds that according to Shmuel even Rabbi agrees that in the Jubilee year the field is not consecrated, since Rabbi said \"the first is included\" only where \"until\" is written."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24b:8",
+     "quote": "כיון דקא חשיב שנת חמשים בכלל חשבון שנות היובל",
+     "he": "רבינו גרשום מבאר את קושיית ״פונדיון מאי עבידתיה״: אם רבי חושב את שנת החמישים בכלל חשבון שנות היובל, אין צורך בפונדיון.",
+     "en": "Rabbeinu Gershom explains the question about the pundion: if Rabbi counts the fiftieth year within the Jubilee's years, there is no need for the pundion."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24b:8:1",
+     "quote": "אשתכח דלא מטא לכל שנה ושנה של יובל אלא סלע",
+     "he": "רש״י מחשב שאם שנת החמישים נכללת, כל שנה מגיעה לסלע בלבד ולא לסלע ופונדיון.",
+     "en": "Rashi calculates that if the fiftieth year is included, each year comes to only a sela, not a sela and a pundion."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24b:9:1",
+     "quote": "שנת היובל היא מיובל שעבר ומונין אותה שנה אחת ליובל הבא",
+     "he": "רש״י מפרש ״עולה לכאן ולכאן״: שנת היובל היא מן היובל שעבר ונמנית גם ליובל הבא.",
+     "en": "Rashi explains \"counts both ways\": the Jubilee year belongs to the past Jubilee and is also counted toward the next."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24b:12",
+     "quote": "לא היו בין יובל ליובל אלא מ\"ח שנים",
+     "he": "רבינו גרשום מסביר שלר׳ יהודה יש בין יובל ליובל רק ארבעים ושמונה שנים, ולכן היה צריך סלע ושני פונדיונות.",
+     "en": "Rabbeinu Gershom explains that according to Rabbi Yehudah there are only forty-eight years between Jubilees, so a sela and two pundions would be needed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24b:10:3",
+     "quote": "דאי כרבי יהודה סבירא ליה דאמר אין ביובל אלא מ\"ח לבד משנת יובל שעברה",
+     "he": "רש״י מפרש שאם רבי כר׳ יהודה, יש רק מ״ח שנים לבד משנת היובל שעברה.",
+     "en": "Rashi explains that if Rabbi followed Rabbi Yehudah, there would be only forty-eight years apart from the previous Jubilee year."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24b:13",
+     "quote": "על כורחיך לשמואל דאמר אינה קדושה כרבנן סבירא ליה",
+     "he": "רבינו גרשום: ״על כרחך״ לשמואל, שאומר שאינה קדושה, רבי כרבנן סובר.",
+     "en": "Rabbeinu Gershom: of necessity, for Shmuel, who says it is not consecrated, Rabbi follows the Rabbis."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 24b:8:1",
+     "quote": "אבל מרבי פריך שפיר דרבי אומר כמו שמפרש הש\"ס",
+     "he": "התוספות מסבירים שהגמרא מקשה מדברי רבי ולא מהמשנה, כי את המשנה אפשר לתרץ ״רבנן היא״ אבל דברי רבי מפורשים בש״ס.",
+     "en": "Tosafot explain that the Gemara objects from Rabbi's words rather than from the Mishnah, since the Mishnah can be answered with \"it is the Rabbis,\" but Rabbi's words are as the Talmud states them."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Rosh Hashanah 8b:5",
+     "quote": "דפליגי רב ושמואל אליבא דר' אי ס\"ל שנת חמשים עולה לכאן ולכאן או לא",
+     "he": "פני יהושע מציין שבערכין נחלקו רב ושמואל בדעת רבי אם שנת החמישים עולה לכאן ולכאן.",
+     "en": "Penei Yehoshua notes that in Arakhin Rav and Shmuel disagree about Rabbi's view whether the fiftieth year counts both ways."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Behar 16",
+     "quote": "לימא רבי כרבנן ס\"ל כו' דאי כר' יהודה ס\"ל סלע ושתי פונדיונות מבעי ליה",
+     "he": "המשך חכמה מביא את הסוגיא שכאן כראיה שלר׳ יהודה אין בין יובל ליובל אלא ארבעים ושמונה שנים, ומציין שגם רש״י כך מפרש.",
+     "en": "Meshekh Chokhmah cites the passage here as proof that according to Rabbi Yehudah there are only forty-eight years between Jubilees, and notes that Rashi explains so."
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Leviticus 27:17:1",
+     "quote": "ולהיפך לחכמים דס\"ל דחמשים שנה שלימות ביובל ע\"כ המקדיש ביובל אינו קדוש",
+     "he": "העמק דבר כותב שלחכמים, שסוברים שביובל חמישים שנה שלמות, המקדיש ביובל אינו קדוש.",
+     "en": "Haamek Davar writes that according to the Sages, who hold the Jubilee is fifty full years, one who consecrates in the Jubilee is not consecrated."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    11,
+    12
+   ],
+   "he": {
+    "title": "״ולא גואלין אחר היובל פחות משנה״ — מהו ״אחר היובל״",
+    "gemara": "״תא שמע״: ״ולא גואלין אחר היובל פחות משנה״. לשמואל, שאין שדה קדושה בשנת היובל, אין גואלים בה כלל; אך לרב קשה מהו ״אחר יובל״. והגמרא משיבה: אחר יובל אינו ״ממש״ אחריו אלא באמצע היובל, כלומר בכל שנים שלאחר היובל.",
+    "halakha": "הרמב״ם (הל׳ ערכין וחרמין ד׳:י״ב) פוסק שהמקדיש שדהו אחר היובל אינה נפדית בגירעון כסף עד שתושלם שנה אחר היובל."
+   },
+   "en": {
+    "title": "\"Nor do they redeem after the Jubilee for less than a year\" — what is \"after the Jubilee\"",
+    "gemara": "\"Come and hear\": \"nor do they redeem after the Jubilee for less than a year.\" For Shmuel, who holds that a field is not consecrated in the Jubilee year, no one redeems then at all; but for Rav, what does \"after the Jubilee\" mean? The Gemara answers: \"after the Jubilee\" does not mean immediately after, but in the middle of the Jubilee cycle, that is, in any year after the Jubilee.",
+    "halakha": "Rambam (Hilkhot Arakhin 4:12) rules that one who consecrates his field after the Jubilee cannot redeem it at a reduction of money until a year has passed after the Jubilee."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24b:14",
+     "quote": "היינו דקתני ולא גואלין ולא מקדישין לאחר היובל פחות שנה למעוטי שנת היובל עצמה",
+     "he": "רבינו גרשום מפרש שלשמואל המשנה באה למעט את שנת היובל עצמה.",
+     "en": "Rabbeinu Gershom explains that for Shmuel the Mishnah comes to exclude the Jubilee year itself."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 24b:11:1",
+     "quote": "דקמ\"ל מתני' דבשנת יובל עצמה אם הקדישה אין צריך ליגאל דלא קדשה",
+     "he": "רש״י מסביר שלשמואל המשנה מלמדת שאם הקדישה בשנת היובל עצמה אין צריך לגאול כי לא קדשה.",
+     "en": "Rashi explains that for Shmuel the Mishnah teaches that if one consecrated it in the Jubilee year itself it need not be redeemed, since it was not consecrated."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24b:16",
+     "quote": "מי סברת מאי אחר יובל אחר יובל ממש. שנה הסמוך ליובל",
+     "he": "רבינו גרשום מפרש את תשובת רב: ״אחר יובל״ אינו שנה הסמוכה ליובל.",
+     "en": "Rabbeinu Gershom explains Rav's answer: \"after the Jubilee\" is not the year adjacent to the Jubilee."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24b:17",
+     "quote": "מאי אחר יובל באמצע יובל כלומר בכל שנים שלאחר יובל",
+     "he": "רבינו גרשום מפרש ש״אחר יובל״ הוא באמצע היובל, בכל השנים שלאחר היובל.",
+     "en": "Rabbeinu Gershom explains that \"after the Jubilee\" is in the middle of the Jubilee period, in all years after the Jubilee."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 24a:16",
+     "quote": "מחשב אותה כשנה שלימה ונותן סלע ופונדיון עם השנים הנותרות",
+     "he": "רבינו גרשום מפרש ״פחות משנה״: אם בא לגאול בעשר שנים ומחצה אחר היובל, מחשבים שנה שלמה ונותן סלע ופונדיון.",
+     "en": "Rabbeinu Gershom explains \"less than a year\": if he comes to redeem at ten and a half years after the Jubilee, it is counted as a full year and he gives a sela and a pundion."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:12",
+     "quote": "אֵינָהּ נִפְדֵית בְּגִרְעוֹן כֶּסֶף עַד שֶׁיִּגָּמֵר שָׁנָה אַחַר הַיּוֹבֵל",
+     "he": "הרמב״ם פוסק שהמקדיש אחר היובל אינה נפדית בגירעון כסף עד שתושלם שנה אחר היובל.",
+     "en": "Rambam rules that one who consecrates after the Jubilee cannot redeem at a reduction of money until a year after the Jubilee is completed."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Arakhin 7:1:2",
+     "quote": "ויראה לי משום דפחות משנה דייק שפיר טפי כדמסקינן אליבא דרב",
+     "he": "תוספות יום טוב מסביר שהלשון ״פחות משנה״ מדויקת יותר כפי שמסיקים לפי רב.",
+     "en": "Tosafot Yom Tov explains that the phrase \"less than a year\" is more precise as concluded according to Rav."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 24b:2",
+     "quote": "נראה דפליגי בפלוגתא דאמוראי בב\"ר פמ\"ד אם אחר סמוך או מופלג",
+     "he": "הרש״ש מציין שרב ושמואל נחלקים בפלוגתת האמוראים בבראשית רבה אם ״אחר״ הוא סמוך או מופלג.",
+     "en": "Rashash notes that Rav and Shmuel dispute along the lines of the Amoraim in Bereshit Rabbah, whether \"after\" means adjacent or distant."
+    },
+    {
+     "who": {
+      "he": "תועפות ראם",
+      "en": "Toafot Re'em"
+     },
+     "ref": "Toafot Re'em 26:121",
+     "quote": "ושמואל ס\"ל גם כן דאחר מופלג כמ\"ש בערכין כ\"ד ב' מאי אחר היובל אחר אחר",
+     "he": "תועפות ראם מביא שגם שמואל סובר ש״אחר״ הוא מופלג, כמו שנאמר בערכין כ״ד ב׳ ״מאי אחר היובל אחר אחר״.",
+     "en": "Toafot Re'em writes that Shmuel too holds \"after\" means distant, as stated in Arakhin 24b, \"what is 'after the Jubilee'? After after.\""
+    }
+   ]
+  }
+ ]
+}
