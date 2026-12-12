@@ -1,0 +1,1093 @@
+{
+ "ref": "Arakhin 25",
+ "date": "2026-12-12",
+ "he": {
+  "overview": "הדף עוסק בדיני הקדש שדה אחוזה בזמן היובל. בעמוד א׳ הגמרא קובעת שאין מחשבים חדשים עם ההקדש ושהגזבר רשאי לעשות חדשים שנה, מבארת את שיעור ״זרע חומר שעורים״ ומה נמדד עם השדה, וקובעת שסלע ופונדיון לשנה ניתנים כאחד. בעמוד ב׳ היא דנה מי נחשב ״איש אחר״ שגאל, בן, אח, בת ואשה, ובמעמד הכהן הגואל, ובמחלוקת רבי יהודה, רבי שמעון ורבי אליעזר בשדה שלא נגאלה. הראשונים והאחרונים דנים בעיקר בגדר הגירעון ובדרשת ״אחר״.",
+  "title": "סיכום — ערכין כ״ה"
+ },
+ "en": {
+  "overview": "The daf deals with the laws of consecrated inherited fields in the time of the Yovel. On amud a, the Gemara rules that months are not counted against Hekdesh and that the treasurer may turn months into a year, explains the measure of 'a chomer of barley seed' and what is measured with the field, and holds that a sela and a pundion per year are paid together. On amud b it asks who counts as 'another man' who redeems, the son, brother, daughter and wife, the status of a kohen who redeems, and the dispute of R. Yehuda, R. Shimon and R. Eliezer about an unredeemed field. The Rishonim and Acharonim mainly discuss the nature of the deduction and the derivation of 'another'.",
+  "title": "Summary — Arakhin 25"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "מחשבין חדשים"
+   ],
+   "he": {
+    "term": "אין מחשבין חדשים",
+    "explanation": "בחישוב סלע ופונדיון לשנה סופרים רק שנים שלמות מן ״השנים הנותרות״ עד היובל, ואין מחשבים חלקי שנה. הקדש רשאי לעשות חדשים שנה כשהדבר לתועלתו, ולכן שנה שלא נשלמה אינה מגרעת."
+   },
+   "en": {
+    "term": "Not counting months",
+    "explanation": "In computing a sela and a pundion per year, only whole years of 'the years that remain' until the Yovel are counted, not parts of a year. Hekdesh may turn months into a year when this benefits it, so an incomplete year does not reduce the payment."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 25a:3:1",
+    "quote": "כל מה שנותר חשוב שנים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "זרע חומר שעורים"
+   ],
+   "he": {
+    "term": "זרע חומר שעורים",
+    "explanation": "שיעור השדה נקבע לפי כמות הזרע שאפשר לזרוע בה: חומר, והוא כור, של שעורים, ופדיונה חמישים שקל, בין שהשדה טובה ובין רעה. אין זה שווי השדה אלא שיעורה."
+   },
+   "en": {
+    "term": "Zera chomer se'orim (a kor of barley seed)",
+    "explanation": "The field is measured by the amount of seed it can take: a chomer, which is a kor, of barley, and its redemption is fifty shekels, whether the field is good or poor. It is the field's size and not its market value."
+   },
+   "source": {
+    "who": {
+     "he": "ספר מצוות גדול",
+     "en": "Sefer Mitzvot Gadol"
+    },
+    "ref": "Sefer Mitzvot Gadol, Positive Commandments 131:7",
+    "quote": "והחומר הוא הכור והם שלשים סאין"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 8,
+   "anchors": [
+    "מפולת יד"
+   ],
+   "he": {
+    "term": "מפולת יד ומפולת שוורים",
+    "explanation": "שני אופני זריעה: זריעה ביד, ולעומתה זריעה בשוורים שבה הזרע נופל מנקבים בשק. השדה נמדדת בזריעה בינונית, לא צפופה ולא דלילה."
+   },
+   "en": {
+    "term": "Mefolet yad and mefolet shevarim (sowing by hand and by oxen)",
+    "explanation": "Two ways of sowing: sowing by hand, as against sowing by oxen, in which the seed falls through holes in a sack. The field is measured by medium sowing, neither dense nor sparse."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 25a:8:4",
+    "quote": "שהיו רגילין לתת שקין מלאין זרע על השוורים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 12,
+   "anchors": [
+    "נגאני דארעא"
+   ],
+   "he": {
+    "term": "נגאני דארעא",
+    "explanation": "גומות נמוכות מעשרה טפחים שהמים מתכנסים בהן. הן נחשבות חלק מן הקרקע ולכן נמדדות עם השדה, שלא כנקעים עמוקים עשרה טפחים."
+   },
+   "en": {
+    "term": "Nega'ni de'ar'a (ground basins)",
+    "explanation": "Pits shallower than ten handbreadths in which water gathers. They count as part of the ground and so are measured with the field, unlike pits ten handbreadths deep."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 25a:12:1",
+    "quote": "ספלים של קרקע שהמים מתכנסין שם"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 14,
+   "anchors": [
+    "ונגרע מערכך"
+   ],
+   "he": {
+    "term": "גרעון",
+    "explanation": "הניכוי מן הסכום של סלע ופונדיון לכל שנה שהשדה לא היתה בידי המקדיש, בין בימי הבעלים ובין בימי ההקדש."
+   },
+   "en": {
+    "term": "Gera'on (the deduction)",
+    "explanation": "The deduction from the sum of a sela and a pundion for each year the field was not in the consecrator's hands, whether under the owners or under Hekdesh."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 25a:22",
+    "quote": "מנכה לו סלע ופונדיון לכל אותן שנים שהיתה ברשות הקדש"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 4,
+   "anchors": [
+    "ליעידה"
+   ],
+   "he": {
+    "term": "יעוד",
+    "explanation": "קידושי אמה עברייה על ידי האדון או בנו, בלא כסף נוסף, באותו כסף שנתן בה האב בקנותו אותה. הבן קם תחת אביו ביעוד, ומכאן ריבוי הבן בשדה אחוזה."
+   },
+   "en": {
+    "term": "Yi'ud (designating a Hebrew maidservant)",
+    "explanation": "Betrothal of a Hebrew maidservant by her master or his son without further money, using the money the father paid when acquiring her. The son stands in his father's place for yi'ud, hence the inclusion of the son for the inherited field."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 25b:4:1",
+    "quote": "אם קנה אביו אמה העבריה ורוצה בה ליעדה לו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 18,
+   "anchors": [
+    "שדה רטושין"
+   ],
+   "he": {
+    "term": "שדה רטושין",
+    "explanation": "שדה אחוזה שהגיע בה יובל ולא נגאלה, ולדעת רבי אליעזר הכהנים אינם נכנסים בה, והיא נשארת עזובה עד שיגאלנה אחר. אחרי היובל השני נקראת ״רטושי רטושין״."
+   },
+   "en": {
+    "term": "Sedeh retushin (a forsaken field)",
+    "explanation": "An inherited field that reached the Yovel unredeemed, which according to R. Eliezer the kohanim do not enter, and it stays abandoned until another redeems it. After the second Yovel it is called 'retushei retushin'."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 25b:18:1",
+    "quote": "עזובה עד שיגאלנה אחר"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    5
+   ],
+   "he": {
+    "title": "אין מחשבין חדשים עם ההקדש",
+    "gemara": "הגמרא מבררת מה משמיעה המשנה שאין גואלים פחות משנה אחרי היובל, ומביאה ברייתא שדורשת מ״השנים הנותרות״ ששנים מחשבים ואין מחשבים חדשים. ואולם אם הגזבר רוצה לעשות את החדשים שנה, הוא רשאי, והגמרא מדגימה זאת במי שהקדיש באמצע שנת הארבעים ושמונה.",
+    "halakha": "הרמב״ם פוסק שהגזבר רשאי לחשב את החדשים כשנה, כפי שהוא מביא ביד החזקה."
+   },
+   "en": {
+    "title": "Months are not counted against Hekdesh",
+    "gemara": "The Gemara asks what the mishna adds in saying that one may not redeem for less than a year after the Yovel, and cites a baraita that derives from 'the years that remain' that one counts years and not months. Yet if the treasurer wishes to turn the months into a year, he may, and the Gemara illustrates this with a field consecrated in the middle of year forty-eight.",
+    "halakha": "The Rambam rules that the treasurer may count the months as a year, as he records in the Mishneh Torah."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:1:1",
+     "quote": "אלא נותן סלע ופונדיון שלם",
+     "he": "רש״י מסביר שמי שבא לגאול באמצע שנה אינו נותן חצי סלע וחצי פונדיון עבור חצי השנה, אלא סלע ופונדיון שלמים.",
+     "en": "Rashi explains that one who comes to redeem in the middle of a year does not pay half a sela and half a pundion for the half year, but a whole sela and pundion."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:4:1",
+     "quote": "לחשוב אותן חדשים שיצאו כאילו הן שנה והוי רווחא דידיה",
+     "he": "רש״י מפרש ״לעשות חדשים שנה״ כך: לחשוב את החדשים שעברו כאילו הם שנה שלמה, וזה רווח להקדש.",
+     "en": "Rashi explains 'to make months a year' as counting the months that have passed as if they were a full year, which is a gain for Hekdesh."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:4:2",
+     "quote": "הוו להו פחות משתי שנים ואינה נגאלת בגירוע",
+     "he": "רש״י מבאר את ההדגמה של אמצע שנת הארבעים ושמונה: אילו חישבו את החדשים שעברו כשנה גמורה, היו פחות משתי שנים והשדה לא היתה נגאלת בגירוע.",
+     "en": "Rashi explains the example of the middle of year forty-eight: had the months that passed been counted as a completed year, less than two years would remain and the field could not be redeemed with a deduction."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 25a:4:1",
+     "quote": "לאו דוקא נקט דאקדשיה דלא בהקדש תליא מילתא כי אם בגאולה",
+     "he": "התוספות מעירים שהגמרא לא דקדקה בלשון ״דאקדשיה״, כי העניין תלוי בזמן הגאולה ולא בזמן ההקדשה.",
+     "en": "Tosafot note that the Gemara's word 'consecrated' is not exact, since the matter depends on the time of redemption and not on the time of consecration."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25a:5",
+     "quote": "אבל הקדש מחשב חדשים שנה",
+     "he": "רבינו גרשום מסביר שהקדש מחשב חדשים כשנה, משום רווחא דהקדש.",
+     "en": "Rabbeinu Gershom explains that Hekdesh counts months as a year, for Hekdesh's benefit."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:8",
+     "quote": "אִם רָצָה הַגִּזְבָּר לַחְשֹׁב הֶחֳדָשִׁים שָׁנָה",
+     "he": "הרמב״ם פוסק שאם נשארו עד היובל שנה וחדשים, והגזבר רוצה לחשב את החדשים כשנה, הרי זה מותר, ואילו לגבי הקדש עצמו אין מחשבים חדשים.",
+     "en": "The Rambam rules that if a year and months remain until the Yovel and the treasurer wishes to count the months as a year, this is permitted, while months are not otherwise counted for Hekdesh."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 25a:1",
+     "quote": "רק שיהא תועלת להקדש יכול לעשות כן",
+     "he": "היעב״ץ מעיר שההקדש מחשב חדשים כשנה בין לקולא ובין לחומרא, ובלבד שיהיה בכך תועלת להקדש.",
+     "en": "Ya'avetz comments that Hekdesh may count months as a year whether this is stricter or more lenient, provided it benefits Hekdesh."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    6,
+    12
+   ],
+   "he": {
+    "title": "שיעור בית כור, נקעים וסלעים",
+    "gemara": "המשנה קובעת שמי שמקדיש שדהו בשעת היובל נותן חמישים שקל לכל בית זרע חומר שעורים. נקעים עמוקים עשרה טפחים או סלעים גבוהים עשרה טפחים אינם נמדדים עם השדה. הגמרא מקשה מדוע לא יתקדשו בפני עצמם, ומשיבה בשם עוקבא בר חמא שמדובר בנקעים מלאים מים שאינם ראויים לזריעה. ומפחות מעשרה, שהם ״נגאני דארעא״ ו״שידרי דארעא״, נמדדים."
+   },
+   "en": {
+    "title": "The measure of a beit kor, and pits and rocks",
+    "gemara": "The mishna rules that one who consecrates his field at the time of the Yovel gives fifty shekels per beit zera of barley. Pits ten handbreadths deep or rocks ten handbreadths high are not measured with it. The Gemara asks why they should not be consecrated on their own, and answers in the name of Mar Ukva bar Chama that the case is of pits full of water, which cannot be sown. Those smaller than ten are 'ground basins' and 'ground ridges' and are measured."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:6:1",
+     "quote": "בזמן שהיובל נוהג אבל בזמן שאין היובל נוהג פודה אותה בשוויה כשאר הקדישות",
+     "he": "רש״י מבאר ״בשעת היובל״: דין חמישים שקל הוא רק בזמן שהיובל נוהג, ובזמן שאין נוהג פודים לפי שווי השדה.",
+     "en": "Rashi explains 'at the time of the Yovel': the rule of fifty shekels applies only when the Yovel is in force, and otherwise the field is redeemed at its value."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:7:1",
+     "quote": "בין שהיא שוה אלף שקלים בין שאינה שוה אלא ה' שקלים",
+     "he": "רש״י מדגיש שהסכום קבוע לפי הזרע ואינו תלוי בשווי השדה, בין שהיא שווה אלף שקלים ובין חמישה.",
+     "en": "Rashi stresses that the sum is fixed by the seed and does not depend on the field's value, whether it is worth a thousand shekels or five."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:8:4",
+     "quote": "שהיו רגילין לתת שקין מלאין זרע על השוורים",
+     "he": "רש״י מסביר את ״מפולת שוורים״: היו נותנים שקים מלאים זרע על השוורים, והזרע נופל מנקבים בשק, ואילו ״מפולת יד״ מרווחת יותר.",
+     "en": "Rashi explains 'the spill of oxen': they would place sacks full of seed on the oxen and the seed fell through holes, whereas the 'spill of the hand' is more widely spread."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:8:6",
+     "quote": "אלא בזריעה בינונית",
+     "he": "רש״י מפרש שאין משערים לא בזריעה צפופה ולא בדלילה, אלא בזריעה בינונית.",
+     "en": "Rashi explains that one measures neither by dense nor by sparse sowing, but by medium sowing."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25a:9",
+     "quote": "אלא בתר כור זרע אזיל",
+     "he": "רבינו גרשום מסביר שמודדים לפי כור זרע ולא לפי כור תבואה, שכן לפי כור תבואה היה נותן שקלים רבים.",
+     "en": "Rabbeinu Gershom explains that one goes by a kor of seed and not by a kor of grain, since by the grain measure one would pay many shekels."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:9:1",
+     "quote": "ומה הנאה יש במה שאין נמדדים עמה הא אינהו נמי הכי מיפרקי",
+     "he": "רש״י מבאר את קושיית הגמרא: הנקעים יפדו בפני עצמם לפי חשבון חמישים סלעים לבית כור, ולכן אין תועלת בכך שאינם נמדדים עם השדה.",
+     "en": "Rashi explains the Gemara's question: the pits would be redeemed on their own at fifty sela per beit kor, so there is no point in their not being measured with the field."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25a:14",
+     "quote": "מפני שהן רשות לעצמן",
+     "he": "רבינו גרשום מסביר שהנקעים והסלעים הגדולים אינם נמדדים עם השדה מפני שהם רשות לעצמם.",
+     "en": "Rabbeinu Gershom explains that the large pits and rocks are not measured with the field because they are a domain of their own."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:12:1",
+     "quote": "ספלים של קרקע שהמים מתכנסין שם",
+     "he": "רש״י מפרש ״נגאני דארעא״ כספלים של קרקע שהמים מתכנסים בהם, שנקראים על שם הקרקע ואינם חשובים בפני עצמם.",
+     "en": "Rashi explains 'nega'ni of the ground' as ground basins in which water gathers, named for the ground and not considered separate."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:13",
+     "quote": "אֵין מוֹדְדִין אֶלָּא מְקוֹמוֹת הָרְאוּיִין לִזְרִיעָה",
+     "he": "הרמב״ם פוסק שמודדים רק מקומות הראויים לזריעה, ושסלעים או נקעים מלאי מים בגובה או עומק עשרה טפחים אינם נמדדים עמה.",
+     "en": "The Rambam rules that one measures only places fit for sowing, and that rocks or water-filled pits ten handbreadths high or deep are not measured with it."
+    },
+    {
+     "who": {
+      "he": "ספר מצוות גדול",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Positive Commandments 131:7",
+     "quote": "והחומר הוא הכור והם שלשים סאין",
+     "he": "הסמ״ג מבאר שהחומר הוא הכור, שלושים סאה, וש״גזירות הכתוב״ היא שבשדה טובה ורעה פדיון ההקדש שווה.",
+     "en": "The Semag explains that the chomer is the kor, thirty se'a, and that by decree of the verse the redemption is equal for good and poor fields."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Bava Batra 7:1:3",
+     "quote": "ובלבד שלא יהיו סלעים ונקעים מפסיקות כל השדה מעבר לעבר",
+     "he": "התוספות יום טוב, בפירושו למשנה המקבילה בבבא בתרא, כותב שהדין הוא בתנאי שהסלעים והנקעים אינם מפסיקים את כל השדה מצד לצד.",
+     "en": "Tosafot Yom Tov, in his comment on the parallel mishna in Bava Batra, writes that the rule holds provided the rocks and pits do not divide the whole field from side to side."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 25a:2",
+     "quote": "אף לפי המסקנא דמוקמינן לה במלאים מים הוה הדין כן",
+     "he": "הרש״ש תמה על התוספות יום טוב וכותב שגם לפי המסקנה, שמדובר במלאים מים, הדין שהם נפדים בשווים הוא כך.",
+     "en": "The Rashash questions Tosafot Yom Tov, writing that even according to the Gemara's conclusion of pits full of water, the law that they are redeemed at their own value is the same."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:17:1",
+     "quote": "אם היו אלה הגומות מלאות מים דאז לא חזיא לזריעה",
+     "he": "התורה תמימה כותב שדין הנקעים נאמר דווקא כשהגומות מלאות מים, ואז אינן ראויות לזריעה.",
+     "en": "Torah Temimah writes that the law of the pits applies only when they are full of water, and so unfit for sowing."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 92:1",
+     "quote": "שבכל זאת צריך שיהיה בכלל שדה בת זריעה, לא נקעים",
+     "he": "המלבי״ם כותב שהפסוק ״שדהו״ בא ללמד שצריך שהשדה תהיה בת זריעה, ולא נקעים.",
+     "en": "Malbim writes that the verse 'his field' teaches that it must be a field fit for sowing, not pits."
+    },
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 27:18:2",
+     "quote": "דלאו דוקא שדהו אלא אפי' סלע שאינו גבוה",
+     "he": "אדרת אליהו כותב שהלשון ״שדהו״ אינו דווקא, ואף סלע שאינו גבוה עשרה נמדד עם השדה.",
+     "en": "Aderet Eliyahu writes that the word 'his field' is not exact, and even a rock that is not high enough is measured with the field."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    13,
+    15
+   ],
+   "he": {
+    "title": "סלע ופונדיון לשנה, ואין פודים שנה בשנה",
+    "gemara": "אם הקדיש שתים או שלוש שנים לפני היובל נותן סלע ופונדיון לכל שנה, והברייתא דורשת מ״ונגרע מערכך״ שמגרעים גם את השנים שהיתה ביד הקדש. הברייתא דורשת עוד שאם אמרו הבעלים שיתנו שנה בשנה אין שומעין להם, שהכסף צריך להינתן כולו כאחד."
+   },
+   "en": {
+    "title": "A sela and a pundion per year, not year by year",
+    "gemara": "If one consecrated it two or three years before the Yovel, he gives a sela and a pundion per year, and a baraita derives from 'and it shall be deducted from your valuation' that the years it was in Hekdesh's hands are deducted too. The baraita adds that if the owners say they will pay year by year they are not heeded, since the money must be given all at once."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25a:22",
+     "quote": "מנכה לו סלע ופונדיון לכל אותן שנים שהיתה ברשות הקדש",
+     "he": "רבינו גרשום מסביר שכשם שמנכים את השנים שהשדה היתה ברשות הבעלים, כך מנכים סלע ופונדיון לכל שנה שהיתה ברשות הקדש.",
+     "en": "Rabbeinu Gershom explains that just as the years the field was with the owners are deducted, so a sela and a pundion are deducted for every year it was in Hekdesh's possession."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:14:2",
+     "quote": "שלא זרע בה גזבר כלום ולא השכירה לשום אדם",
+     "he": "רש״י מפרש ״אי נמי לא אכלה״: שהגזבר לא זרע בה דבר ולא השכירה לאיש, ואף על פי כן מנכה סלע ופונדיון לכל שנה.",
+     "en": "Rashi explains 'or if it did not eat it': the treasurer neither sowed in it nor rented it to anyone, and still deducts a sela and a pundion for every year."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25a:23",
+     "quote": "בכל שנה סלע ופונדיון אין שומעין לו",
+     "he": "רבינו גרשום מסביר שמי שאומר שיתן בכל שנה סלע ופונדיון אין שומעין לו, שהכתוב אומר ״וחשב לו הכהן את הכסף״ ויתנו ביחד.",
+     "en": "Rabbeinu Gershom explains that one who says he will give a sela and a pundion each year is not heeded, since the verse says 'the kohen shall compute the money for him' and it is given together."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:7:2",
+     "quote": "שהבעלים נותנין חומש",
+     "he": "רש״י מסביר שהבעלים נותנים חומש, שכתוב ״ואם גאל יגאל את השדה המקדיש אותו״, ואילו כל אדם אחר אינו נותן חומש.",
+     "en": "Rashi explains that the owners add a fifth, from the verse 'if he who consecrated it redeems the field', while anyone else does not."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:6",
+     "quote": "וְאֵינוֹ נוֹתֵן שָׁנָה בְּשָׁנָה אֶלָּא נוֹתֵן הַכּל כְּאֶחָד",
+     "he": "הרמב״ם פוסק שהפודה אינו נותן שנה בשנה אלא הכל כאחד, וסלע ופונדיון לכל שנה.",
+     "en": "The Rambam rules that the redeemer does not pay year by year but all at once, a sela and a pundion for every year."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:5",
+     "quote": "וְאִם רָצוּ הַבְּעָלִים לִפְדּוֹתָהּ נוֹתְנִין עֶשֶׂר סְלָעִים וַעֲשָׂרָה פּוּנְדְיוֹנוֹת לְפִי שֶׁהֵן מוֹסִיפִין חֹמֶשׁ",
+     "he": "הרמב״ם מדגים: כשנשארו שמונה שנים נותן הפודה שמונה סלעים ושמונה פונדיונות, והבעלים נותנים עשרה כי הם מוסיפים חומש.",
+     "en": "The Rambam gives an example: with eight years remaining the redeemer gives eight sela and eight pundions, and the owners give ten because they add a fifth."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Kiddushin 20b:2",
+     "quote": "ואינו גאולה עד שיגאלנו להוציאו מרשותו לגמרי",
+     "he": "הרמב״ן מביא בשם הראב״ד, על כך שבשדה אחוזה אין שומעים ״דבר שנה בשנה״ אף שמקדיש נגאל לחצאין: ההקדש נשאר משועבד, ואין זו גאולה עד שמוציאים את השדה מרשותו לגמרי.",
+     "en": "The Ramban cites the Rabad on why 'year by year' is not heeded for an inherited field even though redemption in parts is allowed elsewhere: the field remains encumbered, and it is not redemption until it is taken out of Hekdesh's domain entirely."
+    },
+    {
+     "who": {
+      "he": "ריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Kiddushin 20b:6",
+     "quote": "עדיין כל השדה מיקדש בשביל חיוב של שנים אחרות",
+     "he": "הריטב״א מיישב כך: גם כשנותן סלע ופונדיון לשנה, כל השדה עדיין מקודשת בגלל החיוב של שנים אחרות, ולכן אין זו גאולה בחלקים.",
+     "en": "The Ritva resolves it thus: even when one pays a sela and a pundion for a year, the whole field remains consecrated because of the obligation for the other years, so it is not redemption in parts."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "קרבן העדה",
+      "en": "Korban HaEdah"
+     },
+     "ref": "Korban HaEdah on Jerusalem Talmud Kiddushin 1:1:26:9",
+     "quote": "נשאר עוד סלע אחד שהוא מ״ח פונדיון",
+     "he": "הקרבן העדה מחשב ש־49 סלעים לחלוקה על 49 שנים נותנים סלע לשנה, ונשאר סלע אחד שהוא 48 פונדיונות, ולכן עוד פונדיון לכל שנה.",
+     "en": "Korban HaEdah calculates that dividing 49 sela over 49 years gives a sela a year, leaving one sela, which is 48 pundions, hence another pundion for each year."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 25a:4",
+     "quote": "תימה דמשמע דיכול גזבר להשכיר",
+     "he": "הרש״ש תמה על לשון רש״י שמשמע ממנו שהגזבר יכול להשכיר את השדה, והרי בהקדש אסור להשכיר.",
+     "en": "The Rashash is puzzled by Rashi's wording, which implies that the treasurer may rent out the field, when renting out consecrated property is forbidden."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:18:7",
+     "quote": "ושנים שהיתה ביד ההקדש מזמן ההקדש עד הפדיון מגרע מן החשבון",
+     "he": "התורה תמימה מבאר שהגרעון מתחיל מעת הפדיון, והשנים שהשדה היתה ביד ההקדש מההקדשה עד הפדיון מגרעים מן החשבון.",
+     "en": "Torah Temimah explains that the deduction counts from the time of redemption, and the years the field was in Hekdesh's hands from consecration to redemption are deducted from the calculation."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    16,
+    17
+   ],
+   "he": {
+    "title": "מי שגאל את השדה: הבן, הקרוב והכהן",
+    "gemara": "במשנה: מקדיש שגאל בעצמו, השדה אינה יוצאת מידו ביובל. אם גאלה בנו היא יוצאת לאביו, ואם גאלה אחר או אחד מן הקרובים וחזר המקדיש וגאלה, היא יוצאת לכהנים. כהן שגאל אינו יכול לומר שהיא שלו, אלא היא מתחלקת לכל אחיו הכהנים.",
+    "halakha": "הרמב״ם פוסק שאם גאלה בנו של המקדיש היא חוזרת לאביו ביובל."
+   },
+   "en": {
+    "title": "Who redeems the field: the son, a relative, a kohen",
+    "gemara": "The mishna: if the one who consecrated redeemed it himself, it does not leave his hands at the Yovel. If his son redeemed it, it goes out to his father, and if another or a relative redeemed it and he then redeemed it from him, it goes out to the kohanim. A kohen who redeemed it may not say it is his; it is divided among all his fellow kohanim.",
+    "halakha": "The Rambam rules that if the consecrator's son redeemed it, it returns to his father at the Yovel."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:16:2",
+     "quote": "ולא לכהנים כדיליף בברייתא בגמ׳",
+     "he": "רש״י מסביר שכשגאלה בנו היא יוצאת לאביו ולא לכהנים, ומקור הדין בברייתא בגמרא.",
+     "en": "Rashi explains that when his son redeemed it, it goes out to his father and not to the kohanim, and the source is the baraita in the Gemara."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25a:17:1",
+     "quote": "אין לך כהן גדול ממני ותהא שלי",
+     "he": "רש״י מפרש מה עלול הכהן הגואל לומר: אילו גאלה ישראל היתה יוצאת לו ולחבריו, ועכשיו שהיא תחת ידו אין כהן גדול ממנו ותהיה שלו.",
+     "en": "Rashi explains what the redeeming kohen might say: had an Israelite redeemed it, it would go out to him and his fellows, and now that it is in his hands, no kohen is greater than he, so it should be his."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25a:27",
+     "quote": "ואינה יוצאה לכהנים",
+     "he": "רבינו גרשום מבאר שכשגאלה בנו היא יוצאת לאביו ביובל ואינה יוצאה לכהנים.",
+     "en": "Rabbeinu Gershom explains that when his son redeemed it, it goes out to his father at the Yovel and does not go out to the kohanim."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:20",
+     "quote": "וְכֵן אִם גְּאָלָהּ בְּנוֹ שֶׁל מַקְדִּישׁ הֲרֵי זוֹ חוֹזֶרֶת לְאָבִיו בַּיּוֹבֵל",
+     "he": "הרמב״ם פוסק שאם גאלה בנו של המקדיש היא חוזרת לאביו ביובל, אבל אם גאלה בתו או קרוב אחר או נכרי ולא גאלה המקדיש מידם, היא יוצאת להקדש.",
+     "en": "The Rambam rules that if the consecrator's son redeemed it, it returns to his father at the Yovel, but if his daughter, another relative, or a gentile redeemed it and the consecrator did not redeem it from them, it goes out to Hekdesh."
+    },
+    {
+     "who": {
+      "he": "מגדל עוז",
+      "en": "Migdal Oz"
+     },
+     "ref": "Migdal Oz on Mishneh Torah, Appraisals and Devoted Property 4:20:2",
+     "quote": "גאלה אחיו או אחד מן הקרובים וגאלה מידן אינה יוצאה מידו ביובל",
+     "he": "המגדל עוז מביא את נוסח הרמב״ם במשנה, שלפיו אם גאלה אחיו או אחד הקרובים והמקדיש גאלה מידם, אינה יוצאת מידו ביובל.",
+     "en": "Migdal Oz cites the Rambam's version of the mishna, by which if his brother or a relative redeemed it and the consecrator redeemed it from them, it does not leave his hands at the Yovel."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Leviticus 27:20:2",
+     "quote": "אלא שהרמב״ם פסק דבאמת אם גאלה בעלים אינה יוצאה ביובל לכהנים",
+     "he": "העמק דבר כותב שהרמב״ם פסק שאם גאלה הבעלים אינה יוצאה ביובל לכהנים, וכך היה הנוסח במשנה שלפניו.",
+     "en": "Haamek Davar writes that the Rambam ruled that if the owner redeemed it, it does not go out to the kohanim at the Yovel, and that was the text of the mishna before him."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    1,
+    10
+   ],
+   "he": {
+    "title": "״לאיש אחר״: הבן, האח, הבת והאשה",
+    "gemara": "הברייתא דורשת ״לאיש אחר״ — אחר ולא הבן. הגמרא מבררת מדוע מרבים את הבן ומוציאים את האח: הבן קם תחת אביו ליעידה ולעבד עברי, והאח קם תחת אחיו ליבום, ודוחים: ״כלום יש יבום אלא במקום שאין בן״. רבה בר אבוה שואל אם הבת מעמידה שדה לאביה, ונפשט מדברי תנא דבי רבי ישמעאל שבמקום בן היא כאחר. רבי זירא שואל באשה אם הבעל מעמיד לה או הבן, ונשאר בתיקו."
+   },
+   "en": {
+    "title": "'To another man': the son, the brother, the daughter and the wife",
+    "gemara": "The baraita expounds 'to another man' as another and not the son. The Gemara asks why the son is included and the brother excluded: the son stands in his father's place for designating a maidservant and for a Hebrew slave, and the brother stands in his brother's place for yibbum, which is rejected: 'is there yibbum except where there is no son?' Rabbah bar Avuh asks whether a daughter can keep the field with her father, and it is settled from the school of R. Yishmael that in place of a son she is like another. R. Zeira asks about a wife, whether the husband or the son preserves it for her, and it stands unresolved."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25b:3",
+     "quote": "שאם מכרה גיזבר לבן המקדיש חוזרת לאביו ביובל",
+     "he": "רבינו גרשום מסביר ״לאחר ולא לבן״: אם מכר הגזבר את השדה לבן המקדיש, היא חוזרת לאביו ביובל.",
+     "en": "Rabbeinu Gershom explains 'to another and not to the son': if the treasurer sold the field to the consecrator's son, it returns to his father at the Yovel."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:4:2",
+     "quote": "ה״נ מוקמינן בן במקום אב לשדה אחוזה",
+     "he": "רש״י מסביר שכשם שהבן עובד תחת אביו לעבד עברי, כך מעמידים בן במקום אב לשדה אחוזה, ולכן אינה יוצאת לכהנים.",
+     "en": "Rashi explains that just as a son serves in place of his father for a Hebrew slave, so the son is placed in the father's stead for the inherited field, and it therefore does not go out to the kohanim."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 25b:5:1",
+     "quote": "ועדיף טפי בן מאח בהאי מילתא",
+     "he": "התוספות מפרשים ״כלום יש יבום אלא במקום שאין בן״ כך: בן עדיף מאח בעניין זה, ואין לפרש ששניהם שווים.",
+     "en": "Tosafot explain 'is there yibbum except where there is no son' to mean that a son has priority over a brother in this matter, and not that they are equal."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:7:1",
+     "quote": "ואי לאו האי פירכא דכלום יש יבום כו׳ לא נפקא ליה בעבד עברי",
+     "he": "רש״י מסביר מדוע הגמרא אינה מקשה ״תיפוק ליה״ בעבד עברי: דין הבן שם נלמד מאותה פירכא עצמה, ולכן יש כאן אחד ולא שניים.",
+     "en": "Rashi explains why the Gemara does not ask 'derive it from' the Hebrew slave: the son's law there is learned from the very same refutation, so there is one and not two."
+    },
+    {
+     "who": {
+      "he": "רשב״ם",
+      "en": "Rashbam"
+     },
+     "ref": "Rashbam on Bava Batra 109a:2:1",
+     "quote": "ושאר דברים שהבן קם תחת אביו טפי מאחיו כגון שדה אחוזה ועבד עברי",
+     "he": "הרשב״ם בבבא בתרא מביא את הסוגיה שלנו וכותב ששאר הדינים שבהם הבן קם תחת אביו יותר מאחיו, כמו שדה אחוזה ועבד עברי, נלמדים מדין היעידה.",
+     "en": "The Rashbam in Bava Batra cites our sugya and writes that the other laws in which the son stands in his father's place more than his brother, such as the inherited field and the Hebrew slave, are learned from the law of yi'ud."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Kiddushin 17b:1",
+     "quote": "וקורבת נחלה ישנה בין בבן בין באח אלא שזה קודם לזה",
+     "he": "הרשב״א שואל מדוע לא נאמר ״לנחלה״, ומשיב שהגמרא מנתה רק קרבות שיש לבן אצל האב ואין לאח, וקרבת נחלה יש גם בבן וגם באח אלא שהבן קודם.",
+     "en": "The Rashba asks why inheritance is not listed, and answers that the Gemara counts only relationships the son has to the father that a brother lacks, while the inheritance relationship exists in both son and brother, except that one takes precedence."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:9:1",
+     "quote": "דהיכא דיש בן חשוב זה כאחר אינו מעמיד",
+     "he": "רש״י מסביר ״כל שהוא אחר במקום בן״: כשיש בן, מי שהוא כאחר אינו מעמיד שדה לאביו.",
+     "en": "Rashi explains 'whoever is another in place of a son': where there is a son, one who counts as another cannot preserve the field for his father."
+    },
+    {
+     "who": {
+      "he": "רשב״ם",
+      "en": "Rashbam"
+     },
+     "ref": "Rashbam on Bava Batra 110b:6:1",
+     "quote": "ממעט לה לבת משדה אחוזה מדכתב אם מכר את השדה לאיש אחר",
+     "he": "הרשב״ם מצטט את סוגייתנו: בערכין ממעטים את הבת משדה אחוזה מכך שנאמר ״אם מכר את השדה לאיש אחר״.",
+     "en": "The Rashbam cites our sugya: in Arakhin the daughter is excluded from the inherited field because it says 'if he sold the field to another man'."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Bava Batra 110b:1",
+     "quote": "כל שהוא אחר במקום בן ובת נמי כא׳ דמי",
+     "he": "הרמב״ן מביא את הסוגיה בערכין: מכיוון שהכתוב אמר ״לאיש אחר״, כל מי שהוא אחר במקום בן, וגם הבת נחשבת כאחר.",
+     "en": "The Ramban cites the sugya in Arakhin: since the verse says 'to another man', whoever is another in place of a son, and the daughter too is considered as another."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:10:3",
+     "quote": "א״ד בן מוקים לה",
+     "he": "רש״י מפרש את צד השאלה השני: שמא הבן מעמיד לה, שכן הבן נוטל בנכסים הראויים ליפול כבמוחזק, ואילו הבעל אינו נוטל בראוי כבמוחזק.",
+     "en": "Rashi explains the second side of the question: perhaps the son preserves it for her, since a son takes what is destined to fall to him as if it were in hand, whereas a husband does not."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:22",
+     "quote": "הֲרֵי הַדָּבָר סָפֵק אִם תַּחְזֹר לָאִשָּׁה אוֹ תֵּצֵא לַכֹּהֲנִים",
+     "he": "הרמב״ם פוסק לגבי אשה שהקדישה שדה ובעלה גאלה: הדבר ספק, ומי שהחזיק בה אחר היובל, האשה או הכהנים, אין מוציאים מידו.",
+     "en": "The Rambam rules for a woman who consecrated a field that her husband redeemed: the matter is in doubt, and whoever, the woman or the kohanim, took possession after the Yovel cannot be removed."
+    },
+    {
+     "who": {
+      "he": "מגדל עוז",
+      "en": "Migdal Oz"
+     },
+     "ref": "Migdal Oz on Mishneh Torah, Appraisals and Devoted Property 4:22:1",
+     "quote": "וכיון דסלקא בתיקו וממונא הוא",
+     "he": "המגדל עוז מגן על הרמב״ם נגד השגת הראב״ד: זו בעיית רבי זירא שנשארה בתיקו, ובדיני ממונות תיקו הוא חומרא לתובע וקולא לנתבע.",
+     "en": "Migdal Oz defends the Rambam against the Rabad's objection: this is R. Zeira's question that was left unresolved, and in monetary law an unresolved question is stricter for the claimant and more lenient for the defendant."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Kiddushin 17b:1",
+     "quote": "ובת לגבי בן כי אחר דמי",
+     "he": "הפני יהושע כותב שבערכין נפשט שהבת אינה מעמידה את השדה, מפני שבשדה אחוזה כתוב ״לאיש אחר״, והבת לגבי הבן כאחר.",
+     "en": "Penei Yehoshua writes that it was settled in Arakhin that the daughter does not preserve the field, because the inherited-field verse says 'to another man', and a daughter relative to a son is like another."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Kiddushin 67b:1",
+     "quote": "הא שאר קרובים הוו בכלל אחר",
+     "he": "הרש״ש כותב שהדרשה בערכין, ״לאחר ולא לבן״, מלמדת שרק הבן מוצא מן ״אחר״, ושאר הקרובים נחשבים בכלל אחר.",
+     "en": "The Rashash writes that the derivation in Arakhin, 'another and not the son', teaches that only the son is excluded from 'another', and the other relatives fall within 'another'."
+    },
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubetzet"
+     },
+     "ref": "Shita Mekubetzet on Bava Batra 108b:2",
+     "quote": "אינה ראויה לעמוד כנגד קורבה דיבום",
+     "he": "השיטה מקובצת מסביר מדוע הגמרא אינה מונה ״נחלה״ בין הקרבות: קרבת נחלה אינה ראויה לעמוד כנגד קרבת היבום, שהיא באח ואינה בבן כלל.",
+     "en": "Shita Mekubetzet explains why the Gemara does not list inheritance among the relationships: the inheritance relationship is not fit to stand against the yibbum relationship, which is found in a brother and not at all in a son."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    11,
+    13
+   ],
+   "he": {
+    "title": "הקדיש פחות משתי שנים לפני היובל",
+    "gemara": "רמי בר חמא שואל את רב חסדא אם שדה שהוקדשה פחות משתי שנים לפני היובל יוצאת לכהנים. רב חסדא משיב שיש ללמוד מ״ונגרע מערכך… והיה השדה בצאתו ביובל״ שרק בת גירעון יוצאת, ואילו המקשה מצביע על ״אם לא יגאל השדה… והיה השדה בצאתו ביובל״, והיא גם בת גאולה."
+   },
+   "en": {
+    "title": "Consecrated less than two years before the Yovel",
+    "gemara": "Rami bar Chama asks Rav Chisda whether a field consecrated less than two years before the Yovel goes out to the kohanim. Rav Chisda answers from 'it shall be deducted from your valuation … and the field shall be, when it goes out at the Yovel' that only one subject to deduction goes out, while the objector points to 'if he does not redeem the field … the field shall be, when it goes out at the Yovel', and this too is subject to redemption."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:11:1",
+     "quote": "ולא בגירוע אלא חמשים שלימין מהו שתצא לכהנים ביובל כשאר שדה אחוזה",
+     "he": "רש״י מבאר את השאלה: אדם אחר גאל שדה כזו בחמישים שלמים ולא בגירוע, והשאלה אם היא יוצאת לכהנים ביובל כשאר שדה אחוזה.",
+     "en": "Rashi explains the question: another person redeemed such a field for a full fifty and not with a deduction, and the question is whether it goes out to the kohanim at the Yovel like other inherited fields."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25b:13",
+     "quote": "דפחות מב׳ שנים אינו מגרע אלא נותן נ׳ שקל",
+     "he": "רבינו גרשום מסביר שמי שאינו בן גירעון אינו יוצא לכהנים, שכן פחות משתי שנים אינו מגרע אלא נותן חמישים שקל.",
+     "en": "Rabbeinu Gershom explains that one not subject to deduction does not go out to the kohanim, since with less than two years one does not deduct but gives fifty shekels."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25b:14",
+     "quote": "והא נמי בת גאולה היא",
+     "he": "רבינו גרשום מפרש את תשובת המקשה: גם שדה זו בת גאולה היא, ואם לא גאלוה תצא לכהנים.",
+     "en": "Rabbeinu Gershom explains the objector's reply: this field too is subject to redemption, and if it was not redeemed it goes out to the kohanim."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "b",
+   "lines": [
+    14,
+    16
+   ],
+   "he": {
+    "title": "״אחוזתו״: כהן שגאל שדה",
+    "gemara": "הברייתא שואלת מנין שכהן שגאל שדה היוצאת לכהנים לא יאמר ״הרי תחת ידי ותהא שלי״, ואף מבקשת קל וחומר שאם בשל אחרים הוא זוכה בשל עצמו לא כל שכן. הכתוב ״אחוזתו״ מלמד שאחוזה שלו ואין זו שלו, ולכן היא יוצאת מתחת ידו ומתחלקת לאחיו הכהנים."
+   },
+   "en": {
+    "title": "'His holding': a kohen who redeemed a field",
+    "gemara": "The baraita asks how we know that a kohen who redeemed a field that goes out to the kohanim may not say 'it is in my hands, so let it be mine', and it even offers an a fortiori argument: if he takes part in others' fields, all the more his own. The verse 'his holding' teaches that it is his holding, yet this is not his, so it leaves his hands and is divided among his fellow kohanim."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:15:3",
+     "quote": "אם גאלה ישראל היתה יוצאה מידו ואני זוכה בה עם שאר אחיי",
+     "he": "רש״י מפרש את הקל וחומר: ״בשל אחרים אני זוכה״, שאילו גאלה ישראל היתה יוצאת ממנו והכהן זוכה בה עם שאר אחיו.",
+     "en": "Rashi explains the a fortiori argument: 'I take part in others' fields', meaning that had an Israelite redeemed it, it would go out of his hands and the kohen would take part in it with his fellows."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:16:1",
+     "quote": "אחוזתו של כהן שירש מאביו תהא שלו אבל זו אינה שלו",
+     "he": "רש״י מפרש ״אחוזתו״ כך: מה שהכהן ירש מאביו הוא שלו, אך שדה זו אינה שלו.",
+     "en": "Rashi explains 'his holding': what the kohen inherited from his father is his, but this field is not his."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25b:17",
+     "quote": "של עצמו היא שלו",
+     "he": "רבינו גרשום מפרש ״אחוזתו״ כאחוזה של עצמו שהיא שלו, ו״ואין זו שלו״ לבדו.",
+     "en": "Rabbeinu Gershom explains 'his holding' as his own holding, which is his, and 'this is not his' as not his alone."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 25b:16:1",
+     "quote": "אי לאו אחוזתו ה״א מג״ש דכהן כהן מגזל הגר",
+     "he": "התוספות מסבירים מדוע צריך ״אחוזתו״: בלעדיו הייתי למד בגזירה שווה ״כהן כהן״ מגזל הגר שאינה יוצאה מתחת ידו.",
+     "en": "Tosafot explain why 'his holding' is needed: without it I would have learned by a gezera shava of 'kohen, kohen' from robbing a convert that it does not leave his hands."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:23",
+     "quote": "אֶלָּא יוֹצְאָה לְכָל אֶחָיו הַכֹּהֲנִים",
+     "he": "הרמב״ם פוסק שכהן שפדה שדה מיד ההקדש ובא היובל אינו אומר שהיא שלו, אלא היא יוצאת לכל אחיו הכהנים.",
+     "en": "The Rambam rules that a kohen who redeemed a field from Hekdesh and reached the Yovel may not claim it, but it goes out to all his fellow kohanim."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "b",
+   "lines": [
+    17,
+    22
+   ],
+   "he": {
+    "title": "מחלוקת רבי יהודה, רבי שמעון ורבי אליעזר בשדה שלא נגאלה",
+    "gemara": "במשנה: הגיע יובל ולא נגאלה, לרבי יהודה הכהנים נכנסים ונותנים דמיה, לרבי שמעון נכנסים ואינם נותנים, ולרבי אליעזר אינם נכנסים ואינם נותנים אלא היא ״שדה רטושין״. הגמרא מסבירה שרבי יהודה לומד בגזירה שווה ״קדש״ ״קדש״ ממקדיש בית שהיציאה בדמים, ורבי שמעון לומד מכבשי עצרת שהיציאה חינם. ואז מקשה שרבי יהודה יכול ללמוד גם מכבשי עצרת.",
+    "halakha": "הרמב״ם פוסק שהכהנים נותנים את דמיה, שאין הקדש יוצא בלא פדיון, והדמים נופלים להקדש בדק הבית."
+   },
+   "en": {
+    "title": "The dispute of R. Yehuda, R. Shimon and R. Eliezer about an unredeemed field",
+    "gemara": "The mishna: if the Yovel came and it was not redeemed, according to R. Yehuda the kohanim enter and pay its value, according to R. Shimon they enter and do not pay, and according to R. Eliezer they neither enter nor pay, but it is called a 'forsaken field'. The Gemara explains that R. Yehuda derives by a gezera shava of 'kodesh, kodesh' from one who consecrates a house that release is by payment, while R. Shimon derives from the lambs of Atzeret that it is free. It then asks that R. Yehuda could also derive from the lambs of Atzeret.",
+    "halakha": "The Rambam rules that the kohanim give its value, since Hekdesh does not go out without redemption, and the money goes to Temple upkeep."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25b:20",
+     "quote": "להקדש דכתיב קדש לה׳",
+     "he": "רבינו גרשום מסביר שהכהנים נותנים את דמיה להקדש, שכתוב ״קדש לה׳״.",
+     "en": "Rabbeinu Gershom explains that the kohanim pay its value to Hekdesh, as it is written 'holy to the Lord'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:19:1",
+     "quote": "ואי לא נגאלה יהבי כהנים דמי חמשים שקל ושקלי לה",
+     "he": "רש״י מבאר את שיטת רבי יהודה: אם פדה אחר, דמיה לבדק הבית, ובא יובל ויוצאת בחינם לכהנים, ואם לא נגאלה נותנים הכהנים חמישים שקל ולוקחים אותה.",
+     "en": "Rashi explains R. Yehuda's view: if another redeemed it, its value goes to the Temple fund, and at the Yovel it goes out free to the kohanim, and if it was not redeemed the kohanim give fifty shekels and take it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:21:1",
+     "quote": "כבשי עצרת ושדה אחוזה מכ״ד מתנות כהונה נינהו",
+     "he": "רש״י מבאר את שיטת רבי שמעון: כבשי עצרת ושדה אחוזה הם ממתנות הכהונה, ולכן יוצאת בחינם.",
+     "en": "Rashi explains R. Shimon's view: the lambs of Atzeret and the inherited field are among the gifts to the kohanim, so it goes out free."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 25b:18:1",
+     "quote": "עזובה עד שיגאלנה אחר וכשיגיע יובל תצא מידו לכהנים",
+     "he": "רש״י מפרש ״שדה רטושין״ כעזובה, עד שיגאלנה אחר, וכשיגיע היובל היא יוצאת מידו לכהנים.",
+     "en": "Rashi explains 'a forsaken field' as left alone until another redeems it, and when the Yovel arrives it goes out from his hands to the kohanim."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25b:21",
+     "quote": "שדה מונחת שאין רשות לאדם בה",
+     "he": "רבינו גרשום מפרש ״שדה רטושין״ כשדה מונחת שאין לאדם רשות בה, מלשון ״תשמטנה ונטשתה״.",
+     "en": "Rabbeinu Gershom explains 'a forsaken field' as a field left alone in which no one has permission, from the verse 'let it rest and lie fallow'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 25b:26",
+     "quote": "דבין בית ובין דמי שדה אחוזה הוו קדשי בדק הבית",
+     "he": "רבינו גרשום מסביר שהקושיה על רבי יהודה היא שגם הבית וגם דמי שדה אחוזה הם קדשי בדק הבית, ולכן נלמד ממקדיש בית.",
+     "en": "Rabbeinu Gershom explains that the case for R. Yehuda is that both a house and the payment for an inherited field are Temple-fund consecrations, so he learns from one who consecrates a house."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 25b:20:1",
+     "quote": "ואתיא ג״ש לר׳ יהודה לאשמועינן שיוצא בדמים ולא בחנם",
+     "he": "התוספות מסבירים שפשט הכתוב מלמד שהשדה יוצאת לכהנים, והגזירה שווה באה לרבי יהודה ללמד שהיציאה בדמים ולא בחנם.",
+     "en": "Tosafot explain that the plain verse teaches that the field goes out to the kohanim, and the gezera shava comes, for R. Yehuda, to teach that it goes out for payment and not free."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 25b:21:1",
+     "quote": "ולמר אצטריך גזרה שוה דיוצא בחנם",
+     "he": "התוספות מיישבים את התמיהה שהגמרא שואלת על רבי שמעון אחרי רבי יהודה: לאחד צריך גזירה שווה לומר שיוצא בדמים, ולאחר לומר שיוצא בחינם.",
+     "en": "Tosafot resolve the puzzle of the Gemara asking about R. Shimon after R. Yehuda: for one the gezera shava is needed to say it goes out for payment, and for the other to say it goes out free."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:19",
+     "quote": "שֶׁאֵין הֶקְדֵּשׁ יוֹצֵא בְּלֹא פִּדְיוֹן",
+     "he": "הרמב״ם פוסק שהכהנים נותנים את דמיה ותהיה אחוזה להם, מפני שאין הקדש יוצא בלא פדיון.",
+     "en": "The Rambam rules that the kohanim give its value and it becomes theirs, because Hekdesh does not go out without redemption."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 100:1",
+     "quote": "ר׳ יהודה סבירא ליה דדמי יותר למקדיש בית ששניהם קדשי בדק הבית",
+     "he": "המלבי״ם כותב שרבי יהודה סובר ששדה אחוזה דומה יותר למקדיש בית, ששניהם קדשי בדק הבית, ורבי שמעון לומד מכבשי עצרת, שהם מנחה לכהנים.",
+     "en": "Malbim writes that R. Yehuda holds an inherited field is more like one who consecrates a house, since both are Temple-fund consecrations, while R. Shimon learns from the lambs of Atzeret, which are for the kohanim."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 100:1",
+     "quote": "ור׳ אליעזר דייק הלשון והיה השדה בצאתו ביובל",
+     "he": "המלבי״ם מוסיף שרבי אליעזר דייק מהלשון ״והיה השדה בצאתו ביובל״ שמשמע בצאתו מיד הקונה.",
+     "en": "Malbim adds that R. Eliezer infers from the words 'and the field shall be, when it goes out at the Yovel' that this means going out from the hands of the buyer."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 25b:4",
+     "quote": "והמל״מ כ׳ בדעת הרמב״ם שהכהנים פודים בשוויה",
+     "he": "הרש״ש מביא שהמשנה למלך כתב בדעת הרמב״ם שהכהנים פודים את השדה בשוויה.",
+     "en": "The Rashash notes that the Mishneh LaMelekh wrote in the Rambam's view that the kohanim redeem the field at its value."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:21:4",
+     "quote": "וכי מטי יובל נפקא בחנם לכהנים",
+     "he": "התורה תמימה מסביר את שיטת רבי יהודה: אם גאלה אחר, הדמים לבדק הבית, ובבוא היובל היא יוצאת לכהנים בחינם.",
+     "en": "Torah Temimah explains R. Yehuda's view: if another redeemed it, the payment goes to the Temple fund, and when the Yovel comes it goes out to the kohanim free."
+    },
+    {
+     "who": {
+      "he": "חתם סופר",
+      "en": "Chatam Sofer"
+     },
+     "ref": "Chidushei Chatam Sofer on Nedarim 29a:2",
+     "quote": "והלכה כרבי יהודה מש״ה מייתי משדה מקנה",
+     "he": "החתם סופר מציין שבמחלוקת רבי שמעון ורבי יהודה במשנה בערכין, ההלכה כרבי יהודה.",
+     "en": "The Chatam Sofer notes that in the dispute of R. Shimon and R. Yehuda in the mishna in Arakhin, the halakha follows R. Yehuda."
+    }
+   ]
+  }
+ ]
+}
