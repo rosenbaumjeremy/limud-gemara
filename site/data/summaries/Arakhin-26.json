@@ -1,0 +1,975 @@
+{
+ "ref": "Arakhin 26",
+ "date": "2026-12-13",
+ "he": {
+  "overview": "הדף ממשיך בסוגיית מקדיש שדה אחוזה שלא נגאלה: בעמוד א מבקשים את טעמו של רבי אליעזר מהמילה ״עוד״ בפסוק, ומבררים מתי מדובר בברייתא – ביובל ראשון או שני – ומה מלמדים ״לאשר קנהו״ ו״לא יגאל״ בשדה שיצאה לכהנים. בעמוד ב מסתפקים אם בעלים ביובל שני כאחר דמו, ואחר כך עוברים לפרק חדש במשנה בלוקח שדה מאביו והקדישה, ובמחלוקת רבי מאיר לרבי יהודה ורבי שמעון אם קניין פירות כקניין הגוף. הראשונים (רבינו גרשום, רש״י, תוספות, הרמב״ם) והאחרונים (המלבי״ם, העמק דבר, ערוך השולחן, תוספות יום טוב) מתמקדים בשאלה היכן הפסוק מדבר ובשאלה מי נחשב ״אחר״.",
+  "title": "סיכום — ערכין כ״ו"
+ },
+ "en": {
+  "overview": "The daf continues the topic of one who consecrates an ancestral field that was not redeemed. On amud a the Gemara seeks Rabbi Eliezer's reason from the word \"od\" (any more) in the verse, asks whether the baraita speaks of the first or the second Jubilee, and what \"from whom he bought it\" and \"shall not be redeemed\" teach about a field that went to the kohanim. On amud b it asks whether an owner in the second Jubilee is like \"another\", then moves to a new Mishnah about one who bought a field from his father and consecrated it, and the dispute of Rabbi Meir versus Rabbi Yehuda and Rabbi Shimon on whether a fruit-acquisition is like a body-acquisition. The Rishonim (Rabbeinu Gershom, Rashi, Tosafot, Rambam) and Acharonim (Malbim, Haamek Davar, Arukh HaShulchan HeAtid, Tosafot Yom Tov) focus on where the verse is speaking and who counts as \"another\".",
+  "title": "Summary — Arakhin 26"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "סכינא חריפא מפסקא קראי"
+   ],
+   "he": {
+    "term": "סכינא חריפא מפסקא קראי",
+    "explanation": "שאלת הפלא של אביי: וכי סכין חדה חותכת את הפסוקים? משמע שרבה חילק פסוק אחד לשני חלקים שלא כסדרם, וזו דרך לא טבעית."
+   },
+   "en": {
+    "term": "A sharp knife cuts verses",
+    "explanation": "Abaye's rhetorical question: does a sharp knife cut up verses? It implies Rabba split one verse into parts out of their order, which is an unnatural way to read."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 26a:2",
+    "quote": "וכי מי חתכם והפסיקם"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "שדה אחוזה"
+   ],
+   "he": {
+    "term": "שדה אחוזה",
+    "explanation": "שדה שהאדם ירש מאבותיו. אם הקדישה ולא נגאלה, ביובל היא יוצאת לכהנים. גאולתה בחמישים שקל לבית זרע חומר שעורים."
+   },
+   "en": {
+    "term": "Sedeh achuzah (ancestral field)",
+    "explanation": "A field a person inherited from his forefathers. If he consecrated it and it was not redeemed, it goes out to the kohanim in the Jubilee. Its redemption is fifty shekels for a homer-of-barley area."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 26a:4",
+    "quote": "כשדה אחוזה שתחזור לבעליה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "כשדה מקנה"
+   ],
+   "he": {
+    "term": "שדה מקנה",
+    "explanation": "שדה שנקנתה מאדם אחר. אינה שלו אלא עד היובל, ולכן כשהקדישה יש לה דין שונה: נפדית בשווייה, וביובל חוזרת למוכר."
+   },
+   "en": {
+    "term": "Sedeh mikneh (purchased field)",
+    "explanation": "A field acquired from someone else. It is his only until the Jubilee, so when he consecrates it the law differs: it is redeemed at its value and in the Jubilee returns to the seller."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 26b:16:2",
+    "quote": "וקרקע זו לא היתה שלו אלא עד היובל"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "לכמות שהיתה"
+   ],
+   "he": {
+    "term": "עוד – לכמות שהיתה",
+    "explanation": "דרשת המילה ״עוד״: לא תיגאל כמו שהיתה, כלומר כשדה אחוזה, אבל תיגאל כשדה מקנה."
+   },
+   "en": {
+    "term": "\"Od\" – as it was",
+    "explanation": "The reading of the word \"od\" (any more): it is not redeemed as it was, i.e. as an ancestral field, but it can be redeemed as a purchased field."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 26a:5:3",
+    "quote": "להיות שדה אחוזה שלא תצא מידו ביובל אינה נגאלת לו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "ביובל ראשון"
+   ],
+   "he": {
+    "term": "יובל ראשון ויובל שני",
+    "explanation": "השאלה מתי הברייתא עוסקת: ביובל ראשון השדה עדיין שדה אחוזה של הבעלים, ולכן הגמרא מעמידה ביובל שני. לרבי אליעזר גם ביובל שני השדה בת גאולה אם לא נגאלה בראשון."
+   },
+   "en": {
+    "term": "First and second Jubilee",
+    "explanation": "The question of when the baraita applies: in the first Jubilee the field is still the owner's ancestral field, so the Gemara places it in the second Jubilee. For Rabbi Eliezer, in the second Jubilee too the field can be redeemed if it was not redeemed in the first."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 26b:1:1",
+    "quote": "לרבי אליעזר דאמר ביובל שני בת גאולה היא אם לא נגאלה בראשון"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 19,
+   "anchors": [
+    "קִנְיַן פֵּירוֹת כְּקִנְיַן הַגּוּף דָּמֵי"
+   ],
+   "he": {
+    "term": "קניין פירות כקניין הגוף",
+    "explanation": "מי שהפירות שלו (כגון בן שקנה שדה מאביו) – האם נחשב כאילו קנה גם את הגוף? רבי מאיר סובר שכן, ורבי יהודה ורבי שמעון סוברים שלא."
+   },
+   "en": {
+    "term": "Kinyan peirot ke-kinyan haguf",
+    "explanation": "Whoever owns the fruits (such as a son who bought a field from his father) – is it as if he acquired the body too? Rabbi Meir holds yes; Rabbi Yehuda and Rabbi Shimon hold no."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 26b:9",
+    "quote": "דהלוקח שדה מאביו אין לו בחיי אביו אלא הפירות"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 16,
+   "anchors": [
+    "אין אדם מקדיש דבר שאינו שלו"
+   ],
+   "he": {
+    "term": "אין אדם מקדיש דבר שאינו שלו",
+    "explanation": "עיקרון שבגללו שדה מקנה אינה יוצאת לכהנים: המקדיש מקדיש רק את מה שיש לו, ואין לו בשדה אלא עד היובל."
+   },
+   "en": {
+    "term": "A person does not consecrate what is not his",
+    "explanation": "The principle behind a purchased field not going out to the kohanim: one consecrates only what he has, and he has the field only until the Jubilee."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Appraisals and Devoted Property 4:26",
+    "quote": "וְאֵינָהּ יוֹצְאָה לַכֹּהֲנִים שֶׁאֵין אָדָם מַקְדִּישׁ דָּבָר שֶׁאֵינוֹ שֶׁלּוֹ"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    3,
+    5
+   ],
+   "he": {
+    "title": "טעמו של רבי אליעזר: ״לא יגאל עוד״",
+    "gemara": "רבי אליעזר סובר שהכהנים אינם נכנסים לשדה ואין נותנים דמים עד שיגאלנה אחר. רבה מבקש את טעמו מן הפסוק ״ואם מכר את השדה והיה השדה בצאתו ביובל״, ואביי דוחה: סכין חדה מפסיקה פסוקים? ואומר שטעמו כברייתא: ״לא יגאל״ – יכול שלא תיגאל כלל, תלמוד לומר ״עוד״ – כמות שהיתה (שדה אחוזה) אינה נגאלת, אבל נגאלת כשדה מקנה."
+   },
+   "en": {
+    "title": "Rabbi Eliezer's reason: \"it shall not be redeemed any more\"",
+    "gemara": "Rabbi Eliezer holds that the kohanim do not enter the field and do not give its value until another person has redeemed it. Rabba seeks his reason in the verse \"and if he sold the field... and the field goes out in the Jubilee\"; Abaye rejects this (does a sharp knife cut verses apart?) and gives the reason of a baraita: \"it shall not be redeemed\" might mean not at all; the word \"any more\" teaches that it cannot be redeemed as it was (as an ancestral field), but it can be redeemed as a purchased field."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:4:1",
+     "quote": "אם לא מכר גזבר את השדה לא נפיק לכהנים",
+     "he": "רש״י מסביר שרבי אליעזר דורש את הפסוק כך: אם הגזבר לא מכר את השדה, היא אינה יוצאת לכהנים.",
+     "en": "Rashi explains that Rabbi Eliezer reads the verse so that if the treasurer did not sell the field, it does not go out to the kohanim."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:5:1",
+     "quote": "ותיפוק לכהנים אפי' לא מכרה גזבר",
+     "he": "רש״י על קושיית אביי: כך כתובים הפסוקים, ומשמע שמשהגיע היובל תצא לכהנים אפילו לא מכרה הגזבר.",
+     "en": "Rashi on Abaye's objection: as the verses are written, they imply that once the Jubilee arrives it goes out to the kohanim even if the treasurer did not sell it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:5:3",
+     "quote": "להיות שדה אחוזה שלא תצא מידו ביובל אינה נגאלת לו",
+     "he": "רש״י מפרש ״כמות שהיתה״: להיות שדה אחוזה שלא תצא מידו ביובל – כך אינה נגאלת לו.",
+     "en": "Rashi explains \"as it was\": it cannot be redeemed by him to be an ancestral field that does not leave his hand in the Jubilee."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:16:2",
+     "quote": "משמע כשתצא מיד הגואל אותה",
+     "he": "רש״י: ״בצאתו״ משמע כשתצא מיד הגואל אותה, כשדה אדם שקנה קרקע ויוצאה ביובל, ולא מיד ההקדש.",
+     "en": "Rashi: \"when it goes out\" means when it leaves the hand of the one who redeemed it, like a purchased field that goes out in the Jubilee, and not from the hand of the hekdesh."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26a:1",
+     "quote": "הרי היא של הקדש ולא נכנסין ולא נותנין דמים",
+     "he": "רבינו גרשום מפרש שלרבי אליעזר, קודם היובל השדה נשארת של הקדש, והכהנים אינם נכנסים ואינם נותנים דמים.",
+     "en": "Rabbeinu Gershom explains that for Rabbi Eliezer the field remains the hekdesh's before the Jubilee, and the kohanim neither enter it nor give money."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26a:2",
+     "quote": "וכי מי חתכם והפסיקם",
+     "he": "רבינו גרשום מפרש את ״סכינא חריפא מפסקא קראי״: וכי מי חתך את הפסוקים והפסיקם זה מזה.",
+     "en": "Rabbeinu Gershom explains \"a sharp knife cuts verses\": who cut the verses and separated them from one another?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 26a:5:1",
+     "quote": "אלמא פשטיה דקרא כרבי אליעזר משתמע",
+     "he": "התוספות מקשים: הרי פשט הפסוק משתמע כרבי אליעזר, ומתרצים שהפסוק מדבר בשני דרכים, ״אם לא יגאל״ ו״אם מכר״.",
+     "en": "Tosafot ask that the plain meaning of the verse implies Rabbi Eliezer's view, and answer that the verse speaks of two cases, \"if he does not redeem\" and \"if he sold\"."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 99:1",
+     "quote": "שהדבר חוזר כמו שהיה בתחלה",
+     "he": "המלבי״ם מסביר שהמילה ״עוד״ באה לומר שהדבר חוזר כמות שהיה בתחילה, ולכן אינה נגאלת להיות שדה אחוזה אבל תהיה אצלו כשדה מקנה.",
+     "en": "The Malbim explains that \"any more\" means the matter returns as it was at the start, so it is not redeemed as an ancestral field but is his as a purchased field."
+    },
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Sanhedrin 10:6:4",
+     "quote": "לא יגאל עוד לכמות שהיתה אינה נגאלת להיות שדה אחוזה לפניו אבל נגאלת שתהא לפניו כשדה מקנה",
+     "he": "מלאכת שלמה מביא את הברייתא בערכין כדוגמה לדרשת ״עוד״ כמו שהיתה, כדרשת רבי עקיבא בסנהדרין.",
+     "en": "Melekhet Shelomoh cites this baraita in Arakhin as an example of reading \"any more\" as \"as it was\", like Rabbi Akiva's reading in Sanhedrin."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    6,
+    9
+   ],
+   "he": {
+    "title": "מתי מדובר בברייתא: יובל ראשון או שני?",
+    "gemara": "הגמרא שואלת מתי נגאלת השדה כשדה מקנה. ביובל ראשון הרי היא שדה אחוזה, ולכן ברור שמדובר ביובל שני, וזה לרבי אליעזר, שהרי לרבי יהודה ורבי שמעון היא כבר יצאה לכהנים. הגמרא דוחה ומעמידה את הברייתא בשדה שיצאה לכהנים והקדישה כהן, ובאו הבעלים לפדותה."
+   },
+   "en": {
+    "title": "When does the baraita apply: the first or the second Jubilee?",
+    "gemara": "The Gemara asks when the field can be redeemed as a purchased field. In the first Jubilee it is an ancestral field, so it must be the second Jubilee, and so it is Rabbi Eliezer, since for Rabbi Yehuda and Rabbi Shimon it already went to the kohanim. The Gemara rejects this and establishes the baraita as a field that went to the kohanim, was consecrated by a kohen, and the owners came to redeem it."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:7:1",
+     "quote": "לרבי יהודה בדמים ולר\"ש בחנם",
+     "he": "רש״י: לרבי יהודה השדה יוצאת לכהנים בדמים ולרבי שמעון בחינם, ובעליה לא יגאלנה עוד לגמרי.",
+     "en": "Rashi: for Rabbi Yehuda the field goes out to the kohanim for payment and for Rabbi Shimon free, and in any case its owner will not redeem it again outright."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:7:2",
+     "quote": "דאמר שני נמי בת גאולה היא",
+     "he": "רש״י: ״לאו רבי אליעזר היא״ – שהוא אומר שגם ביובל שני היא בת גאולה אם לא נפדתה ביובל ראשון.",
+     "en": "Rashi: \"it is not Rabbi Eliezer\" – he says that in the second Jubilee too it can be redeemed, if it was not redeemed in the first."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:8:1",
+     "quote": "שהקדיש אדם שדה אחוזה וגאלה אחר ויצאתה מידו לכהנים",
+     "he": "רש״י מפרש ״שיצאה לכהנים״: אדם הקדיש שדה אחוזה, גאלה אחר ויצאה מידו לכהנים, והקדישה כהן ביובל שני ובאו הבעלים לפדותה.",
+     "en": "Rashi explains \"that went to the kohanim\": a person consecrated an ancestral field, another redeemed it and it went out to the kohanim, a kohen consecrated it, and the owners came to redeem it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:9:2",
+     "quote": "וכשיגיע יובל תצא מידו ותתחלק לכהנים",
+     "he": "רש״י: ״עוד״ מלמד שתהיה לפניו כשדה מקנה, וכשיגיע היובל תצא מידו ותתחלק לכהנים.",
+     "en": "Rashi: \"any more\" teaches that it is his as a purchased field, and when the Jubilee arrives it leaves his hand and is divided among the kohanim."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26a:5",
+     "quote": "כלומר דקא הדרא להקדש",
+     "he": "רבינו גרשום: הברייתא אומרת ״נגאלת שתהא לפניו כשדה מקנה״ – כלומר שחוזרת להקדש.",
+     "en": "Rabbeinu Gershom: the baraita says \"redeemed as a purchased field\" – meaning it returns to the hekdesh."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26a:6",
+     "quote": "ומאחר דנפקא לכהנים שוב אינה נגאלת מידם בתורת חומר שעורים",
+     "he": "רבינו גרשום: לרבי יהודה ורבי שמעון, מאחר שיצאה לכהנים אינה נגאלת מידם בתורת חומר שעורים אלא בשווייה.",
+     "en": "Rabbeinu Gershom: for Rabbi Yehuda and Rabbi Shimon, once it went to the kohanim it is no longer redeemed from them at the \"homer of barley\" rate but at its value."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26a:10",
+     "quote": "דכיון דבאת ליד הקדש בת גאולה היא בנ' שקל כסף",
+     "he": "רבינו גרשום מסביר את העמדת הברייתא בשדה שיצאה לכהנים והקדישה כהן: כיון שבאה ליד הקדש היא בת גאולה בחמישים שקל.",
+     "en": "Rabbeinu Gershom explains the baraita as speaking of a field that went to the kohanim and was consecrated by a kohen: once it comes into the hekdesh it can be redeemed for fifty shekels."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 26a:6:1",
+     "quote": "דלא מיירי קרא אלא בגאולה מיד גזבר",
+     "he": "התוספות מקשים שאפשר להעמיד ביובל ראשון כשגאלה אחר מיד הגזבר ואחר כך הבעלים, ומתרצים שהפסוק מדבר רק בגאולה מיד הגזבר.",
+     "en": "Tosafot ask whether it could be the first Jubilee, if another redeemed from the treasurer and then the owners bought it, and answer that the verse speaks only of redemption from the treasurer."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 26a:6",
+     "quote": "פשיטא דיכול למכרנה לבעלים אם ירצה",
+     "he": "הרש״ש מבאר את דברי התוספות: מה צריך ללמד שיוכל לגאול, הרי פשוט שהגואל יכול למכרה לבעלים אם ירצה.",
+     "en": "The Rashash explains Tosafot's point: why teach that he may redeem, when it is obvious that the redeemer can sell it to the owners if he wishes."
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Leviticus 27:20:2",
+     "quote": "וברור דמיירי בבעלים שקנו מן הקונה מהקדש",
+     "he": "העמק דבר מעמיד את הגמרא ביובל ראשון בבעלים שקנו מן הקונה מהקדש, ואומר שהתוספות נדחקו בגלל גרסתם במשנה.",
+     "en": "Haamek Davar says it is clear the Gemara speaks of owners who bought from the one who bought from the hekdesh, and that Tosafot were strained because of their text of the Mishnah."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 99:1",
+     "quote": "דאין לומר כמו שאמרו התוס' שם דמשכחת ביובל ראשון כשגאל האחר מיד הגזבר",
+     "he": "המלבי״ם דוחה את דברי התוספות שאפשר ביובל ראשון כשגאל אחר מיד הגזבר, שהרי ״לא יגאל עוד״ חוזר גם על ״אם לא יגאל את השדה״.",
+     "en": "The Malbim rejects Tosafot's suggestion of the first Jubilee where another redeemed from the treasurer, since \"not redeemed any more\" also refers back to \"if he does not redeem the field\"."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    10,
+    16
+   ],
+   "he": {
+    "title": "״לאשר קנהו״ ו״לא יגאל״: שלוש הדרשות שצריך",
+    "gemara": "ברייתא על ״ישוב השדה לאשר קנהו מאתו״: שלא תחזור לגזבר, ״לאשר לו אחוזת הארץ״; ו״לאשר קנהו״ בא ללמד ששדה שיצאה לכהנים ומכרה כהן והקדישה לוקח – חוזרת לכהן ולא לבעלים הראשונים. הגמרא מסבירה למה צריך גם ״לא יגאל״, גם ״לאשר קנהו״ וגם ״עוד״, ורבא מביא את הפסוק ״בצאתו מיד אחר״.",
+    "halakha": "הרמב״ם פוסק שהמקדיש שדה מקנתו, בכל מקרה חוזרת לבעלים הראשונים שמכרוה ואינה יוצאת לכהנים."
+   },
+   "en": {
+    "title": "\"To whom he bought it\" and \"shall not be redeemed\": the three teachings needed",
+    "gemara": "A baraita on \"the field returns to him from whom he bought it\": it might return to the treasurer, so the verse says \"to whom the land belongs\"; and \"from whom he bought it\" teaches that a field that went to the kohanim, which a kohen sold and the buyer consecrated, returns to that kohen and not to the first owners. The Gemara explains why \"shall not be redeemed\", \"from whom he bought it\" and \"any more\" are all needed, and Rava cites \"when it goes out from another\".",
+    "halakha": "The Rambam rules that for one who consecrates his purchased field, it returns in every case to the original owners who sold it and does not go out to the kohanim."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:10:3",
+     "quote": "דהיינו בעלים ראשונים שמכרה לאותו שהקדישה",
+     "he": "רש״י: ״לאשר לו אחוזת הארץ״ הם הבעלים הראשונים שמכרו אותה לזה שהקדישה.",
+     "en": "Rashi: \"to whom the land belongs\" means the first owners, who sold it to the one who consecrated it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:11:2",
+     "quote": "אלא לכהן חוזרת שממנו קנאה לוקח זה שהקדישה",
+     "he": "רש״י: ״לאשר קנהו מאתו״ – השדה חוזרת לכהן שממנו קנה אותה הלוקח שהקדישה, ולא לבעלים הראשונים.",
+     "en": "Rashi: \"from whom he bought it\" – the field returns to the kohen from whom the buyer who consecrated it purchased it, and not to the first owners."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:12:2",
+     "quote": "תו לא מצי פריק לה ראשון להיות לפניו כשדה אחוזה",
+     "he": "רש״י: ״לא יגאל״ נצרך לשדה שיצאה לכהנים והקדישה כהן – הבעלים הראשונים אינם יכולים לפדותה עוד כשדה אחוזה.",
+     "en": "Rashi: \"shall not be redeemed\" is needed for a field that went to the kohanim and a kohen consecrated: the first owner can no longer redeem it as an ancestral field."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26a:14:1",
+     "quote": "לעולם כשדה אחוזה ולא תיפוק ביובל לכהנים",
+     "he": "רש״י: ״תיקום בידייהו״ – לעולם כשדה אחוזה, ולא תצא ביובל לכהנים כמו שדה מקנה אצל כל קונה אחר.",
+     "en": "Rashi: \"it stays in their hands\" – permanently as an ancestral field, and not go out to the kohanim in the Jubilee like a purchased field of any other buyer."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26a:13",
+     "quote": "כלומר ליד הכהן שמכרה חוזרת ולא לבעלים",
+     "he": "רבינו גרשום: ״לאשר קנהו״ – חוזרת ליד הכהן שמכרה, ולא לבעלים הראשונים.",
+     "en": "Rabbeinu Gershom: \"from whom he bought it\" – it returns to the hand of the kohen who sold it, not to the first owners."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26a:11",
+     "quote": "שאם היה לו שדה מקנה והקדישה וחזר ולקחה מן הגזבר",
+     "he": "רבינו גרשום: הפסוק ״לאשר קנהו מאתו״ בשדה מקנה כתוב, ואפשר היה לחשוב שתשוב לגזבר שמכר אותה.",
+     "en": "Rabbeinu Gershom: the verse \"to whom he bought it\" is written about a purchased field, and one might think it returns to the treasurer who sold it."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:26",
+     "quote": "וּכְשֶׁיַּגִּיעַ הַיּוֹבֵל תַּחְזֹר לַבְּעָלִים הָרִאשׁוֹנִים שֶׁמְּכָרוּהָ",
+     "he": "הרמב״ם פוסק: כשיגיע היובל תחזור השדה לבעלים הראשונים שמכרוה.",
+     "en": "The Rambam rules: when the Jubilee arrives the field returns to the first owners who sold it."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:26",
+     "quote": "וְאֵינָהּ יוֹצְאָה לַכֹּהֲנִים שֶׁאֵין אָדָם מַקְדִּישׁ דָּבָר שֶׁאֵינוֹ שֶׁלּוֹ",
+     "he": "הרמב״ם מוסיף שאינה יוצאת לכהנים, שאין אדם מקדיש דבר שאינו שלו.",
+     "en": "The Rambam adds that it does not go out to the kohanim, because a person cannot consecrate what is not his."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 6:7",
+     "quote": "הֲרֵי זוֹ כִּשְׂדֵה מִקְנָה וְחוֹזֶרֶת לַכֹּהֵן שֶׁמְּכָרָהּ בַּיּוֹבֵל",
+     "he": "הרמב״ם בהלכות חרמים: כהן שמכר שדה חרמו והקדישה הלוקח – היא כשדה מקנה וחוזרת לכהן שמכרה ביובל.",
+     "en": "The Rambam on devoted fields: if a kohen sold his devoted field and the buyer consecrated it, it is like a purchased field and returns to the kohen who sold it in the Jubilee."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 104:1",
+     "quote": "חוזרת לכהן שקנאה מאתו ולא לבעלים הראשונים",
+     "he": "המלבי״ם: ״לאשר קנהו מאתו״ אינו לגזבר, ובכל זאת צריך אותו כי לפעמים השדה חוזרת לכהן שקנאה מאתו ולא לבעלים הראשונים. ובערכין מפרש שצריך את שני הלימודים.",
+     "en": "The Malbim: \"from whom he bought it\" is not the treasurer, and it is still needed because at times the field returns to the kohen from whom he bought it and not to the first owners; Arakhin explains that both teachings are needed."
+    },
+    {
+     "who": {
+      "he": "סמ״ג",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Positive Commandments 132:1",
+     "quote": "הר״ז כשדה מקנה וחוזרת ביובל לכהן שמכרה",
+     "he": "הסמ״ג מביא את דין הרמב״ם: כהן שמכר שדה חרמו והקדישה לוקח – כשדה מקנה וחוזרת ביובל לכהן שמכרה.",
+     "en": "The Sefer Mitzvot Gadol brings the Rambam's law: a kohen sold his devoted field and the buyer consecrated it – it is as a purchased field and returns in the Jubilee to the kohen who sold it."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Behar 3",
+     "quote": "שאין מקדיש אדם דבר שאינו שלו",
+     "he": "משך חכמה משתמש בעיקרון שבערכין: שדה מקנה שהוקדשה יוצאת ביובל, שאין אדם מקדיש דבר שאינו שלו.",
+     "en": "The Meshekh Chokhmah uses the principle from Arakhin: a purchased field that was consecrated goes out in the Jubilee, since a person does not consecrate what is not his."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    1,
+    13
+   ],
+   "he": {
+    "title": "הבעלים ביובל שני: האם נחשבים כ״אחר״?",
+    "gemara": "איבעיא להו: לרבי אליעזר, בעלים שגאלו ביובל שני – האם דינם כאחר ויוצאה לכהנים? מביאים ברייתא, שמשמע ממנה שדינם כאחר, ודוחים כמו בעמוד א. בסוף מביאים ברייתא ״גאלה בעלים ביובל שני – יוצאה לכהנים״, ורבינא מקשה ממשנה, ורב אשי משיב שבעלים ביובל שני כאחר דמו. ויש גרסה שהפוך."
+   },
+   "en": {
+    "title": "The owner in the second Jubilee: is he like \"another\"?",
+    "gemara": "A question: for Rabbi Eliezer, if the owner redeemed in the second Jubilee, is he treated like another person, so that it goes out to the kohanim? A baraita is brought implying that he is, and it is rejected as on the previous amud. Finally a baraita is brought: \"if the owner redeemed in the second Jubilee, it goes out to the kohanim\", Ravina objects from the Mishnah, and Rav Ashi answers that an owner in the second Jubilee is like another. Another version reverses it."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:1:1",
+     "quote": "לרבי אליעזר דאמר ביובל שני בת גאולה היא אם לא נגאלה בראשון",
+     "he": "רש״י: השאלה היא לרבי אליעזר שאומר שביובל שני היא בת גאולה אם לא נגאלה בראשון.",
+     "en": "Rashi: the question is for Rabbi Eliezer, who says that in the second Jubilee it can be redeemed if it was not redeemed in the first."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:1:2",
+     "quote": "ואי פריק לה יוצאה מידו לכהנים",
+     "he": "רש״י: אם דינם כאחר – אם פדאה הבעלים, היא יוצאה מידם לכהנים.",
+     "en": "Rashi: if they are like another – if the owner redeems it, it goes out from his hand to the kohanim."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:1:3",
+     "quote": "כי היכי דאילו פרקה ביובל ראשון הוה קיימא בידיה",
+     "he": "רש״י: ואם אינם כאחר, כשם שאם פדאה ביובל ראשון היתה נשארת בידו, כך גם עכשיו.",
+     "en": "Rashi: and if he is not like another, just as had he redeemed in the first Jubilee it would stay in his hand, so too now."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26b:1",
+     "quote": "בעלים כאחר דמו ויוצאה שוב לכהנים",
+     "he": "רבינו גרשום מנסח את השאלה: האם הבעלים כאחר ויוצאה שוב לכהנים, או שאינם דומים לגאלה אחר.",
+     "en": "Rabbeinu Gershom frames the question: are the owners like another, so it goes out again to the kohanim, or not like another who redeemed."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26b:2",
+     "quote": "אלמא דבעלים ביובל שני כאחר דמו",
+     "he": "רבינו גרשום: מהברייתא משמע שבעלים ביובל שני כאחר דמו.",
+     "en": "Rabbeinu Gershom: from the baraita it seems that owners in the second Jubilee are like another."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26b:5",
+     "quote": "ברייתא דלאו כאחר דמו",
+     "he": "רבינו גרשום: ״אי ממתניתין הוה אמינא״ – הברייתא מחדשת שהבעלים אינם כאחר.",
+     "en": "Rabbeinu Gershom: \"from the Mishnah I would have said\" – the baraita teaches that the owners are not like another."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 26b:1:1",
+     "quote": "יכולים הבעלים לגאלה דהא דכתיב לא יגאל עוד",
+     "he": "התוספות מסבירים שכיון שלא נתחלקה לכהנים ועדיין ביד הגזבר, יכולים הבעלים לגאלה, שכן ״לא יגאל עוד״ מדבר בשגאלה אחר מיד הגזבר.",
+     "en": "Tosafot explain that since it was not divided among the kohanim and is still with the treasurer, the owners can redeem it, as \"shall not be redeemed any more\" speaks of one redeemed by another from the treasurer."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 26b:5:1",
+     "quote": "בצאתו מתחת ידי אחר",
+     "he": "התוספות מסבירים: ״בצאתו״ משמע שיוצא מיד אחר שגאלה מיד הגזבר, אבל כל זמן שהיא ביד הגזבר לא יוצאת ביובל.",
+     "en": "Tosafot explain: \"when it goes out\" implies leaving the hand of another who redeemed it from the treasurer, but while it is with the treasurer it does not go out in the Jubilee."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Arakhin 7:3:2",
+     "quote": "אבל במשנה בגמ' גרסינן יוצאה",
+     "he": "התוספות יום טוב מעיר שבמשנה שבגמרא גרסינן ״יוצאה״, וכך פירש רש״י, וגם גרסת הראב״ד, וכן פשט הפסוק נוח יותר לגרסה זו.",
+     "en": "The Tosafot Yom Tov notes that in the Gemara's version of the Mishnah we read \"it goes out\", as Rashi explains and as the Raavad's text has it, and the plain verse fits this text better."
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Leviticus 27:20:2",
+     "quote": "אם גאלה בעלים אינה יוצאה ביובל לכהנים",
+     "he": "העמק דבר: הרמב״ם פסק שאם גאלה בעלים אינה יוצאה ביובל לכהנים.",
+     "en": "Haamek Davar: the Rambam ruled that if the owners redeemed it, it does not go out in the Jubilee to the kohanim."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    14,
+    18
+   ],
+   "he": {
+    "title": "הלוקח שדה מאביו והקדישה: אחוזה או מקנה?",
+    "gemara": "במשנה: הלוקח שדה מאביו ומת אביו ואחר כך הקדישה – כשדה אחוזה; הקדישה ואחר כך מת אביו – כשדה מקנה, דברי רבי מאיר. רבי יהודה ורבי שמעון אומרים שבשני המקרים כשדה אחוזה, מהפסוק ״אשר לא משדה אחוזתו״. המשנה מוסיפה ששדה מקנה אינה יוצאה לכהנים, וכהנים ולוים מקדישים לעולם וגואלים לעולם. הברייתא מביאה את דברי רבי יהודה ורבי שמעון ורבי מאיר.",
+    "halakha": "הרמב״ם פוסק שהלוקח שדה מאביו והקדישה, בין לפני מות האב ובין אחריו, היא כשדה אחוזה."
+   },
+   "en": {
+    "title": "One who bought a field from his father and consecrated it: ancestral or purchased?",
+    "gemara": "In the Mishnah: one who buys a field from his father, the father dies and then he consecrates it – it is like an ancestral field; he consecrates it and then the father dies – it is like a purchased field, according to Rabbi Meir. Rabbi Yehuda and Rabbi Shimon say it is like an ancestral field in both cases, from the verse \"not from the field of his possession\". The Mishnah adds that a purchased field does not go out to the kohanim, and kohanim and Levites consecrate and redeem forever. The baraita brings the views of Rabbi Yehuda, Rabbi Shimon and Rabbi Meir.",
+    "halakha": "The Rambam rules that one who buys a field from his father and consecrates it, whether before or after the father's death, it is like an ancestral field."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:14:1",
+     "quote": "שהרי עד שלא הקדישה נפלה לו בירושה",
+     "he": "רש״י: כשמת האב לפני ההקדש – היא כשדה אחוזה, שהרי נפלה לו בירושה עד שלא הקדישה.",
+     "en": "Rashi: when the father died before the consecration, it is like an ancestral field, since it came to him by inheritance before he consecrated it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:14:2",
+     "quote": "דבתר שעה שהקדישה אזלינן",
+     "he": "רש״י: כשהקדישה ואחר כך מת אביו – הולכים אחר שעת ההקדש, ולכן היא כשדה מקנה.",
+     "en": "Rashi: when he consecrated and then the father died – we follow the time of the consecration, so it is like a purchased field."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:16:2",
+     "quote": "וקרקע זו לא היתה שלו אלא עד היובל",
+     "he": "רש״י מסביר ״אין אדם מקדיש דבר שאינו שלו״: הקרקע לא היתה שלו אלא עד היובל.",
+     "en": "Rashi explains \"a person does not consecrate what is not his\": the land was his only until the Jubilee."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:16:4",
+     "quote": "אם הקדיש כהן קרקע ירושתו גואלה אפי' לאחר היובל",
+     "he": "רש״י: ״גואלין לעולם״ – אם הקדיש כהן קרקע ירושתו, גואלה אפילו אחר היובל, שנאמר ״גאולת עולם תהיה ללוים״.",
+     "en": "Rashi: \"redeem forever\" – if a kohen consecrated his inherited land, he may redeem it even after the Jubilee, as it says \"the Levites have a perpetual redemption\"."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Rosh Hashanah 29a:13:1",
+     "quote": "זו היא גירסת רבינו יצחק הלוי ושאר רבותי גורסין מוכרין לעולם וגואלין לעולם",
+     "he": "רש״י בראש השנה: לגירסת רבינו יצחק הלוי ״מקדישין״ ולשאר רבותיו ״מוכרין״, ושתי המשניות במסכת ערכין.",
+     "en": "Rashi in Rosh Hashanah: Rabbi Yitzchak HaLevi's text reads \"consecrate\" while his other teachers read \"sell\", and both mishnayot are in Arakhin."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 26b:16:1",
+     "quote": "אפי' לא גאלה אחר אלא שעדיין היא ביד הגזבר תצא בחנם ביובל לבעלים הראשונים",
+     "he": "התוספות מביאים שרש״י פירש בחומש שאפילו כשהיא עדיין ביד הגזבר תצא בחנם ביובל לבעלים הראשונים.",
+     "en": "Tosafot cite that Rashi explained in his commentary on the Torah that even if it is still with the treasurer it goes out free in the Jubilee to the first owners."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Rosh Hashanah 29a:13:1",
+     "quote": "ועתה גי' רבינו יצחק הלוי ניחא שאין היובל מפקיע מיד המקדיש אם הוא לוי",
+     "he": "התוספות בראש השנה: לגרסת ר״י הלוי מובן שהיובל אינו מפקיע מיד המקדיש הלוי כמו בישראל.",
+     "en": "Tosafot in Rosh Hashanah: with Rabbi Yitzchak HaLevi's text it is understood that the Jubilee does not take the field out of a Levite consecrator's hand as with a Yisrael."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26b:6",
+     "quote": "שכיון שאילו לא קנאה היתה נופלת לפניו בירושה",
+     "he": "רבינו גרשום: ״יצאה זו שראויה להיות שדה אחוזה״ – שאילו לא קנאה היתה נופלת לו בירושה.",
+     "en": "Rabbeinu Gershom: \"excluding the one that could be an ancestral field\" – had he not bought it, it would have come to him by inheritance."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26b:7",
+     "quote": "המקדיש שדה מקנה ולא גאלה אינה יוצאה לכהנים ביובל",
+     "he": "רבינו גרשום: המקדיש שדה מקנה ולא גאלה, אינה יוצאה לכהנים ביובל, שהיא אחוזתו של המוכר וחוזרת לו.",
+     "en": "Rabbeinu Gershom: one who consecrated a purchased field and did not redeem it – it does not go out to the kohanim, since it is the seller's ancestral field and returns to him."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:28",
+     "quote": "שָׂדֶה שֶׁאֵינָהּ רְאוּיָה לִהְיוֹת שְׂדֵה אֲחֻזָּה יָצָאת זוֹ שֶׁרְאוּיָה לוֹ לְיוֹרְשָׁהּ",
+     "he": "הרמב״ם פוסק כרבי יהודה ורבי שמעון: מהפסוק יצאה שדה שאינה ראויה להיות אחוזה, והלוקח מאביו – ראויה לו לירשה.",
+     "en": "The Rambam rules as Rabbi Yehuda and Rabbi Shimon: the verse excludes a field that could not be an ancestral field, and a field bought from the father could be inherited by him."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:21",
+     "quote": "אֲבָל אִם הָיָה הַמַּקְדִּישׁ כֹּהֵן אוֹ לֵוִי הֲרֵי זֶה גּוֹאֵל לְעוֹלָם",
+     "he": "הרמב״ם: אם המקדיש כהן או לוי – גואל לעולם.",
+     "en": "The Rambam: if the one who consecrates is a kohen or a Levite, he redeems forever."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Rosh Hashanah 29a:1",
+     "quote": "דההיא דמקדישין איתא בפרק אין מקדישין",
+     "he": "הרשב״א: המשנה ״מקדישין לעולם וגואלין לעולם״ נמצאת בפרק אין מקדישין, והשנייה ״מוכרין לעולם״ בפרק האחרון.",
+     "en": "The Rashba: the mishnah \"consecrate forever and redeem forever\" is in the chapter Ein Makdishin, and the other \"sell forever\" is in the last chapter."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 37:8",
+     "quote": "נדונית כשדה אחוזה",
+     "he": "ערוך השולחן העתיד: הלוקח שדה מאביו והקדישה – נדונית כשדה אחוזה, ואפילו הקדישה ואחר כך מת אביו.",
+     "en": "Arukh HaShulchan HeAtid: one who buys a field from his father and consecrated it – it is judged as an ancestral field, even if he consecrated it and then the father died."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:22:1",
+     "quote": "שדה שאינה ראויה בשעת הקדש להיות שדה אחוזה היום ולמחר",
+     "he": "תורה תמימה: הפסוק מדבר על שדה שאינה ראויה בשעת ההקדש להיות שדה אחוזה היום ולמחר, כגון שלקחה מאחר.",
+     "en": "Torah Temimah: the verse speaks of a field that at the time of consecration is not fit to be an ancestral field, today or tomorrow, such as one bought from another."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on Sefer Hamitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Negative Commandments 91:36",
+     "quote": "שדה מקנה אינה יוצאה לכהנים ביובל שאין אדם מקדיש דבר שאינו שלו",
+     "he": "ביאור על ספר המצוות לרס״ג מביא את המשנה כראיה לעיקרון שאין אדם מקדיש או מוכר יותר ממה שיש לו.",
+     "en": "The commentary on Rasag's Sefer Hamitzvot cites this Mishnah as proof for the principle that one cannot consecrate or sell more than he has."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Behar 3",
+     "quote": "שאין מקדיש אדם דבר שאינו שלו",
+     "he": "משך חכמה מזכיר שבערכין מבואר ששדה מקנה שהקדישה יוצאה ביובל, שאין אדם מקדיש דבר שאינו שלו, ומשתמש בכך לענין שמיטה.",
+     "en": "The Meshekh Chokhmah mentions that Arakhin explains a consecrated purchased field goes out in the Jubilee because a person does not consecrate what is not his, and uses this regarding the Sabbatical year."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 37:8",
+     "quote": "ואין זה שייך לדין דקנין פירות כקנין הגוף דמי",
+     "he": "ערוך השולחן העתיד: אין זה תלוי במחלוקת האם קניין פירות כקניין הגוף, אלא בגזירת התורה.",
+     "en": "Arukh HaShulchan HeAtid: this does not depend on whether a fruit-acquisition is like a body-acquisition; the Torah decreed it."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    19,
+    21
+   ],
+   "he": {
+    "title": "מחלוקת תנאים: קניין פירות כקניין הגוף",
+    "gemara": "הגמרא מציעה שרבי מאיר ורבי יהודה ורבי שמעון נחלקים בשאלה אם קניין פירות כקניין הגוף: לרבי מאיר כן, ולרבי יהודה ורבי שמעון לאו. רב נחמן בר יצחק דוחה: בעלמא לרבי שמעון ורבי יהודה קניין פירות כקניין הגוף, וכאן הפסוק בא לרבות."
+   },
+   "en": {
+    "title": "A dispute of Tannaim: is fruit-acquisition like body-acquisition?",
+    "gemara": "The Gemara suggests that Rabbi Meir and Rabbi Yehuda and Rabbi Shimon differ on whether a fruit-acquisition is like a body-acquisition: for Rabbi Meir it is, for Rabbi Yehuda and Rabbi Shimon it is not. Rav Nachman bar Yitzchak rejects this: generally, for Rabbi Shimon and Rabbi Yehuda a fruit-acquisition is like a body-acquisition, and here the verse comes to include."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:19:1",
+     "quote": "שהיתה קנויה לו לבן בחיי אביו לפירות לאכול הפירות ולא לגופה",
+     "he": "רש״י: לרבי מאיר, בחיי האב היתה קנויה לבן רק לפירות ולא לגוף, ומכל מקום קניין פירות כקניין הגוף.",
+     "en": "Rashi: for Rabbi Meir, in the father's lifetime it was acquired by the son only for fruits and not the body, yet a fruit-acquisition is like a body-acquisition."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:19:2",
+     "quote": "ושדה אחוזה היא והלכך להאי לא איצטריך קרא לרבויי",
+     "he": "רש״י: לרבי יהודה ורבי שמעון, כשמת אביו קודם ההקדש היא שדה אחוזה גמורה, ואין צורך בפסוק לרבות זאת.",
+     "en": "Rashi: for Rabbi Yehuda and Rabbi Shimon, when the father died before the consecration it is a full ancestral field, and no verse is needed to include it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 26b:21:1",
+     "quote": "כקנין הגוף דמי",
+     "he": "רש״י: לפי רב נחמן בר יצחק, ״כקניין הגוף דמי״ – וגם למת אביו ואחר כך הקדישה צריך את הפסוק.",
+     "en": "Rashi: according to Rav Nachman bar Yitzchak, \"like a body-acquisition\" – and for one whose father died and then he consecrated, too, the verse is needed."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26b:8",
+     "quote": "רבי מאיר סבר קנין פירות כקנין הגוף דמי",
+     "he": "רבינו גרשום: רבי מאיר סובר שקניין פירות כקניין הגוף.",
+     "en": "Rabbeinu Gershom: Rabbi Meir holds that a fruit-acquisition is like a body-acquisition."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26b:9",
+     "quote": "דהלוקח שדה מאביו אין לו בחיי אביו אלא הפירות",
+     "he": "רבינו גרשום: הלוקח שדה מאביו אין לו בחיי אביו אלא הפירות, ולרבי מאיר זה כקניין הגוף, ולכן אם הקדישה בחיי האב היא כשדה מקנה.",
+     "en": "Rabbeinu Gershom: one who buys a field from his father has only the fruits in his father's lifetime; for Rabbi Meir this is like body-acquisition, so if he consecrated it in the father's lifetime it is a purchased field."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26b:10",
+     "quote": "הלכך אמרי הרי היא כשדה אחוזה שראויה להיות שדה אחוזה",
+     "he": "רבינו גרשום: רבי יהודה ורבי שמעון סוברים קניין פירות לאו כקניין הגוף, ולכן היא כשדה אחוזה שראויה להיות שדה אחוזה.",
+     "en": "Rabbeinu Gershom: Rabbi Yehuda and Rabbi Shimon hold that a fruit-acquisition is not like a body-acquisition, so it is like an ancestral field that could be an ancestral field."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 26b:11",
+     "quote": "בעלמא בכל דוכתא במי שכתב כל נכסיו לבנו לאחר מותו",
+     "he": "רבינו גרשום: ״בעלמא״ – בכל מקום, כמי שכתב כל נכסיו לבנו לאחר מותו, שניהם אינם יכולים למכור.",
+     "en": "Rabbeinu Gershom: \"generally\" – everywhere, such as one who wrote all his property to his son after his death, neither can sell."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bava Batra 50a:10:1",
+     "quote": "גרס לעולם אימא לך לרבי שמעון כקנין הגוף",
+     "he": "התוספות בבבא בתרא: בערכין גורסים ״לעולם אימא לך לרבי שמעון כקניין הגוף״ ולא ״דכולי עלמא״.",
+     "en": "Tosafot in Bava Batra: in Arakhin the text reads \"in truth, I would say to you, for Rabbi Shimon it is like body-acquisition\" and not \"for everyone\"."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 37:8",
+     "quote": "ואין זה שייך לדין דקנין פירות כקנין הגוף דמי",
+     "he": "ערוך השולחן העתיד: אין הדין תלוי במחלוקת אם קניין פירות כקניין הגוף.",
+     "en": "Arukh HaShulchan HeAtid: this law does not depend on the question of whether fruit-acquisition is like body-acquisition."
+    }
+   ]
+  }
+ ]
+}
