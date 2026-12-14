@@ -1,0 +1,1340 @@
+{
+ "ref": "Arakhin 27",
+ "date": "2026-12-14",
+ "he": {
+  "overview": "דף כ״ז עוסק בהמשך דיני פדיון שדה אחוזה שהוקדשה. בעמוד א׳ מסיימת הגמרא את משנת כהנים ולוים שמקדישין וגואלין לעולם, ואחר כך המשנה ״המקדיש שדהו בשעה שאין היובל״ – הבעלים פותחים ראשונים מפני החומש, ושאלת הכפייה, וחילוקי איסר וביצה. בעמוד ב׳ ההצעות החוזרות וחלוקת ההפסד לפי רב חסדא, החומש בהקדש לעומת מעשר שני, ״אתא גברא בחריקין״, נישום הקדש בשלשה ומחלוקת בית שמאי ובית הלל. הראשונים והאחרונים דנים בטעמי הכפייה, בחישוב ״משלשין ביניהן״ ובהבנת דברי הרמב״ם.",
+  "title": "סיכום — ערכין כ״ז"
+ },
+ "en": {
+  "overview": "Daf 27 continues the laws of redeeming a consecrated ancestral field. On amud a the Gemara concludes the mishna on priests and Levites consecrating and redeeming always, and then the mishna “one who consecrates his field when the Jubilee is not observed” – the owner opens the bidding because of the fifth, the question of compulsion, and the issar-versus-egg distinction. On amud b: repeated bids and Rav Ḥisda’s division of the loss, the fifth in consecrated property versus second tithe, “a man has come in my place,” appraisal by three, and the dispute of Beit Shammai and Beit Hillel. The Rishonim and Acharonim discuss the reasons for compulsion, the calculation of “dividing among them,” and the understanding of the Rambam.",
+  "title": "Summary — Arakhin 27"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "פתח אתה ראשון"
+   ],
+   "he": {
+    "term": "פתח אתה ראשון",
+    "explanation": "הגזבר פונה למקדיש שדה אחוזה בזמן שאין יובל ואומר לו להציע ראשון את מחיר הפדיון. הבעלים מוסיפים חומש, ולכן עדיף שיפתחו הם; אם לא, כופים אותם."
+   },
+   "en": {
+    "term": "“Patach atah rishon” (you open first)",
+    "explanation": "The treasurer tells one who consecrated an ancestral field, when the Jubilee is not observed, to name the redemption price first. The owner adds a fifth, so it is better that he open; if he refuses, he is compelled."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 27a:7:2",
+    "quote": "בכמה אתה רוצה לפדותה ומפני ריוח של הקדש שואלין לו תחלה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 10,
+   "anchors": [
+    "מצות גאולה באדון"
+   ],
+   "he": {
+    "term": "מצות גאולה באדון",
+    "explanation": "הבעלים קודמים לפדות את הקדשם לפני כל אדם. זהו אחד משלושה טעמים שהמשנה מנתה לכך שהבעלים פותחים."
+   },
+   "en": {
+    "term": "Mitzvat ge'ulah ba'adon (redemption begins with the owner)",
+    "explanation": "The owner has precedence in redeeming what he consecrated, before anyone else. It is one of the three reasons the mishna gives for the owner opening the bidding."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 27a:14",
+    "quote": "מצות גאולה באדון קודמת לכל אדם"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 13,
+   "anchors": [
+    "דשוה כסף ככסף"
+   ],
+   "he": {
+    "term": "שוה כסף ככסף",
+    "explanation": "דבר ששווה כסף נחשב כמו כסף לצורך פדיון הקדש. כאן המחלוקת היא אם אפשר לפדות בדבר שאין בחומשו שוה פרוטה."
+   },
+   "en": {
+    "term": "Shaveh kesef ke'kesef (money’s worth as money)",
+    "explanation": "An item worth money is treated as money for redeeming consecrated property. Here the dispute is whether one may redeem with an item whose fifth is not worth a peruta."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 27a:15",
+    "quote": "בכל דוכתא דשוה כסף ככסף חוץ ממעשר שני"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 15,
+   "anchors": [
+    "ממשכנין מנכסיו עד עשר"
+   ],
+   "he": {
+    "term": "ממשכנין מנכסיו",
+    "explanation": "כשמציע חוזר בו, ממשכנים אותו בנכסיו בשיעור ההפסד שנגרם להקדש. הטעם: ״אמירתו לגבוה כמסירתו להדיוט״."
+   },
+   "en": {
+    "term": "Memashkenin minkhasav (collecting from his property)",
+    "explanation": "When a bidder withdraws, the treasurer collects from his property the amount of loss caused to the treasury. The reason: “a statement to the Most High is like a transfer to a layman.”"
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 27a:20",
+    "quote": "ממשכנין אותו כשיעור אותו תוספת שהוסיף"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 13,
+   "anchors": [
+    "אתא גברא בחריקין"
+   ],
+   "he": {
+    "term": "אתא גברא בחריקין",
+    "explanation": "טענת הבעלים שכבר בא אדם אחר במקומם ונותן כמוהם, ואין הקדש מפסיד – ולכן אין לכפות אותם להוסיף."
+   },
+   "en": {
+    "term": "“Ata gavra bachrikin” (a man has come in my place)",
+    "explanation": "The owners’ claim that another man has already come in their place offering the same, so that the treasury loses nothing – hence they should not be compelled to add."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 27b:13:1",
+    "quote": "במקומינו שרוצה ליתן כמותינו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 5,
+   "anchors": [
+    "משלשין ביניהן"
+   ],
+   "he": {
+    "term": "משלשין ביניהן",
+    "explanation": "כשכמה מציעים חזרו בהם יחד, מחלקים את הפסד ההקדש ביניהם: בעל החמישים נושא את חלקו ושותף בחלק של בעל הארבעים, שהרי ארבעים בכלל חמישים."
+   },
+   "en": {
+    "term": "Meshalshin beineihen (dividing among them)",
+    "explanation": "When several bidders withdraw together, the treasury’s loss is divided among them: the fifty bidder bears his own part and shares in the forty bidder’s, since forty is included in fifty."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 27b:4:1",
+    "quote": "דבן נ' יתן ט\"ו ובן מ' יתן ה'"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 15,
+   "anchors": [
+    "שלא נישום הקדש בשלשה"
+   ],
+   "he": {
+    "term": "נישום הקדש בשלשה",
+    "explanation": "אם שלשה שמאים קבעו ששווי הקדש כהצעת הזר, אין חוששים להפסד – ואז גם על עילוי הזר מוסיפים חומש, לדברי רב חסדא."
+   },
+   "en": {
+    "term": "Nishom hekdesh bishlosha (appraised by three)",
+    "explanation": "If three appraisers fixed the consecrated item’s worth at the other bidder’s offer, then, per Rav Ḥisda, the owners also add a fifth on that other bidder’s increase."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 27b:26",
+    "quote": "אלא שלא נישום הקדש בג' בני אדם"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 21,
+   "anchors": [
+    "ודינר מאי עבידתיה"
+   ],
+   "he": {
+    "term": "ודינר",
+    "explanation": "התוספת של דינר שהבעלים נותנים מעבר לשלושים; לרב ששת היא חלק מהחשבון שהבעלים מוכנים לשלם מראש."
+   },
+   "en": {
+    "term": "“Vedinar” (and the dinar)",
+    "explanation": "The extra dinar the owners give beyond thirty-one sela; per Rav Sheshet it is part of the calculation the owners were willing from the outset to pay."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 27b:21:3",
+    "quote": "על עילויו של זה לשלשים ואחד ודינר"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    5
+   ],
+   "he": {
+    "title": "כהנים ולוים מקדישין וגואלין לעולם",
+    "gemara": "הגמרא מסיימת את הדרשה על ״משדה אחוזתו״: המילה ״מ״ מוציאה את השדה שראויה להיות אחוזה. אחר כך היא שואלת על משנת כהנים ולוים: ״גואלין״ לעולם מחדש, אבל ״מקדישין״ – מה חידוש יש בכך, והרי גם ישראל מקדיש? ההצעה ששנת היובל עצמה מכוונת עולה יפה לשמואל אך לא לרב, והגמרא משיבה שהמשנה שנתה כך מפני סגנון הרישא (״איידי דתנא רישא״).",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Priests and Levites may always consecrate and redeem",
+    "gemara": "The Gemara completes the derivation on “of his ancestral field”: the extra word excludes a field that was due to become ancestral. It then asks about the mishna on priests and Levites: “redeem” always is a novelty, but “consecrate” – an Israelite may consecrate too. Saying it means the Jubilee year itself works for Shmuel but not for Rav, and the Gemara answers that the mishna worded it so because of the wording of the first mishna (“since the tanna taught in the beginning”).",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:1",
+     "quote": "דיצאת זו שראויה להיות שדה אחוזה",
+     "he": "רבינו גרשום מסביר שהדרשה מוציאה את השדה שראויה להיות שדה אחוזה.",
+     "en": "Rabbeinu Gershom explains that the derivation excludes the field that was fit to become an ancestral field."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27a:1:3",
+     "quote": "שבשעת הקדש היתה ראויה להיות שדה אחוזה",
+     "he": "רש״י: ״יצתה זו״ – השדה שבשעת ההקדש היתה ראויה להיות שדה אחוזה.",
+     "en": "Rashi: “this one is excluded” is the field that, at the time of consecration, was fit to be an ancestral field."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27a:3:1",
+     "quote": "גבי ישראל לא קדשה אצטריך לאשמועי' דגבי כהנים קדשה",
+     "he": "רש״י: לשמואל, שגבי ישראל בשנת היובל אינה קדושה, צריך להשמיענו שגבי כהנים היא קדושה.",
+     "en": "Rashi: according to Shmuel, who holds that an Israelite’s field is not consecrated in the Jubilee year, the mishna needs to teach that for priests it is consecrated."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27a:4:1",
+     "quote": "ישראל תנא סיפא גבי לוים",
+     "he": "רש״י: מפני שבתחילה שנה גבי ישראל, שנה גם בסוף גבי הלוים.",
+     "en": "Rashi: because the first mishna taught it regarding Israelites, the tanna taught the latter regarding Levites as well."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:3",
+     "quote": "איידי דתנא רישא דמתניתין אין מקדישין לפני יובל",
+     "he": "רבינו גרשום: מפני שבראש המשנה שנה ״אין מקדישין לפני יובל״, שנה בסוף ״בין לפני יובל וכו׳״.",
+     "en": "Rabbeinu Gershom: since the opening mishna taught “they may not consecrate before the Jubilee,” the tanna taught at the end “both before the Jubilee…”."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Rosh Hashanah 29a:13:1",
+     "quote": "שאין יובל מפקיע מיד המקדיש אם לוי הוא כדרך שמפקיע מיד ישראל",
+     "he": "רש״י בראש השנה: ״ליתנהו במצות יובל״ נאמר על מי שהקדיש ולא גאלה – שהיובל אינו מפקיע מיד הלוי המקדיש כדרך שמפקיע מיד ישראל.",
+     "en": "Rashi in Rosh Hashanah: “they are not subject to the Jubilee” refers to one who consecrated and did not redeem; the Jubilee does not remove it from a Levite consecrator as it does from an Israelite."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Rosh Hashanah 29a:13:1",
+     "quote": "ועוד שמשנה ראשונה הוה ליה לאיתויי דההיא דמקדישין לעולם",
+     "he": "תוספות בראש השנה מקשים על הפירוש הזה שהיה לו להביא את המשנה הראשונה – ״מקדישין לעולם״ שבפרק ״אין מקדישין״.",
+     "en": "Tosafot in Rosh Hashanah object to that explanation: it should have cited the first mishna, “they may always consecrate,” in the chapter “Ein Makdishin.”"
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 27a:1",
+     "quote": "גמרא תנא סיפא נמי בין לפני היובל בין לאחר היובל",
+     "he": "הרש״ש מציע לתקן את נוסח הגמרא: ״תנא סיפא נמי בין לפני היובל בין לאחר היובל״.",
+     "en": "The Rashash proposes correcting the text of the Gemara to read “the tanna also taught in the latter, both before and after the Jubilee.”"
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    7,
+    11
+   ],
+   "he": {
+    "title": "״פתח אתה ראשון״ – הבעלים פותחים בהצעה",
+    "gemara": "המשנה: המקדיש שדהו בשעה שאין היובל נוהג, אומרים לו ״פתח אתה ראשון״, כי הבעלים נותנים חומש. הגמרא שואלת: ״אומרים״ – והרי שנינו בברייתא ״כופין״; ותירוצה: ״אומרים״ פירושו כופין, או שבתחילה אומרים ואם לא – כופין. עוד שואלת: למה נימוק החומש, והרי יש ״איידי דחביבה עליה״ ו״מצות גאולה באדון״? ומשיבה: ״חדא ועוד קאמר״ – המשנה מנתה שלושה טעמים.",
+    "halakha": "לפי הרמב״ם, כשמצות היובל נוהגת אין כופין את הבעלים לפדות; ובזמן שבטלו היובלות כופין את האדון לפתוח תחילה."
+   },
+   "en": {
+    "title": "“You open the bidding first” – the owner bids first",
+    "gemara": "The mishna: when one consecrates his field at a time the Jubilee is not observed, the treasurer says “you open first,” since the owner adds a fifth. The Gemara asks: “says” – yet a baraita says “they compel”; it answers that “says” means compels, or that initially they say and if he does not comply they compel. It also asks why the reason given is the fifth, when there is “since it is dear to him” and “the mitzva of redemption begins with the owner”; it answers that the tanna states “one reason and another” – three reasons in all.",
+    "halakha": "According to the Rambam, while the Jubilee is observed the owner is not compelled to redeem; once the Jubilees have ceased, the owner is compelled to open the bidding."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27a:7:2",
+     "quote": "בכמה אתה רוצה לפדותה ומפני ריוח של הקדש שואלין לו תחלה",
+     "he": "רש״י: שואלים אותו תחילה בכמה הוא רוצה לפדותה, מפני רווחו של הקדש.",
+     "en": "Rashi: they ask him first how much he wants to redeem it for, for the benefit of the Temple treasury."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27a:7:3",
+     "quote": "אין צריך לשואלו בכמה תפדנה שהרי דמיה קצובין",
+     "he": "רש״י: בזמן שהיובל נוהג אין צריך לשאול אותו, שהרי דמיה קצובים – בית כור בחמישים סלע.",
+     "en": "Rashi: when the Jubilee is observed there is no need to ask him, since its price is fixed – fifty sela per beit kor."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 27a:7:1",
+     "quote": "בזמן שאין היובל נוהג דאז הוא נפדה בשוייו ויש בו ריוח להקדש",
+     "he": "תוספות: בזמן שאין היובל נוהג השדה נפדית בשוויה, ויש בכך רווח להקדש לפתוח תחילה בבעלים.",
+     "en": "Tosafot: when the Jubilee is not observed the field is redeemed at its value, and there is a gain for the Temple treasury in opening with the owner."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 27a:9:1",
+     "quote": "דיכול לבא לידי תקלה אם יהנו העולם ממנה",
+     "he": "תוספות מקשים מדוע כאן צריך כפייה יותר מהדינים שבסוף בכורות, ומתרצים: כאן יכול לבוא לידי תקלה אם יהנו העולם מההקדש.",
+     "en": "Tosafot ask why compulsion is needed here more than in the other rulings at the end of the first chapter of Bekhorot, and answer: here a mishap could result if people were to benefit from the consecrated field."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:13",
+     "quote": "לפי שהוא מכירה יותר מאחר",
+     "he": "רבינו גרשום: ״חביבה עליה״ – הוא מכיר אותה יותר מאחר ולכן יוסיף בפדיונה.",
+     "en": "Rabbeinu Gershom: “dear to him” – he knows it better than another, and so will add to its redemption price."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:14",
+     "quote": "מצות גאולה באדון קודמת לכל אדם",
+     "he": "רבינו גרשום מציין למשנה בפרק ראשון של בכורות: מצות גאולה באדון קודמת לכל אדם.",
+     "en": "Rabbeinu Gershom cites the mishna in the first chapter of Bekhorot: the mitzva of redemption by the owner takes precedence over anyone else."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27a:11:2",
+     "quote": "דכתיב ואם לא יגאל ונמכר בערכך אלמא מצות גאולה קודמת למכירה",
+     "he": "רש״י: מקור ״מצות גאולה באדון״ הוא הפסוק ״ואם לא יגאל ונמכר בערכך״ – הגאולה קודמת למכירה.",
+     "en": "Rashi: the source of “redemption begins with the owner” is the verse “and if it is not redeemed, then it shall be sold according to your valuation” – redemption precedes sale."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bekhorot 13a:7:1",
+     "quote": "מפ' טעם אחר דבעלים קודמין לפי שמוסיפין חומש",
+     "he": "תוספות בבכורות: בערכין מפורש טעם אחר לכך שהבעלים קודמים – מפני שמוסיפים חומש, ושם מקשים על כך ומתרצים.",
+     "en": "Tosafot in Bekhorot: in Arakhin another reason is given for the owner taking precedence – that they add a fifth – and the Gemara there objects and answers."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 5:1",
+     "quote": "כופין את האדון לפתוח בה תחלה",
+     "he": "הרמב״ם: המקדיש שדה אחוזתו מצוה עליו לפדותה, ואם לא רצה אין כופין אותו; ובזמן שבטלו היובלות כופין את האדון לפתוח בה תחילה, והיא נפדית בשוויה.",
+     "en": "The Rambam: one who consecrates his ancestral field is commanded to redeem it, and if he does not wish to, he is not compelled; but when the Jubilees have ceased, the owner is compelled to open the bidding, and it is redeemed at its value."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 5:1:1",
+     "quote": "וי\"ל דטעמא דמצות גאולה באדון בזמן שאין היובל נוהג מספיק לכפיה",
+     "he": "הלחם משנה מיישב את הרמב״ם: בזמן שאין יובל נוהג הטעם ״מצות גאולה באדון״ מספיק לכפייה, כי סופה להיפדות.",
+     "en": "The Lechem Mishneh defends the Rambam: when the Jubilee is not observed the reason “redemption begins with the owner” suffices for compulsion, since it will in any case be redeemed."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 22:3:1",
+     "quote": "ועיין בערכין כ\"ז דעל מצות גאולה באדון דמבואר במשנה כופין ע\"ז",
+     "he": "המנחת חינוך מעיר שבערכין כ״ז נאמר כופין על ״מצות גאולה באדון״, ומציין שהתוספות שם מבארים שאין כופין בשאר הדינים שבמשנה בבכורות, והדברים צריכים ביאור.",
+     "en": "The Minchat Chinukh notes that in Arakhin 27 they compel regarding “redemption by the owner,” and that Tosafot there explain that they do not compel in the other rulings of the Bekhorot mishna; this needs clarification."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 27a:3",
+     "quote": "בשלמא לטעמא דמתניתין איכא רווחא דהקדש",
+     "he": "הרש״ש מבחין: לטעם המשנה (חומש) יש רווח להקדש, שהבעלים יכולים להיכפות; בטעם ״חביבה עליה״ אין זה כך.",
+     "en": "The Rashash distinguishes: on the mishna’s reason (the fifth) there is a gain for the treasury, but on the reason “dear to him” there is not."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 27a:4",
+     "quote": "דלמא מתניתין טעמא דקרא קמפרש",
+     "he": "הרש״ש מקשה: אולי המשנה מפרשת טעם המקרא, ואז תלוי הדבר בשאלה אם דורשים טעמא דקרא.",
+     "en": "The Rashash asks: perhaps the mishna is explaining the reason of the verse, which would depend on whether the reason of a verse is expounded."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:27:6",
+     "quote": "והנה הדין כן גם בשדה אחוזה, כמבואר בערכין כ\"ז א'",
+     "he": "התורה תמימה: הדין ״מצות גאולה באדון״ נאמר בבהמה טמאה, אך הוא נוהג גם בשדה אחוזה כמבואר בערכין כ״ז א׳.",
+     "en": "Torah Temimah: the rule “redemption begins with the owner” is stated for an unclean animal, but applies also to an ancestral field, as explained in Arakhin 27a."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    12,
+    14
+   ],
+   "he": {
+    "title": "איסר או ביצה – שוה כסף ככסף ופדיון בחומש",
+    "gemara": "המשנה מביאה מעשה: הבעלים אמר ״באיסר״, ורבי יוסי אומר שאמר ״בביצה״, וההקדש נפדה בכסף ובשוה כסף. הגמרא מציעה שהם חולקים אם שוה כסף ככסף, אך דוחה – הרי קיימא לן ששוה כסף ככסף – ומסיקה שהמחלוקת היא אם פודים בדבר שאין בחומשו שוה פרוטה: לתנא קמא רק איסר, ולרבי יוסי אף ביצה. סיום המשנה ״נמצא מפסיד איסר״ סתמא כרבנן.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "An issar or an egg – money’s worth and the fifth",
+    "gemara": "The mishna tells of an incident: the owner said “for an issar,” while Rabbi Yosei says he said “for an egg,” since consecrated property is redeemed with money or its equivalent. The Gemara suggests they dispute whether money’s worth is like money, but rejects this – we hold that it is – and concludes that they dispute whether one may redeem with something whose fifth is not worth a peruta: the first tanna, only an issar; Rabbi Yosei, even an egg. The unattributed ending “he loses an issar” follows the Rabbis.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:8",
+     "quote": "דהקדש נפדה בכסף ובשוה כסף",
+     "he": "רבינו גרשום: מכאן למדים שהקדש אינו כמעשר שני – הקדש נפדה בכסף ובשוה כסף.",
+     "en": "Rabbeinu Gershom: from here you learn that consecrated property is unlike second tithe – it is redeemed with money or its equivalent."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:15",
+     "quote": "והא קי\"ל בכל דוכתא דשוה כסף ככסף חוץ ממעשר שני",
+     "he": "רבינו גרשום: קיימא לן בכל מקום ששוה כסף ככסף, חוץ ממעשר שני.",
+     "en": "Rabbeinu Gershom: we hold everywhere that money’s worth is like money, except for second tithe."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:16",
+     "quote": "אע\"ג דאין בחומשה שוה פרוטה",
+     "he": "רבינו גרשום: לרבי יוסי פודים אף בביצה, אף שאין בחומשה שווה פרוטה.",
+     "en": "Rabbeinu Gershom: according to Rabbi Yosei one redeems even with an egg, though its fifth is not worth a peruta."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:17",
+     "quote": "סתמא כרבנן דאמרי בחומשה בעינן פרוטה",
+     "he": "רבינו גרשום: הסתם הוא כרבנן, שאומרים שבחומשו צריך שווה פרוטה.",
+     "en": "Rabbeinu Gershom: the unattributed statement follows the Rabbis, who require that its fifth be worth a peruta."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27a:13:1",
+     "quote": "ישיב לרבות שוה כסף אפי' סובין",
+     "he": "רש״י מקור שוה כסף ככסף: ״ישיב לרבות שוה כסף אפילו סובין״, כאמור בבבא קמא.",
+     "en": "Rashi’s source that money’s worth is like money: “‘he shall pay’ – to include money’s worth, even bran,” as stated in Bava Kamma."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27a:14:1",
+     "quote": "רבנן היא ולא רבי יוסי",
+     "he": "רש״י: הסתם ״מפסיד איסר״ ולא ״ביצה״ – רבנן היא ולא רבי יוסי.",
+     "en": "Rashi: the unattributed “he loses an issar,” not “an egg,” is the Rabbis and not Rabbi Yosei."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 27a:13:1",
+     "quote": "ונראה דכביצה היינו שוה פרוטה",
+     "he": "תוספות: במסכת בבא מציעא יש מחלוקת בעניין זה, ונראה ש״כביצה״ משמעו שווה פרוטה.",
+     "en": "Tosafot: there is a dispute on this in Bava Metzia, and it seems that “like an egg” means worth a peruta."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Kiddushin 2a:1:3",
+     "quote": "מנלן דשווה כסף ככסף",
+     "he": "תוספות בקידושין מקשים בעקבות הדין שבמשנה כאן: גבי ערכין, מנין לנו ששוה כסף ככסף – ומתרצים בגזירה שווה מעבד עברי.",
+     "en": "Tosafot in Kiddushin ask, following the mishna here: regarding Arakhin, how do we know that money’s worth is like money – and answer with a derivation from the Hebrew slave."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 7:1",
+     "quote": "אחד הכסף ואחד שאר המטלטלין ששוין כסף",
+     "he": "הרמב״ם: פודים הקדשות בכסף או בשאר מטלטלין ששווים כסף, אפילו סובין – אך לא בקרקע, עבדים ושטרות.",
+     "en": "The Rambam: consecrated items are redeemed with money or other movables worth money, even bran – but not with land, slaves or documents."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 7:1:1",
+     "quote": "ע' ערכין דף כ\"ז ע\"א",
+     "he": "הצפנת פענח, על דברי הרמב״ם בפדיון הקדש בשווה כסף, מפנה לערכין כ״ז ע״א.",
+     "en": "The Tzafnat Pa'neach, on the Rambam’s ruling on redeeming consecrated items with money’s worth, refers to Arakhin 27a."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 27a:2",
+     "quote": "כ\"ה הגי' במשניות והיא נכונה יותר",
+     "he": "הרש״ש: בנוסח המשנה ״אמר לו הגיעתך״ – כך הגרסה במשניות והיא נכונה יותר.",
+     "en": "The Rashash: the reading “he said to him: it has reached you” is the text in the Mishnayot editions and is more correct."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    15,
+    17
+   ],
+   "he": {
+    "title": "הצעות רבות וחזרה: ממשכנין מנכסיו עד עשר",
+    "gemara": "המשנה: אם הציעו עשר, עשרים, שלשים, ארבעים וחמשים, וחזר בו בעל החמישים – ממשכנין מנכסיו עד עשר והשדה לבעל הארבעים, וכן הלאה; אם חזר בעל העשר – מוכרין בשוויה ונפרעין ממנו את המותר. הבעלים והזר באותה הצעה – הבעלים קודמין מפני החומש.",
+    "halakha": "לפי הרמב״ם, כשחזר בו בעל החמישים לבדו ממשכנין מנכסיו עשר."
+   },
+   "en": {
+    "title": "Many bids and withdrawal: the treasurer collects up to ten",
+    "gemara": "The mishna: if bids of ten, twenty, thirty, forty and fifty were made and the fifty bidder withdrew, they collect from his property up to ten and the field goes to the forty bidder, and so on; if the ten bidder withdrew, they sell it at its value and collect the remainder from him. If the owner and another bid the same, the owner takes precedence because of the fifth.",
+    "halakha": "According to the Rambam, when the fifty bidder alone withdraws, they collect ten from his property."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:18",
+     "quote": "כשומה של תורה דכתיב בחמשים שקל כסף",
+     "he": "רבינו גרשום: ״בחמשים״ – כשומה של תורה, שנאמר ״חמשים שקל כסף״.",
+     "en": "Rabbeinu Gershom: “for fifty” – like the Torah’s valuation, as it says “fifty shekels of silver.”"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:20",
+     "quote": "ממשכנין אותו כשיעור אותו תוספת שהוסיף",
+     "he": "רבינו גרשום: ממשכנים אותו כשיעור התוספת שהוסיף, משום ״אמירתו לגבוה כמסירתו להדיוט״.",
+     "en": "Rabbeinu Gershom: they collect from him the amount of the addition he made, because “a statement to the Most High is like a transfer to a layman.”"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27a:21",
+     "quote": "עד שיהא להקדש בה עשר סלעים",
+     "he": "רבינו גרשום: אם בעל העשר חזר ואין מי שיקנה בעשר, נפרעים ממנו עד שיהיו להקדש עשר סלעים.",
+     "en": "Rabbeinu Gershom: if the ten bidder withdrew and no one will buy at ten, they collect from him until the treasury has ten sela."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27a:15:1",
+     "quote": "נמצא ביד גזבר עשרים וכן שלשים יתן שלשים הרי חמשים",
+     "he": "רש״י מחשב: בעל החמישים משלם עשר, וכך נמצאים ביד הגזבר חמישים.",
+     "en": "Rashi calculates: the fifty bidder pays ten, so that the treasurer ends up with fifty."
+    },
+    {
+     "who": {
+      "he": "ר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Kiddushin 11b:12",
+     "quote": "ושייך ביה אמירתו לגבוה כמסירתו להדיוט",
+     "he": "הר״ן בקידושין מיישב: הדין ״ממשכנין מנכסיו״ הוא משום שיש רווח להקדש, וכן שייך בו ״אמירתו לגבוה כמסירתו להדיוט״.",
+     "en": "The Ran in Kiddushin explains: the rule “they collect from his property” applies because there is a gain for the treasury, and so “a statement to the Most High is like a transfer to a layman” applies."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Kiddushin 28b:1",
+     "quote": "אלמא קנה הקדש ואינו יכול לחזור בו שאמירה לגבוה כמסירתו להדיוט",
+     "he": "הרמב״ן בקידושין מביא ממשנתנו שהקדש קנה ואינו יכול לחזור בו, שאמירה לגבוה כמסירתו להדיוט.",
+     "en": "The Ramban in Kiddushin brings from our mishna that the treasury has acquired and the bidder cannot retract, since a statement to the Most High is like a transfer to a layman."
+    },
+    {
+     "who": {
+      "he": "מגיד משנה",
+      "en": "Maggid Mishneh"
+     },
+     "ref": "Maggid Mishneh on Mishneh Torah, Sales 9:1:1",
+     "quote": "היו מוכרים אותה בשוויה ונפרעין משל האומר בה עשר את המותר",
+     "he": "המגיד משנה: במשנה בערכין, אף שלא נתן מעות ולא החזיק, מוכרים בשוויה ונפרעים מבעל העשר את המותר.",
+     "en": "The Maggid Mishneh: in the mishna in Arakhin, even though he gave no money and took no possession, they sell it at its value and collect the remainder from the ten bidder."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 8:3",
+     "quote": "חזר בו של חמשים לבדו ממשכנין מנכסיו עשר",
+     "he": "הרמב״ם: כשחזר בו של חמישים לבדו ממשכנים מנכסיו עשר, ונותנים את ההקדשות לבעל הארבעים.",
+     "en": "The Rambam: when the fifty bidder withdraws alone, they collect ten from his property and give the item to the forty bidder."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ביאור הגר״א",
+      "en": "Beur HaGra"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Yoreh De'ah 258:33",
+     "quote": "אלא בדאיכא רווחא להקדש",
+     "he": "ביאור הגר״א מביא את הר״ן: ״אמירתו לגבוה״ נאמרת רק כשיש רווח להקדש, כמו בערכין כ״ז.",
+     "en": "The Beur HaGra brings the Ran: “a statement to the Most High” applies only where the treasury stands to gain, as in Arakhin 27."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:12:2",
+     "quote": "ואם חזר בו האחרון צריך להשלים",
+     "he": "התורה תמימה: מ״כערכך הכהן כן יהיה״ למדים שאם חזר בו האחרון צריך להשלים.",
+     "en": "Torah Temimah: from “as the priest values it, so it shall be” we learn that if the last bidder withdraws he must make up the difference."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 27a:1",
+     "quote": "גמ' חזר בו של עשר מוכרין אותה בשווי' כצ\"ל",
+     "he": "הגהות יעב״ץ מתקן את הנוסח: ״חזר בו של עשר מוכרין אותה בשוויה״.",
+     "en": "The Haggahot Ya'avetz corrects the text: “if the ten bidder withdrew, they sell it at its value.”"
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    1,
+    3
+   ],
+   "he": {
+    "title": "הבעלים מול הצעה גבוהה: אין מוסיפין חומש על עילוי",
+    "gemara": "אם הבעלים אמרו עשרים והזר עשרים ואחד – הבעלים נותנים עשרים ושש: עשרים, חומש מהעשרים, וסלע התוספת; וכן עד עשרים וחמש שאז נותנים שלושים, כי ״אין מוסיפין חומש על עילויו של זה״. אם הזר אמר עשרים ושש – הבעלים קודמים רק אם רצו ליתן שלושים ואחד ודינר, ואם לאו אומר לזר ״הגעתיך״.",
+    "halakha": "הרמב״ם: הבעלים קודמים לכל אדם מפני החומש, ואין מוסיפין חומש אלא על מה שנתנו הם תחילה."
+   },
+   "en": {
+    "title": "The owner against a higher bid: no fifth on another’s increase",
+    "gemara": "If the owner said twenty and another said twenty-one, the owner pays twenty-six: twenty, a fifth of the twenty, and the sela of increase; and so on up to twenty-five, when he pays thirty, since “one adds no fifth to the other’s increase.” If the other said twenty-six, the owner takes precedence only if he is willing to pay thirty-one and a dinar; otherwise the treasurer says to the other, “it has reached you.”",
+    "halakha": "The Rambam: the owner takes precedence over anyone because of the fifth, and adds a fifth only to what he himself gave at first."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:1:2",
+     "quote": "ובעלים יתנו על כרחן אותו סלע שהוסיף זה על הקרן",
+     "he": "רש״י: הבעלים נותנים על כרחם את הסלע שהוסיף הזר על הקרן, אך על אותו סלע אין מוסיפין חומש.",
+     "en": "Rashi: the owners must give the sela the other added to the principal, but add no fifth on that sela."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:12",
+     "quote": "אבל אין מוסיפין הבעלים חומש על אותו עילוי",
+     "he": "רבינו גרשום: הבעלים כופים לפדות ויתנו את תוספת הזר, אך אין מוסיפין חומש על העילוי.",
+     "en": "Rabbeinu Gershom: the owners are compelled to redeem and give the other’s increase, but add no fifth on that increase."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Bava Metzia 54a:2:1",
+     "quote": "הרי בא אחר תחתינו שחפץ ליתן כמה שעולה קרן וחומש שאמרתי",
+     "he": "רש״י בבבא מציעא מסביר את שאלת הגמרא ״אתא גברא בחריקאי״: הרי בא אחר תחתינו שחפץ ליתן כפי הקרן והחומש.",
+     "en": "Rashi in Bava Metzia explains the Gemara’s question “a man has come in my place”: another has come in our stead who wishes to give the amount of the principal and fifth."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Bava Metzia 53b:11:3",
+     "quote": "גבי מקדיש ופודה הקדשו תנן לה במסכת ערכין",
+     "he": "רש״י בבבא מציעא: המשנה ״הבעלים אומרים בעשרים״ שנויה בערכין לגבי מקדיש שפודה הקדשו.",
+     "en": "Rashi in Bava Metzia: the mishna “the owners say twenty” is taught in Arakhin regarding one who consecrated and redeems his item."
+    },
+    {
+     "who": {
+      "he": "מאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Bava Metzia 53b:11",
+     "quote": "ר\"ל כבר בא זה במקומו ליתן בקרן מה שהתניתי ליתן בין קרן וחומש",
+     "he": "המאירי: כשהזר אמר עשרים וחמש אין כופים את הבעלים, שהרי יכול לומר ״אתא גברא בחריקאי״ – בא זה במקומי ליתן בקרן מה שהתניתי ליתן בין קרן וחומש.",
+     "en": "The Meiri: when the other said twenty-five, the owner is not compelled, since he can say “a man has come in my place” – this one will give as principal what I committed to give as principal and fifth."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 8:5",
+     "quote": "הבעלים קודמין לכל אדם מפני שהן מוסיפין חמש",
+     "he": "הרמב״ם: הבעלים קודמים לכל אדם מפני שמוסיפים חומש, ואין מוסיפים חומש על עילוין של שאר הפודים אלא על מה שנתנו תחילה.",
+     "en": "The Rambam: the owners precede everyone because they add a fifth, and they add no fifth on other bidders’ increases, only on what they gave first."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 27:14:4",
+     "quote": "ולכך כופין את הבעלים ליתן כ\"ו שלא יפסיד את הקרן",
+     "he": "אדרת אליהו: כשהבעלים אמרו עשרים והזר עשרים ואחד, כופין את הבעלים ליתן עשרים ושש כדי שלא יפסיד ההקדש את הקרן.",
+     "en": "Aderet Eliyahu: when the owners said twenty and another twenty-one, the owners are compelled to give twenty-six so the treasury does not lose the principal."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 86:1",
+     "quote": "כופין את הבעלים להוסיף דינר זה",
+     "he": "המלבי״ם: כופים את הבעלים להוסיף את הדינר, אך על דינר זה אין צורך להוסיף חומש, ולכן נאמר ״כן יקום״.",
+     "en": "The Malbim: the owners are compelled to add that dinar, but no fifth is added on it – hence “so shall it stand.”"
+    },
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 8:5:1",
+     "quote": "הרבה יש לתמוה לפירוש רבינו ז\"ל",
+     "he": "הלחם משנה מקשה על פירוש הרמב״ם בדין ״אם הוסיפו הבעלים״ ומונה כמה קושיות.",
+     "en": "The Lechem Mishneh raises difficulties with the Rambam’s explanation of the case “if the owners added,” and lists several."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 27a:7",
+     "quote": "אם ירצו הבעלים לתת לגיזבר החומש לבד",
+     "he": "הרש״ש כותב שאם הבעלים רוצים לתת לגזבר את החומש בלבד, הרשות בידם והשדה נשארת אצל האחר.",
+     "en": "The Rashash writes that if the owners wish to give the treasurer only the fifth, they may, and the field stays with the other."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    4,
+    10
+   ],
+   "he": {
+    "title": "רב חסדא: ״משלשין ביניהן״ כשחזרו כולם",
+    "gemara": "רב חסדא: הדין ״ממשכנין עד עשר״ נאמר רק כשבעל הארבעים עומד במקומו; אם אין בעל ארבעים עומד – משלשין ביניהן. הגמרא מקשה ממשנתנו ומתרצת: המשנה עוסקת כשאין בעל החמישים וכו'. לבסוף רב חסדא מחלק: כאן – חזרו בבת אחת, כאן – בזה אחר זה, וכן שנויה ברייתא: חזרו כולן כאחד משלשין.",
+    "halakha": "הרמב״ם: חזרו זה אחר זה – כפי המשנה; חזרו כולם כאחד – משלשין ביניהם בשווה."
+   },
+   "en": {
+    "title": "Rav Ḥisda: dividing the loss when all withdraw",
+    "gemara": "Rav Ḥisda: the rule “collect up to ten” applies only when the forty bidder stands in place; if he does not, they divide among them. The Gemara objects from our mishna and first answers that the mishna speaks where there is no fifty bidder, etc. Finally Rav Ḥisda distinguishes: here they withdrew simultaneously, there one after another, and a baraita teaches: if all withdrew together they divide.",
+    "halakha": "The Rambam: when they withdrew one after another – as in the mishna; when all withdrew together – they divide among themselves equally."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:1",
+     "quote": "דבן ארבעים עומד במקומו שאינו משלשין ביניהם",
+     "he": "רבינו גרשום: כשבעל הארבעים עומד במקומו אין משלשין, כי עכשיו נפחתו להקדש עשר שקלים.",
+     "en": "Rabbeinu Gershom: when the forty bidder stands in his place they do not divide, since the treasury now lacks only ten shekels."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:2",
+     "quote": "זה הפיחות שיתן בן חמשים ט\"ו שקל ובן מ' יתן ה' שקל",
+     "he": "רבינו גרשום: בן החמישים משלם חמישה עשר שקל ובן הארבעים חמישה שקל.",
+     "en": "Rabbeinu Gershom: the fifty bidder pays fifteen shekels and the forty bidder five."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:3",
+     "quote": "יאמר בן מ' לבן נ' את נמי שייך בהדיה",
+     "he": "רבינו גרשום: בן הארבעים אומר לבן החמישים: אתה שותף גם בעשר שלי, שהרי ארבעים בכלל החמישים.",
+     "en": "Rabbeinu Gershom: the forty bidder tells the fifty bidder: you share in my ten as well, since forty is included in fifty."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:9",
+     "quote": "אבל חזרו בזה אחר זה נפרעין מכל אחד תוספתו",
+     "he": "רבינו גרשום: כשחזרו כולם בבת אחת משלשין, וכשחזרו בזה אחר זה נפרעים מכל אחד תוספתו.",
+     "en": "Rabbeinu Gershom: when all withdrew at once they divide; when one after another, each is collected his own increase."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:4:1",
+     "quote": "דבן נ' יתן ט\"ו ובן מ' יתן ה'",
+     "he": "רש״י: בעל החמישים נותן חמישה עשר ובעל הארבעים חמישה.",
+     "en": "Rashi: the fifty bidder gives fifteen and the forty bidder five."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:6:1",
+     "quote": "שלא אמר אדם יותר על מ'",
+     "he": "רש״י: ״דליכא בר נ׳״ – שלא אמר אדם יותר מארבעים.",
+     "en": "Rashi: “there is no fifty bidder” – that no one bid more than forty."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:9:1",
+     "quote": "כדרב חסדא ומתני' כגון שחזרו בהן בזה אחר זה",
+     "he": "רש״י: הברייתא כדברי רב חסדא; והמשנה בחזרו זה אחר זה.",
+     "en": "Rashi: the baraita is as Rav Ḥisda said; the mishna refers to withdrawal one after another."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 8:4",
+     "quote": "אבל חזרו כלן כאחד משלשין ביניהם בשוה",
+     "he": "הרמב״ם: חזרו זה אחר זה – כדין המשנה; חזרו כולם כאחד – משלשין ביניהם בשווה.",
+     "en": "The Rambam: if they withdrew one after another – as in the mishna; if all withdrew together – they divide equally."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 81:1",
+     "quote": "ישלם הבן חמשים ט\"ו, והבן ארבעים ישלם חמשה",
+     "he": "המלבי״ם: לפי רש״י והראב״ד משלם בן החמישים חמישה עשר ובן הארבעים חמישה; ולרמב״ם יש פירוש אחר.",
+     "en": "The Malbim: according to Rashi and the Ra'avad the fifty bidder pays fifteen and the forty bidder five; the Rambam has a different explanation."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 27b:1",
+     "quote": "יתנו בין ארבעתם כצ\"ל",
+     "he": "הגהות יעב״ץ מתקן ברש״י ד״ה ״משלשין״: ״יתנו בין ארבעתם״.",
+     "en": "The Haggahot Ya'avetz corrects Rashi’s comment on “they divide”: “let the four of them give.”"
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    11,
+    12
+   ],
+   "he": {
+    "title": "חומש בהקדש לעומת מעשר שני",
+    "gemara": "הגמרא שואלת: ״הבעלים אומרים בעשרים״ – חומש עדיף. והרי במעשר שני, כשהבעל הבית אומר ״בסלע״ ואחר ״בסלע ואיסר״ – של סלע ואיסר קודם, מפני שמוסיף על הקרן. ומתרצת: בהקדש החומש רווחא דהקדש; במעשר שני החומש רווחא דבעל הבית, ולכן הקרן עדיף.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "The fifth in consecrated property versus second tithe",
+    "gemara": "The Gemara asks: “the owners say twenty” – the fifth takes precedence; yet for second tithe, when the owner says “a sela” and another “a sela and an issar,” the sela-and-issar bidder takes precedence because he adds to the principal. It answers: for consecrated property the fifth is a gain to the treasury; for second tithe it is the owner’s gain, so the principal is preferred.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:18",
+     "quote": "ההוא דיהיב חומש להקדש עדיף",
+     "he": "רבינו גרשום: בגואל שדהו החומש רווח הקדש – הקרן והחומש באים ליד הגזבר, ולכן מי שנותן חומש להקדש עדיף.",
+     "en": "Rabbeinu Gershom: in redeeming one’s field the fifth is a gain to the treasury – principal and fifth reach the treasurer – so the one who gives a fifth to the treasury is preferred."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:19",
+     "quote": "כיון שאינו בא ליד הקדש לא הקרן ולא החומש",
+     "he": "רבינו גרשום: במעשר שני לא הקרן ולא החומש בא ליד הקדש, אלא הכול של בעל הבית, ולכן המוסיף על הקרן קודם.",
+     "en": "Rabbeinu Gershom: in second tithe neither principal nor fifth comes to the treasury but all belongs to the owner, so the one who adds to the principal takes precedence."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:12:1",
+     "quote": "חומש רווחא דבעל הבית הוא שהרי בין קרן בין חומש הכל שלו",
+     "he": "רש״י: במעשר שני החומש רווח בעל הבית, שהכול שלו ואוכל בירושלים.",
+     "en": "Rashi: for second tithe the fifth is the owner’s gain, since principal and fifth are all his and he eats it in Jerusalem."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:11:1",
+     "quote": "ואחר הפודה אין מוסיף חומש",
+     "he": "רש״י: בעל הבית מוסיף חומש במעשר שני, ואחר הפודה אינו מוסיף חומש.",
+     "en": "Rashi: the owner adds a fifth for second tithe, while another who redeems adds no fifth."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 27b:11:1",
+     "quote": "תימה לר' אלחנן מאי פריך",
+     "he": "תוספות מביאים את תמיהת ר׳ אלחנן: מה הקושיה, והרי הבעלים קודמים רק כשאין אחר פודה ביותר.",
+     "en": "Tosafot cite R. Elḥanan’s puzzlement: what is the objection – the owners take precedence only when no other redeems for more."
+    },
+    {
+     "who": {
+      "he": "ר״ש משאנץ",
+      "en": "Rash MiShantz"
+     },
+     "ref": "Rash MiShantz on Mishnah Maaser Sheni 4:3:2",
+     "quote": "חומשא רווחא דהקדש הוא חומש עדיף הכא דחומשא רווחא דבעל הבית הוא קרנא עדיפא",
+     "he": "הר״ש משאנץ במשנה במעשר שני מביא את תירוץ הבבלי: בהקדש החומש רווח הקדש ולכן עדיף; במעשר שני רווח בעל הבית ולכן הקרן עדיפה.",
+     "en": "The Rash MiShantz on the Maaser Sheni mishna brings the Bavli’s answer: for consecrated property the fifth is the treasury’s gain and so preferred; for second tithe it is the owner’s gain, so the principal is preferred."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 4:3:2",
+     "quote": "דתוספת דקרן עדיפא מפני שיכול להערים על החומש",
+     "he": "התוספות יום טוב: פירש הר״ב שתוספת הקרן עדיפה מפני שיכול להערים על החומש (ירושלמי), והר״ש הביא את הבבלי בערכין.",
+     "en": "Tosafot Yom Tov: the Bartenura explained that an addition to the principal is preferred because one can circumvent the fifth (Yerushalmi), and the Rash cited the Bavli in Arakhin."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    13,
+    14
+   ],
+   "he": {
+    "title": "״אתא גברא בחריקין״ – ״דינר״ או ״פרוטה״",
+    "gemara": "הגמרא מקשה: בעשרים וחמש יאמרו הבעלים ״אתא גברא בחריקין״ – ולמה נותנים שלשים? מתרצת: שאמרו בעלים בתחילה ״עשרים ודינר״. ולמה לא שנה המשנה ״דינר״? ״לא דק״ – וקשה מהסיפא; לכן רבא: שאמרו בעלים ״פרוטה״, ולא דק.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "“A man has come in my place” – a dinar or a peruta",
+    "gemara": "The Gemara asks: at twenty-five let the owners say “a man has come in my place” – why do they give thirty? It answers: the owners had first said “twenty and a dinar.” Why did the mishna not state “a dinar”? “He was not meticulous” – yet the latter clause is difficult; so Rava: the owners said “a peruta,” and he was not meticulous.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:20",
+     "quote": "כבר אתא גברא בהריקין במקומינו שרוצה ליתן כנגד הקרן והחומש שלנו",
+     "he": "רבינו גרשום: הבעלים יאמרו שכבר בא אדם במקומנו שרוצה ליתן כנגד הקרן והחומש שלנו.",
+     "en": "Rabbeinu Gershom: the owners could say that a man has already come in our place who is willing to give the equivalent of our principal and fifth."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:13:1",
+     "quote": "במקומינו שרוצה ליתן כמותינו",
+     "he": "רש״י: ״אתא גברא בחריקין״ – במקומנו, שרוצה ליתן כמונו.",
+     "en": "Rashi: “a man has come in my place” – in our stead, who is willing to give what we give."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:13:2",
+     "quote": "ואי יהבינן להאי איכא פסידא להקדש",
+     "he": "רש״י: אם נתנה לזה יש הפסד להקדש, ולכן חוזרים לבעלים על כרחם.",
+     "en": "Rashi: if we gave it to this one there would be a loss to the treasury, so we return to the owners against their will."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:25",
+     "quote": "דאמור בעלים בעשרים ופרוטה",
+     "he": "רבינו גרשום: בדברי רבא הבעלים אמרו עשרים ופרוטה, ולא רצה התנא לשנות פרוטה שאינה דבר חשוב.",
+     "en": "Rabbeinu Gershom: in Rava’s account the owners said twenty and a peruta, and the tanna did not wish to state a peruta, which is not significant."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:14:4",
+     "quote": "ברישא פרוטה ובפרוטות לא דק",
+     "he": "רש״י: רבא – הבעלים אמרו ברישא פרוטה, ובפרוטות לא דק התנא.",
+     "en": "Rashi: Rava – the owners said a peruta in the first clause, and the tanna was not meticulous with perutot."
+    },
+    {
+     "who": {
+      "he": "מגדל עוז",
+      "en": "Migdal Oz"
+     },
+     "ref": "Migdal Oz on Mishneh Torah, Appraisals and Devoted Property 8:5:2",
+     "quote": "והעמידה רבא דאמור בעלים פרוטה ולא דק",
+     "he": "מגדל עוז על הרמב״ם: משנה זו שנויה בערכין, והגמרא העמידה אותה כרבא – שאמרו הבעלים פרוטה ולא דק.",
+     "en": "Migdal Oz on the Rambam: this mishna is taught in Arakhin, and the Gemara established it per Rava – that the owners said a peruta and the tanna was not meticulous."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הפלאה שבערכין",
+      "en": "Hafla'ah ShebaArakhin"
+     },
+     "ref": "Hafla'ah ShebaArakhin on Sefer HeArukh, Letter Heh 42",
+     "quote": "אדם שעומד ומשמש במקומי",
+     "he": "ההפלאה שבערכין מביא ברש״י בכתובות שהמילה ״בחריקאי״ פירושה ״אדם שעומד ומשמש במקומי״.",
+     "en": "The Hafla'ah ShebaArakhin cites Rashi in Ketubot that “baḥarikai” means “a person who stands and serves in my place.”"
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 27b:3",
+     "quote": "דלמא משום דמצות גאולה באדון כייפינן ליה",
+     "he": "הרש״ש מקשה: אולי כופים את הבעלים משום ״מצות גאולה באדון״.",
+     "en": "The Rashash asks: perhaps the owners are compelled because of “redemption begins with the owner.”"
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    15,
+    18
+   ],
+   "he": {
+    "title": "נישום הקדש בשלשה, ובית שמאי ובית הלל",
+    "gemara": "רב חסדא: ״אין מוסיפין חומש על עילויו״ – רק שלא נישום הקדש בשלשה; נישום – מוסיפין. ברייתא: בית שמאי אומרים מוסיפין, בית הלל אומרים אין מוסיפין. הגמרא מעמידה שהברייתא בלא נישום, ובית שמאי מחמירים, ואין היפוך, כי לא הובאה במחלוקות קולי בית שמאי וחומרי בית הלל.",
+    "halakha": "הרמב״ם: אם שמו שלשה מומחים והבעלים הוסיפו על עילוי האחרון – מוסיפין חומש."
+   },
+   "en": {
+    "title": "Appraised by three; Beit Shammai and Beit Hillel",
+    "gemara": "Rav Ḥisda: “no fifth on the other’s increase” holds only when the item was not appraised by three; if appraised, they add. A baraita: Beit Shammai say they add, Beit Hillel say they do not. The Gemara establishes the baraita as unappraised, with Beit Shammai stringent, and rejects reversing it, since it is not listed among Beit Shammai’s leniencies and Beit Hillel’s stringencies.",
+    "halakha": "The Rambam: if three experts appraised it and the owners added over the last bidder’s increase, they add a fifth."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:26",
+     "quote": "אלא שלא נישום הקדש בג' בני אדם",
+     "he": "רבינו גרשום: ״לא שנו״ – שאין מוסיפין חומש על עילוי של זה אלא כשלא נישום הקדש בשלשה בני אדם.",
+     "en": "Rabbeinu Gershom: “only taught” that no fifth is added on his increase when the treasury item was not appraised by three people."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:27",
+     "quote": "מוסיפין הבעלים נמי חומש אף על אותו עילוי",
+     "he": "רבינו גרשום: אם שמאוהו שלשה, מוסיפים הבעלים חומש אף על אותו עילוי.",
+     "en": "Rabbeinu Gershom: if three appraised it, the owners add a fifth even on that increase."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:30",
+     "quote": "משום חומרא בעלמא הוא דקאמרי הכי",
+     "he": "רבינו גרשום: בית שמאי מחמירים – משום חומרא בעלמא אמרו כך.",
+     "en": "Rabbeinu Gershom: Beit Shammai are stringent – they said so merely out of stringency."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:15:2",
+     "quote": "דכיון דאמרי תלתא לא מהדרינן אעשרה",
+     "he": "רש״י: אף ששומת הקדש צריכה עשרה, כאן כיון ששלשה אמרו אין חוזרים אחר עשרה, ומוסיפים חומש.",
+     "en": "Rashi: though appraisal of consecrated property requires ten, here once three said so we do not seek ten, and the fifth is added."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:18:1",
+     "quote": "ששה דברים מקולי ב\"ש ומחומרי בית הלל",
+     "he": "רש״י מציין למשנה בעדיות: ״ששה דברים מקולי בית שמאי ומחומרי בית הלל״.",
+     "en": "Rashi refers to the Eduyot mishna: “six matters are among Beit Shammai’s leniencies and Beit Hillel’s stringencies.”"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 27b:16:1",
+     "quote": "וכן כתוב בספר ר\"ת ול\"ג תניא נמי הכי",
+     "he": "תוספות: גרסת ספר ר״ת – ״תניא בית שמאי אומרים מוסיפין״ בלי ״נמי הכי״.",
+     "en": "Tosafot: the reading in Rabbeinu Tam’s book is “it was taught: Beit Shammai say they add,” without “also thus.”"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 8:6",
+     "quote": "אבל אם שמו אותו שלשה ממחין",
+     "he": "הרמב״ם: אם שמו אותו שלשה מומחים ואמרו שהוא שווה מה שנתן האחרון, והבעלים הוסיפו אפילו פרוטה – מוסיפין חומש על עילוי האחרון.",
+     "en": "The Rambam: if three experts appraised it and said it is worth what the last bidder offered, and the owners added even a peruta, they add a fifth on the last bidder’s increase."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 8:2:1",
+     "quote": "הנה מלשון רבינו מבואר דהג' צריך שיהו בקיאין בשומא",
+     "he": "הצפנת פענח: מלשון הרמב״ם מבואר שהשלשה צריכים להיות בקיאים בשומא.",
+     "en": "The Tzafnat Pa'neach: from the Rambam’s language it is clear that the three must be expert in appraisal."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    19,
+    21
+   ],
+   "he": {
+    "title": "״רצו – אין, לא רצו – לא״ והדינר",
+    "gemara": "בעשרים ושש: אם רצו הבעלים ליתן – פודים; לא רצו – אינם מחויבים, כי יכולים לומר ״אתא גברא בחריקין״. והדינר: רב ששת – אם רצו הבעלים מעיקרא ליתן חשבון המגיע לשלשים ואחד ודינר.",
+    "halakha": "הרמב״ם: אם הבעלים הוסיפו אפילו פרוטה – נותנין אחת ושלשים ופרוטה."
+   },
+   "en": {
+    "title": "“If they wished – yes; if not – no” and the dinar",
+    "gemara": "At twenty-six: if the owners wished to give, they redeem; if not, they are not obligated, since they can say “a man has come in my place.” As for the dinar, Rav Sheshet: if the owners wished from the outset to give by a calculation reaching thirty-one and a dinar.",
+    "halakha": "The Rambam: if the owners added even a peruta, they give thirty-one and a peruta."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:13",
+     "quote": "אם רצו ליתן שלשים ואחת ודינר",
+     "he": "רבינו גרשום: אם רצו ליתן שלשים ואחד ודינר, שכך עולה החשבון בין חומשם והתוספת של זה, הבעלים קודמין.",
+     "en": "Rabbeinu Gershom: if they wished to give thirty-one and a dinar, which is the total of their fifth and the other’s addition, the owners take precedence."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 27b:14",
+     "quote": "שלא רצו הבעלים ליתן כל כך",
+     "he": "רבינו גרשום: ״ואם לאו״ – שלא רצו הבעלים ליתן כל כך.",
+     "en": "Rabbeinu Gershom: “and if not” – that the owners did not wish to give so much."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:21:3",
+     "quote": "על עילויו של זה לשלשים ואחד ודינר",
+     "he": "רש״י: ״ליתן חשבון המגיע״ – על עילויו של זה לשלשים ואחד ודינר.",
+     "en": "Rashi: “to give the calculation that reaches” – on this one’s increase, thirty-one and a dinar."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 27b:21:1",
+     "quote": "הא אמרת אין מוסיפין חומש על עילויו של זה",
+     "he": "רש״י: קושיית הגמרא ״ודינר מאי עבידתיה״ – הרי אמרת שאין מוסיפין חומש על עילויו של זה.",
+     "en": "Rashi: the Gemara’s question “what is the dinar’s purpose” – you said no fifth is added on his increase."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 8:7",
+     "quote": "אם רצו הבעלים והוסיפו אפלו פרוטה נותנין אחת ושלשים ופרוטה",
+     "he": "הרמב״ם: אם רצו הבעלים והוסיפו אפילו פרוטה – נותנים אחד ושלשים ופרוטה.",
+     "en": "The Rambam: if the owners wished and added even a peruta, they give thirty-one and a peruta."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 81:1",
+     "quote": "פירשו חז\"ל שרוצה לומר שאל ישונה הערך",
+     "he": "המלבי״ם: ״כערכך הכהן כן יהיה״ – פירשו חז״ל שאל ישונה הערך, וכן בכל אחד שהוסיף.",
+     "en": "The Malbim: “as your valuation, O priest, so shall it be” – the Sages explained that the valuation is not to be changed, and likewise for each who added."
+    }
+   ]
+  }
+ ]
+}
