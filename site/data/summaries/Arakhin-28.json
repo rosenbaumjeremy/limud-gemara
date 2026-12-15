@@ -1,0 +1,1407 @@
+{
+ "ref": "Arakhin 28",
+ "date": "2026-12-15",
+ "he": {
+  "overview": "הדף עוסק בדיני חרמים. בעמוד א׳ המשנה והגמרא קובעות שאדם מחרים רק מקצת נכסיו ולא את כולם, ומבררות מה כלול ב״מכל אשר לו, מאדם ובהמה ומשדה אחוזתו״ ומה אינו יכול להחרים כי אינו שלו (בנו ובתו, עבד עברי ושדה מקנה); הרישא נדונה בהקשר לתקנת אושא שלא לבזבז יותר מחומש, ולאחר מכן נחלקים ר׳ יהודה ור׳ שמעון אם כהנים ולוויים מחרימים, ומה דין מטלטלין וקרקעות. בעמוד ב׳ הגמרא עוברת לשאלה למי נותנים את החרם (לכל כהן או לכהן שבאותו משמר), למשמר שפוגע בו יובל, ולדין יובל ושביעית שמשמטים כאחד אך זה בתחילתו וזה בסופה, ובמשנה האחרונה לחרמי כהנים, סתם חרמים, הקדשות והבכור. הראשונים והאחרונים דנים מה פשר חילוקי הדעות, ואיך נפסקת ההלכה.",
+  "title": "סיכום — ערכין כ״ח"
+ },
+ "en": {
+  "overview": "The daf deals with the laws of cherem (devoting property). On amud a the Mishnah and Gemara establish that a person may devote only part of his property, not all of it, and clarify what is included in \"of all that he has, of man and beast and of his inherited field\" and what cannot be devoted because it is not his own (his son and daughter, a Hebrew slave and a field of purchase); this leads to Rabbi Ila's enactment at Usha not to spend more than a fifth, and then to the dispute of Rabbi Yehuda and Rabbi Shimon whether kohanim and Levites may devote, and about movables versus land. On amud b the Gemara turns to whom the cherem is given (any kohen, or the kohen of that mishmar), to the mishmar in whose watch the Jubilee falls, and to the Jubilee and the Sabbatical year, which both release but one at its start and the other at its end; the last Mishnah treats chermei kohanim, unspecified cherem, devoted sacrifices and the firstborn. The Rishonim and Acharonim discuss what lies behind each disagreement and how it is ruled.",
+  "title": "Summary — Arakhin 28"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "מכל אשר לו"
+   ],
+   "he": {
+    "term": "מכל אשר לו",
+    "explanation": "הפסוק בפרשת חרמים אומר ״מכל אשר לו״ ולא ״כל אשר לו״, ומכאן שמחרימים רק חלק מנכסיו. רש״י מפרש שהמילים הללו מדברות במטלטלין, והגמרא דורשת אותן ״ולא כל אשר לו״."
+   },
+   "en": {
+    "term": "\"Mikol asher lo\" (of all that he has)",
+    "explanation": "The verse on cherem says \"of all that he has\" and not \"all that he has\", from which the Gemara learns that one devotes only part of one's property. Rashi explains that this phrase refers to movables, and the baraita reads it as \"but not all that he has\"."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 28a:3:1",
+    "quote": "היינו מטלטלין ולא כל מטלטלין"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "בדיסתורן"
+   ],
+   "he": {
+    "term": "דיסתורן",
+    "explanation": "מי שאין לו שדה יכול להיות אריס אצל אחרים. הגמרא אומרת שבשדה ״סגיא ליה בדיסתורן״ ולכן צריך פסוק נפרד לשדה, ורש״י מפרש מה פירוש המילה."
+   },
+   "en": {
+    "term": "Distoran (sharecropping)",
+    "explanation": "One without a field can work other people's fields as a sharecropper. The Gemara says that for a field \"he can manage with distoran\", which is why a separate verse is needed for a field, and Rashi explains what the word means."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 28a:6:1",
+    "quote": "שיהא אריס לאחרים ויקבל שדות למחצה ולשליש ולרביע"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 14,
+   "anchors": [
+    "מקיש מטלטלין לקרקעות"
+   ],
+   "he": {
+    "term": "היקש מטלטלין לקרקעות",
+    "explanation": "הגמרא אומרת שהפסוק ״מכל אשר לו... ומשדה אחוזתו״ מקיש מטלטלין לקרקעות לפי ר׳ יהודה, וכך לויים לא מחרימים גם מטלטלין. ר׳ שמעון אינו מקיש."
+   },
+   "en": {
+    "term": "Hekesh of movables to land",
+    "explanation": "The Gemara says that the verse \"of all that he has... and of his inherited field\" compares movables to land according to Rabbi Yehuda, so Levites may not devote even movables. Rabbi Shimon does not make the comparison."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 28a:18",
+    "quote": "מה קרקעות אין מחרימין אף מטלטלין נמי"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 4,
+   "anchors": [
+    "נותנה למשמר שפגע בו יובל"
+   ],
+   "he": {
+    "term": "משמר",
+    "explanation": "הכהנים חולקו לעשרים וארבעה משמרות שמתחלפים בעבודת המקדש. שדה שיוצאת לכהנים ביובל נתנת לכהנים של המשמר שביובל נכנס בתוך משמרו."
+   },
+   "en": {
+    "term": "Mishmar (priestly watch)",
+    "explanation": "The kohanim were divided into twenty-four watches (mishmarot) that rotate in the Temple service. A field that goes out to the kohanim in the Jubilee is given to the watch in whose period the Jubilee falls."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 28b:4",
+    "quote": "שחל יובל ליכנס בתוך משמרו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 5,
+   "anchors": [
+    "אחד יובל ואחד שביעית משמטין כאחד"
+   ],
+   "he": {
+    "term": "שביעית בסופה ויובל בתחילתו",
+    "explanation": "שנת הארבעים ותשע שביעית ושנת החמישים יובל, ולכן הן סמוכות. השמטת כספים של שביעית היא בסופה, והיובל משמט בתחילתו."
+   },
+   "en": {
+    "term": "Shemitta at its end, Jubilee at its start",
+    "explanation": "The forty-ninth year is a Sabbatical year and the fiftieth is the Jubilee, so they are adjacent. The Sabbatical year cancels monetary debts at its end, while the Jubilee releases at its beginning."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 28b:5:3",
+    "quote": "ביום אחד שביעית משמטת הלואת כספים ויובל מכירת קרקעות"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 10,
+   "anchors": [
+    "חרמי כהנים"
+   ],
+   "he": {
+    "term": "חרמי כהנים",
+    "explanation": "חרמים שהוחרמו כדי לתתם לכהן אין להם פדיון, ואילו חרמי בדק הבית נפדים, כי בדק הבית צריך כסף."
+   },
+   "en": {
+    "term": "Chermei kohanim (cherem for the kohanim)",
+    "explanation": "Property devoted in order to be given to a kohen has no redemption, whereas cherem for the Temple's upkeep can be redeemed, since the upkeep needs money."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 28b:10:1",
+    "quote": "חרמים שהחרימם כדי לתתם לכהן אין להם פדיון"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 13,
+   "anchors": [
+    "נותן את טובתן"
+   ],
+   "he": {
+    "term": "טובת הנאה",
+    "explanation": "כשמחרים קרבן נדבה, שאינו חייב באחריותו, אין הוא נותן את הבהמה אלא את שווי ההנאה שיש לו בה, וזה נאמד לפי מה שאדם היה משלם להקריבו."
+   },
+   "en": {
+    "term": "Tovat hana'ah (the benefit he has in it)",
+    "explanation": "When one devotes a freewill offering for which he carries no liability, he does not give the animal itself but the value of the benefit he has in it, which is assessed by what a person would pay to offer it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 28b:13:2",
+    "quote": "טובת הנאה שיש לו בה יתן לכהן"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    2,
+    9
+   ],
+   "he": {
+    "title": "אין אדם מחרים את כל נכסיו",
+    "gemara": "המשנה: מחרים אדם מצאנו, מבקרו, מעבדיו ומשדהו, ואם החרים את כולם אינם מוחרמים (ר׳ אליעזר). הגמרא דורשת ״מכל אשר לו״ ולא כל אשר לו, ״מאדם״ ולא כל אדם וכן בהמה ושדה, ומסבירה למה צריך את כולם. ״בהמה״ בא למעט בנו ובתו, עבד ושפחה עבריים ושדה מקנה, וגם בתו קטנה.",
+    "halakha": "אם החרים את כולם, לפי הרמב״ם (ערכים וחרמין ו׳:ב׳) הרי אלו מוחרמין."
+   },
+   "en": {
+    "title": "One may not devote all of his property",
+    "gemara": "The Mishnah: one devotes from his flocks, herd, slaves and field, but if he devoted all of them they are not devoted (Rabbi Eliezer). The Gemara reads \"of all that he has\" as \"not all that he has\", and likewise man, beast and field, and explains why all three verses are needed. The word \"beheima\" excludes his son and daughter, Hebrew slaves and a field of purchase, and also his minor daughter.",
+    "halakha": "If he devoted all of them, according to the Rambam (Appraisals and Devoted Property 6:2) it is devoted."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28a:2:1",
+     "quote": "מקצת צאנו אומר הרי הן חרם ונותנן לכהן",
+     "he": "רש״י: ״מצאנו״ הוא מקצת צאנו, שאומר עליו שהוא חרם ונותנו לכהן.",
+     "en": "Rashi: \"of his flock\" means part of his flock, of which he says it is cherem and gives it to a kohen."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28a:2:3",
+     "quote": "שלא יבזבזם להדיוט",
+     "he": "רש״י: ״להיות חס על נכסיו״ הוא שלא יבזבז אותם להדיוט.",
+     "en": "Rashi: \"to be careful of his property\" means that he not squander it on a layman."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28a:3",
+     "quote": "שישייר לעצמו כלום מהיכן יחיה",
+     "he": "רבינו גרשום: אם לא ישייר לעצמו כלום, מהיכן יחיה.",
+     "en": "Rabbeinu Gershom: if he leaves himself nothing, from where will he live."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28a:5",
+     "quote": "שיכול ליקח שדות של אחרים באריסות ויכול לחיות בהן",
+     "he": "רבינו גרשום: בשדה היה אפשר להחרים את כולן, כי יכול לקחת שדות של אחרים באריסות ולחיות מהן.",
+     "en": "Rabbeinu Gershom: one might have thought he could devote all his fields, since he can take others' fields as a sharecropper and live from them."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28a:6:1",
+     "quote": "שיהא אריס לאחרים ויקבל שדות למחצה ולשליש ולרביע",
+     "he": "רש״י: ״בדיסתורן״ הוא שיהא אריס לאחרים ויקבל שדות למחצה, לשליש ולרביע.",
+     "en": "Rashi: \"bedistoran\" means being a sharecropper for others, receiving fields for a half, a third or a quarter."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28a:8",
+     "quote": "למעוטי בנו ובתו עבדו ושפחתו העברים ושדה מקנה שאינו רשאי למוכרן",
+     "he": "רבינו גרשום: ״בהמה״ בא למעט בנו ובתו, עבדו ושפחתו העברים ושדה מקנה, שאינו רשאי למוכרם.",
+     "en": "Rabbeinu Gershom: \"beheima\" excludes his son and daughter, his Hebrew slave and maidservant and a field of purchase, which he may not sell."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28a:8:1",
+     "quote": "בתו יש לו רשות למוכרה בקטנותה ולא בנערותה",
+     "he": "רש״י: לבתו יש לו רשות למכור אותה בקטנותה ולא בנערותה.",
+     "en": "Rashi: he has the right to sell his daughter in her minority, but not in her na'arut."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28a:9",
+     "quote": "אבל משבגרה שוב אינו רשאי למוכרה",
+     "he": "רבינו גרשום: משגדלה אינו רשאי למכור את בתו.",
+     "en": "Rabbeinu Gershom: once she has grown up he may no longer sell her."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 28a:3:1",
+     "quote": "האי קרא בחרם הניתן לכהנים כתיב",
+     "he": "תוספות: מקשים שהפסוק הזה כתוב בחרם הניתן לכהנים, ואיך אומרת המשנה ״אם לגבוה״.",
+     "en": "Tosafot: they ask that this verse is written about cherem given to kohanim, so how can the Mishnah say \"if for the Most High\"."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 28a:8:1",
+     "quote": "יש לו רשות להוציא מידו לעולם",
+     "he": "תוספות: לגבי שדה אחוזה מתרצים שיש לו רשות להוציא אותה מידו לעולם, כשמקדיש וגואל אחר ומתחלקת לכהנים ביובל.",
+     "en": "Tosafot: regarding an inherited field they answer that he does have the right to remove it from his hands permanently, when it is devoted and redeemed by another and divided among the kohanim at the Jubilee."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 6:2",
+     "quote": "אֲבָל לֹא יַחֲרִים כָּל בְּהֶמְתּוֹ וְלֹא כָּל עֲבָדָיו",
+     "he": "רמב״ם: לא יחרים כל בהמתו ולא כל עבדיו, ואם החרים את הכל הרי הם מוחרמים.",
+     "en": "Rambam: he may not devote all his animals or all his slaves, but if he devoted everything it is devoted."
+    },
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 6:2:1",
+     "quote": "ופסק כוותייהו שאם החרימם את כולם הרי הם מוחרמים",
+     "he": "כסף משנה: הרמב״ם מבין שחכמים חולקים על ר׳ אליעזר ופסק כמותם שבדיעבד מוחרמים.",
+     "en": "Kessef Mishneh: Rambam understands that the Sages disagree with Rabbi Eliezer, and he ruled like them that after the fact all is devoted."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 28a:2",
+     "quote": "היינו משום דידעינן לה מן מכל אשר לו",
+     "he": "רש״ש: ״בהמה למה לי״ הוא מפני שאנו כבר יודעים אותה מ״מכל אשר לו״.",
+     "en": "Rashash: \"why do I need beheima\" is because we already know it from \"of all that he has\"."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 109:1",
+     "quote": "שלא יחרים כל אשר לו, רק מקצת",
+     "he": "מלבי״ם: האות מ׳ שבפסוק באה ללמד שלא יחרים כל אשר לו אלא מקצת.",
+     "en": "Malbim: the letter mem in the verse comes to teach that he devotes not all that he has but only part."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 28a:5",
+     "quote": "משום דאחר היובל יוכל לחזור ולמכרה",
+     "he": "רש״ש: מיישב שבשדה אחוזה אפשר למכור שוב אחרי היובל, ולכן בה שונה מבתו.",
+     "en": "Rashash: he resolves that an inherited field can be sold again after the Jubilee, which is why it differs from a daughter."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:28:2",
+     "quote": "אסור לאדם לבזבז כל ממונו לצדקה",
+     "he": "תורה תמימה: מכאן למדים שאסור לאדם לבזבז את כל ממונו לצדקה.",
+     "en": "Torah Temimah: from here we learn that a person may not squander all his money on charity."
+    },
+    {
+     "who": {
+      "he": "קובץ על היד החזקה",
+      "en": "Kovetz Al Yad HaChazakah"
+     },
+     "ref": "Kovetz Al Yad HaChazakah on Mishneh Torah, Human Dispositions 5:12:1",
+     "quote": "דלכתחילה ודאי איסורא איכא",
+     "he": "קובץ על היד החזקה: אף שבדיעבד מוחרמים, לכתחילה ודאי יש איסור.",
+     "en": "Kovetz Al Yad HaChazakah: although after the fact it is devoted, at the outset there is certainly a prohibition."
+    },
+    {
+     "who": {
+      "he": "מזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 27:28:7",
+     "quote": "בבתו גדולה קמיירי",
+     "he": "מזרחי: המשנה במחרים בתו מדברת בבת גדולה.",
+     "en": "Mizrachi: the Mishnah that speaks of devoting his daughter speaks of a grown daughter."
+    },
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Human Dispositions 5:12:1",
+     "quote": "תנן מחרים אדם מצאנו ומבקרו",
+     "he": "כסף משנה: מביא את משנתנו כמקור לאיסור להקדיש את כל הנכסים.",
+     "en": "Kessef Mishneh: he cites our Mishnah as the source of the prohibition to devote all one's property."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    10,
+    11
+   ],
+   "he": {
+    "title": "תקנת אושא: אל יבזבז יותר מחומש",
+    "gemara": "הגמרא מקשה שדברי ר׳ אלעזר בן עזריה הם דברי תנא קמא, ומשיבה שההבדל ביניהם הוא תקנת אושא של ר׳ אילא שהמבזבז אל יבזבז יותר מחומש. ומביאה מעשה באחד שביקש לבזבז יותר מחומש ולא הניחו חבריו.",
+    "halakha": "הרמב״ם (ערכים וחרמין ח׳:י״ג): המפזר ממונו במצוות אל יפזר יותר מחומש."
+   },
+   "en": {
+    "title": "The Usha enactment: do not spend more than a fifth",
+    "gemara": "The Gemara asks that Rabbi Elazar ben Azarya's words are those of the first Tanna, and answers that the difference between them is Rabbi Ila's enactment at Usha that one who spends should not spend more than a fifth, and brings a story of one who wished to spend more than a fifth and his colleagues did not allow it.",
+    "halakha": "The Rambam (Appraisals and Devoted Property 8:13): one who disperses his money on mitzvot should not disperse more than a fifth."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28a:10:2",
+     "quote": "חומש - דגמרינן מיעקב דכתיב ביה תרין עישורין",
+     "he": "רש״י: החומש נלמד מיעקב שנאמר בו ״עשר אעשרנו״, שתי עשיריות.",
+     "en": "Rashi: the fifth is learned from Yaakov, of whom \"asser a'asrenu\" is written, two tenths."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28a:10:2",
+     "quote": "דאי בזבז טובא לא איכפת לן אלא ששייר לעצמו קצת דומיא דחרם",
+     "he": "רש״י: לר׳ אלעזר בן עזריה אין תקנת ר׳ אילא, ועניינו שישייר לעצמו קצת כמו בחרם.",
+     "en": "Rashi: according to Rabbi Elazar ben Azarya there is no enactment of Rabbi Ila, and what matters is that he leaves something for himself, as with cherem."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28a:11",
+     "quote": "אלא אם ישייר לעצמו קצת יכול להחרים כל השאר",
+     "he": "רבינו גרשום: התנא קמא שאין לו תקנת ר׳ אילא סבור שאם שייר לעצמו קצת יכול להחרים את כל השאר.",
+     "en": "Rabbeinu Gershom: the first Tanna, who has no enactment of Rabbi Ila, holds that if he leaves some for himself he may devote all the rest."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28a:11",
+     "quote": "אל יבזבז יותר מחומש שלא יצטרך לבריות",
+     "he": "רבינו גרשום: המבזבז לצדקה אל יבזבז יותר מחומש שלא יצטרך לבריות.",
+     "en": "Rabbeinu Gershom: one who spends on charity should not spend more than a fifth, lest he need other people."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 8:13",
+     "quote": "אֶלָּא כָּל הַמְפַזֵּר מָמוֹנוֹ בְּמִצְוֹת אַל יְפַזֵּר יוֹתֵר מֵחֹמֶשׁ",
+     "he": "רמב״ם: לעולם לא יחרים אדם כל נכסיו, ומי שמפזר ממונו במצוות אל יפזר יותר מחומש.",
+     "en": "Rambam: a person should never devote all his property, and one who disperses his money on mitzvot should not disperse more than a fifth."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כתב וקבלה",
+      "en": "HaKtav VeHaKabalah"
+     },
+     "ref": "HaKtav VeHaKabalah, Genesis 28:22:3",
+     "quote": "ומכאן למדו המבזבז אל יבזבז יותר מחומש",
+     "he": "הכתב והקבלה: מ״עשר אעשרנו״ למדו שהמבזבז אל יבזבז יותר מחומש, ודעת הגר״א שזה דין תורה.",
+     "en": "HaKtav VeHaKabalah: from \"asser a'asrenu\" they learned that one who spends should not spend more than a fifth, and the Gra holds this is Torah law."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Yoreh De'ah 249:5",
+     "quote": "ומעשר וחומש תקנתא דרבנן הוא",
+     "he": "ערוך השולחן: עיקר החיוב מן התורה הוא די מחסורו, והמעשר והחומש תקנה דרבנן.",
+     "en": "Arukh HaShulchan: the primary obligation from the Torah is to give what the poor person lacks, and the tenth and fifth are a rabbinic enactment."
+    },
+    {
+     "who": {
+      "he": "יצחק ירנן",
+      "en": "Yitzchak Yeranen"
+     },
+     "ref": "Yitzchak Yeranen on Mishneh Torah, Gifts to the Poor 7:5:1",
+     "quote": "יותר מחומש אינו יכול ליתן אלא חומש או פחות",
+     "he": "יצחק ירנן: ברמב״ם בספר היד אינו יכול ליתן יותר מחומש, וזה תלוי במחלוקת בסוגיה בערכין.",
+     "en": "Yitzchak Yeranen: in the Rambam's Yad he cannot give more than a fifth, and this depends on the dispute in the sugya in Arakhin."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 28a:3",
+     "quote": "נראה טעמו משום דסתמא דגמ' פריך בכתובות",
+     "he": "רש״ש: טעם הרמב״ם שפסק כר׳ אלעזר בן עזריה הוא שהגמרא בכתובות מקשה מדברי ר׳ אילא.",
+     "en": "Rashash: the reason the Rambam ruled like Rabbi Elazar ben Azarya is that the Gemara in Ketubot raises a difficulty from Rabbi Ila's statement."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 28a:4",
+     "quote": "אבל אם רוצה להחמיר על עצמו רשאי",
+     "he": "רש״ש: אם רוצה להחמיר על עצמו רשאי, וכך כתב הרמב״ם בפירוש המשנה אפילו לר׳ אילא.",
+     "en": "Rashash: if he wishes to be stringent on himself he may, as the Rambam wrote in his commentary on the Mishnah even according to Rabbi Ila."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    12,
+    12
+   ],
+   "he": {
+    "title": "אין אדם מחרים דבר שאינו שלו",
+    "gemara": "המשנה: המחרים בנו ובתו, עבדו ושפחתו העבריים ושדה מקנתו, אינם מוחרמים, שאין אדם מחרים דבר שאינו שלו."
+   },
+   "en": {
+    "title": "A person cannot devote what is not his",
+    "gemara": "The Mishnah: one who devotes his son and daughter, his Hebrew slave and maidservant, or his field of purchase, they are not devoted, since a person does not devote what is not his."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28a:13",
+     "quote": "דעבדו ושפחתו העברים ושדה מקנה חוזרין ביובל",
+     "he": "רבינו גרשום: עבדו ושפחתו העבריים ושדה מקנה חוזרים ביובל, ולכן אינם שלו.",
+     "en": "Rabbeinu Gershom: his Hebrew slave and maidservant and a field of purchase revert at the Jubilee, so they are not his."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 6:21",
+     "quote": "שֶׁאֵין אָדָם מַקְדִּישׁ דָּבָר שֶׁאֵין גּוּפוֹ שֶׁלּוֹ",
+     "he": "רמב״ם: אינם מוחרמים, שאין אדם מקדיש דבר שאין גופו שלו.",
+     "en": "Rambam: they are not devoted, since a person does not devote something whose body is not his."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 28a:8:1",
+     "quote": "מה בהמה יש לו רשות למוכרה",
+     "he": "תוספות: מבארים שהפסוק ״בהמה״ בא ללמד שרק מה שיש לו רשות למוכרו אפשר להחרים.",
+     "en": "Tosafot: they explain that the verse \"beheima\" teaches that only what he has the right to sell can be devoted."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "אור החיים",
+      "en": "Or HaChaim"
+     },
+     "ref": "Or HaChaim on Leviticus 20:9:2",
+     "quote": "אֵין אָדָם מַקְדִּישׁ דָּבָר שֶׁאֵינוֹ שֶׁלּוֹ",
+     "he": "אור החיים: מביא את הכלל ״אין אדם מקדיש דבר שאינו שלו״ מערכין כח.",
+     "en": "Or HaChaim: he cites the rule \"a person does not devote what is not his\" from Arakhin 28."
+    },
+    {
+     "who": {
+      "he": "תשובה מיראה",
+      "en": "Teshuvah MeYirah"
+     },
+     "ref": "Teshuvah MeYirah on Mishneh Torah, Slaves 4:10:1",
+     "quote": "ולא מצינו נמי שיוכל האדם להחרים עצמו",
+     "he": "תשובה מיראה: דן מדוע אינו יכול להחרים עבד עברי ובו מעיר שאין אדם מחרים את עצמו.",
+     "en": "Teshuvah MeYirah: he discusses why a Hebrew slave cannot be devoted, and notes that a person cannot devote himself."
+    },
+    {
+     "who": {
+      "he": "מזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 27:28:7",
+     "quote": "בבתו גדולה קמיירי",
+     "he": "מזרחי: בתו שבמשנה היא גדולה, כי בקטנה הוא רשאי למכרה.",
+     "en": "Mizrachi: the daughter in the Mishnah is a grown one, since over a minor he has the right to sell."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    13,
+    16
+   ],
+   "he": {
+    "title": "כהנים ולוים: האם מחרימים",
+    "gemara": "ר׳ יהודה: כהנים ולוים אינם מחרימים. ר׳ שמעון: כהנים לא מחרימים שהחרמים שלהם, אבל לוים מחרימים. רבי: דברי ר׳ יהודה נראים בקרקעות ודברי ר׳ שמעון במטלטלין. הגמרא מבררת לפי כל אחד את הטעם, ומסיקה שר׳ שמעון מודה בקרקעות."
+   },
+   "en": {
+    "title": "Kohanim and Levites: may they devote",
+    "gemara": "Rabbi Yehuda: kohanim and Levites may not devote. Rabbi Shimon: kohanim may not because the cherem is theirs, but Levites may. Rabbi: Rabbi Yehuda's words seem right regarding land, Rabbi Shimon's regarding movables. The Gemara explains the reasoning of each and concludes that Rabbi Shimon agrees about land."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28a:12:1",
+     "quote": "וכיון דדידיה הוא מה הנאה בכך אי הוה מחרים איהו גופיה זכי ביה",
+     "he": "רש״י: כהן שהחרים, מה ההנאה בכך, הרי הוא עצמו היה זוכה בו.",
+     "en": "Rashi: what benefit is there if a kohen devoted it, since he himself would acquire it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28a:13:2",
+     "quote": "הלכך אי מחרימי מטלטלין חיילא עלייהו חרם ויהבי להו לכהנים",
+     "he": "רש״י: לר׳ שמעון לוים שהחרימו מטלטלין חל החרם ונותנים לכהנים.",
+     "en": "Rashi: according to Rabbi Shimon, if Levites devote movables the cherem takes effect and they give it to the kohanim."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28a:16",
+     "quote": "דאמר לויים אין מחרימין בקרקעות",
+     "he": "רבינו גרשום: דברי ר׳ יהודה נראים בקרקעות, שלוים אין מחרימים בהם, שנאמר ״כי אחוזת עולם היא להם״.",
+     "en": "Rabbeinu Gershom: Rabbi Yehuda's words seem right regarding land, in which Levites may not devote, as it says \"for it is their everlasting possession\"."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28a:20",
+     "quote": "שאף רבי שמעון לא נחלק עליו",
+     "he": "רבינו גרשום: רבי אומר שגם ר׳ שמעון לא נחלק על ר׳ יהודה בקרקעות.",
+     "en": "Rabbeinu Gershom: Rabbi is saying that Rabbi Shimon too did not disagree with Rabbi Yehuda about land."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 6:7",
+     "quote": "וּמִטַּלְטְלִין הֻקְּשׁוּ לְקַרְקָעוֹת בַּחֲרָמִין",
+     "he": "רמב״ם: קרקע ומטלטלין של כהנים ולוים אינם מחרימים אותם, כי מטלטלין הוקשו לקרקעות.",
+     "en": "Rambam: land or movables of kohanim and Levites they may not devote, since movables were compared to land regarding cherem."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 28b:9:1",
+     "quote": "אם החרים כהן שדהו אינו חרם",
+     "he": "תוספות: אם החרים כהן שדהו אינו חרם, כי נאמר ״אחוזת עולם הוא להם״, ולכן אמירת ״חרמים שלהם״ היא לרווחא דמילתא.",
+     "en": "Tosafot: if a kohen devoted his field it is not cherem, because it says \"it is their everlasting possession\", so the reason \"the cherem is theirs\" is just an additional point."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Arakhin 28a:3",
+     "quote": "עיקר הטעם הוא משום דמיעטן הכתוב",
+     "he": "פתח עינים: מביא שהעיקר הוא שהכתוב מיעט אותם מ״אך כל חרם״ ולא רק מפני שהחרמים שלהם.",
+     "en": "Petach Einayim: he brings that the main reason is that the verse excluded them from \"ach kol cherem\", not only because the cherem is theirs."
+    },
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 6:7:1",
+     "quote": "דההוא טעמא דכהנים דקאמר משום דחרמים שלהם אינו עיקר הטעם",
+     "he": "לחם משנה: מביא מהתוספות שהטעם ״חרמים שלהם״ אינו עיקר הטעם.",
+     "en": "Lechem Mishneh: he brings from Tosafot that the reason \"the cherem is theirs\" is not the main reason."
+    },
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Arakhin 28a:2",
+     "quote": "רבינו עובדיה פסק כר' שמעון",
+     "he": "פתח עינים: רבינו עובדיה פסק כר׳ שמעון ותמהו עליו, ומצא שגם רבינו טוביה כנראה פוסק כך.",
+     "en": "Petach Einayim: Rabbeinu Ovadia ruled like Rabbi Shimon and the Acharonim were surprised, and he found Rabbeinu Tuvia seems to rule so as well."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    17,
+    3
+   ],
+   "he": {
+    "title": "חרם מטלטלין: לכל כהן או לכהן שבאותו משמר",
+    "gemara": "ר׳ חייא בר אבין: החרים מטלטלין נותנם לכל כהן שירצה, ושדות לכהן שבאותו משמר, מגזל הגר ב״לכהן״. ״לה׳ לכהן״ בגזל הגר, ו״מלבד איל הכיפורים״ מלמד שהכוונה לכהן שבאותו משמר.",
+    "halakha": "לפי הרמב״ם (ערכים וחרמין ו׳:ה׳) נתנים לכהן שבאותו משמר."
+   },
+   "en": {
+    "title": "Devoted movables: to any kohen or to the kohen of that mishmar",
+    "gemara": "Rabbi Chiya bar Avin: one who devoted movables gives them to any kohen he wishes, and fields to the kohen of that mishmar, learned from the stolen property of a convert through \"lakohen\". \"To the Lord, to the kohen\" concerns the convert's theft, and \"besides the ram of atonement\" teaches that it means the kohen of that mishmar.",
+    "halakha": "According to the Rambam (Appraisals and Devoted Property 6:5) they are given to the kohen of that mishmar."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28b:1",
+     "quote": "לאיזה כהן שירצה יתנם כלומר שטובת הנאה שלו",
+     "he": "רבינו גרשום: החרים מטלטלין נותנם לאיזה כהן שירצה, כלומר שטובת ההנאה שלו.",
+     "en": "Rabbeinu Gershom: he gives them to whichever kohen he wishes, that is, the benefit is his."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:1:1",
+     "quote": "לאהרן קאמר ליה רחמנא וכל זרעו בכלל",
+     "he": "רש״י: ״לך יהיה״ נאמר לאהרן וכל זרעו בכלל.",
+     "en": "Rashi: \"it shall be yours\" is said to Aharon, with all his descendants included."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 28a:17:1",
+     "quote": "מסברא הוא כמו תרומה שנותנה לכל כהן",
+     "he": "תוספות: ההלכה שנותנן לכל כהן אינה עיקר הדרשה אלא מסברא, כמו תרומה שנותנים לכל כהן.",
+     "en": "Tosafot: the rule that he gives them to any kohen is not the main derivation but a logical point, like terumah which is given to any kohen."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:2:1",
+     "quote": "בגזל הגר הכתוב מדבר",
+     "he": "רש״י: הכתוב מדבר בגזל הגר, כי בישראל אין אדם שאין לו גואלים.",
+     "en": "Rashi: the verse speaks about the stolen property of a convert, as among Israelites no one is without kin to redeem."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28b:3",
+     "quote": "הוי אומר בכהן שבאותו משמר שעובד ומקריב קרבנות הכתוב מדבר",
+     "he": "רבינו גרשום: ״אשר יכפר בו עליו״ מלמד שהכתוב מדבר בכהן שבאותו משמר שעובד ומקריב.",
+     "en": "Rabbeinu Gershom: \"with which atonement is made for him\" shows that the verse speaks of the kohen of that mishmar who serves and offers."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Zevachim 44b:10:2",
+     "quote": "קנאו השם ונתנו לכהן שבאותו המשמר",
+     "he": "תוספות: מצטטים את הברייתא שלפיה גזל הגר ״קנאו השם ונתנו לכהן שבאותו המשמר״.",
+     "en": "Tosafot: they cite the baraita that the convert's stolen property \"the Lord acquired it and gave it to the kohen of that mishmar\"."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Menachot 73a:15:2",
+     "quote": "על כרחין אית לן למימר דלאו משולחן גבוה קא זכו",
+     "he": "תוספות: אומרים שבגזל הגר אי אפשר לומר שהכהנים זוכים משולחן גבוה, ועל כן אפשר לקדש בו אשה.",
+     "en": "Tosafot: they say that regarding the convert's theft one cannot say the kohanim receive it from the Most High's table, hence one can betroth a woman with it."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 6:5",
+     "quote": "הֲרֵי אֵלּוּ נִתָּנִין לַכֹּהֵן שֶׁבְּאוֹתוֹ מִשְׁמָר",
+     "he": "רמב״ם: המחרים קרקע או מטלטלין, נתנים לכהן שבאותו משמר.",
+     "en": "Rambam: one who devoted land or movables, they are given to the kohen of that mishmar."
+    },
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 6:5:1",
+     "quote": "החרים מטלטלים נותנן לכל כהן שירצה",
+     "he": "כסף משנה: מביא את הגמרא על ר׳ חייא בר אבין ושמקשים ״וליקיש מטלטלין לקרקעות״ ומתרצים ״לאו תנאי היא״.",
+     "en": "Kessef Mishneh: he brings the Gemara on Rabbi Chiya bar Avin, which asks \"let movables be compared to land\" and answers it is a dispute of Tannaim."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Numbers 18:14:1",
+     "quote": "אלא צריך ליתן לכהני המשמר",
+     "he": "תורה תמימה: אין הלכה כדרשה שנותנים לכל כהן, אלא צריך ליתן לכהני המשמר.",
+     "en": "Torah Temimah: the halakha is not like the derivation that one gives to any kohen, but one must give to the kohanim of the mishmar."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 110:1",
+     "quote": "מבואר ששדה החרם יוצא לכהן שבאותו משמר כמו שלמד",
+     "he": "מלבי״ם: מבואר ששדה החרם יוצא לכהן שבאותו משמר, כפי שלמד מגזל הגר.",
+     "en": "Malbim: it is clear that a cherem field goes to the kohen of that mishmar, as learned from the convert's theft."
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Numbers 5:9:1",
+     "quote": "זולת גזל הגר והנלמד ממנו היינו שדה החרם",
+     "he": "העמק דבר: קדשי הגבול ניתנים לכל כהן, זולת גזל הגר ושדה החרם שנלמד ממנו.",
+     "en": "Haamek Davar: the gifts of the borderlands go to any kohen, except for the convert's theft and the cherem field learned from it."
+    },
+    {
+     "who": {
+      "he": "מזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 27:21:2",
+     "quote": "כך זו מתחלקת לכהנים של אותו משמר",
+     "he": "מזרחי: כמו ששדה החרם ניתנת לכהנים, כך שדה המוקדשת מתחלקת לכהני המשמר שיום כיפור של יובל פוגע בו.",
+     "en": "Mizrachi: just as a cherem field goes to the kohanim, so a devoted field is divided among the kohanim of the mishmar that the Jubilee's Yom Kippur falls in."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    4,
+    4
+   ],
+   "he": {
+    "title": "שדה שיצאה לכהנים ביובל שחל בשבת",
+    "gemara": "שדה שיוצאה לכהנים ביובל נתנת למשמר שפגע בו יובל. נשאל מה אם פגע בשבת, ורב חייא בר אמי משמיה דחולפנא אומר שנותנה למשמר היוצא."
+   },
+   "en": {
+    "title": "A field going to the kohanim at the Jubilee that falls on Shabbat",
+    "gemara": "A field that goes out to the kohanim at the Jubilee is given to the mishmar in whose watch the Jubilee falls. The question: what if it falls on Shabbat? Rav Chiya bar Ammi in the name of Chulfana says it is given to the outgoing mishmar."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28b:5",
+     "quote": "נותנה למשמר היוצא הואיל והוא העובד שהקריב תמידין אמש והיום בשחרית",
+     "he": "רבינו גרשום: נותנה למשמר היוצא, שהוא העובד שהקריב תמידין אמש והיום בשחרית.",
+     "en": "Rabbeinu Gershom: it is given to the outgoing mishmar, since it served and offered the tamidim last night and this morning."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:4:3",
+     "quote": "שברשותו התחיל היובל אמש",
+     "he": "רש״י: ״למשמר היוצא״ כי ברשותו התחיל היובל אמש.",
+     "en": "Rashi: \"to the outgoing mishmar\" because the Jubilee began in its watch last night."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:4:2",
+     "quote": "דמשמרות מתחלפות וחל בו יום הכיפורים בו ביום",
+     "he": "רש״י: ״פגע בו בשבת״ הוא שהמשמרות מתחלפות וחל בו יום הכיפורים באותו יום.",
+     "en": "Rashi: \"it fell on Shabbat\" means that the watches change and Yom Kippur falls on that same day."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 28b:4:1",
+     "quote": "האי מלתא אינו מן הברייתא אלא ממילתא דרבי חייא בר אבין",
+     "he": "תוספות: הדין שנותנה למשמר שפגע בו יובל אינו מן הברייתא אלא מדברי ר׳ חייא בר אבין.",
+     "en": "Tosafot: the rule that it is given to the mishmar in which the Jubilee falls is not from the baraita but from the words of Rabbi Chiya bar Avin."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:24",
+     "quote": "תִּנָּתֵן לַמִּשְׁמָר הַיּוֹצֵא",
+     "he": "רמב״ם: אם היה ראש השנה של יובל בשבת, תנתן למשמר היוצא.",
+     "en": "Rambam: if the Jubilee's Rosh Hashana fell on Shabbat, it is given to the outgoing mishmar."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 4:24:1",
+     "quote": "ודאי שנותן למשמר היוצא",
+     "he": "לחם משנה: לפי הסוגיא שהיובל חל מראש השנה, כשחל ראש השנה בשבת ודאי נותן למשמר היוצא.",
+     "en": "Lechem Mishneh: according to the sugya that the Jubilee takes effect from Rosh Hashana, when Rosh Hashana falls on Shabbat he certainly gives it to the outgoing mishmar."
+    },
+    {
+     "who": {
+      "he": "משנה למלך",
+      "en": "Mishneh LaMelech"
+     },
+     "ref": "Mishneh LaMelech on Mishneh Torah, Appraisals and Devoted Property 4:24:1",
+     "quote": "דלית הלכתא כר' ישמעאל",
+     "he": "משנה למלך: רש״י תולה ביום הכיפורים משום שסבור שאין הלכה כר׳ ישמעאל שהיובל מראש השנה.",
+     "en": "Mishneh LaMelech: Rashi bases it on Yom Kippur because he holds the halakha is not like Rabbi Yishmael that the Jubilee begins at Rosh Hashana."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 4:24:1",
+     "quote": "דחל עליו עוד מאתמול בלילה",
+     "he": "צפנת פענח: מבאר שהטעם לפי רש״י הוא שהיובל חל עליו עוד מאתמול בלילה.",
+     "en": "Tzafnat Pa'neach: he explains that, according to Rashi, the reason is that the Jubilee already took effect the night before."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    5,
+    9
+   ],
+   "he": {
+    "title": "יובל ושביעית משמטים כאחד",
+    "gemara": "תניא: אחד יובל ואחד שביעית משמטים כאחד, אלא שהיובל בתחילתו והשמיטה בסופה. הגמרא מקשה מ״ביום הכיפורים תעבירו שופר״, ומשיבה שהברייתא כר׳ ישמעאל בנו של ר׳ יוחנן בן ברוקא שהיובל מראש השנה. חזקיה בר בילוטי שמע את דברי ר׳ חייא בר אבין ואמר לפני ר׳ אבהו ״וליקיש מטלטלין לקרקעות״, ומתרץ שהוא תנאי."
+   },
+   "en": {
+    "title": "The Jubilee and the Sabbatical year release together",
+    "gemara": "A baraita teaches that the Jubilee and the Sabbatical year release as one, except that the Jubilee at its start and the Sabbatical at its end. The Gemara objects from \"on Yom Kippur you shall sound the shofar\" and answers that the baraita follows Rabbi Yishmael son of Rabbi Yochanan ben Beroka, that the Jubilee starts at Rosh Hashana. Chizkiya bar Bilvati heard Rabbi Chiya bar Avin's statement and said before Rabbi Abahu \"let movables be compared to land\", and the answer is that it is a dispute of Tannaim."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28b:6",
+     "quote": "אלא שהיובל משמט בתחילה ובשביעית בסופה",
+     "he": "רבינו גרשום: שנת מ״ט שביעית ושנת נ׳ יובל, והיובל משמט בתחילה והשביעית בסופה.",
+     "en": "Rabbeinu Gershom: year 49 is the Sabbatical and year 50 the Jubilee, and the Jubilee releases at the start and the Sabbatical at the end."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:5:3",
+     "quote": "ביום אחד שביעית משמטת הלואת כספים ויובל מכירת קרקעות",
+     "he": "רש״י: ביום אחד שביעית משמטת הלוואות כספים ויובל מכירת קרקעות.",
+     "en": "Rashi: on one day the Sabbatical year cancels monetary loans and the Jubilee land sales."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:6:1",
+     "quote": "דשביעית בסופה ויובל בתחילתו",
+     "he": "רש״י: מסביר שמשום שהשביעית בסופה והיובל בתחילתו, הם משמטים ביום אחד.",
+     "en": "Rashi: he explains that because the Sabbatical is at its end and the Jubilee at its start, they release on one day."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28b:8",
+     "quote": "בהשמטת כספים מיירי",
+     "he": "רבינו גרשום: ״שביעית בסופה״ מדבר בהשמטת כספים, ולגבי זריעה וחרישה משמטים מתחילת שביעית.",
+     "en": "Rabbeinu Gershom: \"the Sabbatical at its end\" speaks about monetary release, whereas regarding sowing and plowing it releases from the start of the Sabbatical."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28b:10",
+     "quote": "ביום הכפורים חייל יובל והיאך משמטין כאחד",
+     "he": "רבינו גרשום: שואל שביום כיפור חל היובל, ואיך משמטים כאחד כשיש עשרה ימים ביניהם.",
+     "en": "Rabbeinu Gershom: he asks that the Jubilee takes effect on Yom Kippur, so how do they release together when there are ten days between them."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 10:16",
+     "quote": "יוֹבֵל מְשַׁמֵּט קַרְקַע בִּתְחִלָּתוֹ",
+     "he": "רמב״ם: היובל משמט קרקע בתחילתו והשביעית משמטת כספים רק בסופה.",
+     "en": "Rambam: the Jubilee releases land at its start and the Sabbatical releases monetary debts only at its end."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 10:14",
+     "quote": "כֵּיוָן שֶׁהִגִּיעַ יוֹם הַכִּפּוּרִים תָּקְעוּ בֵּית דִּין בַּשּׁוֹפָר",
+     "he": "רמב״ם: מראש השנה עד יום הכיפורים עבדים אוכלים ושותים, ובהגיע יום הכיפורים בית דין תוקעים והעבדים נפטרים והשדות חוזרות.",
+     "en": "Rambam: from Rosh Hashana until Yom Kippur the slaves eat and drink, and when Yom Kippur arrives the court blows the shofar, the slaves go free and the fields return."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Ramban on Deuteronomy 15:1:1",
+     "quote": "שֶׁאֵין שְׁבִיעִית מְשַׁמֶּטֶת אֶלָּא בְּסוֹפָהּ",
+     "he": "רמב״ן: על דעת רבותינו ״מקץ״ הוא בסוף, ולכן אמרו בערכין שאין שביעית משמטת אלא בסופה.",
+     "en": "Ramban: according to our Rabbis \"mikketz\" means at the end, so they said in Arakhin that the Sabbatical releases only at its end."
+    },
+    {
+     "who": {
+      "he": "ר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Gittin 19b:12",
+     "quote": "שביעית משמטת בסופה",
+     "he": "ר״ן: מביא שקיימא לן בערכין ששביעית משמטת בסופה.",
+     "en": "Ran: he brings that we hold in Arakhin that the Sabbatical releases at its end."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Rosh Hashanah 9a:1:3",
+     "quote": "דאית ליה דיובל בתחילתו משמט",
+     "he": "תוספות: ר׳ יוסי סבר כר׳ ישמעאל, ובערכין מוכח שמי שסבור שהיובל בתחילתו משמט סבר כר׳ ישמעאל.",
+     "en": "Tosafot: Rabbi Yosi follows Rabbi Yishmael, and Arakhin shows that whoever holds the Jubilee releases at its start holds like Rabbi Yishmael."
+    },
+    {
+     "who": {
+      "he": "ספר יראים",
+      "en": "Sefer Yereim"
+     },
+     "ref": "Sefer Yereim 164:2",
+     "quote": "וטעמא דשביעית אינה משמטת אלא בסופה",
+     "he": "ספר יראים: הטעם ששביעית משמטת רק בסופה הוא שנאמר ״מקץ שבע שנים״.",
+     "en": "Sefer Yereim: the reason the Sabbatical releases only at its end is that it says \"at the end of seven years\"."
+    },
+    {
+     "who": {
+      "he": "בכור שור",
+      "en": "Bekhor Shor"
+     },
+     "ref": "Bekhor Shor, Deuteronomy 15:1:1",
+     "quote": "מכאן שאין השביעית משמטת אלא בסופה",
+     "he": "בכור שור: מכאן שאין השביעית משמטת אלא בסופה, ומביא את ערכין כח,ב.",
+     "en": "Bekhor Shor: from here that the Sabbatical releases only at its end, citing Arakhin 28b."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ערוך לנר",
+      "en": "Arukh LaNer"
+     },
+     "ref": "Arukh LaNer on Rosh Hashanah 9a:1",
+     "quote": "מוכיח שפיר דכר' ישמעאל",
+     "he": "ערוך לנר: ״אחד יובל ואחד שביעית משמטין כאחד״ בערכין מוכיח שהסוגיא כר׳ ישמעאל.",
+     "en": "Arukh LaNer: \"the Jubilee and the Sabbatical release together\" in Arakhin shows that the sugya follows Rabbi Yishmael."
+    },
+    {
+     "who": {
+      "he": "מזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 25:28:2",
+     "quote": "רבי ישמעאל בנו של רבי יוחנן בן ברוקא",
+     "he": "מזרחי: מביא את התירוץ בערכין שהברייתא כר׳ ישמעאל בנו של ר׳ יוחנן בן ברוקא.",
+     "en": "Mizrachi: he brings the answer in Arakhin that the baraita follows Rabbi Yishmael son of Rabbi Yochanan ben Beroka."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Deuteronomy 15:1:1",
+     "quote": "מלמד שאין השביעית משמטת אלא בסופה",
+     "he": "תורה תמימה: ״מקץ שבע שנים״ מלמד שאין השביעית משמטת אלא בסופה.",
+     "en": "Torah Temimah: \"at the end of seven years\" teaches that the Sabbatical releases only at its end."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 477:1:1",
+     "quote": "ודוקא שמיטה משמטת כספים אבל יובל אינו משמט כספים",
+     "he": "מנחת חינוך: דווקא שמיטה משמטת כספים אבל יובל אינו משמט כספים.",
+     "en": "Minchat Chinukh: only the Sabbatical cancels monetary debts, whereas the Jubilee does not."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 50:1",
+     "quote": "עד ולא עד בכלל כי תיכף בראש השנה של יובל שדות יוצאות",
+     "he": "מלבי״ם: ״עד שנת היובל״ הוא עד ולא עד בכלל, כי תיכף בראש השנה של יובל שדות יוצאות, ושמיטת כספים בסוף השנה.",
+     "en": "Malbim: \"until the year of the Jubilee\" means up to but not including it, since right at the Jubilee's Rosh Hashana the fields go out, while monetary release is at the end of the year."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 31:6",
+     "quote": "שם פסק כר' ישמעאל",
+     "he": "ערוך השולחן העתיד: הרמב״ם פסק כר׳ ישמעאל, כי משנה ראשונה של ראש השנה והברייתא בערכין כמותו.",
+     "en": "Arukh HaShulchan HeAtid: the Rambam ruled like Rabbi Yishmael, since the first Mishnah in Rosh Hashana and the baraita in Arakhin follow him."
+    },
+    {
+     "who": {
+      "he": "שבת הארץ",
+      "en": "Shabbat HaAretz"
+     },
+     "ref": "Shabbat HaAretz, Preface 1:2",
+     "quote": "שהיובל הוא משמט בתחלתו והשמיטה אינה משמטת אלא בסופה",
+     "he": "שבת הארץ: ההלכה פשוטה שהיובל משמט בתחילתו והשמיטה אינה משמטת אלא בסופה, כפי הגמרא בערכין.",
+     "en": "Shabbat HaAretz: it is a simple, fixed halakha that the Jubilee releases at its start and the Sabbatical only at its end, per the Gemara in Arakhin."
+    },
+    {
+     "who": {
+      "he": "ב״ח",
+      "en": "Bach"
+     },
+     "ref": "Bach, Choshen Mishpat 67:4:1",
+     "quote": "ואינה משמטת אלא בסופה",
+     "he": "ב״ח: מביא את הברייתא בערכין שהשביעית אינה משמטת אלא בסופה ומקורה ״מקץ שבע שנים״.",
+     "en": "Bach: he brings the baraita in Arakhin that the Sabbatical releases only at its end, from \"mikketz sheva shanim\"."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    10,
+    14
+   ],
+   "he": {
+    "title": "חרמי כהנים, סתם חרמים, קדשים ובכור",
+    "gemara": "המשנה: חרמי כהנים אין להם פדיון אלא ניתנים לכהנים כתרומה. ר׳ יהודה בן בתירא: סתם חרמים לבדק הבית, וחכמים: לכהנים, ו״כל חרם קדש קדשים״ בא ללמד שחל על קדשי קדשים וקדשים קלים. מחרים אדם את קדשיו: נדר נותן דמיהם, נדבה נותן את טובתה. הבכור מוחרם ופדיונו בשומה לפי מה שאדם היה נותן לבן בתו או אחותו כהן.",
+    "halakha": "לפי הרמב״ם (ערכים וחרמין ו׳:א׳) סתם חרמים לכהנים, כפי שמסביר הכסף משנה."
+   },
+   "en": {
+    "title": "Chermei kohanim, unspecified cherem, sacrifices and the firstborn",
+    "gemara": "The Mishnah: chermei kohanim have no redemption but are given to the kohanim like terumah. Rabbi Yehuda ben Beteira: unspecified cherem is for the Temple's upkeep; the Sages: for the kohanim, and \"every cherem is most holy\" teaches that it applies to most holy and lesser sacrifices. One may devote his sacrifices: a vow-offering he gives their value, a freewill offering the benefit. A firstborn can be devoted and is redeemed by assessing what one would give to his daughter's or sister's son who is a kohen.",
+    "halakha": "According to the Rambam (Appraisals and Devoted Property 6:1), unspecified cherem is for the kohanim, as the Kessef Mishneh explains."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:10:1",
+     "quote": "חרמים שהחרימם כדי לתתם לכהן אין להם פדיון",
+     "he": "רש״י: חרמי כהנים הם חרמים שהוחרמו לתתם לכהן, ואין להם פדיון.",
+     "en": "Rashi: chermei kohanim are those devoted in order to give to a kohen, and have no redemption."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 28b:10:1",
+     "quote": "וע\"כ בחרמי כהנים איירי אע\"ג דסתמא כתיב",
+     "he": "תוספות: המשנה מדברת בחרמי כהנים אף שנכתב סתם.",
+     "en": "Tosafot: the Mishnah speaks of chermei kohanim even though it is written without specifying."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28b:16",
+     "quote": "אין להן פדיון אלא ליתנם לכהן",
+     "he": "רבינו גרשום: חרמי כהנים שישראל מחרים לדעת שיבוא ליד כהן אין להן פדיון אלא ליתנם לכהן.",
+     "en": "Rabbeinu Gershom: chermei kohanim that an Israelite devotes intending that it come to a kohen have no redemption but are to be given to a kohen."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Leviticus 27:28:2",
+     "quote": "שֶׁהַכֹּל מוֹדִים שֶׁחֶרְמֵי כֹהֲנִים אֵין לָהֶם פִּדְיוֹן עַד שֶׁיָּבֹאוּ לְיַד כֹּהֵן",
+     "he": "רש״י: הכל מודים שחרמי כהנים אין להם פדיון עד שיבואו ליד כהן, וחרמי גבוה נפדים.",
+     "en": "Rashi: all agree that chermei kohanim have no redemption until they come to a kohen's hand, while the Most High's cherem is redeemed."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 6:4",
+     "quote": "וְחֶרְמֵי כֹּהֲנִים אֵין לָהֶן פִּדְיוֹן לְעוֹלָם",
+     "he": "רמב״ם: חרמי כהנים אין להם פדיון לעולם, ועליהם נאמר ״לא ימכר ולא יגאל״.",
+     "en": "Rambam: chermei kohanim have no redemption ever, and of them it says \"it shall not be sold or redeemed\"."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Sefer HaMitzvot, Negative Commandments 111:1",
+     "quote": "ושם נתבאר שסתם חרמים לכהנים",
+     "he": "רמב״ם בספר המצוות: במסכת ערכין נתבאר שסתם חרמים לכהנים.",
+     "en": "Rambam in Sefer HaMitzvot: in Arakhin it is explained that unspecified cherem is for the kohanim."
+    },
+    {
+     "who": {
+      "he": "ספר יראים",
+      "en": "Sefer Yereim"
+     },
+     "ref": "Sefer Yereim 150:1",
+     "quote": "ואמר רב הלכה סתם חרמים לכהן",
+     "he": "ספר יראים: רב אמר הלכה סתם חרמים לכהן ורב יהודה אמר סתם חרמים לבדק הבית.",
+     "en": "Sefer Yereim: Rav said the halakha is that unspecified cherem is for the kohen, while Rav Yehuda said it is for the Temple upkeep."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Yoma 66a:3:4",
+     "quote": "קסבר סתם חרמין לבדק הבית ופלוגתא היא במסכת ערכין",
+     "he": "רש״י: הסובר שאין מחרימין סבור שסתם חרמים לבדק הבית, והיא מחלוקת בערכין.",
+     "en": "Rashi: the one who says they don't devote holds unspecified cherem is for the Temple upkeep, and it is a dispute in Arakhin."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:11:1",
+     "quote": "אלא אם נדר הן דאמר הרי עלי עולה והפריש בהמה לנדרו ואחר כך החרימה",
+     "he": "רש״י: ״מחרים אדם את קדשיו״ במי שנדר ואמר הרי עלי עולה, והפריש ואחר כך החרים.",
+     "en": "Rashi: \"one may devote his sacrifices\" refers to one who vowed, saying \"I take upon myself an olah\", set aside an animal and then devoted it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 28b:18",
+     "quote": "לא שיהא יכול להתפיס הן עצמן לשום חרם",
+     "he": "רבינו גרשום: החרם חל על קדשים לא שיתפיס אותם עצמם לחרם אלא שנותן דמיהם או את טובתם.",
+     "en": "Rabbeinu Gershom: cherem applies to sacrifices not by making them themselves cherem, but by giving their value or the benefit."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:13:2",
+     "quote": "אומדין כמה אדם רוצה ליתן בשור זה להקריבו עולה",
+     "he": "רש״י: במחרים שור שהוא עולה נדבה, אומדים כמה אדם רוצה ליתן בו להקריבו עולה.",
+     "en": "Rashi: when one devotes an ox that is a freewill olah, they assess how much a person would give for it to offer it as an olah."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 28b:13:1",
+     "quote": "פירוש שאינו חייב כמו נושה דמתרגמינן רשיא",
+     "he": "תוספות: ״רשאי״ פירושו חייב, כמו ״נושה״ שמתורגם ״רשיא״.",
+     "en": "Tosafot: \"rashai\" means obligated, like \"noshe\" which is translated \"rashya\"."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 28b:14:2",
+     "quote": "ודוקא נקט בן בתו ובן אחותו כהן",
+     "he": "רש״י: דווקא בן בתו ובן אחותו כהן, ולא בן בנו וכו׳ כי אז הוא ככהן המסייע בבית הגרנות.",
+     "en": "Rashi: specifically his daughter's son and his sister's son who is a kohen, not his son's son etc., since then he would be like a kohen who helps at the threshing floors."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 28b:14:1",
+     "quote": "ככהן המסייע בבית הגרנות",
+     "he": "תוספות: לא אמרו בן בנו או בן אחיו כי הבכור חזי ליה והוא ככהן המסייע בבית הגרנות.",
+     "en": "Tosafot: they did not say his son's or brother's son because the firstborn is fitting for him and he is like a kohen who helps at the threshing floors."
+    },
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 6:1:2",
+     "quote": "ופסק רבינו כחכמים ויש לתמוה על זה",
+     "he": "כסף משנה: הרמב״ם פסק כחכמים שסתם חרמים לכהנים, וכסף משנה תמה על כך מדברי רב בגמרא (כט.) שהלכה כר׳ יהודה בן בתירא.",
+     "en": "Kessef Mishneh: the Rambam ruled like the Sages that unspecified cherem is for the kohanim, and Kessef Mishneh is puzzled given Rav's statement in the Gemara (29a) that the halakha follows Rabbi Yehuda ben Beteira."
+    },
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 6:1:1",
+     "quote": "ולי נראה לתרץ משום דבגמ' אמרו שם",
+     "he": "לחם משנה: מתרץ את קושיית הכסף משנה על הרמב״ם על פי דברי הגמרא שם.",
+     "en": "Lechem Mishneh: he resolves the Kessef Mishneh's difficulty on the Rambam based on what the Gemara says there."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "גור אריה",
+      "en": "Gur Aryeh"
+     },
+     "ref": "Gur Aryeh on Vayikra 27:28:1",
+     "quote": "אין פדיון להם לצאת לחולין ויהיו ביד המחרים",
+     "he": "גור אריה: חרמי כהנים אין להם פדיון לצאת לחולין ולהיות ביד המחרים, כי מתחילה החרים על דעת כהן.",
+     "en": "Gur Aryeh: chermei kohanim have no redemption to go out to chullin and remain with the one who devoted, as he devoted them from the start for a kohen."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:28:7",
+     "quote": "ללמד שחל על קדשי קדשים ועל קדשים קלים",
+     "he": "תורה תמימה: ״קדש קדשים הוא לה׳״ בא ללמד שהחרם חל על קדשי קדשים ועל קדשים קלים.",
+     "en": "Torah Temimah: \"it is most holy to the Lord\" comes to teach that cherem applies to most holy and lesser sacrifices."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 357:1:1",
+     "quote": "ואין לו דין שדה אחוזה להתחלק לכהנים",
+     "he": "מנחת חינוך: אם אמר חרם לבדק הבית אין לו דין שדה אחוזה להתחלק לכהנים.",
+     "en": "Minchat Chinukh: if he said cherem for the Temple upkeep it does not have the law of an inherited field to be divided among the kohanim."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 28b:2",
+     "quote": "שאין מכירין את חרמי כהנים",
+     "he": "יעב״ץ: ר׳ יהודה בן בתירא היה בחוץ לארץ בנציבין, ולכן אמר שסתם חרמים לבדק הבית, כי אין שם מכירים חרמי כהנים.",
+     "en": "Ya'avetz: Rabbi Yehuda ben Beteira lived outside Israel in Netzivin, so he said unspecified cherem is for the Temple upkeep, since people there do not know chermei kohanim."
+    },
+    {
+     "who": {
+      "he": "משנה למלך",
+      "en": "Mishneh LaMelech"
+     },
+     "ref": "Mishneh LaMelech on Mishneh Torah, Firstlings 1:4:1",
+     "quote": "ואזיל לשיטתיה דפסק לעיל בפרק ו' מהלכות ערכין וחרמין כרבנן",
+     "he": "משנה למלך: הרמב״ם פוסק כרבנן שסתם חרמים לכהנים, והולך לשיטתו שמצוה להקדיש בכור.",
+     "en": "Mishneh LaMelech: the Rambam rules like the Rabbanan that unspecified cherem is for the kohanim, and follows his approach that it is a mitzvah to consecrate a firstborn."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Numbers 18:14:1",
+     "quote": "הרי הן כחולין לכל דבריהם",
+     "he": "תורה תמימה: כל זמן שהחרמים בבית בעלים הם כהקדש, ומשבאו ליד כהן הם כחולין לכל דבריהם.",
+     "en": "Torah Temimah: as long as the cherem is in the owners' house it is like hekdesh, and once it comes to a kohen's hand it is like chullin in every respect."
+    }
+   ]
+  }
+ ]
+}
