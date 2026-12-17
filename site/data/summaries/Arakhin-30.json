@@ -1,0 +1,1700 @@
+{
+ "ref": "Arakhin 30",
+ "date": "2026-12-17",
+ "he": {
+  "overview": "דף ל׳ בערכין ממשיך בסוף פרק ״המוכר שדהו״: בעמוד א׳ סיום הדיון בדברי רב ענן ושמואל והקנס על הלוקח, שנת שדפון, ״במספר שני תבואות״ ועם מי מחשב המוכר כשהלוקח מכר הלאה (״אשר מכר לו״ ו״אשר בתוכו״), ו״העודף שבידו״ ו״העודף שבקרקע״ לרבי דוסתאי. בעמוד ב׳ אביי כבן עזאי דורש את הפסוקים לקולא, ״כמה קשה אבקה של שביעית״ ושרשרת ההתדרדרות עד למכירת האדם את עצמו, דרשת רב נחמן בר יצחק על ״בשנים״, ודרשות ״והשיגה ידו״, ״ומצא״ ו״כדי גאולתו״ שלא ימכור ברחוק ולא ילווה ולא יגאל לחצאין, ושבהקדש מותר בכולן. הראשונים (רש״י, תוספות, רבינו גרשום, הרמב״ם) והאחרונים (הרש״ש, המלבי״ם, התורה תמימה ועוד) עוסקים בעיקר בחשבון הגאולה, בגזירה השווה מעבד עברי ובגדר הדרשות.",
+  "title": "סיכום — ערכין ל׳"
+ },
+ "en": {
+  "overview": "Arakhin 30 continues the last chapter, \"HaMocher Sadehu\". Amud a closes the discussion of Rav Anan and Shmuel and the penalty on the buyer, treats a year of blight, \"by the number of crops\", with whom the seller reckons when the buyer resold (\"to the man to whom he sold\" and \"to the man within it\"), and \"the surplus in his hand\" and \"the surplus in the land\" according to Rabbi Dostai. Amud b has Abaye, \"like Ben Azzai\", expound the verses leniently, \"how harsh is the dust of the Sabbatical year\" and the chain of decline until a person sells himself, Rav Nachman bar Yitzchak's reading of \"bashanim\", and the derivations \"his hand reaches\", \"and he finds\" and \"enough for his redemption\" – no selling far, no borrowing, no partial redemption – and that with hekdesh all are permitted. The Rishonim (Rashi, Tosafot, Rabbeinu Gershom, the Rambam) and Acharonim (the Rashash, the Malbim, the Torah Temimah and others) deal mainly with the redemption reckoning, the gezera shava from the Hebrew slave, and the scope of the derivations.",
+  "title": "Summary — Arakhin 30"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "היכא דאיתיה לאיסורא קנסינן"
+   ],
+   "he": {
+    "term": "קנסינן",
+    "explanation": "קנס הוא עונש ממון שחכמים מטילים. הגמרא קונסת את הלוקח בשדה או בעבד שיצא מידו, משום שהאיסור נמצא בידו, והיא משווה זאת ל״לאו עכברא גנב אלא חורא גנב״."
+   },
+   "en": {
+    "term": "Kanasinan (we penalize)",
+    "explanation": "A kenas is a monetary penalty imposed by the Sages. The Gemara penalizes the buyer in whose hand the forbidden thing is, comparing it to \"it is not the mouse that steals but the hole\"."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 30a:9",
+    "quote": "שהוא ביד הלוקח ליה קנסינן הלכך קנסינן ליה ללוקח"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "במספר שני תבואות ימכר לך"
+   ],
+   "he": {
+    "term": "במספר שני תבואות",
+    "explanation": "הפסוק בפרשת היובל אומר ״במספר שני תבואות ימכר לך״. רבי אליעזר דורש שהלוקח אוכל את כל התבואות שבשתי שנים, ולכן המוכר אינו יכול לדרוש שהשדה תוחזר מלאה פירות."
+   },
+   "en": {
+    "term": "Bemispar shnei tevuot (by the number of crops)",
+    "explanation": "The verse in the Jubilee passage says \"by the number of crops he shall sell to you\". Rabbi Eliezer expounds that the buyer eats all the crops of the two years, so the seller cannot demand that the field be returned full of produce."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 30a:6:2",
+    "quote": "משמע כל תבואות שבשתי שנים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "אינו מחשב אלא עם הראשון"
+   ],
+   "he": {
+    "term": "חשבון הגאולה",
+    "explanation": "כשהמוכר גואל את שדה האחוזה לפני היובל הוא מחשב כמה שנים נשארו עד היובל, ומנכה מהמחיר את השנים שהלוקח אכל. המשנה קובעת עם מי הוא מחשב כשהלוקח מכר הלאה."
+   },
+   "en": {
+    "term": "Cheshbon hage'ulah (the redemption reckoning)",
+    "explanation": "When the owner redeems an ancestral field before the Jubilee he counts the years remaining until the Jubilee and deducts from the price the years the buyer ate. The Mishnah rules with whom he reckons when the buyer resold."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 30a:7:1",
+    "quote": "ומחשב כמה מגיע מן המנה לכל שנה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 12,
+   "anchors": [
+    "העודף שבידו"
+   ],
+   "he": {
+    "term": "העודף שבידו / העודף שבקרקע",
+    "explanation": "שני פירושים של ״והשיב את העודף״ לדעת רבי דוסתאי בן יהודה: העודף שבידי המוכר מן הדמים שקיבל (״שבידו״) או העודף ששווי הקרקע (״שבקרקע״). אם הקרקע השביחה או הכסיפה, המוכר מחשב לפי המקל לו."
+   },
+   "en": {
+    "term": "Ha'odef shebeyado / ha'odef shebakarka",
+    "explanation": "Two readings of \"and he shall return the surplus\" according to Rabbi Dostai ben Yehuda: the surplus in the seller's hand from the money received, or the surplus of the land's value. If the land improved or declined, the reckoning is by the more lenient one for the seller."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 30a:22",
+    "quote": "העודף שביד המוכר שיש לו מן הדמים שנתן לו הלוקח"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 16,
+   "anchors": [
+    "גאולה גאולה מעבד עברי"
+   ],
+   "he": {
+    "term": "גאולה גאולה",
+    "explanation": "גזירה שווה: המילה ״גאולה״ בשדה אחוזה נלמדת מ״גאולה״ בעבד עברי, שם הדין קל לנגאל. כך דורשים לקולא בשדה אחוזה."
+   },
+   "en": {
+    "term": "Ge'ulah ge'ulah",
+    "explanation": "A gezera shava: the word \"redemption\" in the ancestral field passage is learned from \"redemption\" by the Hebrew slave, where the law is lenient for the redeemer. This is why the field's verses are expounded leniently."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 30a:27",
+    "quote": "דגמר גאולה גאולה מעבד עברי"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 3,
+   "anchors": [
+    "אבקה של שביעית"
+   ],
+   "he": {
+    "term": "אבקה של שביעית",
+    "explanation": "״אבק״ הוא דבר שאינו עיקר האיסור אלא קשור אליו. כאן הכוונה למסחר בפירות שביעית, שאינו עיקר איסור שביעית (חרישה וזריעה), ובכל זאת מוביל לשרשרת של ירידה עד מכירת האדם את עצמו."
+   },
+   "en": {
+    "term": "Avkah shel shevi'it (the dust of the Sabbatical year)",
+    "explanation": "\"Avak\" (dust) is something connected to a prohibition but not its main part. Here it is trading in Sabbatical produce, which is not the main Sabbatical prohibition (plowing and sowing), yet leads to a chain of decline until a person sells himself."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 30b:4",
+    "quote": "אבקה כמו ריח איסור שביעית"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 7,
+   "anchors": [
+    "נעשית לו כהיתר"
+   ],
+   "he": {
+    "term": "נעשית לו כהיתר",
+    "explanation": "רב הונא אומר שמי שעבר עבירה ושנה בה, ״הותרה לו״ – כלומר העבירה נעשית בעיניו כהיתר, ואינו מרגיש בה. מכאן ההבדל בין ״לא הרגיש״ ל״לא באת לידו״."
+   },
+   "en": {
+    "term": "Na'asit lo keheter (it became like permitted)",
+    "explanation": "Rav Huna says that one who sinned and repeated it, it \"was permitted to him\" – it becomes in his eyes like permitted, and he does not feel it. Hence the difference between \"did not feel\" and \"it did not come to his hand\"."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 30b:7:1",
+    "quote": "דומה בעיניו כהיתר"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 18,
+   "anchors": [
+    "פרט למצוי"
+   ],
+   "he": {
+    "term": "פרט למצוי",
+    "explanation": "הדרשה ״ומצא – פרט למצוי״: הגאולה צריכה להיות ממה שמצא המוכר אחרי המכירה, ולא ממה שכבר היה לו. לכן לא ימכור שדה רחוקה כדי לגאול קרובה."
+   },
+   "en": {
+    "term": "Parat lamatzui (excluding what is already available)",
+    "explanation": "The derivation \"and he found – excluding what is available\": the redemption must come from what the seller found after the sale, not from what he already had. Therefore he may not sell a far field to redeem a near one."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 30b:18",
+    "quote": "פרט למצוי שלא ימכור מה שהיה לו קודם לכן"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    3
+   ],
+   "he": {
+    "title": "רב ענן, ״המקדש אחותו״ וקנס הלוקח",
+    "gemara": "הגמרא מקשה על שמואל: מניין שאינה מכורה ״ומעות חוזרין״, שמא ״מעות מתנה״, כמו במקדש אחותו שרב אמר ״מעות חוזרין״ ושמואל אמר ״מעות מתנה״. אביי שואל את רב יוסף למה קונסים את הלוקח ולא את המוכר, ורב יוסף משיב ״לאו עכברא גנב אלא חורא גנב״ – קונסים את מי שהאיסור ביד.",
+    "halakha": "לגבי המקדש אחותו – לפי הרמב״ם והשולחן ערוך (אבן העזר נ׳:ב׳) המעות מתנה."
+   },
+   "en": {
+    "title": "Rav Anan, one who betroths his sister, and fining the buyer",
+    "gemara": "The Gemara challenges Shmuel: how do we know the field is not sold and the money returns? Perhaps it is not sold and the money is a gift, as with one who betroths his sister, where Rav said the money returns and Shmuel said it is a gift. Abaye asks Rav Yosef why we fine the buyer and not the seller, and he answers \"it is not the mouse that steals but the hole\" – we fine the one in whose hands the forbidden thing is.",
+    "halakha": "As to one who betroths his sister, the Rambam and the Shulchan Arukh (Even HaEzer 50:2) rule that the money is a gift."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:1:1",
+     "quote": "דלמא מעות שנתן לוקח למוכר מתנה הן ביד מוכר",
+     "he": "רש״י מסביר ש״מעות מתנה״ פירושו שהמעות שנתן הלוקח למוכר הן מתנה בידי המוכר.",
+     "en": "Rashi explains that \"the money is a gift\" means the money the buyer gave the seller is a gift in the seller's hands."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 30a:1:1",
+     "quote": "אבל במוכר שדהו בשנת היובל אין העולם בקיאין בכך",
+     "he": "תוספות מחלקים: במקדש אחותו אדם יודע שאין קידושין תופסין, אבל במוכר שדהו בשנת היובל אין העולם בקיאין בכך ולכן לא גמר לשום מתנה.",
+     "en": "Tosafot distinguish: one who betroths his sister knows the betrothal does not take effect, but with one who sells his field in the Jubilee year people are not well versed in this, so he did not intend a gift."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:4",
+     "quote": "לרב דאמר מכורה לא משלם פירי לשמואל דאמר אינה מכורה משלם פירי",
+     "he": "רבינו גרשום מבאר מה ההבדל בין רב לשמואל: אם הלוקח אכל פירות – לרב, שהשדה מכורה, אינו משלם; לשמואל, שאינה מכורה, משלם.",
+     "en": "Rabbeinu Gershom explains what separates Rav from Shmuel: if the buyer ate fruit, then according to Rav, who holds it is sold, he does not pay; according to Shmuel, who holds it is not sold, he pays."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:3:1",
+     "quote": "אם לא היה מוצא לוקח לא היה מוכרו",
+     "he": "רש״י על ״לאו עכברא גנב״: כשם שהחור גורם לעכבר לגנוב, כך אם לא היה המוכר מוצא לוקח לא היה מוכר את העבד.",
+     "en": "Rashi on \"it is not the mouse that steals\": just as the hole enables the mouse to steal, so had the seller not found a buyer he would not have sold the slave."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:8",
+     "quote": "אותו שקונה גורם לזה שמוציאו לחוצה לארץ ומוכרו",
+     "he": "רבינו גרשום: הקונה הוא שגורם למוכר להוציא את העבד לחוצה לארץ ולמכרו.",
+     "en": "Rabbeinu Gershom: it is the one who buys who causes the seller to take the slave abroad and sell him."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:9",
+     "quote": "שהוא ביד הלוקח ליה קנסינן הלכך קנסינן ליה ללוקח",
+     "he": "רבינו גרשום: קונסים את מי שהאיסור בידו, ולכן קונסים את הלוקח.",
+     "en": "Rabbeinu Gershom: we fine the one in whose hand the forbidden thing is, therefore we fine the buyer."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Ownerless Property and Gifts 6:20",
+     "quote": "אָדָם יוֹדֵעַ שֶׁאֵין קִדּוּשִׁין תּוֹפְסִין בַּעֲרָיוֹת",
+     "he": "הרמב״ם פוסק שהמקדש אחותו המעות מתנה, כי אדם יודע שאין קידושין תופסין בעריות.",
+     "en": "The Rambam rules that for one who betroths his sister the money is a gift, since a person knows betrothal does not take effect with forbidden relatives."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 50:2",
+     "quote": "המקדש אחותו המעות מתנה מפני שהכל יודעים שאין קידושין תופסין בעריות",
+     "he": "השולחן ערוך פוסק שהמקדש אחותו המעות מתנה, מפני שהכל יודעים שאין קידושין תופסין בעריות.",
+     "en": "The Shulchan Arukh rules that one who betroths his sister, the money is a gift, because everyone knows betrothal does not take effect with forbidden relatives."
+    },
+    {
+     "who": {
+      "he": "משנה למלך",
+      "en": "Mishneh LaMelech"
+     },
+     "ref": "Mishneh LaMelech on Mishneh Torah, Slaves 4:1:1",
+     "quote": "משום דליכא איניש דטעי בהכי שהקידושין תופסין באחותו",
+     "he": "המשנה למלך מסביר ששמואל אמר ״מעות מתנה״ רק במקדש אחותו, משום שאין אדם שטועה בכך שהקידושין תופסים באחותו.",
+     "en": "The Mishneh LaMelech explains that Shmuel said \"the money is a gift\" only for betrothing one's sister, because there is no one who errs in thinking betrothal takes effect with a sister."
+    },
+    {
+     "who": {
+      "he": "שפתי כהן",
+      "en": "Siftei Kohen"
+     },
+     "ref": "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 356:7:1",
+     "quote": "לגבי מקדש אחותו קי״ל כשמואל דהמעות מתנה",
+     "he": "השפתי כהן מזכיר שלגבי מקדש אחותו קיימא לן כשמואל שהמעות מתנה, ומביא את הסברת התוספות בערכין.",
+     "en": "The Siftei Kohen notes that regarding one who betroths his sister we hold like Shmuel that the money is a gift, and cites Tosafot's reasoning on Arakhin."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    4,
+    5
+   ],
+   "he": {
+    "title": "שנת שדפון: הובירה ונרה",
+    "gemara": "המשנה קבעה שבשנת שדפון או ירקון, אם הובירה (השאירה בור) עולה לו מן השנים. הגמרא: אם הובירה עולה לו, כל שכן נרה – ומשיבה שנרה נצרך, כי הייתי אומר שיאמרו לו ״תן לו דמיו ויסתלק״, ובא ללמד שלא.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "A year of blight: leaving fallow and plowing",
+    "gemara": "The Mishnah ruled that in a year of blight, if he left it fallow it counts for him toward the years. The Gemara asks: if leaving it fallow counts, is plowing it even a question? It answers that plowing was needed, since one might have said we tell him to pay the buyer its value and withdraw, and it teaches that this is not so.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:10",
+     "quote": "דעולה לו מן המנין דהא כבר עבד בה מידי עבודה",
+     "he": "רבינו גרשום: ״נרה מיבעיא״ – שהרי עולה לו מן המנין, שכבר עבד בה עבודה.",
+     "en": "Rabbeinu Gershom: \"is plowing even a question\" – it counts toward the count, since he already worked it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:11",
+     "quote": "הב ליה ללוקח דמי כרביה שחרשה והשביחה",
+     "he": "רבינו גרשום מבאר את ההו״א: כיון שהלוקח טרח בחרישה ולא נהנה, הייתי אומר למוכר שיתן ללוקח דמי חרישתו.",
+     "en": "Rabbeinu Gershom explains the initial thought: since the buyer toiled by plowing and did not benefit, we might have said the seller should give him the value of his plowing."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:13",
+     "quote": "דלא יהיב ליה המוכר מידי שכר חרישה",
+     "he": "רבינו גרשום: ״קא משמע לן״ – שהמוכר אינו נותן ללוקח שכר חרישה.",
+     "en": "Rabbeinu Gershom: \"it teaches us\" – the seller does not give the buyer payment for plowing."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:5:1",
+     "quote": "פי' דמי הניר קמ\"ל",
+     "he": "רש״י (בסוגריים מרובעים) מפרש ״הב ליה דמיה״ כדמי הניר.",
+     "en": "Rashi (in square brackets) explains \"give him its value\" as the cost of the plowing."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מראית העין",
+      "en": "Marit HaAyin"
+     },
+     "ref": "Marit HaAyin on Arakhin 29b:1",
+     "quote": "השתא דנרה דטרח ומועיל לשדה ואינו נותן דמי החרישה עולה כ\"ש הובירה",
+     "he": "מראית העין מביא את קושיית הש״ס: אם נרה, שטרח ומועיל לשדה ואינו נותן דמי החרישה, עולה, קל וחומר הובירה.",
+     "en": "The Marit HaAyin presents the Gemara's reasoning: if plowing, in which he toiled and benefited the field and he does not give the cost of plowing, counts, all the more so leaving fallow."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    6,
+    6
+   ],
+   "he": {
+    "title": "״במספר שני תבואות״ – מכרה מלאה פירות",
+    "gemara": "ברייתא בשם רבי אליעזר: מכרה לו לפני ראש השנה מלאה פירות, אינו יכול לומר ״הנח לפני כדרך שהנחתי לפניך״, שנאמר ״במספר שני תבואות ימכר לך״ – פעמים שאדם אוכל שלוש תבואות בשתי שנים.",
+    "halakha": "לפי הרמב״ם (שמיטה ויובל י״א:ו׳) אין המוכר יכול לומר שיחזיר לו מלאה פירות, ואינו מחשב אלא לפי שתי שנים בלבד."
+   },
+   "en": {
+    "title": "\"The number of crops\" – selling it full of produce",
+    "gemara": "A baraita in the name of Rabbi Eliezer: if he sold it before Rosh Hashanah full of produce, the seller cannot say \"leave it for me as I left it for you\", as it says \"according to the number of crops he shall sell to you\" – sometimes a person eats three crops in two years.",
+    "halakha": "According to the Rambam (Sabbatical Year and the Jubilee 11:6) the seller cannot say the buyer must return it full of produce, and he reckons only by two years."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:6:1",
+     "quote": "הנח לפני מליאה פירות כדרך שהנחתי לפניך",
+     "he": "רש״י מבאר שהמוכר שבא לפדות אחרי שתי שנים אומר ללוקח ״הנח לפני מליאה פירות כדרך שהנחתי לפניך״.",
+     "en": "Rashi explains that the seller who comes to redeem after two years says to the buyer \"leave it for me full of produce as I left it for you\"."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:6:2",
+     "quote": "משמע כל תבואות שבשתי שנים",
+     "he": "רש״י: הכתוב ״שני תבואות״ משמע כל התבואות שבשתי שנים, שאילו רצה היה כותב ״מספר שנים״ או ״מספר תבואות״.",
+     "en": "Rashi: the verse \"number of crops\" implies all the crops of the two years, since it could have written \"the number of years\" or \"the number of crops\"."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:15",
+     "quote": "כל התבואות שאפשר להיות בה משעת מכירה עד סוף שני שנים הן מכורות והן של לוקח",
+     "he": "רבינו גרשום: כל התבואות שיכולות להיות בשדה מזמן המכירה עד סוף שתי שנים הן מכורות והן של הלוקח.",
+     "en": "Rabbeinu Gershom: all the crops that can be in it from the time of sale until the end of two years are sold and belong to the buyer."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:6",
+     "quote": "אֵינוֹ מְחַשֵּׁב עִמּוֹ אֶלָּא לְפִי שְׁתֵּי שָׁנִים בִּלְבַד",
+     "he": "הרמב״ם: אף שהלוקח אוכל שלוש תבואות בשתי שנים, אין המוכר מחשב עמו אלא לפי שתי שנים בלבד.",
+     "en": "The Rambam: although the buyer eats three crops in two years, the seller reckons with him only by two years."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:13",
+     "quote": "שָׂדֶה הָרָאוּי לַתְּבוּאָה הִיא שֶׁאֵינָהּ נִגְאֶלֶת אֶלָּא אַחַר שְׁתֵּי שָׁנִים",
+     "he": "הרמב״ם: דווקא שדה הראויה לתבואה אינה נגאלת אלא אחרי שתי שנים.",
+     "en": "The Rambam: it is only a field fit for grain that is not redeemed until after two years."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הון עשיר",
+      "en": "Hon Ashir"
+     },
+     "ref": "Hon Ashir on Mishnah Arakhin 9:1:1",
+     "quote": "לא ידעתי מי הכריחם למפרשים ז\"ל לומר דלא פליג",
+     "he": "ההון עשיר תמה על המפרשים שאמרו שרבי אליעזר אינו חולק על התנא הקודם, ואומר שאם כך הוא, הוא שנה זאת כי זה עניין בפני עצמו.",
+     "en": "The Hon Ashir wonders what compelled the commentators to say that Rabbi Eliezer does not disagree, and says that if he does not disagree, he teaches this as a separate matter."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 33:8",
+     "quote": "ואין המוכר יכול לומר החזירנה לי מליאה פירות כמו שמכרתיה לך",
+     "he": "ערוך השולחן העתיד פוסק כך: אין המוכר יכול לומר שיחזיר לו את השדה מלאה פירות כמו שמכרה, והוא מסתמך על רש״י ועל הרמב״ם.",
+     "en": "The Arukh HaShulchan HeAtid writes that the seller cannot say \"return it to me full of produce as I sold it to you\", relying on Rashi and the Rambam."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    7,
+    13
+   ],
+   "he": {
+    "title": "מכר הלוקח לאחר: עם מי המוכר מחשב",
+    "gemara": "המשנה והברייתא: מכרה לראשון במנה והראשון לשני במאתיים – מחשב עם הראשון (״אשר מכר לו״); מכרה לראשון במאתיים והראשון לשני במנה – מחשב עם האחרון (״לאיש אשר בתוכו״). רבי דוסתאי בן יהודה: מכרה במנה והשביחה – ״העודף שבידו״; מכרה במאתיים והכסיפה – ״העודף שבקרקע״.",
+    "halakha": "הרמב״ם (שמיטה ויובל י״א:ט״ז): מחשב עם הראשון כשמכר לראשון בפחות, ועם האחרון כשהאחרון קנה בפחות, ו״לעולם מיפים כוח מוכר שדה אחוזה ומרעין כוח הלוקח״."
+   },
+   "en": {
+    "title": "The buyer resold: with whom the seller reckons",
+    "gemara": "The Mishnah and baraita: if he sold it to the first for a maneh and the first sold it to the second for two hundred, he reckons only with the first (\"to the man to whom he sold\"); if to the first for two hundred and the first to the second for a maneh, he reckons with the last (\"to the man within it\"). Rabbi Dostai ben Yehuda: if he sold it for a maneh and it improved – \"the surplus in his hand\"; if for two hundred and it declined – \"the surplus in the land\".",
+    "halakha": "The Rambam (Sabbatical Year and the Jubilee 11:16): he reckons with the first when sold to the first for less, and with the last when the last bought for less, and \"always the seller of an ancestral field is favored and the buyer is disadvantaged\"."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:7:1",
+     "quote": "ומחשב כמה מגיע מן המנה לכל שנה",
+     "he": "רש״י: המוכר מחשב כמה שנים עד היובל וכמה מגיע מהמנה לכל שנה, ולפי זה מנכה הלוקח לכל שנה שאכלה.",
+     "en": "Rashi: the seller counts how many years remain until the Jubilee and how much of the maneh corresponds to each year, and the buyer deducts accordingly for each year he ate."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:8:1",
+     "quote": "ובגמ' פריך מנלן דדרשינן לקולא לידרוש לחומרא",
+     "he": "רש״י מציין שהגמרא תשאל מניין שדורשים לקולא ולא לחומרא.",
+     "en": "Rashi notes that the Gemara will ask how we know to expound leniently and not stringently."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:12:2",
+     "quote": "הנשאר בידו מן הדמים שקיבל",
+     "he": "רש״י על ״העודף שבידו״: הנשאר בידו מן הדמים שקיבל לאחר שינכה הלוקח את חשבון השנים שאכלה.",
+     "en": "Rashi on \"the surplus in his hand\": what remains in his hand of the money he received after the buyer deducts for the years he ate."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:13:2",
+     "quote": "עודף שהקרקע שוה יותר על מה שמגיע לחשבון",
+     "he": "רש״י על ״העודף שבקרקע״: העודף שהקרקע שווה יותר על מה שמגיע לחשבון שמנכה הלוקח.",
+     "en": "Rashi on \"the surplus in the land\": the excess that the land is worth over what comes to the reckoning that the buyer deducts."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Leviticus 25:27:2",
+     "quote": "הַמּוֹכֵר הַזֶּה שֶׁבָּא לְגָאֳלָהּ",
+     "he": "רש״י בפסוק: ״לאיש אשר מכר לו״ הוא המוכר הזה שבא לגאלה.",
+     "en": "Rashi on the verse: \"to the man to whom he sold\" refers to this seller who comes to redeem it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:18",
+     "quote": "אינו מחשב אותו שהיה בעל השדה כשבא לגאול אלא עם הלוקח אחרון",
+     "he": "רבינו גרשום: במכרה לראשון במאתיים וחזר ומכרה לשני במנה, בעל השדה מחשב רק עם הלוקח האחרון.",
+     "en": "Rabbeinu Gershom: if sold to the first for two hundred and then to the second for a maneh, the owner reckons only with the last buyer."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:19",
+     "quote": "מפני שאנו רוצים להקל על הגואל",
+     "he": "רבינו גרשום: דורשים כך מפני שרוצים להקל על הגואל.",
+     "en": "Rabbeinu Gershom: we expound this way because we want to ease matters for the redeemer."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:22",
+     "quote": "העודף שביד המוכר שיש לו מן הדמים שנתן לו הלוקח",
+     "he": "רבינו גרשום: ״העודף שבידו״ הוא העודף שביד המוכר מהדמים שנתן הלוקח.",
+     "en": "Rabbeinu Gershom: \"the surplus in his hand\" is the surplus in the seller's hand from the money the buyer gave."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:16",
+     "quote": "וּלְעוֹלָם מְיַפִּים כֹּחַ מוֹכֵר שְׂדֵה אֲחֻזָּה וּמְרֵעִין כֹּחַ הַלּוֹקֵחַ",
+     "he": "הרמב״ם מסכם: לעולם מיפים כוח מוכר שדה אחוזה ומרעין כוח הלוקח.",
+     "en": "The Rambam sums up: always the seller of an ancestral field is favored and the buyer is disadvantaged."
+    },
+    {
+     "who": {
+      "he": "תשובות מהר״ם (פראג)",
+      "en": "Teshuvot Maharam (Prague)"
+     },
+     "ref": "Teshuvot Maharam, Prague Edition 680:2",
+     "quote": "ועוד יש לי להביא ראי' מהא דתנן בערכין",
+     "he": "מהר״ם (פראג) מביא ראיה ממשנתנו בערכין בדיון שלו על השכרה.",
+     "en": "Maharam (Prague) brings a proof from our Mishnah in Arakhin in his discussion of renting."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרשד״ם",
+      "en": "Maharashdam"
+     },
+     "ref": "Responsa Maharashdam, Choshen Mishpat 295:1",
+     "quote": "הר\"ם הביא ראיה לדבר מהא דתנן בערכין פ' המוכר שדהו",
+     "he": "המהרשד״ם מזכיר שהמהר״ם הביא ראיה מהמשנה בערכין בפרק המוכר שדהו, בשאלת השכרה למשנה.",
+     "en": "The Maharashdam notes that the Maharam brought a proof from the Mishnah in Arakhin, chapter \"HaMocher Sadehu\", in a question about subletting."
+    },
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 25:27:2",
+     "quote": "מתחילה מדייק מאת העדף דמשמע העודף הידוע דהיינו ממה שלקח",
+     "he": "האדרת אליהו מבאר את הדרשה: ״את העדף״ משמע העודף הידוע, שהוא ממה שלקח, ו״העודף״ בלי ״את״ משמע מה ששווה מהיום עד היובל.",
+     "en": "The Aderet Eliyahu explains the derivation: \"et ha'odef\" implies the known surplus, from what he took, while \"ha'odef\" without \"et\" implies what it is worth from today until the Jubilee."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 46:1",
+     "quote": "שהחשבון יהיה תמיד לטובת המוכר",
+     "he": "המלבי״ם: חז״ל למדו ״גאולתו גאולתו״ מעבד עברי שהחשבון יהיה תמיד לטובת המוכר, כמו שבעבד תמיד לטובת העבד.",
+     "en": "The Malbim: the Sages learned \"his redemption, his redemption\" from the Hebrew slave that the reckoning will always favor the seller, as with the slave it always favors the slave."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 339:1:2",
+     "quote": "הכלל תמיד מייפים כח המוכר שדה אחוזה",
+     "he": "המנחת חינוך מסכם את הדינים לפי הרמב״ם: הכלל תמיד מייפים כוח המוכר שדה אחוזה.",
+     "en": "The Minchat Chinukh sums up the laws according to the Rambam: the rule is always that the seller of an ancestral field is favored."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    14,
+    19
+   ],
+   "he": {
+    "title": "מאי בינייהו, ו״גאולה גאולה״ מעבד עברי",
+    "gemara": "מה ההבדל בין רבי לרבי דוסתאי? ״דאייקר וזל ואייקר״. הגמרא שואלת מניין שדורשים לקולא ולא לחומרא, ומשיבה שלומדים ״גאולה גאולה״ מעבד עברי, שנאמר בו ״מכסף מקנתו״ ו״כפי שניו״ והלימוד גם לנמכר לישראל ב״שכיר שכיר״.",
+    "halakha": "הרמב״ם (עבדים ב׳:ט׳): עבד עברי שהוסיפו דמיו או פחתו – מחשבין לו להקל עליו."
+   },
+   "en": {
+    "title": "What separates them, and \"redemption, redemption\" from the Hebrew slave",
+    "gemara": "What is the difference between Rabbi and Rabbi Dostai? A field that rose in value, fell, and rose again. The Gemara asks how we know to expound leniently and not stringently, and answers by the gezera shava \"redemption, redemption\" from the Hebrew slave, of whom it says \"from the money of his purchase\" and \"according to his years\"; for one sold to a Jew it learns from \"hired worker, hired worker\".",
+    "halakha": "The Rambam (Slaves 2:9): a Hebrew slave whose value rose or fell – we reckon for him leniently."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:14:2",
+     "quote": "ונתייקרה ביד השני ועמדה על מאתים",
+     "he": "רש״י מציג את המקרה ״דאייקר וזל ואייקר״: מכרה במאתיים, מכרה הראשון לשני במנה, ונתייקרה ביד השני ועמדה על מאתיים.",
+     "en": "Rashi presents the case of \"it rose, fell and rose\": sold for two hundred, the first sold it to the second for a maneh, and it rose in the second's hand to two hundred."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:14:2",
+     "quote": "ואי אמרת עודף שבקרקע הא מאתן שויא",
+     "he": "רש״י: לרבי דוסתאי נותן מאתיים, כי אם אומרים ״עודף שבידו״ קיבל כבר מאתיים, ואם ״עודף שבקרקע״ הרי שווה מאתיים.",
+     "en": "Rashi: according to Rabbi Dostai he gives two hundred, for if \"surplus in his hand\" he already took two hundred, and if \"surplus in the land\" it is worth two hundred."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 30a:14:1",
+     "quote": "אלא לפי דאיירי במתניתין בשני מוכרין ניחא ליה למינקט",
+     "he": "תוספות: אפשר היה לומר שיוקר וזול בלוקח אחד, אך משום שהמשנה עוסקת בשני מוכרים נוח לגמרא לומר זאת בשני מוכרים.",
+     "en": "Tosafot: it could have been said with one buyer only, but since the Mishnah deals with two sellers it is convenient for the Gemara to state it with two sellers."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:16:1",
+     "quote": "ומצא כדי גאולתו וכתיב בעבד עברי",
+     "he": "רש״י: ״גאולה גאולה״ – כתוב כאן ״ומצא כדי גאולתו״ וכתוב בעבד עברי ״גאולה תהיה לו״.",
+     "en": "Rashi: \"redemption, redemption\" – here it is written \"and he found enough for his redemption\", and by the Hebrew slave it is written \"redemption shall be his\"."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:27",
+     "quote": "דגמר גאולה גאולה מעבד עברי",
+     "he": "רבינו גרשום: הלימוד הוא ״גאולה גאולה״ מעבד עברי, שכתוב בו ״לפיהן ישיב גאולתו״.",
+     "en": "Rabbeinu Gershom: the learning is \"redemption, redemption\" from the Hebrew slave, of whom it is written \"according to them shall he return his redemption\"."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:17:1",
+     "quote": "מחשב כמה מגיע מאותו מנה לכל שנה ושנה",
+     "he": "רש״י: העבד הנפדה מחשב כמה שנים עברו, וכמה מגיע מהמנה לכל שנה, והאדון מנכה לפי החשבון.",
+     "en": "Rashi: the slave redeeming himself reckons how many years passed and how much of the maneh belongs to each year, and the master deducts accordingly."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:18:1",
+     "quote": "כלומר לפי מה שהוא שוה באותה שעה",
+     "he": "רש״י על ״כפי שניו״: לפי מה שהוא שווה באותה שעה.",
+     "en": "Rashi on \"according to his years\": according to what he is worth at that time."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:19:1",
+     "quote": "דהאי קרא בנמכר לעובד כוכבים כתיב",
+     "he": "רש״י: הפסוק (״כפי שניו״) נכתב בנמכר לעובד כוכבים.",
+     "en": "Rashi: this verse is written about one sold to an idolater."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:28",
+     "quote": "והני קראי משתעי בעבד עברי שנמכר לעובד כוכבים",
+     "he": "רבינו גרשום: הפסוקים האלה מדברים בעבד עברי שנמכר לעובד כוכבים.",
+     "en": "Rabbeinu Gershom: these verses speak of a Hebrew slave sold to an idolater."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Slaves 2:9",
+     "quote": "מְחַשְּׁבִין לוֹ לְהָקֵל עָלָיו",
+     "he": "הרמב״ם: עבד עברי שיצא בגרעון כסף והוסיפו או פחתו דמיו, מחשבין לו להקל עליו.",
+     "en": "The Rambam: a Hebrew slave who leaves by deduction of money, whose value rose or fell, we reckon for him leniently."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Kiddushin 20b:1",
+     "quote": "ואין גזירה שוה לחצאין",
+     "he": "הרמב״ן (קידושין כ:) מקשה על פירוש רש״י ומסביר שאין גזירה שווה לחצאין.",
+     "en": "The Ramban (Kiddushin 20b) challenges Rashi's explanation and says a gezera shava is not applied in part."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Kiddushin 20a:1",
+     "quote": "והקשה הראב\"ד אם כן היאך סתם את דברים",
+     "he": "הרשב״א (קידושין כ.) מביא קושיית הראב״ד על הגרסה בברייתא ״הואיל ונגאל לקרובים ידו על התחתונה״.",
+     "en": "The Rashba (Kiddushin 20a) brings the Raavad's difficulty on the reading of the baraita \"since he is redeemed by relatives his hand is lower\"."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 30a:3",
+     "quote": "מה שנמחק בדפוסים תיבות עד שנת היובל הוא שבוש",
+     "he": "הרש״ש: מה שנמחק בדפוסים בדברי רש״י ״עד שנת היובל״ הוא שיבוש, כמו שכתב בקידושין.",
+     "en": "The Rashash: the words \"until the Jubilee year\" deleted from the printings in Rashi are an error, as he wrote in Kiddushin."
+    },
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Kiddushin 20b:1",
+     "quote": "ויש לתמוה דהא בערכין דף ל' משמע להדיא דג\"ש גמורה היא",
+     "he": "הפני יהושע תמה: בערכין ל׳ משמע בבירור שהגזירה שווה גמורה, ואילו התוספות כתבו שאינה גזירה שווה גמורה.",
+     "en": "The Penei Yehoshua is puzzled: in Arakhin 30 it clearly implies the gezera shava is complete, whereas Tosafot wrote it is not a complete gezera shava."
+    },
+    {
+     "who": {
+      "he": "הכתב והקבלה",
+      "en": "HaKtav VeHaKabalah"
+     },
+     "ref": "HaKtav VeHaKabalah, Leviticus 25:51:1",
+     "quote": "מכל מקום יגרע מדמי המכר כפי כסף מקנתו",
+     "he": "הכתב והקבלה על ״אם עוד רבות בשנים״: גם כשפעולת העבד טובה יותר, יגרע מדמי המכר כפי כסף מקנתו, כאמרם בערכין ל׳ ובקידושין.",
+     "en": "HaKtav VeHaKabalah on \"if many years remain\": even when the slave's work has improved, it is deducted from the sale price according to the money of his purchase, as stated in Arakhin 30 and Kiddushin."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    9,
+    9
+   ],
+   "he": {
+    "title": "המשנה: לא ימכור ברחוק ויגאל בקרוב, ובהקדש מותר",
+    "gemara": "המשנה: המוכר שדהו לא ימכור שדה רחוקה כדי לגאול קרובה, ולא ברעה כדי לגאול יפה, ולא ילווה, ולא יגאל לחצאין; ובהקדש מותר בכולן – ״זה חומר בהדיוט מבהקדש״.",
+    "halakha": "הרמב״ם (ערכין והחרמין ה׳:ב׳): המקדיש שדהו רשאי למכור שדות אחרות או ללוות כדי לפדותה, וגם לגאול חציה – ״זה חומר בהדיוט מבהקדש״."
+   },
+   "en": {
+    "title": "The Mishnah: he may not sell far to redeem near; devoted property is permitted",
+    "gemara": "The Mishnah: one who sold his field may not sell a distant field to redeem a near one, nor a poor one to redeem a good one, nor borrow, nor redeem in part; with hekdesh all are permitted – \"this is a stringency of a layman over hekdesh\".",
+    "halakha": "The Rambam (Appraisals and Devoted Property 5:2): one who devoted his field may sell other fields or borrow to redeem it, and also redeem half – \"this is a stringency of a layman over hekdesh\"."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:9:1",
+     "quote": "שיש לו כדי לגאול זו שהיא קרובה לו",
+     "he": "רש״י: ״לא ימכור שדה רחוקה״ – שיש לו כדי לגאול את הקרובה לו.",
+     "en": "Rashi: \"he may not sell a distant field\" – that he has enough to redeem the one near him."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:9:2",
+     "quote": "מעות כדי לגאלה",
+     "he": "רש״י על ״ולא ילוה״ – מעות כדי לגאלה.",
+     "en": "Rashi on \"nor borrow\" – money to redeem it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30a:9:3",
+     "quote": "יגאל חציה ולכשיוכל יגאלנה כולה",
+     "he": "רש״י על המקדיש: אם אינו מספיק לגאול את כולה יגאל חציה, ולכשיוכל יגאלנה כולה.",
+     "en": "Rashi on the one who devoted: if he lacks enough to redeem all of it, he redeems half, and when he can redeems all of it."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 30a:9:1",
+     "quote": "ה\"ה איפכא דלא אלא אורחא דמילתא נקט",
+     "he": "תוספות: הדין הוא גם להפך, והמשנה נקטה את הדרך הרגילה.",
+     "en": "Tosafot: the same applies in reverse; the Mishnah stated the usual case."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:20",
+     "quote": "וכן אינו רשאי לגואלה בחצאין אא\"כ יתנו לו הדמים כולן בבת אחת",
+     "he": "רבינו גרשום: אינו רשאי לגאול בחצאין אלא אם נותנים לו את כל הדמים בבת אחת.",
+     "en": "Rabbeinu Gershom: he may not redeem in parts unless they give him all the money at once."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30a:21",
+     "quote": "המקדיש שדהו בשעת היובל מותר בכולן",
+     "he": "רבינו גרשום: המקדיש שדהו בזמן שהיובל נוהג מותר בכל אלה.",
+     "en": "Rabbeinu Gershom: one who devotes his field when the Jubilee applies is permitted in all of these."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 5:2",
+     "quote": "זֶה חֹמֶר בְּהֶדְיוֹט מִבְּהֶקְדֵּשׁ",
+     "he": "הרמב״ם: במקדיש רשאי למכור שדות אחרות או ללוות לפדותה, וגם לפדות חציה, והוא ״חומר בהדיוט מבהקדש״.",
+     "en": "The Rambam: for one who devoted, he may sell other fields or borrow to redeem it and even redeem half; this is a stringency of a layman over hekdesh."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:17",
+     "quote": "וְכֵן אִם לָוָה לִגְאל אֵין שׁוֹמְעִין לוֹ",
+     "he": "הרמב״ם: המוכר שדה אחוזה ומכר שדות אחרות כדי לגאול, או לווה לגאול – אין שומעין לו.",
+     "en": "The Rambam: one who sold an ancestral field and sold other fields to redeem it, or borrowed to redeem – we do not listen to him."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 30a:2",
+     "quote": "אמנם נראה דדין גרעון אינו אלא בגאולת בעל השדה",
+     "he": "הרש״ש מעיר שהמשנה לא פירשה אם דינים אלה נוהגים בגאולת קרובים, ומסיק שדין גרעון הוא בגאולת בעל השדה בלבד.",
+     "en": "The Rashash notes the Mishnah does not say whether these laws apply to redemption by relatives, and concludes that the law of deduction applies only to redemption by the field's owner."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 49:1",
+     "quote": "אינו נוהג במקדיש שדהו",
+     "he": "המלבי״ם: ״ממכרו״ בא ללמד שתנאים אלה אינם נוהגים במקדיש שדהו.",
+     "en": "The Malbim: \"mimkaro\" teaches that these conditions do not apply to one who devotes his field."
+    },
+    {
+     "who": {
+      "he": "גור אריה",
+      "en": "Gur Aryeh"
+     },
+     "ref": "Gur Aryeh on Vayikra 25:28:1",
+     "quote": "ללמוד שצריך להשיב לו דמי כל השדה",
+     "he": "הגור אריה על ״די השיב לו״: מכאן שאין גואל לחצאין – ללמד שצריך להשיב לו את דמי כל השדה.",
+     "en": "The Gur Aryeh on \"enough to return to him\": from here that one does not redeem in part – to teach that he must return the money for the whole field."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    1,
+    2
+   ],
+   "he": {
+    "title": "אביי כבן עזאי: מניין לקולא?",
+    "gemara": "אחד מהרבנן מקשה לאביי: אפשר לדרוש לקולא ואפשר לחומרא, ״ממאי דלקולא״? אביי משיב: ״מדאקיל רחמנא גביה״ – שהתורה הקלה על העבד, ״כי טוב לו עמך״ – שיהיה כמוך במאכל ובמשתה.",
+    "halakha": "הרמב״ם (עבדים א׳:ט׳): חייב האדון להשוות לעבד העברי במאכל, במשקה, בכסות ובמדור."
+   },
+   "en": {
+    "title": "Abaye as Ben Azzai: how do we know it is lenient?",
+    "gemara": "One of the Sages challenges Abaye: these verses can be expounded leniently or stringently – how do we know leniently? Abaye answers: because the Torah was lenient with him – \"for it is good for him with you\" – that he be like you in food and drink.",
+    "halakha": "The Rambam (Slaves 1:9): the master must make a Hebrew slave equal to himself in food, drink, clothing and lodging."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:1:1",
+     "quote": "שאני דרשן ובקי כבן עזאי",
+     "he": "רש״י על ״הריני כבן עזאי בשוקי טבריא״: אני דרשן ובקי כבן עזאי.",
+     "en": "Rashi on \"I am like Ben Azzai in the markets of Tiberias\": I am a skilled expounder, like Ben Azzai."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:1",
+     "quote": "מי שירצה יבא וישאלני",
+     "he": "רבינו גרשום: כשם שבן עזאי עמד בשוק ואמר שכל מי שרוצה ישאלנו, כך אני – מי שירצה יבא וישאלני.",
+     "en": "Rabbeinu Gershom: as Ben Azzai stood in the market and said whoever wished could ask him, so I – whoever wishes may come and ask me."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:2",
+     "quote": "איכא למידרשינהו בין לקולא בין לחומרא",
+     "he": "רבינו גרשום מבאר את השאלה: את הפסוקים אפשר לדרוש גם לקולא וגם לחומרא.",
+     "en": "Rabbeinu Gershom explains the question: the verses can be expounded both leniently and stringently."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:3",
+     "quote": "שאין נוהג בו מנהג בזיון אקיל נמי בפדיונו",
+     "he": "רבינו גרשום: מפני שהתורה הקלה בדין העבד ואין נוהגים בו בזיון, הקלה גם בפדיונו.",
+     "en": "Rabbeinu Gershom: since the Torah was lenient with the slave and he is not treated with disgrace, it was lenient also in his redemption."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 30b:2:1",
+     "quote": "דאין זה כי אם סיפור דברים של העבד",
+     "he": "תוספות: הגרסה ״כי טוב לו עמך״ אינה נכונה, כי זה רק סיפור דברי העבד; הגרסה בספרי היא ״כתושב כשכיר יהיה עמך״.",
+     "en": "Tosafot: the reading \"for it is good for him with you\" is not right, since this is only a report of the slave's words; the Sifrei reads \"as a resident, as a hired worker he shall be with you\"."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Slaves 1:9",
+     "quote": "שֶׁלֹּא תְּהֵא אַתָּה אוֹכֵל פַּת נָקִי וְהוּא אוֹכֵל פַּת קִבָּר",
+     "he": "הרמב״ם מביא את הברייתא: שלא תאכל פת נקי והוא פת קבר.",
+     "en": "The Rambam brings the baraita: that you not eat fine bread while he eats coarse bread."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "b",
+   "lines": [
+    3,
+    12
+   ],
+   "he": {
+    "title": "״כמה קשה אבקה של שביעית״ – מדרגות העוני",
+    "gemara": "אדרבה, נחמיר, מדברי רבי יוסי בר חנינא: הסוחר בפירות שביעית – סוף מוכר מטלטליו, אחר כך שדותיו, ביתו, לווה ברבית, בתו, ולבסוף עצמו – לגר תושב. ״הוא הלך ומכר עצמו לעבודה זרה, אידחה אבן אחר הנופל?״ – ״גאולת עולם תהיה לו״.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "\"How harsh is the dust of the Sabbatical year\" – stages of poverty",
+    "gemara": "On the contrary, let us be stringent, from Rabbi Yosei bar Chanina: one who trades in Sabbatical produce eventually sells his movables, then his fields, his house, borrows with interest, sells his daughter, and finally himself – to a resident alien. \"Since he sold himself to idolatry, shall we push down one who is falling?\" – \"redemption of eternity shall be his\".",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:3:1",
+     "quote": "ודאי לא בא לידי כך אלא מפני שהיה רשע ועושה סחורה בפירות שביעית",
+     "he": "רש״י: ודאי לא בא לידי כך אלא מפני שהיה רשע ועושה סחורה בפירות שביעית.",
+     "en": "Rashi: he certainly did not come to this except because he was wicked and trading in Sabbatical produce."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:3:2",
+     "quote": "שאין זו עיקר מצותה של איסור שביעית",
+     "he": "רש״י: ״אבק״ כי זה אינו עיקר איסור שביעית.",
+     "en": "Rashi: it is called \"dust\" because this is not the main prohibition of the Sabbatical year."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 30b:3:1",
+     "quote": "דעיקר האיסור הוא חרישה וזריעה",
+     "he": "תוספות: סחורה אינה עיקר האיסור – עיקרו חרישה וזריעה.",
+     "en": "Tosafot: trading is not the main prohibition – the main one is plowing and sowing."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:4",
+     "quote": "אבקה כמו ריח איסור שביעית",
+     "he": "רבינו גרשום: ״אבקה״ כמו ריח האיסור של שביעית.",
+     "en": "Rabbeinu Gershom: \"avkah\" is like the scent of the Sabbatical prohibition."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Sukkah 40b:5:2",
+     "quote": "מידי דלא הוי עיקר האיסור תלוי בו קרוי אבק",
+     "he": "רש״י בסוכה מסביר ש״אבק״ הוא דבר שאין עיקר האיסור תלוי בו, וכן אבק ריבית ואבק לשון הרע.",
+     "en": "Rashi in Sukkah explains that \"dust\" is something on which the main prohibition does not depend, like dust of interest and dust of slander."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:4:1",
+     "quote": "אם לא תשמרו מצות יובל סופכם למכור מטלטלין וכלי תשמיש",
+     "he": "רש״י: סמיכות – אם לא תשמרו מצוות יובל, סופכם למכור מטלטלין וכלי תשמיש.",
+     "en": "Rashi: from the juxtaposition – if you do not keep the commandments of the Jubilee, you will end up selling movables and utensils."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:7:1",
+     "quote": "דומה בעיניו כהיתר",
+     "he": "רש״י על ״נעשית לו כהיתר״: דומה בעיניו כהיתר, ולכן בפעם השנייה נאמר ״לא באת לידו״.",
+     "en": "Rashi on \"became like permitted\": it seems to him like permitted, hence the second time it says \"it did not come to his hand\"."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:5",
+     "quote": "מאחר ששנה בעבירה דומה לו כהיתר",
+     "he": "רבינו גרשום: מאחר ששנה בעבירה היא דומה לו כהיתר, ואינו משים על לבו לחזור בתשובה.",
+     "en": "Rabbeinu Gershom: since he repeated the sin it seems permitted to him, and he does not take it to heart to repent."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:9:2",
+     "quote": "שסתם מכירת הבת אינה שתהא שפחה אלא עד שיגיעו ימי נערות",
+     "he": "רש״י: מכירת הבת אינה לשפחות עולמית אלא עד ימי נערות, ולכן ״פדיון בתו מגרעא ואזלא״.",
+     "en": "Rashi: the sale of a daughter is not for permanent maidservitude but only until her adolescence, hence \"her redemption decreases\"."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:6",
+     "quote": "שזה זילות מרובה שעובד לגר",
+     "he": "רבינו גרשום: ״לא לך אלא לגר״ – זילות מרובה שעובד לגר.",
+     "en": "Rabbeinu Gershom: \"not to you but to a stranger\" – a great disgrace to serve a stranger."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:7",
+     "quote": "שאינו גר לכל דבר אלא שכופר בעבודת כוכבים",
+     "he": "רבינו גרשום: ״גר תושב״ הוא שאינו גר לכל דבר אלא שכופר בעבודת כוכבים.",
+     "en": "Rabbeinu Gershom: a \"resident alien\" is not a convert in every respect but renounces idolatry."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:11:1",
+     "quote": "לחטוב עצים ולשאוב מים",
+     "he": "רש״י: ״נעשה משרת לעבודה זרה״ – לחטוב עצים ולשאוב מים.",
+     "en": "Rashi: \"becomes a servant to idolatry itself\" – to chop wood and draw water."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 30b:11:1",
+     "quote": "לפי שסופן של עבודות כוכבים ליעקר דריש הכי",
+     "he": "תוספות מסבירים את הדרשה ״לעקר״ – לפי שסופן של עבודות כוכבים להיעקר.",
+     "en": "Tosafot explain the derivation \"le'eker\" – because idolatries are destined to be uprooted."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:12:1",
+     "quote": "הא אהדריה קרא שיהו מרחמין עליו",
+     "he": "רש״י: ״הא אהדריה קרא״ – שיהיו מרחמים עליו.",
+     "en": "Rashi: \"Scripture restored him\" – that they have mercy on him."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:8",
+     "quote": "והואיל ומפני עון שסוחר בפירות שביעית גורם שנמכר נחמיר עליו",
+     "he": "רבינו גרשום: הואיל והסחורה בפירות שביעית גרמה למכירתו, נחמיר עליו שכשיגאל תהא ידו על התחתונה.",
+     "en": "Rabbeinu Gershom: since the trade in Sabbatical produce caused his sale, let us be stringent with him, so that when redeemed his hand will be lower."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:9",
+     "quote": "שחס הכתוב עליו",
+     "he": "רבינו גרשום: הכתוב חס עליו, ולכן כשנגאל ידו על העליונה.",
+     "en": "Rabbeinu Gershom: Scripture had pity on him, therefore when redeemed his hand is on top."
+    },
+    {
+     "who": {
+      "he": "יקר תפארת",
+      "en": "Yekar Tiferet"
+     },
+     "ref": "Yekar Tiferet on Mishneh Torah, Slaves 2:6:1",
+     "quote": "תנא ר' ישמעאל הואיל והלך ומכר עצמו לע\"ז אידחה אבן אחר הנופל",
+     "he": "היקר תפארת מביא את דברי תנא דבי רבי ישמעאל להסביר למה צריך קרא לנמכר לגוי.",
+     "en": "The Yekar Tiferet brings the words of the Tanna of the school of Rabbi Yishmael to explain why a verse is needed for one sold to a gentile."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "בן יהוידע",
+      "en": "Ben Yehoyada"
+     },
+     "ref": "Ben Yehoyada on Arakhin 30b:1",
+     "quote": "ונראה לי בס\"ד דהוא דריש סמוכין על קושי העונשים של זה הסוחר בפירות שביעית",
+     "he": "הבן יהוידע מסביר שרבי יוסי בר חנינא דורש סמוכין על קושי העונשים של הסוחר בפירות שביעית.",
+     "en": "The Ben Yehoyada explains that Rabbi Yosei bar Chanina expounds juxtaposed verses on the severity of the punishments of one who trades in Sabbatical produce."
+    },
+    {
+     "who": {
+      "he": "מראית העין",
+      "en": "Marit HaAyin"
+     },
+     "ref": "Marit HaAyin on Arakhin 30b:1",
+     "quote": "דכיון דבתרי הויא חזקה זה שעבר ושנה בשתים",
+     "he": "מראית העין מסביר על ״כיון שעבר ושנה הותרה לו״: כיון ששתיים הן חזקה, מי שעבר ושנה – נעשתה לו כהיתר.",
+     "en": "The Marit HaAyin on \"once he sinned and repeated it\": since two times make a presumption, one who sinned and repeated – it became like permitted for him."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 78:1",
+     "quote": "מבואר שאין למכור את עצמך עד לבסוף",
+     "he": "המלבי״ם: מהסדר הזה מבואר שאין למכור את עצמך אלא לבסוף, ומכאן ראיה לרמב״ם.",
+     "en": "The Malbim: from this order it is clear that one should not sell oneself until the end, and from this a proof to the Rambam."
+    },
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 25:47:1",
+     "quote": "בא וראה כמה קשה אבק שביעית",
+     "he": "האדרת אליהו מציין שהמאמר ״בא וראה כמה קשה אבק שביעית״ מובא בקידושין כ׳, בסוכה מ׳ ובערכין ל׳.",
+     "en": "The Aderet Eliyahu notes that the statement \"come and see how harsh is the dust of the Sabbatical year\" appears in Kiddushin 20, Sukkah 40 and Arakhin 30."
+    },
+    {
+     "who": {
+      "he": "חידושי אגדות",
+      "en": "Chidushei Agadot"
+     },
+     "ref": "Chidushei Agadot on Arakhin 30b:1",
+     "quote": "מפורש כל הסוגיא פ\"ק דקידושין",
+     "he": "החידושי אגדות על ״כמה קשה אבקה של שביעית״: כל הסוגיה מפורשת בפרק קמא דקידושין.",
+     "en": "The Chidushei Agadot on \"how harsh is the dust of the Sabbatical year\": the whole passage is explained in the first chapter of Kiddushin."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    13,
+    16
+   ],
+   "he": {
+    "title": "רב נחמן בר יצחק: ״אם עוד רבות בשנים״",
+    "gemara": "רב נחמן בר יצחק: כתוב ״אם עוד רבות בשנים״ וכתוב ״אם מעט נשאר בשנים״ – ״וכי יש שנים מרובות ומועטות?״ אלא נתרבה כספו – ״מכסף מקנתו״, נתמעט – ״כפי שניו״. הגמרא מקשה ״ואימא״ ומתרצת שלפי הלשון ״בשנים״ הכוונה להשבחה והכספה, ורב נחמן דרש זאת ״כסיני״.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Rav Nachman bar Yitzchak: \"if many years remain\"",
+    "gemara": "Rav Nachman bar Yitzchak: it is written \"if many remain in the years\" and \"if few remain in the years\" – are there many years and few years? Rather: if his money increased – \"from the money of his purchase\"; if it decreased – \"according to his years\". The Gemara objects \"say instead...\" and answers from the word \"bashanim\" that it refers to improvement and decline; Rav Nachman expounded these verses \"like Sinai\".",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:14:1",
+     "quote": "שתהא שנה יתירה מחבירתה",
+     "he": "רש״י: ״וכי יש שנים מרובות״ – שתהא שנה יתרה מחברתה.",
+     "en": "Rashi: \"are there many years\" – that one year be more than another."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:14:2",
+     "quote": "אם יש ריבוי בכספו בשנים שהוא עומד בהן",
+     "he": "רש״י: אם יש ריבוי בכספו בשנים שהוא עומד בהן – מה שהשביחו ישיב גאולתו מכסף מקנתו.",
+     "en": "Rashi: if there is an increase in his money in the years he stands in them – what improved, he returns his redemption from the money of his purchase."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:15:1",
+     "quote": "ליתיב ליה כמה שמגיע לארבע שנים מכסף מקנתו",
+     "he": "רש״י על ״ואימא״: במקום שעבד שתיים ונשארו ארבע, יתן לו כמה שמגיע לארבע שנים מכסף מקנתו.",
+     "en": "Rashi on \"say instead\": where he served two and four remain, he gives what comes to four years from his purchase price."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:15:2",
+     "quote": "ולאו בהכסיף והשביח משתעי קרא",
+     "he": "רש״י: הפסוק אינו עוסק בהכסיף והשביח.",
+     "en": "Rashi: the verse does not speak of declining or improving."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 30b:15:1",
+     "quote": "לכן נראה לפרש ואימא היכא דעבד תרתי ופייש ארבע",
+     "he": "תוספות חולקים על פירוש רש״י ומפרשים אחרת את ״ואימא״.",
+     "en": "Tosafot disagree with Rashi's explanation and explain the \"say instead\" differently."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:10",
+     "quote": "אם נתרבה כספו בשני עבודתו כגון ששבח",
+     "he": "רבינו גרשום: אם נתרבה כספו בשני עבודתו, כגון ששבח, מחשב לפי כסף מקנתו.",
+     "en": "Rabbeinu Gershom: if his money increased during his service, such as by improving, he reckons by the money of his purchase."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:11",
+     "quote": "ומהכא ילפינן בפירוש דנגאל וידו על העליונה",
+     "he": "רבינו גרשום: מכאן לומדים בפירוש שהנגאל ידו על העליונה.",
+     "en": "Rabbeinu Gershom: from here we learn explicitly that the one redeemed has the upper hand."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 100:1",
+     "quote": "שבא לומר שיד העבד על העליונה",
+     "he": "המלבי״ם על ״אם עוד רבות בשנים״: חז״ל הוציאו שבא לומר שיד העבד על העליונה.",
+     "en": "The Malbim on \"if many remain in the years\": the Sages derived that it comes to say the slave's hand is on top."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 30b:1",
+     "quote": "לא יתכן לפרש כך שנים מרובות מאחר שאין שנות העבור רצופות",
+     "he": "היעב״ץ: אף שיש שנת עיבור, אי אפשר לפרש כך ״שנים מרובות״ מאחר שאין שנות העיבור רצופות.",
+     "en": "The Yaavetz: although there is a leap year, \"many years\" cannot be explained this way since leap years are not consecutive."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Kiddushin 20b:3",
+     "quote": "וכי אפשר להיות מרובות על שש",
+     "he": "הרש״ש בקידושין מבאר את דברי רש״י: ״וכי אפשר להיות מרובות על שש״.",
+     "en": "The Rashash in Kiddushin analyzes Rashi's words: \"and is it possible for them to be more than six\"."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 25:51:1",
+     "quote": "והמלה שש הוא ר\"ת שארי שנים",
+     "he": "התורה תמימה: ״שש״ ברש״י הוא ראשי תיבות ״שארי שנים״ – טעות סופר קלה.",
+     "en": "The Torah Temimah: \"shesh\" in Rashi is an acronym for \"sha'ar shanim\" – a minor scribal error."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    17,
+    20
+   ],
+   "he": {
+    "title": "״והשיגה ידו״ ו״ומצא״ – מניין שלא ילווה ולא יגאל לחצאין",
+    "gemara": "״והשיגה ידו״ – יד עצמו, שלא ילווה ויגאל. ״ומצא״ – פרט למצוי, שלא ימכור ברחוק ויגאל בקרוב. ״כדי גאולתו״ – ואינו גואל לחצאין. הגמרא מקשה מ״ומצא״ אצל גולה (״פרט לממציא עצמו״), ורבא משיב: הכא מעניינא דקרא דומיא ד״השיגה ידו״, והכא דומיא ד״יער״.",
+    "halakha": "הרמב״ם (שמיטה ויובל י״א:י״ז–י״ח): אינו מוכר שדות אחרות ולא לווה לגאול, וגואל את כולה או אינו גואל."
+   },
+   "en": {
+    "title": "\"His hand reaches\" and \"he finds\" – no borrowing, no partial redemption",
+    "gemara": "\"His hand reaches\" – his own hand, that he not borrow and redeem. \"And he finds\" – excluding what is already available, that he not sell far and redeem near. \"Enough for its redemption\" – he redeems fully, not in parts. The Gemara raises the use of \"and he finds\" regarding manslaughter (\"excluding one who causes himself to be found\"), and Rava answers: here it is in context like \"his hand reaches\", there like \"forest\".",
+    "halakha": "The Rambam (Sabbatical Year and the Jubilee 11:17–18): he does not sell other fields or borrow to redeem, and he redeems all of it or does not redeem."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:17",
+     "quote": "יד של עצמו. כלומר אם השיג משלו ולא שילוה",
+     "he": "רבינו גרשום: ״והשיגה ידו״ – יד של עצמו, אם השיג משלו ולא שילווה.",
+     "en": "Rabbeinu Gershom: \"his hand reaches\" – his own hand, if he obtained from his own and not by borrowing."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:18",
+     "quote": "פרט למצוי שלא ימכור מה שהיה לו קודם לכן",
+     "he": "רבינו גרשום: ״ומצא״ – פרט למצוי, שלא ימכור מה שהיה לו קודם לכן.",
+     "en": "Rabbeinu Gershom: \"and he found\" – excluding what is already available, that he not sell what he had before."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:19",
+     "quote": "אם השיג כדי לגאול הכל בבת אחת גואל ואינו רשאי לגאול לחצאין",
+     "he": "רבינו גרשום: אם השיג כדי לגאול הכל בבת אחת גואל, ואינו רשאי לגאול לחצאין.",
+     "en": "Rabbeinu Gershom: if he obtained enough to redeem everything at once he redeems, and he may not redeem in parts."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Leviticus 25:28:1",
+     "quote": "מִכָּאן שֶׁאֵינוֹ גוֹאֵל לַחֲצָאִין",
+     "he": "רש״י על ״די השיב לו״: מכאן שאינו גואל לחצאין (ספרא; ערכין ל׳).",
+     "en": "Rashi on \"enough to return to him\": from here that he does not redeem in parts (Sifra; Arakhin 30)."
+    },
+    {
+     "who": {
+      "he": "מזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 25:28:1",
+     "quote": "ואם לא מצאה ידו כדי לגאול את כלה אלא חציה אינו גואל לחצאין",
+     "he": "המזרחי מסביר את דרשת ״די השיב לו״ מערכין: אם לא מצאה ידו כדי לגאול את כולה אלא חציה, אינו גואל לחצאין.",
+     "en": "The Mizrachi explains the derivation of \"enough to return to him\" from Arakhin: if his hand found not enough to redeem all of it but only half, he does not redeem in parts."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:17",
+     "quote": "עַד שֶׁיִּמְצָא דָּבָר שֶׁאֵינוֹ מָצוּי לוֹ בְּשָׁעָה שֶׁמָּכַר",
+     "he": "הרמב״ם: ״ומצא כדי גאולתו״ – עד שימצא דבר שאינו מצוי לו בשעה שמכר.",
+     "en": "The Rambam: \"and he found enough for his redemption\" – until he finds something not available to him when he sold."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:18",
+     "quote": "אוֹ גּוֹאֵל אֶת כֻּלָּהּ אוֹ אֵינוֹ גּוֹאֵל",
+     "he": "הרמב״ם: אם מצא מעט ורצה לגאול חצי – אין שומעין לו, או גואל את כולה או אינו גואל.",
+     "en": "The Rambam: if he found a little and wished to redeem half, we do not listen to him; he redeems all of it or does not redeem."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:19:1",
+     "quote": "פרט לממציא את עצמו דפטור זה מגלות",
+     "he": "רש״י על ״ומצא את רעהו ומת״: פרט לממציא את עצמו, שפטור מגלות.",
+     "en": "Rashi on \"and he found his neighbor and he died\": excluding one who causes himself to be found, who is exempt from exile."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:20:1",
+     "quote": "דודאי מעיקרא כשמכרה לא היתה ידו משגת",
+     "he": "רש״י על ״מה השיגה ידו דהשתא״: מעיקרא כשמכרה לא היתה ידו משגת.",
+     "en": "Rashi on \"what 'his hand reaches' is now\": at the outset when he sold it his hand did not reach."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:22",
+     "quote": "משמע לאחר שמכר דאם השיגה בשעת מכירה לא הוה מוכר",
+     "he": "רבינו גרשום: ״והשיגה ידו״ משמע לאחר שמכר, שאילו השיגה בשעת מכירה לא היה מוכר.",
+     "en": "Rabbeinu Gershom: \"his hand reaches\" implies after he sold, since if it reached at the time of sale he would not have sold."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Murderer and the Preservation of Life 6:9",
+     "quote": "פְּרָט לְמַמְצִיא עַצְמוֹ",
+     "he": "הרמב״ם (רוצח ו׳:ט׳) מביא את הדין של זורק אבן שהוציא הלה ראשו וקיבלה, פטור מגלות – ״פרט לממציא עצמו״.",
+     "en": "The Rambam (Murderer 6:9) brings the law of one who threw a stone and the other put out his head and received it, exempt from exile – \"excluding one who causes himself to be found\"."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 30b:2",
+     "quote": "אם השיג במתנה מחבירו שפיר קרינן ביה השיגה ידו",
+     "he": "הרש״ש: נראה שאם השיג במתנה מחבירו אכן קוראים בו ״השיגה ידו״.",
+     "en": "The Rashash: it seems that if he obtained a gift from his friend, he is indeed called \"his hand reached\"."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 25:26:2",
+     "quote": "והשיגה ידו – יד עצמו, שלא ילוה ויגאל",
+     "he": "התורה תמימה מביא את הדרשה: ״והשיגה ידו״ – יד עצמו, שלא ילווה ויגאל.",
+     "en": "The Torah Temimah brings the derivation: \"his hand reaches\" – his own hand, so he does not borrow and redeem."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 25:26:4",
+     "quote": "דכן מורה לשון כדי",
+     "he": "התורה תמימה על ״כדי גאולתו״: אינו גואל לחצאין, כי כך מורה לשון ״כדי״ – די הסיפוק.",
+     "en": "The Torah Temimah on \"enough for his redemption\": he does not redeem in part, for so the word \"dei\" indicates – sufficiency."
+    },
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Makkot 2:2:3",
+     "quote": "אמר רבא הכא מעניניה דקרא ומצא דומיא דיער",
+     "he": "התוספות יום טוב מביא את תירוצו של רבא בסוגיה של ערכין לגבי ״ומצא״ שבמכות.",
+     "en": "The Tosafot Yom Tov brings Rava's answer from Arakhin regarding \"and he found\" in Makkot."
+    },
+    {
+     "who": {
+      "he": "ערוך לנר",
+      "en": "Arukh LaNer"
+     },
+     "ref": "Arukh LaNer on Sanhedrin 86a:9",
+     "quote": "דהתוספות סברי דהכא הוי ב' דרשות דונמצא מיותר וגם מידו",
+     "he": "הערוך לנר מסביר את התוספות בסנהדרין, ומזכיר את ״ומצא״ דערכין.",
+     "en": "The Arukh LaNer explains Tosafot in Sanhedrin, and mentions the \"u'matza\" of Arakhin."
+    },
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Makkot 2:2:4",
+     "quote": "מקרא דוהשיגה ידו ומצא כדי גאולתו כתבתיו בפ' בתרא דערכין",
+     "he": "מלאכת שלמה מציין שאת הקושיה מ״והשיגה ידו ומצא כדי גאולתו״ כתב בפרק האחרון בערכין.",
+     "en": "The Melekhet Shelomoh notes that he wrote about the difficulty from \"and his hand reaches and he finds enough for his redemption\" in the last chapter of Arakhin."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Deuteronomy 24:7:1",
+     "quote": "ובערכין ל' ב' ומצא כדי גאולתו – פרט למצוי",
+     "he": "התורה תמימה: כך דרשו גם בערכין ל׳ ב׳ ״ומצא כדי גאולתו״ – פרט למצוי.",
+     "en": "The Torah Temimah: so too they expounded in Arakhin 30b \"and he found enough for his redemption\" – excluding what is available."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    21,
+    23
+   ],
+   "he": {
+    "title": "בהקדש: ״ואם גאל יגאל״ – לווה וגואל, וגואל לחצאין",
+    "gemara": "״ואם גאל יגאל״ – מלמד שלווה וגואל וגואל לחצאין. רבי שמעון: מה טעם? המוכר שדה אחוזה יפה כוחו שחוזרת ביובל, ולכן הורע כוחו; המקדיש שדה אחוזה הורע כוחו, שאם הגיע היובל ולא נגאלה יוצאת לכהנים, ולכן יפה כוחו.",
+    "halakha": "הרמב״ם (ערכין והחרמין ה׳:ב׳): המקדיש רשאי למכור שדות אחרות או ללוות כדי לפדות, וגם לגאול חציה."
+   },
+   "en": {
+    "title": "Hekdesh: \"and if he redeems\" – borrowing and redeeming, and partial redemption",
+    "gemara": "\"If he shall redeem\" – this teaches that he may borrow and redeem and redeem in parts. Rabbi Shimon: what is the reason? The seller of an ancestral field has a strong position, since it returns at the Jubilee, so his position was weakened; the one who devotes his ancestral field has a weakened position, since if the Jubilee came and it was not redeemed it goes to the kohanim, so his position is strengthened.",
+    "halakha": "The Rambam (Appraisals and Devoted Property 5:2): one who devoted may sell other fields or borrow to redeem, and also redeem half."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 30b:21:1",
+     "quote": "ואם ירצה יגאל לחצאין",
+     "he": "רש״י: ״ואם גאל יגאל״ – מלמד שלווה, ואם ירצה יגאל לחצאין.",
+     "en": "Rashi: \"and if he shall redeem\" – this teaches he may borrow, and if he wishes he may redeem in parts."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:23",
+     "quote": "שרשאי לעשות כל אלו להוציאו מיד הקדש",
+     "he": "רבינו גרשום: בהקדש מותר, שרשאי לעשות כל אלו כדי להוציאו מיד הקדש.",
+     "en": "Rabbeinu Gershom: with hekdesh it is permitted, that he may do all these to take it out of the hands of hekdesh."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:24",
+     "quote": "הורע כוחו. שאינו לוה וגואל כדאמרן",
+     "he": "רבינו גרשום: ״הורע כוחו״ – שאינו לוה וגואל, כאמור.",
+     "en": "Rabbeinu Gershom: \"his position was weakened\" – that he may not borrow and redeem, as stated."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 30b:25",
+     "quote": "הואיל והורע כחו בענין אחר יפה כחו בענין אחד",
+     "he": "רבינו גרשום: הואיל והורע כוחו בענין אחר, יפה כוחו בענין אחד.",
+     "en": "Rabbeinu Gershom: since his position is weakened in one respect, it is strengthened in another."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 5:2",
+     "quote": "רָצָה הָאָדוֹן לִמְכֹּר שָׂדוֹת אֲחֵרוֹת מִשְּׂדוֹתָיו אוֹ לִלְווֹת כְּדֵי לִפְדּוֹת שָׂדֶה זוֹ שֶׁהִקְדִּישׁ הָרְשׁוּת בְּיָדוֹ",
+     "he": "הרמב״ם: אם רצה המקדיש למכור שדות אחרות או ללוות כדי לפדות את השדה שהקדיש, הרשות בידו.",
+     "en": "The Rambam: if the one who devoted wished to sell other fields or borrow to redeem the field he devoted, he may."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:19",
+     "quote": "שֶׁאֵין הֶקְדֵּשׁ יוֹצֵא בְּלֹא פִּדְיוֹן",
+     "he": "הרמב״ם: אם הגיע היובל ולא נפדית, הכהנים נותנים את דמיה והיא להם, ״שאין הקדש יוצא בלא פדיון״.",
+     "en": "The Rambam: if the Jubilee arrived and it was not redeemed, the kohanim give its value and it becomes theirs, \"for hekdesh does not leave without redemption\"."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 49:1",
+     "quote": "כי בהקדש הורע כחו שאם לא יפדנו לא תצא ביובל לבעלים",
+     "he": "המלבי״ם: בהקדש הורע כוחו, שאם לא יפדנו לא תצא ביובל לבעלים, ולכן התנאים אינם נוהגים בו.",
+     "en": "The Malbim: with hekdesh his position is weakened, for if he does not redeem it, it does not go out to the owners in the Jubilee, so those conditions do not apply."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 37:5",
+     "quote": "ופשוט הוא דגם בשדה מקנה יכול למכור מנכסיו או ללוות וליגאל",
+     "he": "ערוך השולחן העתיד: פשוט שגם בשדה מקנה יכול למכור מנכסיו או ללוות ולגאול, כמו בשדה אחוזה.",
+     "en": "The Arukh HaShulchan HeAtid: it is simple that even with a field of purchase he can sell from his property or borrow and redeem, as with an ancestral field."
+    }
+   ]
+  }
+ ]
+}
