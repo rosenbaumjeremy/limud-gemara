@@ -1,0 +1,1448 @@
+{
+ "ref": "Arakhin 31",
+ "date": "2026-12-18",
+ "he": {
+  "overview": "הדף עוסק בדיני בית בבתי ערי חומה: בעמוד א׳ הגמרא מיישבת את הסתירה בין ״לוה וגואל״ ובין ״אינו לוה וגואל״, ומבררת מתי נגמרת שנת הגאולה (״מיום ליום ומעת לעת״ ושנה מעוברת) ואם הגאולה היא ״כמין רבית ואינה רבית״ או ״רבית גמורה״. בעמוד ב׳ היא עוברת לשאלות מי גואל (יורש המוכר או הלוקח), למי חלוט כשהלוקח מכר הלאה, ולדינים של שני אדרים. עוד נדונים הדין של מתנה והקדש ופגיעת היובל בתוך השנה, ותקנת הלל. הראשונים והאחרונים מדגישים את דעת רבי יהודה מול חכמים ב״צד אחד ברבית״, את דעת רבא ב״רבית על מנת להחזיר״, ואת עקרון ״מעת לעת״.",
+  "title": "סיכום — ערכין ל״א"
+ },
+ "en": {
+  "overview": "The daf deals with the laws of a house in a walled city. On amud a the Gemara reconciles the contradiction between 'borrows and redeems' and 'does not borrow and redeem', determines when the redemption year ends ('day to day and hour to hour', and leap years), and asks whether redemption is 'a sort of interest, yet not interest' or 'full interest'. On amud b it moves to who may redeem (the heir of the seller or buyer), to whom the house becomes permanent when the buyer resold, and to the law of two Adars. It also treats gifts and hekdesh, the Jubilee falling within the year, and Hillel's decree. The Rishonim and Acharonim stress Rabbi Yehuda against the Rabbis on 'one side of interest', Rava on 'interest on condition of return', and the principle of 'hour to hour'.",
+  "title": "Summary — Arakhin 31"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "בית בבתי ערי חומה"
+   ],
+   "he": {
+    "term": "בית בבתי ערי חומה",
+    "explanation": "בית בעיר שהוקפה חומה מימות יהושע. דינו שונה משדה אחוזה: המוכר גואל מיד, בכל י״ב חודש, ואם לא גאל — נחלט ללוקח ואינו יוצא ביובל."
+   },
+   "en": {
+    "term": "House in a walled city",
+    "explanation": "A house in a city walled since Joshua's time. Its law differs from an ancestral field: the seller may redeem at once, within twelve months, and if not redeemed it becomes the buyer's permanently and does not go out in the Jubilee."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 31a:2:1",
+    "quote": "ואין לו דין שדה אחוזה שצריך להמתין שתי שנים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "כמין רבית"
+   ],
+   "he": {
+    "term": "כמין רבית",
+    "explanation": "המוכר מחזיר את כל המעות בלי ניכוי, והלוקח נהנה מהבית בינתיים — דומה לרבית, אך התורה התירה, כי זה מכר ולא הלוואה."
+   },
+   "en": {
+    "term": "'A sort of interest'",
+    "explanation": "The seller returns the full money without deduction while the buyer had use of the house in the meantime — it resembles interest, but the Torah permitted it, since it is a sale and not a loan."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 31a:2:2",
+    "quote": "שכשמחזיר לו מעותיו בתוך שנה ואין זה מנכה לו כלום"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "אֶלָּא מִשָּׁעָה שֶׁמָּכַר"
+   ],
+   "he": {
+    "term": "חלוט",
+    "explanation": "כשעברו י״ב חודש והבית לא נגאל, הלוקח קונה אותו לצמיתות והמוכר אינו גואל עוד."
+   },
+   "en": {
+    "term": "Chalut (permanent acquisition)",
+    "explanation": "When twelve months pass without redemption, the buyer acquires the house permanently and the seller can redeem no more."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 31a:3:1",
+    "quote": "אבל לאחר שנה נחלט ואינו נגאל עוד לעולם"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 4,
+   "anchors": [
+    "לְהָבִיא אֶת חֹדֶשׁ הָעִיבּוּר"
+   ],
+   "he": {
+    "term": "חודש העיבור",
+    "explanation": "החודש הנוסף בשנה מעוברת. ״תמימה״ מלמד שבשנה מעוברת השנה לגאולה היא שלושה עשר חודש."
+   },
+   "en": {
+    "term": "The intercalary month",
+    "explanation": "The additional month in a leap year. 'Full' teaches that in a leap year the redemption period is thirteen months."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 31a:4:1",
+    "quote": "שאם היתה שנה מעוברת אינה נחלטת עד שלשה עשר חדש"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "מֵעֵת לְעֵת"
+   ],
+   "he": {
+    "term": "מעת לעת",
+    "explanation": "מניין שעה בשעה: מכר בחצי היום, השנה נגמרת בחצי היום שנה אחר כך, ולא רק ביום המקביל."
+   },
+   "en": {
+    "term": "Me'et le'et (hour-to-hour)",
+    "explanation": "Counting hour by hour: if sold at midday, the year ends at midday a year later, not just on the corresponding date."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 31a:8:1",
+    "quote": "אין מונין לו שנה עד שיגיע חצי היום של אחד בניסן הבא"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 13,
+   "anchors": [
+    "צַד אֶחָד בְּרִבִּית"
+   ],
+   "he": {
+    "term": "צד אחד ברבית",
+    "explanation": "מצב שרק באחד מהתוצאות האפשריות תהיה רבית — כאן אם יגאל, יהיה רבית; ואם לא, לא. רבי יהודה מתיר, חכמים אוסרים."
+   },
+   "en": {
+    "term": "'One side of interest'",
+    "explanation": "A situation where interest arises in only one of the possible outcomes — here, if redeemed there is interest; if not, there is none. Rabbi Yehuda permits, the Rabbis forbid."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 31a:13:1",
+    "quote": "שאם יגאלנה יהא רבית ואם לאו לא יהא רבית"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 1,
+   "anchors": [
+    "רִבִּית עַל מְנָת לְהַחְזִיר"
+   ],
+   "he": {
+    "term": "רבית על מנת להחזיר",
+    "explanation": "תנאי שהמוכר יחזיר לו את השדה והלוקח את דמי הפירות שאכל כשיגאל; נחלקו אם הוא מותר."
+   },
+   "en": {
+    "term": "Interest on condition of return",
+    "explanation": "A condition that the field be returned to the seller together with the value of the produce eaten if he redeems; they dispute whether this is permitted."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 31b:1",
+    "quote": "רבנן סברי כיון שהתנה הלוה שתחזור השדה לידו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 18,
+   "anchors": [
+    "חוֹלֵשׁ מְעוֹתָיו"
+   ],
+   "he": {
+    "term": "חולש מעותיו",
+    "explanation": "הטלת מעות הפדיון ללשכה שבעזרה כשהלוקח נטמן — תקנת הלל."
+   },
+   "en": {
+    "term": "Cholesh me'otav (placing the money)",
+    "explanation": "Placing the redemption money in the Temple chamber when the buyer hides — Hillel's decree."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 31b:18:2",
+    "quote": "שיהא מטיל מעותיו ללשכות שבעזרה"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    1
+   ],
+   "he": {
+    "title": "״לוֶה וגואל״ ו״גואל לחצאין״: ברייתא מול ברייתא",
+    "gemara": "שתי ברייתות סותרות: האחת אומרת שאפשר ללוות ולגאול ולגאול לחצאין, והשנייה אומרת שאי אפשר. הגמרא מיישבת: האחת כרבי שמעון והאחרת כחכמים."
+   },
+   "en": {
+    "title": "'Loveh vegoel' and 'goel lachatza'in': one baraita against another",
+    "gemara": "Two baraitot seem to contradict: one says one may borrow money to redeem and may redeem in parts, the other says one may not. The Gemara resolves it: one follows Rabbi Shimon, the other the Rabbis."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:1:1",
+     "quote": "במקדיש שדה אחוזה לוה וגואל היינו הך",
+     "he": "רש״י מפרש שהברייתא עוסקת במי שהקדיש שדה אחוזה, שם ״לוה וגואל״ הוא אותו דין שנזכר לעיל.",
+     "en": "Rashi explains that the baraita speaks of one who consecrated an ancestral field, where 'borrowing and redeeming' is the same law mentioned earlier."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 31a:1:1",
+     "quote": "ואור\"י דקאי אמוכר בית בבתי ערי חומה",
+     "he": "התוספות דוחים את פירוש רש״י, ורבינו יצחק (ר״י) מפרש שהברייתא עוסקת במוכר בית בבתי ערי חומה.",
+     "en": "Tosafot reject Rashi's reading; the Ri explains that the baraita speaks of one who sold a house in a walled city."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31a:2",
+     "quote": "הא דתני לוה וגואל לחצאין ר' שמעון היא",
+     "he": "רבינו גרשום מסביר שהברייתא המתירה ״לוה וגואל לחצאין״ היא רבי שמעון, הסובר שמקום שהורע כוחו בעניין אחד יפה כוחו בעניין אחר.",
+     "en": "Rabbeinu Gershom explains that the baraita permitting 'borrowing and redeeming in parts' is Rabbi Shimon, who holds that where a person's power was weakened in one respect it is strengthened in another."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 49:1",
+     "quote": "ונפקא מינה בין ר' שמעון לרבנן לענין בית בבתי ערי חומה",
+     "he": "המלבי״ם: ההבדל בין רבי שמעון לחכמים הוא לעניין בית בערי חומה; לחכמים הוא דומה לשדה אחוזה, ולרבי שמעון להקדש.",
+     "en": "Malbim: the practical difference between Rabbi Shimon and the Rabbis concerns a house in a walled city; for the Rabbis it resembles an ancestral field, for Rabbi Shimon it resembles hekdesh."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    2,
+    4
+   ],
+   "he": {
+    "title": "המוכר בית בבתי ערי חומה: גאולה מיד, שנה תמימה וחליטה",
+    "gemara": "המשנה: המוכר בית בעיר חומה גואל מיד ובכל י״ב חודש; מת המוכר יגאל בנו, ומת הלוקח יגאל מיד בנו. השנה נמנית מזמן המכירה, ״תמימה״ מוסיפה את חודש העיבור, ורבי אומר ״שנה ועיבורה״. אם לא נגאל עד י״ב חודש — חלוט ללוקח, בין בלוקח ובין במתנה.",
+    "halakha": "הרמב״ם (שמיטה ויובל י״ב:א, ה): המוכר גואל כל י״ב חודש מיום המכירה בכל עת שירצה, ובשנה מעוברת אינו נחלט עד סופה."
+   },
+   "en": {
+    "title": "A house in a walled city: immediate redemption, the full year and permanence",
+    "gemara": "The Mishnah: one who sells a house in a walled city may redeem it immediately and for the whole twelve months; if the seller dies his son may redeem, and if the buyer dies the redemption is from his son. The year is counted from the sale, 'full' adds the intercalary month, and Rabbi says 'a year and its intercalation'. If it is not redeemed within twelve months it becomes the buyer's permanently, whether bought or given as a gift.",
+    "halakha": "Rambam (Sabbatical Year and Jubilee 12:1, 5): the seller may redeem at any time in the twelve months from the sale, and in a leap year the house is not made permanent until its end."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:2:1",
+     "quote": "ואין לו דין שדה אחוזה שצריך להמתין שתי שנים",
+     "he": "רש״י: ״גואל מיד״ — אין לבית דין של שדה אחוזה, שצריך להמתין שתי שנים.",
+     "en": "Rashi: 'redeems immediately' — the house does not have the law of an ancestral field, which must wait two years."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:3:2",
+     "quote": "אין מונין למכר שני אלא לראשון",
+     "he": "רש״י: אם ראובן מכר לשמעון ושמעון ללוי, מונים את השנה רק מהמכר הראשון.",
+     "en": "Rashi: if Reuven sold to Shimon and Shimon to Levi, the year is counted only from the first sale."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:4:1",
+     "quote": "שאם היתה שנה מעוברת אינה נחלטת עד שלשה עשר חדש",
+     "he": "רש״י: ״תמימה״ באה להביא את חודש העיבור — בשנה מעוברת הבית אינו נחלט עד שלושה עשר חודש.",
+     "en": "Rashi: 'full' brings in the intercalary month — in a leap year the house is not made permanent until thirteen months."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:4:2",
+     "quote": "נותנין לו שנת לבנה וימים שיתירים בשנת חמה על שנת לבנה אחד עשר יום",
+     "he": "רש״י: לדעת רבי נותנים למוכר שנת לבנה ועוד אחד עשר הימים שבהם שנת החמה עולה על שנת הלבנה.",
+     "en": "Rashi: according to Rabbi the seller is given a lunar year plus the eleven days by which the solar year exceeds it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31a:7",
+     "quote": "י\"א יום שיתירה שנת חמה על הלבנה",
+     "he": "רבינו גרשום מסביר ש״עיבורה״ הוא אחד עשר הימים שבהם שנת החמה עולה על הלבנה, כדי שהשנה תהיה תמימה לחמה וללבנה.",
+     "en": "Rabbeinu Gershom explains that 'its intercalation' is the eleven days by which the solar year exceeds the lunar, so the year is full by both."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:1",
+     "quote": "הרי זה גואלה כל י\"ב חדש מיום שמכר בכל עת שירצה",
+     "he": "הרמב״ם פוסק שהמוכר גואל את הבית כל י״ב חודש מיום המכירה בכל עת שירצה, ואפילו בו ביום.",
+     "en": "Rambam rules that the seller may redeem the house at any time during the twelve months from the sale, even on the same day."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:5",
+     "quote": "היתה שנה מעוברת אינו נחלט עד סופה",
+     "he": "הרמב״ם: בשנה מעוברת אין הבית נחלט עד סופה, שנאמר ״עד מלאת לו שנה תמימה״ להביא את חודש העיבור.",
+     "en": "Rambam: in a leap year the house is not made permanent until the end of it, as it says 'a full year', to include the intercalary month."
+    },
+    {
+     "who": {
+      "he": "ר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Nedarim 63a:6:1",
+     "quote": "דוקא באמר השנה אי נמי שנה זו אבל באומר שנה אחת סתם אין חדש העבור בכלל",
+     "he": "הר״ן (בנדרים, ושם הוא מביא את דברי הרשב״א) מבחין: בנודר ״השנה״ או ״שנה זו״ נכלל חודש העיבור, אך ב״שנה אחת״ סתם — לא.",
+     "en": "The Ran (on Nedarim) distinguishes: with 'this year' the intercalary month is included, but with a plain 'one year' it is not."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "משפטי עוזיאל",
+      "en": "Mishpetei Uziel"
+     },
+     "ref": "Mishpetei Uziel, Volume I, Yoreh De'ah 10:7",
+     "quote": "וכן פסק הרשב\"א ז\"ל דבאומר שנה אחת סתם אין חדש העבור בכלל",
+     "he": "משפטי עוזיאל מביא שהרשב״א פסק כי באומר ״שנה אחת״ סתם אין חודש העיבור בכלל.",
+     "en": "Mishpetei Uziel cites that the Rashba ruled that with a plain 'one year' the intercalary month is not included."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 54:1",
+     "quote": "ודעת חכמים שמה שכתוב \"שנה תמימה\" היינו שנת המחזור",
+     "he": "המלבי״ם: לחכמים ״שנה תמימה״ היא שנת המחזור, ו״תמימה״ באה לכלול גם את חודש העיבור.",
+     "en": "Malbim: for the Rabbis 'a full year' is the cyclical year, and 'full' includes the intercalary month."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    9
+   ],
+   "he": {
+    "title": "״ימים תהיה גאולתו״ ו״מיום ליום״: רבי וחכמים",
+    "gemara": "המשנה אינה כרבי, הסובר ש״ימים״ אינם פחות משניים — המוכר לא יגאל מיד. לחכמים ״ימים״ מלמד ״מעת לעת״, ו״עד תום שנת ממכרו״ מלמד שהשנה היא שנת המכר ולא שנת מניין עולם. לרבי ״תמימה״ מלמד מעת לעת, והגמרא מסיקה שבסוף שניהם לומדים מיום ליום ומעת לעת מ״עד תום שנת ממכרו״."
+   },
+   "en": {
+    "title": "'Days shall be its redemption' and 'from day to day': Rabbi and the Rabbis",
+    "gemara": "The Mishnah does not follow Rabbi, who says 'days' means no fewer than two, so the seller may not redeem at once. For the Rabbis 'days' teaches 'from hour to hour', and 'until the end of the year of its sale' teaches that it is the year of the sale and not the calendar year. For Rabbi 'full' teaches hour-to-hour, and the Gemara concludes that both derive 'day to day' and 'hour to hour' from 'until the end of the year of its sale'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:5:2",
+     "quote": "דלא תשהא ביד לוקח פחות משני ימים",
+     "he": "רש״י: לרבי ״ימים״ — שלא יהיה הבית ביד הלוקח פחות משני ימים.",
+     "en": "Rashi: for Rabbi 'days' means the house may not remain with the buyer for less than two days."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:8:1",
+     "quote": "אין מונין לו שנה עד שיגיע חצי היום של אחד בניסן הבא",
+     "he": "רש״י: ״ימים״ מלמד מעת לעת — מכר בחצי היום באחד בניסן, השנה אינה נגמרת עד חצי היום באחד בניסן הבא.",
+     "en": "Rashi: 'days' teaches hour-to-hour — if sold at midday on the first of Nisan, the year does not end until midday on the first of the next Nisan."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:9:1",
+     "quote": "אין מונין שנה למנין עולם",
+     "he": "רש״י: ״שנת ממכרו״ מלמד שאין מונים שנה לפי מניין עולם, אלא מיום המכירה.",
+     "en": "Rashi: 'the year of its sale' teaches that we do not count by the calendar year but from the day of the sale."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31a:8",
+     "quote": "אין ימים פחות משנים",
+     "he": "רבינו גרשום: לרבי המוכר אינו רשאי לגאול אלא אחרי שני ימים.",
+     "en": "Rabbeinu Gershom: for Rabbi the seller may redeem only after two days."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31a:13",
+     "quote": "אין עולה לו שנה עד שיגיע הפסח דהיינו מעת לעת",
+     "he": "רבינו גרשום מדגים: מכר בפסח, השנה אינה עולה עד שיגיע שוב הפסח עצמו, אף אם נפל ביום אחר בשבוע.",
+     "en": "Rabbeinu Gershom gives an example: if sold at Pesach the year is not complete until Pesach itself comes again, even if it falls on another weekday."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 31a:9:1",
+     "quote": "דדוקא בבתי ערי חומה בעינן מעת לעת",
+     "he": "התוספות מביאים את ר״י: דווקא בבתי ערי חומה צריך מעת לעת לשעות, ואילו התוספות כאן כותבים שהוא הדין בכל מקום שלומדים ״שנה שנה״.",
+     "en": "Tosafot cite the Ri that hour-to-hour is required only for houses in walled cities, while Tosafot here write that the same applies wherever 'shanah shanah' is derived."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Niddah 47b:1",
+     "quote": "וכן בבתי ערי חומה בעינן מעת לעת ממש",
+     "he": "הרמב״ן (בנדה): בבתי ערי חומה צריך מעת לעת ממש, כמו בקדשים.",
+     "en": "Ramban (on Niddah): for houses in walled cities an exact hour-to-hour period is required, as with sacrifices."
+    },
+    {
+     "who": {
+      "he": "ריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Niddah 47b:3",
+     "quote": "דדריש התם שנת ממכרו שנה שלו ולא על שנות עולם",
+     "he": "הריטב״א (בנדה): כאן לומדים ״שנת ממכרו״ — שנה שלו ולא שנות עולם — ואחר כך מעת לעת מ״ימים״.",
+     "en": "Ritva (on Niddah): here 'the year of its sale' is derived as his own year and not the world's years, and then hour-to-hour is derived from 'days'."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Leviticus 25:29:2",
+     "quote": "וחכמים ס\"ל דבא ללמד לחשוב מעת לעת ולא בתחלת הלילה של יום האחרון",
+     "he": "העמק דבר: רבי ו״חכמים״ נחלקים במה ״ימים״ בא ללמד; לחכמים — לחשוב מעת לעת ולא מתחילת הלילה של היום האחרון.",
+     "en": "Haamek Davar: Rabbi and the Rabbis differ on what 'days' teaches; for the Rabbis it teaches counting hour-to-hour and not from the start of the night of the last day."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 34:6",
+     "quote": "ואע\"ג דבכל המספרים שבתורה א\"צ מעל\"ע אבל כאן צריך מעל\"ע משעה לשעה",
+     "he": "ערוך השולחן העתיד: אף שבשאר מספרים בתורה אין צריך מעת לעת, כאן צריך מעת לעת משעה לשעה.",
+     "en": "Arukh HaShulchan HeAtid: although for other numbers in the Torah hour-to-hour is not required, here it is required from hour to hour."
+    },
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 25:29:4",
+     "quote": "לפי שנאמר עד תם שנת ממכרו יכול עד תחלת יום אחרון",
+     "he": "אדרת אליהו: ״ימים״ בא לומר שאין די בתחילת היום האחרון אלא מעת לעת.",
+     "en": "Aderet Eliyahu: 'days' tells us that it is not enough to reach the start of the last day, but hour-to-hour."
+    },
+    {
+     "who": {
+      "he": "רבי עקיבא איגר",
+      "en": "Rabbi Akiva Eiger"
+     },
+     "ref": "Teshuvot Rabbi Akiva Eiger 112:8",
+     "quote": "דבאומ' שנה זו אסור מעל\"ע",
+     "he": "רבי עקיבא איגר: מלשון המשנה ״מיום ליום״ שפירושו מעת לעת, הוכיח הרשב״א שהאומר ״שנה זו״ אסור מעת לעת.",
+     "en": "Rabbi Akiva Eiger: from the Mishnah's 'day to day', meaning hour-to-hour, the Rashba proved that one who says 'this year' is bound hour-to-hour."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    10,
+    1
+   ],
+   "he": {
+    "title": "״כמין רבית ואינה רבית״ — צד אחד ברבית ורבית על מנת להחזיר",
+    "gemara": "המשנה אומרת שהגאולה בבתי ערי חומה ״כמין רבית ואינה רבית״, והברייתא אומרת ״רבית גמורה אלא שהתורה התירתו״. רבי יוחנן: המשנה כרבי יהודה וברייתא כחכמים, ונחלקו אם ״צד אחד ברבית״ מותר. רבא: לכולי עלמא צד אחד ברבית אסור, ונחלקו ברבית על מנת להחזיר.",
+    "halakha": "השולחן ערוך (יו״ד קסד:ד): הלוהו על שדהו ואמר ״אם לא תתן לי עד שלוש שנים הרי היא שלי״ ולא אמר ״מעכשיו״ — לא יאכל הפירות, ואם אכלם הוי רבית קצוצה ויוצאת בדיינים; והרמ״א מביא דעה שזה אבק רבית בלבד."
+   },
+   "en": {
+    "title": "'A sort of interest': one-sided interest and interest on condition of return",
+    "gemara": "The Mishnah calls redemption of houses in walled cities 'a sort of interest, yet not interest', while a baraita calls it 'full interest that the Torah permitted'. Rabbi Yochanan: the Mishnah follows Rabbi Yehuda and the baraita the Rabbis, who differ on whether 'one side of interest' is permitted. Rava: all agree that one side of interest is forbidden; they differ on interest on condition of return.",
+    "halakha": "Shulchan Arukh (YD 164:4): one who lent against a field and said 'if you do not repay within three years it is mine' without saying 'from now' may not eat the produce, and if he did it is full interest and is collected through the court; the Rema cites a view that it is only dust of interest."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:2:2",
+     "quote": "שכשמחזיר לו מעותיו בתוך שנה ואין זה מנכה לו כלום נמצא שנשתמש בביתו בשכר המתנת מעותיו",
+     "he": "רש״י: כשהמוכר מחזיר את המעות בתוך שנה והלוקח אינו מנכה כלום, נמצא שהשתמש בבית בשכר המתנת המעות.",
+     "en": "Rashi: when the seller returns the money within the year and the buyer deducts nothing, he has used the house in return for waiting for his money."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:2:3",
+     "quote": "דרבית לא מיקרי אלא ע\"י הלואה ולא ע\"י מכר",
+     "he": "רש״י: ״אינה רבית״ — כי רבית נקראת רק בהלוואה ולא במכר.",
+     "en": "Rashi: 'not interest' — for interest is only so called in a loan, not in a sale."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:11:1",
+     "quote": "דרבית הבאה ע\"י מכר קרי צד אחד משום דאין בא לידי רבית משני צדדין",
+     "he": "רש״י: רבי יהודה מתיר ״צד אחד ברבית״ כי במכר הרבית אינה באה בכל מקרה — אם לא יגאל והדבר נחלט, אין רבית.",
+     "en": "Rashi: Rabbi Yehuda permits 'one side of interest' because in a sale interest does not arise either way — if it is never redeemed and becomes permanent, there is no interest."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31a:11:4",
+     "quote": "שמא יגאלנה בתוך שלש ונמצא שאכלם ברבית",
+     "he": "רש״י: לוקח האוכל פירות אסור, שמא יגאל המוכר בתוך שלוש השנים ונמצא שאכל את הפירות ברבית.",
+     "en": "Rashi: a buyer who eats the produce is forbidden, lest the seller redeem within the three years and he turns out to have eaten it as interest."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 31a:10:1",
+     "quote": "פירוש מתני' כר' יהודה דאמר צד אחד ברבית מותר וברייתא דתני רבית גמורה אתיא כרבנן",
+     "he": "התוספות: המשנה כרבי יהודה המתיר צד אחד ברבית, והברייתא שקראה ״רבית גמורה״ כחכמים.",
+     "en": "Tosafot: the Mishnah follows Rabbi Yehuda, who permits one side of interest, and the baraita calling it 'full interest' follows the Rabbis."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 31a:13:1",
+     "quote": "דלא חשבינן צד אחד ברבית אלא כגון עשה לו שדהו מכר דאיכא צד מכר",
+     "he": "התוספות מבחינים בין שדה שנמכרה לבין משכנתא בלא ניכיית: ״צד אחד ברבית״ הותר רק כשיש צד של מכר.",
+     "en": "Tosafot distinguish a field sold on these terms from a mortgage without deduction: 'one side of interest' is permitted only where there is a side of sale."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31a:17",
+     "quote": "דשמא יפדנה זה ונמצא לוקח אוכל רבית למפרע",
+     "he": "רבינו גרשום: לוקח אוכל פירות אסור, שמא יפדה המוכר ונמצא שהלוקח אכל רבית למפרע.",
+     "en": "Rabbeinu Gershom: a buyer who eats the produce is forbidden, for the seller may redeem and the buyer will have eaten interest retroactively."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31a:18",
+     "quote": "הואיל ואינו תופשה בתורת משכון אלא בתורת מכר",
+     "he": "רבינו גרשום: לדעת רבי יהודה מותר גם ללוקח, כי הוא אינו אוחז בשדה כמשכון אלא כמכר.",
+     "en": "Rabbeinu Gershom: according to Rabbi Yehuda it is permitted even to the buyer, since he holds the field not as a pledge but as a sale."
+    },
+    {
+     "who": {
+      "he": "פסקי תוספות",
+      "en": "Piskei Tosafot"
+     },
+     "ref": "Piskei Tosafot on Arakhin 76:1",
+     "quote": "ואם הלוקח אוכל פירות אסור שאם לא יפדה אכל בשכר המתנה",
+     "he": "פסקי תוספות: אם הלוקח אוכל פירות אסור, שאם לא יפדה המוכר הוא אכל בשכר ההמתנה.",
+     "en": "Piskei Tosafot: if the buyer eats the produce it is forbidden, for if the seller does not redeem he has eaten in return for waiting."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:1:1",
+     "quote": "דתנא דידן סבר אפי' צד אחד נמי לא הוי דהא בתורת מכר אתא לידיה",
+     "he": "רש״י לרבא: התנא של המשנה סבור שאפילו ״צד אחד ברבית״ אין כאן, כי הבית בא לידו בתורת מכר.",
+     "en": "Rashi on Rava: the tanna of our Mishnah holds that there is not even 'one side of interest', since the house came to him by way of sale."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 31b:1:1",
+     "quote": "ועוד יש לפרש דבהכי פליגי מתני' וברייתא כגון שנכנס בבית להחזיר לו דמי שכירות שנה",
+     "he": "התוספות מציעים עוד פירוש: המשנה והברייתא נחלקות כשהלוקח התחייב להחזיר דמי שכירות אם יפדה המוכר.",
+     "en": "Tosafot propose another reading: the Mishnah and baraita differ where the buyer undertook to return rental value if the seller redeems."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:1",
+     "quote": "רבנן סברי כיון שהתנה הלוה שתחזור השדה לידו",
+     "he": "רבינו גרשום: לחכמים, כיון שהמוכר התנה שהשדה תחזור אליו, הפירות שאכל הלוקח הם רבית; רבי יהודה סובר שהלוקח קנה קנין גמור עד הזמן.",
+     "en": "Rabbeinu Gershom: for the Rabbis, since the seller stipulated that the field return to him, the produce the buyer ate is interest; Rabbi Yehuda holds that the buyer acquired it fully until the date."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bava Metzia 63a:11:1",
+     "quote": "אלא מצריכו לפרוע תחילה הכל קודם שינכה לו כלום",
+     "he": "התוספות (בבבא מציעא): ״רבית על מנת להחזיר״ אסורה כשמצריך את הלוה לפרוע הכל לפני שינכה לו.",
+     "en": "Tosafot (on Bava Metzia): interest on condition of return is forbidden where he requires the borrower to pay everything before deducting anything."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Megillah 27b:2",
+     "quote": "ראיתי בתוספות במסכת ערכין דלכולי עלמא אי אתני בהדיה דאי מהדר ליה זוזי מנכי ליה דמי פירי דאכל שרי",
+     "he": "הרשב״א מביא את התוספות בערכין שלכולי עלמא מותר אם התנו שהפירות ינוכו כשיחזיר את המעות.",
+     "en": "Rashba cites Tosafot on Arakhin that all agree it is permitted if they stipulated that the produce eaten is deducted when the money is returned."
+    },
+    {
+     "who": {
+      "he": "ריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Megillah 27b:6",
+     "quote": "וזה תימא גדול מ\"ט דרבנן דאסרי",
+     "he": "הריטב״א מתקשה בפירוש הראשונים לרבית על מנת להחזיר: מהו טעם החכמים האוסרים.",
+     "en": "Ritva is troubled by the Rishonim's explanation of interest on condition of return: what is the reason of the Rabbis who forbid it?"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 6:4",
+     "quote": "המלוה את חברו על השדה ואמר לו אם לא תחזיר לי מכאן עד שלש שנים הרי היא שלי הרי זה לא קנה מפני שהיא אסמכתא",
+     "he": "הרמב״ם: המלווה על שדה ואומר ״אם לא תחזיר לי עד שלוש שנים היא שלי״ — לא קנה, מפני שזו אסמכתא.",
+     "en": "Rambam: one who lends against a field and says 'if you do not repay within three years it is mine' has not acquired it, since it is an asmachta."
+    },
+    {
+     "who": {
+      "he": "הטור",
+      "en": "Tur"
+     },
+     "ref": "Tur, Yoreh De'ah 164",
+     "quote": "לא יאכל הפירות ואם אכלם לא יחזיר דהוי ליה אבק רבית",
+     "he": "הטור: בהלוואה על שדה ״עד שלוש שנים הרי היא שלי״ בלא ״מעכשיו״ — לא יאכל הפירות, ואם אכלם לא יחזיר, כי זה אבק רבית.",
+     "en": "Tur: for a loan on a field 'mine after three years' without 'from now', he may not eat the produce, but if he did he need not return it, as it is only dust of interest."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Bava Metzia 67a:3",
+     "quote": "דבתי ערי חומה ריבית גמורה היא אלא שהתורה התירתו",
+     "he": "פני יהושע מביא את הברייתא בסוף ערכין שבתי ערי חומה הם רבית גמורה שהתורה התירה, ומקשה על הסוגיה בבבא מציעא.",
+     "en": "Penei Yehoshua cites the baraita at the end of Arakhin that houses in walled cities are full interest that the Torah permitted, and uses it to question the sugya in Bava Metzia."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 31a:3",
+     "quote": "דהרי הלואה פשוטה ג\"כ אינה אלא צד אחד בריבית",
+     "he": "הרש״ש מקשה על התוספות: גם הלוואה פשוטה היא רק ״צד אחד ברבית״, כי אם לא יפרע לפני שביעית תשמיטנה.",
+     "en": "Rashash questions Tosafot: even a plain loan is only 'one side of interest', since if it is not paid before the Sabbatical year it will be cancelled."
+    },
+    {
+     "who": {
+      "he": "רבי עקיבא איגר",
+      "en": "Rabbi Akiva Eiger"
+     },
+     "ref": "Chiddushei Rabbi Akiva Eiger on Bava Metzia 61a:2",
+     "quote": "דהא דאמרי' בערכין גבי בתי ערי חומה רבית גמורה היינו מדרבנן",
+     "he": "רבי עקיבא איגר מעיר שלפי התוספות בבבא מציעא ״רבית גמורה״ בבתי ערי חומה היא מדרבנן ולא מדאורייתא.",
+     "en": "Rabbi Akiva Eiger notes that according to Tosafot in Bava Metzia, 'full interest' for houses in walled cities is rabbinic and not from the Torah."
+    },
+    {
+     "who": {
+      "he": "מחנה אפרים",
+      "en": "Machaneh Ephraim"
+     },
+     "ref": "Chidushim of Machaneh Ephraim on Mishneh Torah, Creditor and Debtor 6:4:1",
+     "quote": "דהסוגיא דערכין מוכח דצד אחד ברבית הוי מה\"ת",
+     "he": "מחנה אפרים: מהסוגיה בערכין מוכח שצד אחד ברבית אסור מן התורה, כדעת הרמב״ם.",
+     "en": "Machaneh Ephraim: the sugya in Arakhin proves that one side of interest is forbidden by the Torah, as Rambam holds."
+    },
+    {
+     "who": {
+      "he": "העמק דבר",
+      "en": "Haamek Davar"
+     },
+     "ref": "Haamek Davar on Leviticus 25:29:1",
+     "quote": "אמרו חז״ל במס׳ ערכין שהוא רבית והתורה התירה",
+     "he": "העמק דבר: חז״ל אמרו שזו רבית שהתורה התירה, ואינו דומה לשדה גאולה שם מנכים את השנים שדר בה.",
+     "en": "Haamek Davar: the Sages said in Arakhin that this is interest that the Torah permitted, unlike a redeemed field where the years of use are deducted."
+    },
+    {
+     "who": {
+      "he": "הגר״א",
+      "en": "Vilna Gaon"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 212:10",
+     "quote": "ודוקא שם דיש לו רשות לגאלה מיד",
+     "he": "הגר״א: ה״כמין רבית״ שבערכין הוא דווקא שם, כי למוכר יש רשות לגאול מיד.",
+     "en": "Vilna Gaon: the 'sort of interest' of Arakhin applies only there, since the seller has the right to redeem at once."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 341:1:1",
+     "quote": "רק נותן לו כל הדמי' שנתן לו וזה רבית והתורה התירה",
+     "he": "מנחת חינוך: הפודה נותן את כל הדמים ללא ניכוי, וזה רבית שהתורה התירה.",
+     "en": "Minchat Chinukh: the redeemer pays all the money without deduction, and this is interest that the Torah permitted."
+    },
+    {
+     "who": {
+      "he": "נודע ביהודה",
+      "en": "Noda BiYehudah"
+     },
+     "ref": "Noda BiYehudah II, Yoreh Deah 75:3",
+     "quote": "נלע\"ד שאין כאן שום צד הלואה כלל אפילו צד אחד ברבית ליכא",
+     "he": "נודע ביהודה: כשהמוכר אומר ״לכשיהיו לי מעות תחזור ותמכור לי״ אין כאן שום צד הלוואה, ואפילו ״צד אחד ברבית״ אין.",
+     "en": "Noda BiYehudah: where the seller says 'when I have money you will sell it back to me' there is no loan aspect at all, not even 'one side of interest'."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    2,
+    3
+   ],
+   "he": {
+    "title": "מת המוכר ומת הלוקח: ״והיתה גאולתו מכל מקום״",
+    "gemara": "המשנה: מת המוכר יגאל בנו, ומת הלוקח יגאל מיד בנו. הגמרא שואלת ״פשיטא״, ומשיבה: אפשר היה לומר שהמקרא ״ואיש כי ימכר״ ו״לקונה אותו״ מדבר דווקא במוכר ובלוקח עצמם, ולכן בא ״והיתה גאולתו — מכל מקום״ ללמד שגם היורש גואל וגם נגאל מידו."
+   },
+   "en": {
+    "title": "The seller or buyer dies: 'its redemption shall be' in any case",
+    "gemara": "The Mishnah: if the seller dies his son may redeem; if the buyer dies it is redeemed from his son. The Gemara asks 'obvious!' and answers: one might have said that the verses 'if a man sells' and 'to the one who buys it' speak only of the seller and buyer themselves, so 'and its redemption shall be' — 'in any case' — teaches that the heir may redeem and may be redeemed from."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:2:2",
+     "quote": "והיתה גאולתו משמע אפי' ע\"י אחר",
+     "he": "רש״י: הלשון ״והיתה גאולתו״ מלמדת שהגאולה יכולה להיות אפילו על ידי אחר.",
+     "en": "Rashi: the wording 'and its redemption shall be' implies that the redemption may be even by another."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:3:1",
+     "quote": "משמע לקונה יהא נחלט אם לא יגאל בתוך שנה",
+     "he": "רש״י: ״לקונה אותו״ — לקונה עצמו יהיה נחלט, ולכן צריך ״והיתה גאולתו״ ללמד שגם בנו מחזיר.",
+     "en": "Rashi: 'to the one who buys it' implies it becomes permanent for the buyer himself, so 'its redemption shall be' is needed to teach that his son too must return it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:2",
+     "quote": "מי שמכר יגאול קמ\"ל",
+     "he": "רבינו גרשום: ״ואיש כי ימכור אמר רחמנא והיתה גאולתו״ — הפסוק היה יכול לומר שרק מי שמכר גואל, וקא משמע לן שגם היורש.",
+     "en": "Rabbeinu Gershom: 'if a man sells' might mean that only the one who sold may redeem, and the verse teaches that the heir too may."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:3",
+     "quote": "מת הלוקח יפדה מיד בנו",
+     "he": "הרמב״ם פוסק: מת הלוקח — פודים מיד בנו, וכן אם מת המוכר יש לבנו לפדותה כל י״ב חודש.",
+     "en": "Rambam rules: if the buyer died it is redeemed from his son, and likewise if the seller died his son may redeem within the twelve months."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 25:29:5",
+     "quote": "דלשון והיתה גאולתו משמע שאיך שהוא תוכל להיות הגאולה",
+     "he": "תורה תמימה: הלשון ״והיתה גאולתו״ משמעה שהגאולה יכולה להיות בכל דרך, גם שלא על ידי המוכר עצמו.",
+     "en": "Torah Temimah: the wording 'its redemption shall be' means the redemption can take place in any way, even not through the seller himself."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 34:8",
+     "quote": "ואע\"ג דכתיב לקונה אותו והיורש הא לא קנה ריבתה התורה והיתה גאולתו מכל מקום",
+     "he": "ערוך השולחן העתיד: אף שכתוב ״לקונה אותו״ והיורש לא קנה, ריבתה התורה ״והיתה גאולתו מכל מקום״.",
+     "en": "Arukh HaShulchan HeAtid: although it says 'to the one who buys it' and the heir did not buy, the Torah included him with 'its redemption shall be in any case'."
+    },
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 25:29:4",
+     "quote": "גאלתו גאלתו. לרבות יורש של מוכר ושל לוקח",
+     "he": "אדרת אליהו: הכפילות בלשון ״גאולתו״ באה לרבות יורש של מוכר ושל לוקח.",
+     "en": "Aderet Eliyahu: the repetition of 'its redemption' comes to include the heir of the seller and of the buyer."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    4,
+    5
+   ],
+   "he": {
+    "title": "״שנה לראשון״ ו״למי חלוט״: מכר הלוקח לאחר",
+    "gemara": "הברייתא: ״עד מלאת לו שנה תמימה״ — השנה היא של המכר הראשון. נחלקו רבי אלעזר ורבי יוחנן למי חלוט כשהגיעה שנת הראשון: רבי אלעזר — ללוקח הראשון, רבי יוחנן — לשני, שהמוכר מכר לו כל זכות שתבוא לידו (רבי אבא בר ממל).",
+    "halakha": "הרמב״ם (שמיטה ויובל י״ב:ד): מכר לראשון וראשון לשני בתוך השנה — מונים לראשון, ובתום שנתו נחלט הבית ביד השני."
+   },
+   "en": {
+    "title": "The year of the first sale, and to whom it becomes permanent",
+    "gemara": "The baraita: 'until a full year to him' means the year of the first sale. Rabbi Elazar and Rabbi Yochanan differ as to whom the house becomes permanent when the first year ends: Rabbi Elazar — the first buyer; Rabbi Yochanan — the second, since the first sold him every right that would come to him (Rabbi Abba bar Memel).",
+    "halakha": "Rambam (Sabbatical Year and Jubilee 12:4): if sold to a first buyer who sold to a second within the year, the count is from the first, and at its end the house becomes permanent in the second's hand."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:4:1",
+     "quote": "משמע דאמוכר ראשון קא מהדר",
+     "he": "רש״י: מ״לו״ משמע שהכוונה למוכר הראשון ולכן השנה נמנית מהמכר הראשון.",
+     "en": "Rashi: from 'to him' it is understood that it refers to the first seller, so the year is counted from the first sale."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:5:2",
+     "quote": "דראובן אין גואלה עוד משמעון אבל שמעון גואלה מלוי עד שיגיע שנה למכר שני",
+     "he": "רש״י על רבי אלעזר: ראובן אינו גואל עוד משמעון, אבל שמעון גואל מלוי עד שתגיע שנה למכר השני.",
+     "en": "Rashi on Rabbi Elazar: Reuven can no longer redeem from Shimon, but Shimon may redeem from Levi until the year of the second sale arrives."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:5:3",
+     "quote": "שאין שמעון גואלה מלוי",
+     "he": "רש״י על רבי יוחנן: ״לשני חלוט״ — שמעון אינו גואל מלוי.",
+     "en": "Rashi on Rabbi Yochanan: 'permanent for the second' — Shimon cannot redeem from Levi."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:5",
+     "quote": "שיהא במקומו שיוחלט לו",
+     "he": "רבינו גרשום: ״כל זכות שתבוא לידו״ — שהשני יבוא במקום הראשון והבית יוחלט לו.",
+     "en": "Rabbeinu Gershom: 'every right that comes to him' — the second stands in the first's place and the house becomes his permanently."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:4",
+     "quote": "מכר לראשון וראשון לשני בתוך השנה מונין לראשון כיון ששלמה שנה ראשונה החלט הבית ביד השני",
+     "he": "הרמב״ם פוסק כרבי יוחנן: מונים לראשון, וכשתם הזמן הבית נחלט ביד השני.",
+     "en": "Rambam rules like Rabbi Yochanan: the count is from the first, and when the year ends the house becomes permanent in the second's hand."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 55:1",
+     "quote": "וקמ\"ל שאין הולכים בתר שנת הלוקח",
+     "he": "המלבי״ם: ״לו״ מלמד שהולכים אחר המוכר והממכר ולא אחר שנת הלוקח.",
+     "en": "Malbim: 'to him' teaches that we follow the seller and the sale, not the buyer's year."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 31b:1",
+     "quote": "נסתפקתי אם יכול לוקח ראשון לפדות בע\"כ של לוקח שני",
+     "he": "הרש״ש מסתפק אם לוקח ראשון יכול לפדות בעל כורחו של לוקח שני בתוך שנת הלקיחה של הראשון.",
+     "en": "Rashash is uncertain whether the first buyer can redeem against the will of the second buyer within the first buyer's year."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    6,
+    11
+   ],
+   "he": {
+    "title": "שני אדרים: ״מיום ליום״ ו״אתה נחתת לעיבורא״",
+    "gemara": "רבי אבא בר ממל: שני בתים, אחד נמכר בט״ו באדר הראשון והשני באחד באדר השני — זה שנמכר באדר השני עלתה לו שנה באחד באדר הבא, וזה שנמכר בט״ו באדר הראשון לא עלתה עד ט״ו באדר הבא. רבינא הקשה, והשיבו: ״אתה נחתת לעיבורא״. כך גם בשני טלאים. ״הא תו למה לי״ — לימוד ״שנה שנה״. ולרבי ״שנה תמימה״ היא שס״ה ימים, ולחכמים י״ב חודש מיום ליום, ואם נתעברה — נתעברה לו.",
+    "halakha": "השולחן ערוך (יו״ד שו:יא): נולדו שני טלאים אחד בט״ו באדר הראשון ואחד בראש אדר שני — זה שנולד בראש אדר שני עלתה לו שנה בראש אדר של שנה הבאה, וזה שנולד בחצי אדר הראשון לא עלתה לו שנה עד חצי אדר של שנה הבאה, הואיל ונולד בחודש העיבור מונים אותו לו."
+   },
+   "en": {
+    "title": "Two Adars: 'from day to day' and 'you went down into the intercalation'",
+    "gemara": "Rabbi Abba bar Memel: two houses, one sold on 15 Adar I and one on 1 Adar II — the one sold in Adar II has its year on 1 Adar of the next year, while the one sold on 15 Adar I has it only on 15 Adar of the next year. Ravina objected, and was answered: 'you went down into the intercalary month'. Likewise for two lambs. 'Why do I need this too?' — to learn 'shanah shanah'. For Rabbi 'a full year' is 365 days; for the Sages twelve months from day to day, and if it was intercalated it is intercalated for him.",
+    "halakha": "Shulchan Arukh (YD 306:11): if two lambs were born, one on 15 Adar I and one on 1 Adar II — the one born on 1 Adar II has its year on 1 Adar of the next year, and the one born mid-Adar I not until mid-Adar of the next year, since he was born in the intercalary month, which is counted for him."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:6:1",
+     "quote": "דמיום ליום בעינן מט\"ו באדר לט\"ו באדר",
+     "he": "רש״י: מי שמכר בט״ו באדר לא עלתה לו שנה עד ט״ו באדר הבא, אף שיש שלושה עשר חודש, כי צריך מיום ליום.",
+     "en": "Rashi: one who sold on 15 Adar completes the year only on the next 15 Adar, even though that is thirteen months, because day-to-day is required."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:7:2",
+     "quote": "נכנסת בחודש העיבור לפיכך תפסיד דתמימה כתיב",
+     "he": "רש״י על ״אתה נחתת לעיבורא״: אתה נכנסת בחודש העיבור ולכן תפסיד, כי ״תמימה״ כתיב.",
+     "en": "Rashi on 'you went down into the intercalation': you entered in the intercalary month and so you lose, since 'full' is written."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:8:1",
+     "quote": "והם בכורות ומוזהר להקריבן בתוך שנתן",
+     "he": "רש״י: שני הטלאים הם בכורות, והאדם מוזהר להקריבם בתוך שנתם.",
+     "en": "Rashi: the two lambs are firstborns and one is commanded to offer them within their year."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:11:1",
+     "quote": "בין בפשוטה בין במעוברת",
+     "he": "רש״י: לרבי ״שס״ה ימים כמנין ימות החמה״ — בין בשנה פשוטה ובין במעוברת.",
+     "en": "Rashi: for Rabbi, '365 days like the days of the sun' — in a plain year and in a leap year alike."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:11:3",
+     "quote": "למוכר דכתיב תמימה",
+     "he": "רש״י: ״נתעברה לו״ — למוכר, כי כתוב ״תמימה״.",
+     "en": "Rashi: 'it is intercalated for him' — for the seller, since 'full' is written."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:9",
+     "quote": "גלית אדעתך דשנת עיבור את רוצה לחשוב",
+     "he": "רבינו גרשום: בקנייה בחודש העיבור, בט״ו באדר הראשון, גילית שבשנת עיבור אתה רוצה לחשוב, לכן שנתך אינה נגמרת עד ט״ו באדר.",
+     "en": "Rabbeinu Gershom: by buying in the intercalary month, on 15 Adar I, you showed you wish to count a leap year, so your year does not end until 15 Adar."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:10",
+     "quote": "לידע אי זה יש לו תורת איל קודם מחבירו",
+     "he": "רבינו גרשום: המטרה בשני הטלאים היא לדעת איזה מהם נעשה ״איל״ לפני חברו.",
+     "en": "Rabbeinu Gershom: the purpose of the two lambs is to know which one acquires the status of 'ram' before the other."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:6",
+     "quote": "מכר שני בתים אחד בחצי אדר ראשון ואחד בראש אדר שני",
+     "he": "הרמב״ם פוסק את דין רבי אבא בר ממל: מכר שני בתים, אחד בחצי אדר ראשון ואחד בראש אדר שני — דינם כמבואר בגמרא.",
+     "en": "Rambam codifies Rabbi Abba bar Memel's law: one who sold two houses, one in mid-Adar I and one on the first of Adar II — they are treated as the Gemara explains."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Firstlings 1:12",
+     "quote": "שנה של בכור היא שנת לבנה תמימה שנים עשר חדש מיום ליום ואם היתה שנה מעוברת נתעברה לו ומונה לו שלשה עשר חדש",
+     "he": "הרמב״ם (בכורות): שנת הבכור היא י״ב חודש מיום ליום, ואם הייתה שנה מעוברת נתעברה לו ומונה שלושה עשר חודש.",
+     "en": "Rambam (Firstlings): a firstling's year is twelve months from day to day, and in a leap year it is intercalated for him and he counts thirteen months."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 54:1",
+     "quote": "ודעת רבי שהיא שנת החמה שס\"ה יום",
+     "he": "המלבי״ם: לדעת רבי ״שנה תמימה״ היא שנת החמה בת שס״ה ימים, ולכן מחשבים גם שעות.",
+     "en": "Malbim: for Rabbi 'a full year' is the solar year of 365 days, so hours are counted too."
+    },
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Arakhin 31b:1",
+     "quote": "שהקשה דהא דכתיב תמימה לאו לחדש העיבור אלא קרא אתא לומר מיום אל יום",
+     "he": "פתח עינים מביא קושיה שפסוק ״תמימה״ לא בא להביא את חודש העיבור אלא ללמד ״מיום אל יום״.",
+     "en": "Petach Einayim cites an objection that 'full' does not come to include the intercalary month but to teach 'from day to day'."
+    },
+    {
+     "who": {
+      "he": "מגן אברהם",
+      "en": "Magen Avraham"
+     },
+     "ref": "Magen Avraham 55:10",
+     "quote": "מי שנולד בשנה פשוטה אינו נעשה בר מצוה עד אדר השני",
+     "he": "מגן אברהם: מי שנולד בשנה פשוטה אינו נעשה בר מצווה עד אדר השני, בהקשר לדין זה.",
+     "en": "Magen Avraham: one born in a plain year does not become bar mitzvah until Adar II, in connection with this law."
+    },
+    {
+     "who": {
+      "he": "שואל ומשיב",
+      "en": "Shoel uMeshiv"
+     },
+     "ref": "Shoel uMeshiv Mahadura II 2:29:9",
+     "quote": "דבאמת מי שנולד באדר שני זה בודאי אין צריך להמתין יותר",
+     "he": "השואל ומשיב: מי שנולד באדר שני ודאי אינו צריך להמתין יותר, והקושיה היא על הנולד באדר הראשון.",
+     "en": "Shoel uMeshiv: one born in Adar II certainly need not wait longer; the difficulty is about the one born in Adar I."
+    },
+    {
+     "who": {
+      "he": "רב פעלים",
+      "en": "Rav Pealim"
+     },
+     "ref": "Responsa Rav Pealim, Volume II, Choshen Mishpat 10:4",
+     "quote": "באחד ששכר דירה לשנה דקי\"ל נתעברה השנה נתעברה לשוכר",
+     "he": "רב פעלים מביא שאלה בדין שוכר דירה לשנה, שנתעברה השנה נתעברה לשוכר, ובדין שכירות באדר.",
+     "en": "Rav Pealim cites a question on one who rented a dwelling for a year, where an intercalated year is intercalated for the renter, applied to renting in Adar."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    12,
+    14
+   ],
+   "he": {
+    "title": "״לצמיתות״ — גם מתנה: ורבי מאיר",
+    "gemara": "״לצמיתות — לחלוטין״, ו״דבר אחר: לרבות את המתנה״ מ״צמית צמיתות״. הקשו לרב פפא: כמי? שלא כרבי מאיר הסובר שמתנה אינה כמכר. רב פפא: אפילו כרבי מאיר, כי כאן רבה הכתוב. והקשה רב הונא בריה דרב יהושע: גבי יובל כתוב ״תשובו״ לרבות מתנה ורבי מאיר אינו מרבה — אלא ודאי שלא כרבי מאיר."
+   },
+   "en": {
+    "title": "'Latzemitut' — including a gift, and Rabbi Meir",
+    "gemara": "'Latzemitut' means permanently, and 'another matter': to include a gift, from 'tzemit — tzemitut'. They asked Rav Papa: like whom? Not like Rabbi Meir, who holds a gift is not like a sale. Rav Papa: even like Rabbi Meir, since here the Torah included it. Rav Huna son of Rav Yehoshua objected: regarding the Jubilee 'you shall return' includes a gift, yet Rabbi Meir does not include it — so it is certainly not like Rabbi Meir."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:15",
+     "quote": "לרבות המתנה שנחלטת ואינה יוצאה ביובל כמכר",
+     "he": "רבינו גרשום: ״לצמיתות״ בא לרבות את המתנה שנחלטת ואינה יוצאת ביובל, כמו מכר.",
+     "en": "Rabbeinu Gershom: 'latzemitut' includes a gift, which becomes permanent and does not go out in the Jubilee, like a sale."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:13:1",
+     "quote": "מתנה אינה כמכר לחזור ביובל למי שנתנה",
+     "he": "רש״י: רבי מאיר אמר במסכת בכורות שמתנה אינה כמכר לחזור ביובל למי שנתנה.",
+     "en": "Rashi: Rabbi Meir said in Bekhorot that a gift is not like a sale as regards returning in the Jubilee to the giver."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:14:1",
+     "quote": "תשובו איש אל אחוזתו ודרשינן",
+     "he": "רש״י: ״תשובו איש אל אחוזתו״ נדרש לרבות את המתנה.",
+     "en": "Rashi: 'you shall return each to his holding' is expounded to include the gift."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:16",
+     "quote": "מתנה אינה כמכר לענין למיפק ביובל הכי נמי דלא הויא כמכר למיחלט",
+     "he": "רבינו גרשום: כשם שלרבי מאיר מתנה אינה כמכר לצאת ביובל, כך אינה כמכר להיחלט.",
+     "en": "Rabbeinu Gershom: just as for Rabbi Meir a gift is not like a sale for going out in the Jubilee, so it is not like a sale for becoming permanent."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 31b:13:1",
+     "quote": "דכיון דאינה כמכר אין בידו לגואלה לעולם אפי' תוך י\"ב חדש",
+     "he": "התוספות מסבירים: כיון שלרבי מאיר מתנה אינה כמכר, אין בידו לגואלה לעולם, אפילו בתוך י״ב חודש.",
+     "en": "Tosafot explain: since for Rabbi Meir a gift is not like a sale, he has no power to redeem it ever, even within twelve months."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 59:1",
+     "quote": "לרבות הנותן מתנה",
+     "he": "המלבי״ם: הדרשה ״צמית צמיתות״ באה לרבות הנותן מתנה, ויש לה סמך בניקוד הפסוק.",
+     "en": "Malbim: the exposition 'tzemit tzemitut' comes to include one who gives a gift, with support in the vocalization of the verse."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 31b:3",
+     "quote": "ונ\"ל דבתיהם דנקטי ל\"ד וה\"ה שדותיהן",
+     "he": "הרש״ש מבאר את התוספות: אמירת ״בתיהם״ אינה מדויקת, והוא הדין לשדותיהם.",
+     "en": "Rashash explains Tosafot: the word 'their houses' is not exact, and the same applies to their fields."
+    },
+    {
+     "who": {
+      "he": "הרמב״ם (שדה מתנה)",
+      "en": "Rambam on a gifted field"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 11:19",
+     "quote": "הנותן שדהו מתנה הרי זו חוזרת לו ביובל",
+     "he": "לעניין היובל פוסק הרמב״ם שמתנה חוזרת ביובל, כחכמים ולא כרבי מאיר.",
+     "en": "On the Jubilee Rambam rules that a gift returns in the Jubilee, like the Sages and not Rabbi Meir."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    15,
+    17
+   ],
+   "he": {
+    "title": "הקדש בבתי ערי חומה, ״לדורותיו״ ו״לא יצא ביובל״",
+    "gemara": "המקדיש בית בעיר חומה גואל לעולם, ואם גאלו אחר מיד ההקדש — חלוט לו ביום י״ב חודש. שמואל לומד מ״לקונה אותו״ ו״לדורותיו״ שההקדש אינו חולט כי אין לו דורות. ״לא יצא ביובל״ — לדברי רב ספרא — נצרך למוכר בית ופגע בו יובל בתוך שנתו."
+   },
+   "en": {
+    "title": "Hekdesh houses, 'for his generations' and 'not out in the Jubilee'",
+    "gemara": "One who consecrates a house in a walled city may redeem it forever; if another redeemed it from hekdesh and it was not redeemed for twelve months it becomes his. Shmuel derives from 'to the one who buys it' and 'for his generations' that hekdesh does not take permanently, having no generations. 'It shall not go out in the Jubilee' — says Rav Safra — is needed for one who sold a house when the Jubilee came within his year."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:15:1",
+     "quote": "שאינו נחלט להקדש לעולם",
+     "he": "רש״י: ״גואל לעולם״ — שאינו נחלט להקדש לעולם, והגמרא מפרשת את הטעם.",
+     "en": "Rashi: 'redeems forever' — it never becomes permanent for hekdesh; the Gemara explains the reason."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:16:1",
+     "quote": "דליכא פריה ורביה קמי שמיא",
+     "he": "רש״י: ״שאין לו דורות״ — כי אין להקדש פריה ורביה לפני שמיא.",
+     "en": "Rashi: 'has no generations' — because hekdesh has no procreation before Heaven."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:20",
+     "quote": "אותו אחר דינו כלוקח שאם הגיע יום י\"ב חדש ולא גאלה המקדיש נחלט לזה שגאלה מיד הקדש",
+     "he": "רבינו גרשום: האחר שגאל מיד ההקדש דינו כלוקח, ואם עברו י״ב חודש ולא גאלה המקדיש — נחלט לו.",
+     "en": "Rabbeinu Gershom: the other who redeemed from hekdesh has the law of a buyer; if twelve months pass and the consecrator does not redeem, it becomes his."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:22",
+     "quote": "למי שיש לו תולדות",
+     "he": "רבינו גרשום: ״לדורותיו״ — רק למי שיש לו תולדות יוצא לצמיתות.",
+     "en": "Rabbeinu Gershom: 'for his generations' — only one who has offspring takes it permanently."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:26",
+     "quote": "דפקע יובל לקנינו קמ\"ל דלא",
+     "he": "רבינו גרשום על רב ספרא: יכולנו לחשוב שהיובל יפקיע את קנייתו, ״לא יצא ביובל״ בא ללמד שלא.",
+     "en": "Rabbeinu Gershom on Rav Safra: we might have thought the Jubilee cancels his acquisition, so 'shall not go out in the Jubilee' teaches that it does not."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Leviticus 25:30:3",
+     "quote": "אם פגע בו יובל בתוך שנתו לא יצא",
+     "he": "רש״י על התורה מביא את דברי רב ספרא: אם פגע בו יובל בתוך שנתו — לא יצא.",
+     "en": "Rashi on the Torah cites Rav Safra: if the Jubilee came within his year, it does not go out."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:9",
+     "quote": "מכר בית עיר חומה והגיע יובל בתוך שנת המכר אינו חוזר ביובל",
+     "he": "הרמב״ם: מכר בית בעיר חומה והגיע יובל בתוך שנת המכר — אינו חוזר ביובל.",
+     "en": "Rambam: if one sold a house in a walled city and the Jubilee arrived within the year of the sale, it does not return in the Jubilee."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 25:30:3",
+     "quote": "יצא הקדש שאין לו דורות",
+     "he": "אדרת אליהו: ״לדורותיו״ מוציא את ההקדש, שאין לו דורות, ולכן אינו חולט.",
+     "en": "Aderet Eliyahu: 'for his generations' excludes hekdesh, which has no generations, so it does not take permanently."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 25:30:9",
+     "quote": "שאין ההקדש חולט אלא הלוקח מפני שנאמר לקונה אותו לדרותיו",
+     "he": "תורה תמימה: ההקדש אינו חולט אלא הלוקח, כי נאמר ״לקונה אותו לדורותיו״ ואין דורות בהקדש.",
+     "en": "Torah Temimah: hekdesh does not take permanently, only a buyer, since 'to the one who buys it for his generations' is written and hekdesh has no generations."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    18,
+    19
+   ],
+   "he": {
+    "title": "תקנת הלל: ״חולש מעותיו ללשכה״",
+    "gemara": "בראשונה היה הלוקח נטמן ביום י״ב חודש כדי שהבית יחלט לו. התקין הלל שהמוכר יטיל מעותיו ללשכה, ישבור את הדלת ויכנס, והלוקח יבוא ויטול את מעותיו. רבא: מתקנת הלל, האומר ״הרי זה גיטך על מנת שתתני לי מאתיים זוז״ — אם נתנה מדעתו מגורשת, בעל כורחו אינה מגורשת."
+   },
+   "en": {
+    "title": "Hillel's decree: placing the money in the chamber",
+    "gemara": "At first the buyer would hide on the last day of the twelve months so that the house would become his. Hillel decreed that the seller may place his money in the Temple chamber, break the door and enter, and the buyer may come and take his money. Rava: from Hillel's decree — one who says 'this is your get on condition that you give me two hundred zuz' — if she gave with his consent she is divorced, against his will she is not."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:18:1",
+     "quote": "ביום שנים עשר חודש כדי שלא ימצאהו מוכר ליתן לו מעותיו והוא חלוט לו",
+     "he": "רש״י: הלוקח נטמן ביום י״ב כדי שהמוכר לא ימצאנו ליתן לו מעותיו והבית יהיה חלוט לו.",
+     "en": "Rashi: the buyer hid on the twelfth-month day so that the seller could not find him to give him the money and the house would become his."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:18:2",
+     "quote": "שיהא מטיל מעותיו ללשכות שבעזרה",
+     "he": "רש״י: ״חולש מעותיו״ — מטיל את מעותיו ללשכות שבעזרה.",
+     "en": "Rashi: 'places his money' — he throws his money into the chambers in the Temple court."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:18:3",
+     "quote": "של בית שמכר ונכנס",
+     "he": "רש״י: ״שובר את הדלת״ — של הבית שמכר, ונכנס.",
+     "en": "Rashi: 'breaks the door' — of the house he sold, and enters."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 31b:19:2",
+     "quote": "שהטילתם בביתו כי ה\"ג דתקין הלל",
+     "he": "רש״י על ״בעל כורחו״: שהטילם בביתו, כמו שתיקן הלל במשנה.",
+     "en": "Rashi on 'against his will': that she cast them into his house, as Hillel enacted in the Mishnah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:27",
+     "quote": "כדי שלא ימצאנו המוכר שיגאלנה ממנו כדי שיחלוט לו",
+     "he": "רבינו גרשום: הלוקח נטמן כדי שהמוכר לא ימצאנו לגאול ממנו והבית יחלט לו.",
+     "en": "Rabbeinu Gershom: the buyer hid so the seller could not find him to redeem from him and the house would become his."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 31b:28",
+     "quote": "שיהא חולש מעותיו ללשכה",
+     "he": "רבינו גרשום: המוכר מניח את מעות הפדיון בלשכה כשאינו מוצא את הלוקח.",
+     "en": "Rabbeinu Gershom: the seller leaves the redemption money in the chamber when he cannot find the buyer."
+    },
+    {
+     "who": {
+      "he": "המאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Gittin 36b:3",
+     "quote": "ומ\"מ קצת רבני צרפת כתבו שהיובל היה נוהג בבית שני",
+     "he": "המאירי מביא שקצת רבני צרפת למדו מתקנת הלל שהיובל נהג בבית שני.",
+     "en": "Meiri cites some French rabbis who inferred from Hillel's decree that the Jubilee was practiced in the Second Temple period."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "נתיבות המשפט",
+      "en": "Netivot HaMishpat"
+     },
+     "ref": "Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 55:1",
+     "quote": "מדהוצרך להלל לתקוני דהא נאנס ביום אחרון",
+     "he": "נתיבות המשפט מביא ראיה מכך שהלל הוצרך לתקן, שאונס ביום האחרון לא פוטר.",
+     "en": "Netivot HaMishpat brings proof from the fact that Hillel needed to enact this, that an impediment on the last day does not exempt."
+    },
+    {
+     "who": {
+      "he": "שורשי הים",
+      "en": "Shorshei HaYam"
+     },
+     "ref": "Shorshei HaYam on Mishneh Torah, Borrowing and Deposit 7:11:1",
+     "quote": "דבתי ערי חומה שאני דודאי מכורות היו ממכר גמור",
+     "he": "שורשי הים: בתי ערי חומה שונים, שהם ודאי נמכרו מכר גמור, ולולי תקנת הלל לא יכול היה להתקיים המקח אלא מדעת הלוקח.",
+     "en": "Shorshei HaYam: houses in walled cities are different, as they were certainly sold in a complete sale, and without Hillel's decree the transaction could only be completed with the buyer's consent."
+    }
+   ]
+  }
+ ]
+}
