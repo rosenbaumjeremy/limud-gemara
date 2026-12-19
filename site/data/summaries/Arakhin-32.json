@@ -1,0 +1,923 @@
+{
+ "ref": "Arakhin 32",
+ "date": "2026-12-19",
+ "he": {
+  "overview": "דף לב עוסק בדיני בתי ערי חומה בסוף מסכת ערכין. בעמוד א הגמרא דנה בתקנת הלל בנתינה בעל כורחו, ואחר כך במה נחשב כלפנים מן החומה: בתים, שדות, חולסית ומצולה, בית הבנוי בחומה ועיר שגגותיה חומתה. בעמוד ב נשאלת הגמרא היכן נמצאות הערים גמלא, גדוד וירושלים ואיך ירושלים נחשבת בהן, וכן אם קדושה ראשונה קידשה לשעתה ולא לעתיד לבוא. בסוף הסוגיה היא דנה בביטול היובלות ובמניית היובלות לקדש שמיטין. הראשונים והאחרונים דנים בעיקר בגדרי החומה, בפירוש ״מוקפת חומה מימות יהושע״ ובהיקף קדושת ערי החומה בימי עזרא.",
+  "title": "סיכום — ערכין ל״ב"
+ },
+ "en": {
+  "overview": "Daf 32, near the end of Masechet Arakhin, deals with houses of walled cities. Amud a discusses Hillel's enactment on giving against the recipient's will, and then what counts as inside the wall: houses, fields, cliffs and depressions, a house built into the wall, and a city whose roofs form its wall. Amud b asks where Gamla, Gedod and Jerusalem are and how Jerusalem fits among them, and whether the first sanctification applied only for its time or for the future too. It ends with the lapse of the jubilee and the counting of jubilees to sanctify the sabbatical years. The Rishonim and Acharonim mainly take up the nature of the wall, the meaning of 'walled since Joshua's days', and how far the sanctity of walled cities reached in Ezra's time.",
+  "title": "Summary — Arakhin 32"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "נתינה בעל כרחו"
+   ],
+   "he": {
+    "term": "נתינה בעל כרחו",
+    "explanation": "השאלה אם מסירה שהמקבל אינו מסכים לה נחשבת נתינה. הגמרא לומדת מתקנת הלל שבדרך כלל אינה נחשבת."
+   },
+   "en": {
+    "term": "Giving against the recipient's will",
+    "explanation": "The question of whether a transfer the recipient does not accept counts as giving. The Gemara learns from Hillel's enactment that in general it does not."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 32a:4:1",
+    "quote": "הוה איצטריך להלל לתקוני דבעל כרחו תיהוי נתינה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "הֲרֵי הוּא כְּבָתֵּי עָרֵי חוֹמָה"
+   ],
+   "he": {
+    "term": "בתי ערי חומה",
+    "explanation": "בית בעיר המוקפת חומה מימות יהושע שנמכר: למוכר יש גאולה רק עד תום שנה, ואחריה הוא נחלט לקונה ואינו יוצא ביובל."
+   },
+   "en": {
+    "term": "Houses of walled cities",
+    "explanation": "A house in a city walled since Joshua's time that was sold: the seller may redeem it only until the end of one year, after which it becomes the buyer's permanently and does not return at the jubilee."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 32a:3",
+    "quote": "הרי הן כבתי ערי חומה ונחלטין עמה לאחר י\"ב חדש"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 8,
+   "anchors": [
+    "חוֹלְסִית וּמְצוּלָה"
+   ],
+   "he": {
+    "term": "חולסית ומצולה",
+    "explanation": "קרקע שאינה ראויה לזריעה אך ראויה לבניין, שחלקו עליה רבי מאיר ורבי יהודה אם היא כבית או כשדה."
+   },
+   "en": {
+    "term": "Cholsit and metzulah (cliffs and depressions)",
+    "explanation": "Land unfit for sowing but suitable for building, about which Rabbi Meir and Rabbi Yehuda dispute whether it is like a house or a field."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 32a:8:1",
+    "quote": "מקום שאינו ראוי לזריעה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "שׁוּר אִיגָּר"
+   ],
+   "he": {
+    "term": "שור איגר",
+    "explanation": "חומה שנוצרה מגגות של בתים צמודים, שאינה חומה לעניין ערי חומה."
+   },
+   "en": {
+    "term": "Shur igar (a wall of roofs)",
+    "explanation": "A wall formed by the roofs of adjoining houses, which does not count as a wall for the law of walled cities."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 32a:17",
+    "quote": "חומה של גגות"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 3,
+   "anchors": [
+    "אֵין הַבַּיִת חָלוּט בָּהּ"
+   ],
+   "he": {
+    "term": "בית חלוט",
+    "explanation": "בית שנמכר ולא נגאל בתוך שנה נעשה קנוי לקונה לצמיתות, אך בירושלים אין דין זה."
+   },
+   "en": {
+    "term": "A house that becomes final (chalut)",
+    "explanation": "A house sold and not redeemed within a year becomes the buyer's outright, though this does not apply in Jerusalem."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 32b:3:2",
+    "quote": "לקונה אותו לדורותיו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 5,
+   "anchors": [
+    "קְדוּשָּׁה רִאשׁוֹנָה קִידְּשָׁה"
+   ],
+   "he": {
+    "term": "קדושה ראשונה",
+    "explanation": "קדושת הארץ וערי החומה שקידש יהושע, והשאלה אם נשארה בתוקף גם אחרי החורבן ובימי עזרא."
+   },
+   "en": {
+    "term": "The first sanctification",
+    "explanation": "The sanctity of the land and walled cities that Joshua established, and whether it remained in force after the destruction and in Ezra's days."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 32b:14:1",
+    "quote": "באותה קדושה ואין צריך לחזור ולקדש"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 18,
+   "anchors": [
+    "מָנוּ יוֹבְלוֹת לְקַדֵּשׁ שְׁמִיטִּין"
+   ],
+   "he": {
+    "term": "מנו יובלות לקדש שמיטין",
+    "explanation": "בבית שני לא נהג היובל, אך המשיכו למנות יובלות כדי שהשמיטות יחולו בשנים הנכונות."
+   },
+   "en": {
+    "term": "They counted jubilees to sanctify sabbatical years",
+    "explanation": "In the Second Temple period the jubilee was not in force, yet they kept counting jubilees so that the sabbatical years would fall in the right years."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 32b:26",
+    "quote": "לפי שהשמיטין לא בטלו אלא היובלות בלבד"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    4
+   ],
+   "he": {
+    "title": "תקנת הלל: נתינה בעל כורחו",
+    "gemara": "מכך שהלל הוצרך לתקן שהנתינה בעל כורחו תיחשב נתינה, הוכיח רבא שבדרך כלל נתינה בעל כורחו אינה נתינה. רב פפא מקשה שאולי הלל תיקן רק שלא בפניו, ובפניו מתנה היא בין מדעתו ובין בעל כורחו. בלשון שנייה מובאת תקנה זו כמקרה של מי שאמר ״הרי זה גיטיך על מנת שתתני לי מאתיים זוז״, ושוב מקשה רב פפא שאולי אין נתינה בעל כורחו בשום מקרה, והלל תיקן רק את מה שהוצרך לו.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Hillel's enactment: giving against the recipient's will",
+    "gemara": "Rava infers from the fact that Hillel had to enact that giving against the recipient's will counts as giving that, in general, such giving is not giving. Rav Pappa objects that Hillel may have enacted it only for when the recipient is absent, since in his presence it is a gift whether he agrees or not. In the second version the case is a get given on condition that she pay him two hundred zuz, and Rav Pappa again objects that perhaps giving against his will is never valid and Hillel enacted only what he needed.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:1",
+     "quote": "איצטריך ליה לתקוני נתינה שלא בפניו כגון זה",
+     "he": "רבינו גרשום מסביר שההצורך בתקנה היה לנתינה שלא בפני המקבל, כמו במקרה שהלוקח נטמן.",
+     "en": "Rabbeinu Gershom explains that the enactment was needed for giving when the recipient is absent, as in the case of the buyer who hid."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:2",
+     "quote": "בין בפניו ובין שלא בפניו מדעתו אין בעל כרחו לא",
+     "he": "רבינו גרשום מפרש את קושיית רב פפא: בכל מקרה, בפניו או שלא בפניו, נתינה מדעתו תקפה אך בעל כורחו לא.",
+     "en": "Rabbeinu Gershom explains Rav Pappa's objection: in every case, present or absent, giving with consent is valid but against his will is not."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32a:2:1",
+     "quote": "הוא ובעל כרחו הוא משום הכי איצטריך ליה להלל לתקוני",
+     "he": "רש״י: במקרה של הלוקח שנטמן יש שני פגמים, שלא בפניו ובעל כורחו, ולכן הוצרך הלל לתקן.",
+     "en": "Rashi: in the case of the buyer who hid there are two defects, absence and unwillingness, which is why Hillel had to make the enactment."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32a:4:1",
+     "quote": "הוה איצטריך להלל לתקוני דבעל כרחו תיהוי נתינה",
+     "he": "רש״י: אף אם הלוקח היה במקום ולא רצה לקבל, היה הלל צריך לתקן שנתינה בעל כורחו תיחשב נתינה.",
+     "en": "Rashi: even if the buyer were present and unwilling to accept, Hillel would have needed to enact that giving against his will counts as giving."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 32a:1:1",
+     "quote": "פשיטא דאין לו לאדם לקבל מתנה בעל כרחו",
+     "he": "התוספות מקשים שפשוט שאין אדם מקבל מתנה בעל כורחו, ומתרצים שהמחלוקת היא במתנה שיש בה צורך.",
+     "en": "Tosafot ask that it is obvious that a person does not receive a gift against his will, and answer that the dispute is about a gift that serves a need."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 32a:1",
+     "quote": "דאם היה בעיר היו ב\"ד כופין אותו עד שיאמר רוצה אני",
+     "he": "הרש״ש כותב בדברי התוספות שאילו הלוקח היה בעיר, היו בית הדין כופים אותו עד שיאמר ״רוצה אני״.",
+     "en": "Rashash writes on Tosafot that had the buyer been in the city, the court would have compelled him until he said 'I want it'."
+    },
+    {
+     "who": {
+      "he": "חתם סופר",
+      "en": "Chatam Sofer"
+     },
+     "ref": "Responsa Chatam Sofer, Choshen Mishpat 42:1",
+     "quote": "דבעלמא נתינה בע\"כ לא שמי' נתינה",
+     "he": "החתם סופר מציין שרבא מוכיח מכאן שבעלמא נתינה בעל כורחו אינה נקראת נתינה, וכן הוא בגיטין.",
+     "en": "The Chatam Sofer notes that Rava proves from here that giving against one's will is not called giving, and so too in Gittin."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    9
+   ],
+   "he": {
+    "title": "כל שבתוך החומה: בתים ושדות",
+    "gemara": "המשנה קובעת שכל שלפנים מן החומה כבתי ערי חומה, חוץ מן השדות, ורבי מאיר מרבה אף שדות. הברייתא מרבה בתי בדים, מרחצאות, מגדלות, שובכין ובורות מ״אשר בעיר״, ורבי יהודה ממעט שדות מ״בית״. לפי רב חסדא אמר רב קטינא, חולסית ומצולה הן הנקודה שבה חלוקים. בבית הבנוי בחומה, רבי יוחנן אומר ששניהם דרשו אותו פסוק של רחב.",
+    "halakha": "הרמב״ם פוסק שכל שלפנים מן החומה, כגון גנות ומרחצאות ושובכות, הוא כבתים, ושדות שבתוך העיר נגאלות כשדות שחוץ לעיר."
+   },
+   "en": {
+    "title": "What is inside the wall: houses and fields",
+    "gemara": "The Mishnah rules that whatever is inside the wall is like houses of walled cities, except fields, while Rabbi Meir includes even fields. The baraita includes dye houses, bathhouses, towers, dovecotes and pits from 'that is in the city', and Rabbi Yehuda excludes fields from 'house'. According to Rav Chisda citing Rav Katina, cliffs and depressions are where they differ. On a house built into the wall, Rabbi Yochanan says both Tannaim expound the same verse about Rahab.",
+    "halakha": "The Rambam rules that whatever is inside the wall, such as gardens, bathhouses and dovecotes, is like houses, while fields inside the city are redeemed like fields outside it."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:3",
+     "quote": "הרי הן כבתי ערי חומה ונחלטין עמה לאחר י\"ב חדש",
+     "he": "רבינו גרשום: בתי בדים, מרחצאות, מגדלים ושובכים הרי הם כבתי ערי חומה ונחלטים לאחר שנים עשר חודש.",
+     "en": "Rabbeinu Gershom: dye houses, bathhouses, towers and dovecotes are like houses of walled cities and become final after twelve months."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:4",
+     "quote": "שאם יש שדות [בתוך] העיר אין נחלטין",
+     "he": "רבינו גרשום: שדות שבתוך העיר אינן נחלטות.",
+     "en": "Rabbeinu Gershom: fields inside the city do not become final."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:7",
+     "quote": "דדמי לבית למעוטי שדות דברי ר' יהודה",
+     "he": "רבינו גרשום: ״בית״ בא לרבות מה שדומה לבית ולמעט שדות, דברי רבי יהודה.",
+     "en": "Rabbeinu Gershom: 'house' includes what resembles a house and excludes fields, according to Rabbi Yehuda."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:10",
+     "quote": "לר' מאיר דבעי לרבויי אפי' שדות שדות גמורין לא מצי לרבויי משום דכתיב בית",
+     "he": "רבינו גרשום: לרבי מאיר אי אפשר לרבות שדות גמורות כי כתוב ״בית״, אבל חולסית ומצולה שדומות לבית נחלטות.",
+     "en": "Rabbeinu Gershom: Rabbi Meir cannot include full fields because 'house' is written, but cliffs and depressions that resemble a house become final."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32a:8:1",
+     "quote": "מקום שאינו ראוי לזריעה",
+     "he": "רש״י מגדיר חולסית ומצולה כמקום שאינו ראוי לזריעה אך ראוי לבניין בית.",
+     "en": "Rashi defines cliffs and depressions as ground unfit for sowing but suitable for building a house."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32a:9:1",
+     "quote": "בעיר חומה היא יושבת",
+     "he": "רש״י: לרבי יהודה ״בחומה היא יושבת״ פירושו בעיר מוקפת חומה, ולא בבית הבנוי בחומה.",
+     "en": "Rashi: Rabbi Yehuda reads 'she dwells in the wall' as in a walled city, not in a house built into the wall."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:11",
+     "quote": "הֲרֵי הוּא כְּבָתִּים שֶׁנֶּאֱמַר",
+     "he": "הרמב״ם: כל שלפנים מן החומה כגון גנות ומרחצאות ושובכות הרי הוא כבתים, ושדות שבעיר נגאלים כשדות שחוץ לעיר.",
+     "en": "The Rambam: whatever is inside the wall, such as gardens, bathhouses and dovecotes, is like houses, while fields in the city are redeemed like fields outside it."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:12",
+     "quote": "וּבַיִת הַבָּנוּי בַּחוֹמָה אֵינוֹ כְּבָתֵּי עָרֵי חוֹמָה",
+     "he": "הרמב״ם פוסק שבית הבנוי בחומה אינו כבתי ערי חומה, וכן בית שאין בו ארבע אמות על ארבע.",
+     "en": "The Rambam rules that a house built into the wall is not like houses of walled cities, nor is a house of less than four by four cubits."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מעשה רקח",
+      "en": "Maaseh Rokeach"
+     },
+     "ref": "Maaseh Rokeach on Sabbatical Year and the Jubilee 12:11:1",
+     "quote": "ורבינו אף שפסק כר\"י הו\"ל לפרש דחולסית ומצולה הוו כשדות",
+     "he": "המעשה רקח מקשה על הרמב״ם: אף שפסק כרבי יהודה היה לו לפרש שחולסית ומצולה כשדות, שהרי לרבי מאיר הן כבתים.",
+     "en": "The Maaseh Rokeach asks of the Rambam that although he ruled like Rabbi Yehuda he should have said that cliffs and depressions are like fields, since for Rabbi Meir they are like houses."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 32a:2",
+     "quote": "משמע דחצירות לכ\"ע נחלטות אף אם לא מכר אלא החצר לבד",
+     "he": "הרש״ש מסיק מלשון המשנה ״חוץ מן השדות״ שחצרות נחלטות לכל הדעות אף אם נמכר רק החצר.",
+     "en": "The Rashash infers from the Mishnah's 'except fields' that courtyards become final according to all opinions even if only the courtyard was sold."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    10,
+    13
+   ],
+   "he": {
+    "title": "עיר שגגותיה חומתה והצורך בחומה סביב",
+    "gemara": "המשנה מונה את ערי החומה מימות יהושע, והעיר שגגותיה חומתה אינה כבתי ערי חומה. הברייתא דורשת ״חומה״ ולא שור איגר, ו״סביב״ מוציא את טבריה שימה חומתה. רבי אליעזר בר יוסי דורש ״אשר לוא חומה״ שאף אם אין לו עכשיו והיה לו קודם נחשב.",
+    "halakha": "הרמב״ם פוסק שעיר שגגותיה חומתה או שהים חומתה אינה כמוקפת חומה, ושצריך שלוש חצרות של שני בתים ושיוקף תחילה ואחר כך ייבנו."
+   },
+   "en": {
+    "title": "A city whose roofs are its wall, and the wall all around",
+    "gemara": "The Mishnah lists the cities walled since Joshua's days and says a city whose roofs form its wall is not like houses of walled cities. The baraita expounds 'wall' to exclude a mere row of roofs and 'around' to exclude Tiberias, whose sea is its wall. Rabbi Eliezer bar Yosei reads 'that has no wall' as including a city that has none now but had one before.",
+    "halakha": "The Rambam rules that a city whose roofs or sea serve as its wall is not treated as walled, and that it needs three courtyards of two houses and must be walled first and built afterwards."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32a:10:1",
+     "quote": "שלא הקיפוה חומה אלא הקיפוה בבתים",
+     "he": "רש״י מפרש ״שגגותיה חומתה״ שלא הקיפוה חומה אלא בתים צמודים זה לזה.",
+     "en": "Rashi explains 'its roofs are its wall' as a city not enclosed by a wall but by houses adjoining one another."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32a:12:1",
+     "quote": "אין לו עכשיו והיה לו חומה קודם",
+     "he": "רש״י: ״לוא״ משמע ״לא״ ומשמע ״לו״, ולכן גם מי שהייתה לו חומה קודם הבית חלוט בו.",
+     "en": "Rashi: 'lo' can be read as 'not' or as 'to him', so even a city that had a wall earlier has the final-sale law."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 32a:12:1",
+     "quote": "ואינו כן בחומשין מדויקות",
+     "he": "התוספות מעירים שבחומשים מדויקים כתוב ״לא״ באל״ף ונקרא בוי״ו, לא כפי שפירש רש״י.",
+     "en": "Tosafot remark that in precise Chumashim it is written with an aleph and read with a vav, unlike what Rashi describes."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 32a:13:1",
+     "quote": "פריך שפיר אברייתא לפי שדקדקה יותר",
+     "he": "התוספות: הקושיה על הברייתא ולא על המשנה, כי הברייתא מדקדקת יותר ומפרשת ״גמלא בגליל וגדוד בעבר הירדן״.",
+     "en": "Tosafot: the question is on the baraita and not the Mishnah because the baraita is more precise in specifying Gamla in the Galilee and Gedod across the Jordan."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:16",
+     "quote": "שכל החומה סביב מלאה גגות",
+     "he": "רבינו גרשום מביא שתי דעות בעיר שגגותיה חומותיה: חומה מלאה גגות, או גגות משופעים עד הארץ.",
+     "en": "Rabbeinu Gershom gives two views on a city whose roofs are its walls: a wall full of roofs, or roofs sloping to the ground."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:17",
+     "quote": "חומה של גגות",
+     "he": "רבינו גרשום: ״שור איגר״ הוא חומה של גגות, ואין זו חומה סביב.",
+     "en": "Rabbeinu Gershom: 'shur igar' is a wall of roofs, and that is not a wall all around."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:18",
+     "quote": "מכלל דבתי ערי חומה צריכין חומה סביב",
+     "he": "רבינו גרשום: מ״סביב״ שבפסוק על בתי החצרים למדים שבתי ערי חומה צריכים חומה סביב.",
+     "en": "Rabbeinu Gershom: from 'around' in the verse on village houses we learn that houses of walled cities need a wall all around."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32a:19",
+     "quote": "אע\"פ שאין לו עכשיו והיה לו קודם לכן נידון כבתי ערי חומה",
+     "he": "רבינו גרשום: ״לא״ כתוב באל״ף, כלומר אף אם אין לו עכשיו חומה והיה לו קודם נדון כבתי ערי חומה.",
+     "en": "Rabbeinu Gershom: 'lo' is written with an aleph, meaning even if it has no wall now but had one before it is judged as a walled city."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:13",
+     "quote": "עִיר שֶׁגַּגּוֹתֶיהָ חוֹמָתָהּ אוֹ שֶׁהַיָּם חוֹמָתָהּ אֵינָהּ כְּמֻקֶּפֶת חוֹמָה",
+     "he": "הרמב״ם: עיר שגגותיה או הים חומתה אינה כמוקפת חומה.",
+     "en": "The Rambam: a city whose roofs or sea are its wall is not like a walled city."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:14",
+     "quote": "וְיַקִּיפוּהָ חוֹמָה תְּחִלָּה וְאַחַר כָּךְ יִבְנוּ הַחֲצֵרוֹת בְּתוֹכוֹ",
+     "he": "הרמב״ם: עיר חומה צריכה שלוש חצרות של שני בתים ושיוקפו חומה תחילה ואחר כך יבנו החצרות.",
+     "en": "The Rambam: a walled city needs three courtyards of two houses each, walled first and the courtyards built inside afterwards."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 32a:3",
+     "quote": "אתי לאפוקי דאם כתלי החצירות",
+     "he": "הרש״ש מבאר שמשנת ״עיר שגגותיה חומתה״ באה להוציא עיר שכותלי החצרות הם חומתה, ואף רבי שמעון מודה בה.",
+     "en": "The Rashash explains that the Mishnah of 'a city whose roofs are its wall' excludes a city whose courtyard walls are its wall, and even Rabbi Shimon agrees to it."
+    },
+    {
+     "who": {
+      "he": "גור אריה",
+      "en": "Gur Aryeh"
+     },
+     "ref": "Gur Aryeh on Vayikra 25:29:1",
+     "quote": "מדכתיב (פסוק ל) \"אשר לא חומה\" באל\"ף",
+     "he": "הגור אריה מצטט שמהכתיב ״לא״ באל״ף נדרש שאף אם אין חומה עכשיו כיון שהייתה קודם יש לעיר דין עיר חומה.",
+     "en": "The Gur Aryeh cites that from 'lo' being written with an aleph it is derived that a city that had a wall before has the law of a walled city even if it has none now."
+    },
+    {
+     "who": {
+      "he": "המזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 25:29:1",
+     "quote": "כל עיר שלא היתה מוקפת בימים ההם אעפ\"י שהיא מוקפת עכשיו הרי היא כבתי החצרים",
+     "he": "המזרחי: עיר שלא הייתה מוקפת בימי יהושע, אף שהיא מוקפת עתה, דינה כבתי החצרים.",
+     "en": "The Mizrachi: a city not walled in Joshua's days, even if walled now, is treated as village houses."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    13,
+    4
+   ],
+   "he": {
+    "title": "גמלא, גדוד וירושלים: איפה נאמר?",
+    "gemara": "הברייתא אומרת: גמלא בגליל, גדוד בעבר הירדן, חדיד ואונו וירושלים ביהודה. אביי מפרש ״עד גמלא״, ורבא מפרש שנאמר כדי להוציא גמלא וגדוד שבשאר ארצות. מקשים שבירושלים אין הבית חלוט, ורבי יוחנן מחלק ״כירושלים ולא כירושלים״, ורב אשי אומר ״תרי ירושלים הוו״.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Gamla, Gedod and Jerusalem: where are they?",
+    "gemara": "The baraita says Gamla is in the Galilee, Gedod across the Jordan, and Chadid, Ono and Jerusalem in Judea. Abaye explains it as 'up to Gamla', while Rava says it excludes Gamla and Gedod of other lands. Since the house is not final in Jerusalem, Rabbi Yochanan distinguishes 'like Jerusalem and not like Jerusalem', and Rav Ashi says there were two Jerusalems.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32a:13:1",
+     "quote": "וכי אין עיר מוקפת חומה בגליל אלא גמלא",
+     "he": "רש״י מסביר את קושיית ״מאי קאמר״: וכי אין עיר מוקפת חומה בגליל אלא גמלא ובעבר הירדן אלא גדוד.",
+     "en": "Rashi explains the question 'what does it mean': is there no walled city in the Galilee but Gamla, and across the Jordan but Gedod."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32b:1:1",
+     "quote": "כל עיירות שבגליל עד גמלא היו מוקפות חומה מימות יהושע",
+     "he": "רש״י על אביי: כל העיירות שבגליל עד גמלא היו מוקפות חומה מימות יהושע.",
+     "en": "Rashi on Abaye: all the towns in the Galilee up to Gamla were walled since Joshua's days."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32b:2:2",
+     "quote": "לאפוקי עיירות שבגליל ועבר הירדן שנקראו חדיד ואונו וירושלים",
+     "he": "רש״י על רבא: לא כולל עיירות בגליל ובעבר הירדן הנקראות חדיד, אונו או ירושלים שלא הוקפו מימות יהושע.",
+     "en": "Rashi on Rava: it excludes towns in the Galilee and across the Jordan called Chadid, Ono or Jerusalem, which were not walled since Joshua."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32b:3:2",
+     "quote": "משום דכתיב (ויקרא כה) לקונה אותו לדורותיו",
+     "he": "רש״י: בירושלים אין הבית חלוט משום ״לקונה אותו לדורותיו״, ולפי השיטה שירושלים לא נתחלקה לשבטים.",
+     "en": "Rashi: in Jerusalem the house is not final because of 'to the one who bought it for his generations', on the view that Jerusalem was not divided among the tribes."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 32b:4:1",
+     "quote": "לרבא אין אנו צריכין לומר ביהודה תרי ירושלים הוו",
+     "he": "התוספות: לרבא אין צורך לומר שהיו שתי ירושלים ביהודה אלא בשאר ארצות, אבל לרב אשי צריך לומר כך ביהודה.",
+     "en": "Tosafot: for Rava there is no need to say there were two Jerusalems in Judea, only in other lands, but for Rav Ashi one must say so in Judea."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32b:2",
+     "quote": "גמלא היו בה ג' חצרות של [ב'] ב' בתים",
+     "he": "רבינו גרשום: בגמלא היו שלוש חצרות של שני בתים, ומכאן כל העיירות הגדולות ממנה והמוקפות מימות יהושע נדונות כבתי ערי חומה.",
+     "en": "Rabbeinu Gershom: Gamla had three courtyards of two houses, so any town as large or larger that was walled since Joshua is judged as houses of walled cities."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32b:4",
+     "quote": "כעין ירושלים בעינן שיהא מוקפת חומה מימות יהושע",
+     "he": "רבינו גרשום על רבי יוחנן: כעין ירושלים בעינן שתהא מוקפת מימות יהושע, אך לא כירושלים עצמה שאין הבית חלוט בה.",
+     "en": "Rabbeinu Gershom on Rabbi Yochanan: we require something like Jerusalem, walled since Joshua, but not Jerusalem itself, where the house is not final."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, The Chosen Temple 7:14",
+     "quote": "וְאֵין מַשְׂכִּירִין בְּתוֹכָהּ בָּתִּים",
+     "he": "הרמב״ם מונה בין הדברים שנאמרו בירושלים שאין משכירין בה בתים.",
+     "en": "The Rambam lists among the things said of Jerusalem that houses in it are not rented out."
+    },
+    {
+     "who": {
+      "he": "רדב״ז",
+      "en": "Radbaz"
+     },
+     "ref": "Teshuvot HaRadbaz Volume 2 681:2",
+     "quote": "לאפוקי גמלא דשאר ארצות גדור בעבר הירדן לאפוקי גדור דשאר ארצות",
+     "he": "הרדב״ז מביא את פירוש רבא כדי לדון בעיר חברון: גמלא בגליל להוציא גמלא שבשאר ארצות.",
+     "en": "The Radbaz cites Rava's explanation, in discussing Hebron: Gamla in the Galilee excludes Gamla of other lands."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 32b:2",
+     "quote": "מכלל דאיכא אחריתא שאינה ביהודה",
+     "he": "הרש״ש על תוספות מביא ראיה שהיו שתי ירושלים מכך שנכתב בעזרא ״בירושלים אשר ביהודה״.",
+     "en": "The Rashash on Tosafot brings proof of two Jerusalems from Ezra writing 'in Jerusalem which is in Judah'."
+    },
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sabbatical Year and the Jubilee 12:12:2",
+     "quote": "וירושלים אין הבית נחלט בה",
+     "he": "הכסף משנה מציין שמקור דברי הרמב״ם שבירושלים אין הבית נחלט הוא בסוף ערכין ובפרק מרובה.",
+     "en": "The Kessef Mishneh notes that the source for the Rambam that the house is not final in Jerusalem is the end of Arakhin and the chapter Marubeh."
+    },
+    {
+     "who": {
+      "he": "מהרי״ט",
+      "en": "Maharit"
+     },
+     "ref": "Teshuvot Maharit, II, Yoreh Deah 37:2",
+     "quote": "וירושלים קחשיב לה בפ' בתרא דערכי' בהדי עיירות מוקפות חומה מימות יהושע בן נון",
+     "he": "המהרי״ט: ירושלים נמנית בסוף ערכין יחד עם עיירות מוקפות חומה מימות יהושע בן נון.",
+     "en": "The Maharit: Jerusalem is counted at the end of Arakhin together with towns walled since Joshua son of Nun."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    5,
+    14
+   ],
+   "he": {
+    "title": "קדושה ראשונה: קידשה לשעתה או לעתיד לבוא?",
+    "gemara": "לרבי ישמעאל ברבי יוסי הערים שנמנו הן שמצאו עולי הגולה וקידשו, והראשונות בטלו משבטלה קדושת הארץ. מקשים מברייתא אחרת שבה ״לא אלו בלבד אלא כל שתעלה לך מסורת״ מפני שקדושה ראשונה קידשה לעתיד לבוא. מתרצים בשני תנאים או שרבי אלעזר בר יוסי אמרה. הטעם של הסובר שלא קידשה לעתיד הוא שביאת עזרא כביאת יהושע, ואילו הסובר שקידשה פירש ״סוכה״ כהגנה על עזרא שביטל יצר ע״ז.",
+    "halakha": "הרמב״ם פוסק שכשגלו בחורבן ראשון בטלה קדושת ערי חומה, ועזרא קידש את כל הערים המוקפות באותו זמן."
+   },
+   "en": {
+    "title": "The first sanctification: for its time or for the future?",
+    "gemara": "According to Rabbi Yishmael son of Rabbi Yosei, the listed cities are those the returnees found and sanctified, while the earlier ones lapsed when the land's sanctity lapsed. A second baraita says 'not only these but any you hold by tradition', because the first sanctity sanctified for its time and for the future. The Gemara resolves it as two Tannaim, or Rabbi Elazar bar Yosei. One side derives its view from Ezra's arrival paralleling Joshua's, the other explains 'sukkah' as protection won for Ezra's generation after they annulled the idolatrous urge.",
+    "halakha": "The Rambam rules that with the first exile the sanctity of walled cities lapsed, and Ezra sanctified all cities walled at that time."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32b:5:3",
+     "quote": "שאין קדושת הארץ נוהגת בהן ואין בהן דין ערי חומה",
+     "he": "רש״י: ״בטלו״ פירושו שאין קדושת הארץ נוהגת בהן ואין בהן דין ערי חומה.",
+     "en": "Rashi: 'lapsed' means the sanctity of the land does not apply to them and they do not have the law of walled cities."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32b:10:2",
+     "quote": "שהתחילו למנות שמיטין ונתחייבו במעשר",
+     "he": "רש״י: ״מנו שמיטין״ שהתחילו למנות שמיטין ונתחייבו במעשר.",
+     "en": "Rashi: 'they counted sabbatical years' means they began counting shemitot and became obligated in tithes."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32b:12:1",
+     "quote": "דבעא עזרא רחמי איצרא דעבודה זרה ואימסר בידיה",
+     "he": "רש״י: ״סוכה״ אינה סוכה ממש, אלא שעזרא ביקש רחמים על יצר העבודה זרה ונמסר בידו.",
+     "en": "Rashi: 'sukkah' is not a literal sukkah, but Ezra sought mercy on the idolatrous urge and it was handed to him."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32b:14:1",
+     "quote": "באותה קדושה ואין צריך לחזור ולקדש",
+     "he": "רש״י: ״ירשתה אתה״ באותה קדושה ואין צריך לחזור ולקדש.",
+     "en": "Rashi: 'you shall inherit it' means with that same sanctity, with no need to sanctify again."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 32b:10:1",
+     "quote": "לענין מכירת בית בבתי ערי חומה ולענין שילוח מצורעים חוץ לעיר",
+     "he": "התוספות מפרשים ״קדשו ערי חומה״ לענין מכירת בית ולענין שילוח מצורעים חוץ לעיר.",
+     "en": "Tosafot explain 'they sanctified walled cities' as regarding the sale of a house and sending lepers outside the city."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32b:10",
+     "quote": "מדקאמר קידשום קסבר קדושה הראשונה. שקידשם יהושע",
+     "he": "רבינו גרשום: מכך שהגמרא אומרת ״קידשום״ משמע שסבר שהקדושה הראשונה שקידשם יהושע לא נשארה.",
+     "en": "Rabbeinu Gershom: from saying 'they sanctified them' it follows that he held the first sanctification, by Joshua, did not remain."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32b:21",
+     "quote": "דאגין זכותיה דעזרא עלייהו כי סוכה משום דבטיל יצרא דע\"ז",
+     "he": "רבינו גרשום מפרש שהסובר שקידשה לעתיד אומר שהסוכה היא זכותו של עזרא שהגנה עליהם אחרי שביטל יצר ע״ז.",
+     "en": "Rabbeinu Gershom explains that the one who holds it sanctified for the future takes the sukkah to be Ezra's merit protecting them after he annulled the urge of idolatry."
+    },
+    {
+     "who": {
+      "he": "רבינו חננאל",
+      "en": "Rabbeinu Chananel"
+     },
+     "ref": "Rabbeinu Chananel on Megillah 10b:1",
+     "quote": "אלא מצאו את אלו ומנאום",
+     "he": "רבינו חננאל מצטט בסוף ערכין שמצאו את אלו ומנאום.",
+     "en": "Rabbeinu Chananel cites the end of Arakhin: 'they found these and counted them'."
+    },
+    {
+     "who": {
+      "he": "המאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Megillah 10b:2",
+     "quote": "הרבה סוגיות מתחלפות בתלמוד בענין קדושה ראשונה",
+     "he": "המאירי: סוגיות רבות בתלמוד מתחלפות בענין קדושה ראשונה, ומקצתן נראה שלא נתקדשה לעתיד ומקצתן שנתקדשה.",
+     "en": "The Meiri: many passages of the Talmud differ on the first sanctity, some suggesting it was not sanctified for the future and some that it was."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:15",
+     "quote": "כֵּיוָן שֶׁגָּלוּ בְּחֻרְבָּן רִאשׁוֹן בָּטְלָה קְדֻשַּׁת עָרֵי חוֹמָה",
+     "he": "הרמב״ם פוסק שכשגלו בחורבן ראשון בטלה קדושת ערי החומה, ועזרא קידש את הערים המוקפות באותו זמן.",
+     "en": "The Rambam rules that when they went into exile at the first destruction the sanctity of walled cities lapsed, and Ezra sanctified the cities walled at that time."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Arakhin 32b:1",
+     "quote": "מצאום מוקפות חומה ממיב\"ן ולא חרבו חומתם בחורבן הבית",
+     "he": "היעב״ץ מפרש ״מצאו אלו וקדשום״: מצאום מוקפות חומה מימות יהושע ולא חרבו חומותיהן בחורבן הבית.",
+     "en": "The Ya'avetz explains 'they found these and sanctified them': they found them walled since Joshua's time and their walls had not been destroyed in the Temple's destruction."
+    },
+    {
+     "who": {
+      "he": "חידושי אגדות",
+      "en": "Chidushei Agadot"
+     },
+     "ref": "Chidushei Agadot on Arakhin 32b:1",
+     "quote": "דהטרוד פטור מן הסוכה",
+     "he": "החידושי אגדות מתרץ ״בא דוד ולא עשו סוכות״: בימי הזקנים ושמואל ושאול היו טרודים במלחמה, והטרוד פטור מן הסוכה.",
+     "en": "The Chidushei Agadot answers 'David came and they did not make sukkot': in the days of the elders, Samuel and Saul they were occupied with war, and one who is occupied is exempt from the sukkah."
+    },
+    {
+     "who": {
+      "he": "בן יהוידע",
+      "en": "Ben Yehoyada"
+     },
+     "ref": "Ben Yehoyada on Arakhin 32b:1",
+     "quote": "היינו שלא עשו אותו בשמחה כדינו",
+     "he": "הבן יהוידע מפרש ״לא עשו מימי ישוע״ שלא עשו את הסוכות בשמחה כדינו.",
+     "en": "The Ben Yehoyada explains 'they had not done so since Yeshua' to mean they had not made sukkot with joy as required."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    15,
+    18
+   ],
+   "he": {
+    "title": "ביטול היובלות ומניית היובלות בבית שני",
+    "gemara": "מקשים: וכי מנו שמיטין ויובלות בימי עזרא, והרי משגלו ראובן וגד וחצי מנשה בטלו יובלות? ברייתא דורשת ״לכל יושביה״ בזמן שכל יושביה עליה ובתיקונם. רב נחמן בר יצחק מתרץ שמנו יובלות כדי לקדש שמיטין.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "The end of the Jubilee, and counting Jubilees in the Second Temple period",
+    "gemara": "The Gemara asks whether they counted shemitot and jubilees in Ezra's days, since the jubilee ended when Reuben, Gad and half of Manasseh were exiled. A baraita expounds 'to all its inhabitants' as meaning when all dwell on it in their proper order. Rav Nachman bar Yitzchak answers that they counted jubilees in order to sanctify the sabbatical years.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 32b:18:1",
+     "quote": "שמיטין היו נוהגים לשמט כספים ולשמט מזרע וקציר",
+     "he": "רש״י: יובל לא נהג, אבל שמיטין היו נוהגים לשמט כספים ולשמט מזרע וקציר, ולכן מנו יובלות.",
+     "en": "Rashi: the jubilee was not in force, but they did observe sabbatical years, releasing debts and ceasing sowing and reaping, so they counted jubilees."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 32b:18:1",
+     "quote": "וכאן אומר דלא מנו יובלות אלא לקדש שמיטין",
+     "he": "התוספות מקשים מהירושלמי בגיטין, ומציינים שכאן נאמר שלא מנו יובלות אלא לקדש שמיטין.",
+     "en": "Tosafot raise a difficulty from the Yerushalmi in Gittin, noting that here it says they counted jubilees only to sanctify sabbatical years."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 32b:26",
+     "quote": "לפי שהשמיטין לא בטלו אלא היובלות בלבד",
+     "he": "רבינו גרשום: השמיטין לא בטלו אלא היובלות בלבד, ולכן מנו יובלות כדי לקדש שמיטין בזמנן.",
+     "en": "Rabbeinu Gershom: only the jubilees lapsed, not the sabbatical years, so they counted jubilees to sanctify the shemitot in their proper time."
+    },
+    {
+     "who": {
+      "he": "הרשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Gittin 36a:9",
+     "quote": "והיינו דאמרינן בערכין בסופו (לב, ב) מנו יובלין לקדש שמיטין",
+     "he": "הרשב״א: משעה שגלו ראובן וגד בטלו היובלות, והיינו שאמרו בסוף ערכין שמנו יובלות לקדש שמיטין.",
+     "en": "The Rashba: from when Reuben and Gad went into exile the jubilees lapsed, which is why the end of Arakhin says they counted jubilees to sanctify shemitot."
+    },
+    {
+     "who": {
+      "he": "ספר התשב״ץ",
+      "en": "Sefer HaTashbetz"
+     },
+     "ref": "Sefer HaTashbetz, Part II 27:2",
+     "quote": "והיובלות כבר בטלו משעה שגלו שבט ראובן וגד",
+     "he": "התשב״ץ: היובלות בטלו משעה שגלו שבט ראובן וגד, כדי שיהיו כל יושביה עליה.",
+     "en": "The Tashbetz: the jubilees lapsed from when Reuben and Gad were exiled, since the verse requires all its inhabitants to be on it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sabbatical Year and the Jubilee 10:3:9",
+     "quote": "בבית שני מונין היו אותו כדי לקדש שמטות",
+     "he": "הכסף משנה מביא את רש״י: אף שלא היה יובל בבית שני מנו אותו כדי לקדש שמיטות.",
+     "en": "The Kessef Mishneh cites Rashi: although there was no jubilee in the Second Temple period they counted it to sanctify the sabbatical years."
+    },
+    {
+     "who": {
+      "he": "מהרי״ט",
+      "en": "Maharit"
+     },
+     "ref": "Teshuvot Maharit, I 25:6",
+     "quote": "לא היה יובל נוהג משגלו בני גד ובני ראובן",
+     "he": "המהרי״ט: אפילו בזמן בית ראשון לא נהג היובל משגלו בני גד ובני ראובן, כמו שנאמר בסוף ערכין.",
+     "en": "The Maharit: even in the First Temple period the jubilee did not apply once the sons of Gad and Reuben were exiled, as stated at the end of Arakhin."
+    }
+   ]
+  }
+ ]
+}
