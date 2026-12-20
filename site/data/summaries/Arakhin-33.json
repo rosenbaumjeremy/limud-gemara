@@ -1,0 +1,1458 @@
+{
+ "ref": "Arakhin 33",
+ "date": "2026-12-20",
+ "he": {
+  "overview": "הדף הזה מסיים את מסכת ערכין. בעמוד א׳ הגמרא מסיימת את הדיון אם מנו יובלות ושמיטין, ולומדת שירמיהו החזיר את השבטים ויאשיהו מלך עליהם, ואחר כך עוברת לדין בתי החצרים שנגאלים כבתים וכשדות, ולמחלוקת רב הונא ורבי אושעיא על ״וביובל יצא״ בהקדש. בעמוד ב׳ נדון מהם בתי החצרים, גאולת לוי וישראל שירש לוי, איסור שינוי המגרש ודין הכהנים והלוים. הראשונים והאחרונים מתמקדים בשאלת נהיגת היובל בבית שני, בהלכה כרב הונא, ובשאלה איך יש ללוים בתי ערי חומה.",
+  "title": "סיכום — ערכין ל״ג"
+ },
+ "en": {
+  "overview": "This daf closes tractate Arakhin. On amud a the Gemara finishes the question whether jubilees and sabbatical years were counted, learns that Jeremiah brought the tribes back and Josiah reigned over them, and then turns to the law of the houses of the villages, redeemed both like houses and like fields, and to the dispute of Rav Huna and Rabbi Oshaya over “and in the jubilee it shall go out” for consecrated property. On amud b it defines the houses of the villages, redemption by Levites and by an Israelite who inherited from a Levite, the prohibition on changing the migrash, and the law of the kohanim and Levites. The Rishonim and Acharonim focus on whether the jubilee applied in the Second Temple period, on the halakha like Rav Huna, and on how Levites can have walled-city houses.",
+  "title": "Summary — Arakhin 33"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "שנת חמשים עולה לכאן ולכאן"
+   ],
+   "he": {
+    "term": "שנת חמישים עולה לכאן ולכאן",
+    "explanation": "לדעת רבי יהודה שנת היובל נמנית גם כסוף מחזור השמיטה וגם כתחילת המחזור הבא. לדעת חכמים היא אינה נמנית במניין השמיטין. מכאן נובעת השאלה אם צריך למנות יובלות."
+   },
+   "en": {
+    "term": "The fiftieth year counts both ways",
+    "explanation": "According to Rabbi Yehuda the jubilee year counts both as the end of one sabbatical cycle and the beginning of the next. According to the Sages it is not counted in the sabbatical count. From this arises the question whether jubilees need to be counted."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 33a:1:2",
+    "quote": "הויא שנת יובל ועולה נמי למנין שמיטה הבאה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "ושבע לנרצע"
+   ],
+   "he": {
+    "term": "נרצע",
+    "explanation": "עבד עברי שרצעו את אוזנו ונשאר בעבדות. הגמרא מבדילה בין הנמכר שיוצא בשש לבין הנרצע שאינו יוצא עד היובל."
+   },
+   "en": {
+    "term": "Nirtza (the pierced servant)",
+    "explanation": "A Hebrew servant whose ear was pierced and who remained in servitude. The Gemara distinguishes between the sold servant, who goes free after six years, and the pierced servant, who does not go out until the jubilee."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 33a:3:3",
+    "quote": "שהנרצע אינו יוצא עד היובל"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 8,
+   "anchors": [
+    "בתי החצרים"
+   ],
+   "he": {
+    "term": "בתי החצרים",
+    "explanation": "בתי עיירות שאין להן חומה. דינם נגאלים כבתים ויוצאים ביובל כשדות, ואינם נחלטים כבתי ערי חומה."
+   },
+   "en": {
+    "term": "Batei hachatzerim (houses of the villages)",
+    "explanation": "Houses in towns that have no wall. They are redeemed like houses and go out in the jubilee like fields, and are not finalised like walled-city houses."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 33a:8:1",
+    "quote": "שאין להם לעיירות חומה:"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 8,
+   "anchors": [
+    "ובגרעון כסף"
+   ],
+   "he": {
+    "term": "גרעון כסף",
+    "explanation": "ניכוי כסף בגאולה לפי השנים שהפירות היו בידי הלוקח. כך נגאלות שדות לפני היובל."
+   },
+   "en": {
+    "term": "Girayon kesef (deduction of money)",
+    "explanation": "A deduction in the redemption price according to the years that the buyer held the produce. This is how fields are redeemed before the jubilee."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 33a:8:3",
+    "quote": "שמנכה לו הלוקח לפי שנים ששהו בידו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 20,
+   "anchors": [
+    "השלמה בעי"
+   ],
+   "he": {
+    "term": "השלמה",
+    "explanation": "השלמת השנה השנייה מבין שתי השנים שהשדה צריכה להישאר בידי הלוקח, כשפגע בה יובל לפני שהשלים."
+   },
+   "en": {
+    "term": "Hashlamah (completion)",
+    "explanation": "Completing the second of the two years that the field must remain with the buyer, when the jubilee arrived before he completed them."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 33a:20:1",
+    "quote": "להשלים לו שנה אחת משתי שנים"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 12,
+   "anchors": [
+    "שדה מגרש"
+   ],
+   "he": {
+    "term": "מגרש",
+    "explanation": "שטח פנוי של אלף אמה סביב העיר שאינו נזרע ואינו נבנה, והוא נוי לעיר."
+   },
+   "en": {
+    "term": "Migrash (open land)",
+    "explanation": "An open area of a thousand cubits around a city, which is not sown or built on, and is for the city's beauty."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 33b:12:1",
+    "quote": "מגרש פנוי מכלום ואין בו בית"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 13,
+   "anchors": [
+    "גאולת עולם תהיה ללוים"
+   ],
+   "he": {
+    "term": "גאולת עולם",
+    "explanation": "זכות הלוי לגאול את אחוזתו תמיד, בלא להמתין שתי שנים ובלא חליטה."
+   },
+   "en": {
+    "term": "Ge'ulat olam (redemption forever)",
+    "explanation": "The Levite's right to redeem his property at any time, without waiting two years and without finalisation."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 33b:13:2",
+    "quote": "שאין בתי ערי חומה שלהן נחלטין:"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    1
+   ],
+   "he": {
+    "title": "מניין היובלות ומניין השמיטין",
+    "gemara": "לדעת חכמים שנת החמישים אינה נמנית במניין השמיטין, ולכן הוצרכו למנות יובלות כדי לקדש את השמיטה בזמנה. לדעת רבי יהודה שנת החמישים עולה לכאן ולכאן, ואז שמיטין לבדן היו מספיקות. הגמרא מסיקה שהמימרא שמנו יובלות אינה כרבי יהודה.",
+    "halakha": "שנת היובל אינה עולה במניין השמיטות, לפי הרמב״ם."
+   },
+   "en": {
+    "title": "Counting jubilees and counting sabbatical years",
+    "gemara": "According to the Sages the fiftieth year is not counted in the sabbatical cycle, so jubilees had to be counted in order to sanctify the sabbatical year in its time. According to Rabbi Yehuda the fiftieth year counts in both directions, and counting sabbatical years alone would suffice. The Gemara concludes that the statement that they counted jubilees is not in accord with Rabbi Yehuda.",
+    "halakha": "The jubilee year is not counted in the sabbatical cycle, according to the Rambam."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:1:1",
+     "quote": "שנת חמשים אינה ממנין השמיטין אצטריך לממני יובלות כדקאמרת:",
+     "he": "רש״י מפרש שלדעת חכמים שנת החמישים אינה ממניין השמיטין, ולכן נצרך למנות יובלות.",
+     "en": "Rashi explains that according to the Sages the fiftieth year is not part of the sabbatical count, so jubilees must be counted."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:1:2",
+     "quote": "בשמיטין סגיא משבע לשבע שנים יעשו שמיטה לעולם",
+     "he": "לרבי יהודה די במניין שמיטין, שהשמיטה נעשית מכל שבע שנים לשבע שנים.",
+     "en": "According to Rabbi Yehuda counting sabbatical years suffices, since the sabbatical year is made every seven years."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:1",
+     "quote": "אצטריך למימני יובלות כדי לקדש שמיטה בזמן:",
+     "he": "רבינו גרשום מסביר שהיה צריך למנות יובלות כדי לקדש את השמיטה בזמנה.",
+     "en": "Rabbeinu Gershom explains that jubilees had to be counted in order to sanctify the sabbatical year in its time."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 10:7",
+     "quote": "שנת יובל אינה עולה ממנין שני השבוע. אלא",
+     "he": "הרמב״ם פוסק ששנת היובל אינה עולה במניין שני השבוע.",
+     "en": "The Rambam rules that the jubilee year is not counted among the years of the sabbatical week."
+    },
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sabbatical Year and the Jubilee 10:5:1",
+     "quote": "אבל לא מנו יובלות משחרב הבית ראשונה אלא שמיטין",
+     "he": "הכסף משנה מביא תשובת גאון שלפיה משחרב הבית הראשון לא מנו יובלות אלא שמיטין בלבד.",
+     "en": "The Kessef Mishneh cites a Gaon's responsum that after the First Temple was destroyed they counted only sabbatical years, not jubilees."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 329:1:4",
+     "quote": "דרבנן סוברים דמונין ז' שמיטות ואח\"כ שנת החמשים הוא יובל ושנת היובל אינו מתחשב",
+     "he": "המנחת חינוך מבאר שלחכמים מונים שבע שמיטות ואחריהן שנת החמישים יובל, ושנת היובל אינה מתחשבת במניין השמיטות.",
+     "en": "The Minchat Chinukh explains that according to the Sages seven sabbatical cycles are counted and then the fiftieth year is the jubilee, which is not reckoned in the sabbatical count."
+    },
+    {
+     "who": {
+      "he": "שבת הארץ",
+      "en": "Shabbat HaAretz"
+     },
+     "ref": "Shabbat HaAretz, Preface 5:6",
+     "quote": "ופסק הרמב\"ם לדינא דלא כר\"י, א\"כ",
+     "he": "שבת הארץ מציין שהרמב״ם פסק להלכה שלא כרבי יהודה.",
+     "en": "Shabbat HaAretz notes that the Rambam ruled in practice not like Rabbi Yehuda."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Behar 9",
+     "quote": "שבזמן שהיובל נוהג עבדי כרבנן ואין היובל נכנס במנין השמיטות, שמאחר",
+     "he": "המשך חכמה מביא את טעם הגאונים: בזמן שהיובל נוהג עושים כחכמים ואין היובל נכנס למניין השמיטות.",
+     "en": "The Meshekh Chokhmah cites the Gaonim's reasoning: while the jubilee is in force they follow the Sages and the jubilee does not enter the count of sabbatical years."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    2,
+    4
+   ],
+   "he": {
+    "title": "מקץ שבע שנים תשלחו: שש לנמכר ושבע לנרצע",
+    "gemara": "הגמרא מקשה מן הפסוק ״מקץ שבע שנים תשלחו״ שהרי עבד עברי יוצא בשש. רב נחמן בר יצחק מתרץ: שש לנמכר ושבע לנרצע. עוד מקשה שנאמר ״וישמעו וישלחו״ שמשמע שקיימו, ומתרצים שהנביא דיבר בדרך תוכחה.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "“After seven years you shall send him out”: six for the sold servant, seven for the pierced one",
+    "gemara": "The Gemara asks from the verse “after seven years you shall send out” that a Hebrew servant goes free after six. Rav Nachman bar Yitzchak answers: six for one who was sold, seven for one whose ear was pierced. The Gemara also asks from “and they obeyed and sent them away,” and answers that the prophet spoke by way of rebuke.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:3:1",
+     "quote": "משמע לאחר שבע שנים שאף שנה שביעית והא כתיב",
+     "he": "רש״י מסביר שהקושיה היא שלשון ״מקץ שבע שנים״ משמעה אחרי שבע שנים, כך שגם השנה השביעית נכללת.",
+     "en": "Rashi explains the difficulty: “after seven years” implies after seven years, so that the seventh year too is served."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:3:3",
+     "quote": "שהנרצע אינו יוצא עד היובל ואם נרצע ופגע יובל בשנה שמינית לרציעתו יוצא ביובל.",
+     "he": "לפי רש״י הנרצע אינו יוצא עד היובל, ואם פגע היובל בשנה השמינית לרציעתו הוא יוצא ביובל.",
+     "en": "According to Rashi the pierced servant does not go free until the jubilee, and if the jubilee falls in the eighth year of his piercing he goes out at the jubilee."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:6",
+     "quote": "שש שנים לנמכר כדכתיב כי תקנה עבד עברי שש שנים יעבוד",
+     "he": "רבינו גרשום מפרש ש״שש״ הוא לנמכר, כמו שכתוב שש שנים יעבוד.",
+     "en": "Rabbeinu Gershom explains that “six” is for the one who was sold, as it is written that he serves six years."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:4:1",
+     "quote": "דקא מוכח להו ירמיה וקאמר להו השלחתם",
+     "he": "רש״י מפרש שירמיהו הוכיח אותם ואמר להם: השלחתם?",
+     "en": "Rashi explains that Jeremiah was rebuking them, saying to them: did you send them out?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Kiddushin 38a:6:1",
+     "quote": "שאם פגע בו יובל שנת ז' לרציעתו או למכירתו תשלחהו",
+     "he": "התוספות בקידושין מבארים שאם פגע בו יובל בשנה השביעית לרציעתו או למכירתו תשלחהו.",
+     "en": "The Tosafot in Kiddushin explain that if the jubilee falls in the seventh year of his piercing or his sale, you send him out."
+    },
+    {
+     "who": {
+      "he": "מזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Genesis 41:1:1",
+     "quote": "שש לנמכר כדכתיב שש שנים יעבוד ושבע לנרצע שהנרצע אינו יוצא עד",
+     "he": "המזרחי מביא את רש״י בערכין: שש לנמכר, ושבע לנרצע שאינו יוצא עד היובל.",
+     "en": "The Mizrachi cites Rashi in Arakhin: six for the one sold, and seven for the pierced servant who does not go out until the jubilee."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Deuteronomy 15:1:1",
+     "quote": "אבל באמת אין כל הכרח וראיה מפסוק זה, דכבר הרגישו זה חז\"ל בתלמוד ערכין ל\"ג א' ותרצו שש",
+     "he": "התורה תמימה כותב שאין הכרח מפסוק זה, שכבר הרגישו בכך חז״ל בערכין ותירצו שש לנמכר ושבע לנרצע.",
+     "en": "The Torah Temimah writes that this verse is not a necessary proof, since the Sages already noticed it in Arakhin and answered six for the sold and seven for the pierced."
+    },
+    {
+     "who": {
+      "he": "חכמת שלמה",
+      "en": "Chokhmat Shlomo"
+     },
+     "ref": "Chokhmat Shlomo on Kiddushin 38a:1",
+     "quote": "וצריך אני לפרש מתחילה דעת רש\"י",
+     "he": "חכמת שלמה עוסק בביאור שיטת רש״י בסוגיה זו.",
+     "en": "Chokhmat Shlomo sets out to explain Rashi's view on this passage."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    7
+   ],
+   "he": {
+    "title": "ירמיה החזירן ויאשיהו מלך עליהם",
+    "gemara": "רבי יוחנן מתרץ שירמיהו החזיר את השבטים ויאשיהו בן אמון מלך עליהם. ההוכחה שחזרו: הפסוק ״כי המוכר אל הממכר לא ישוב״ נאמר על יובל שעדיין בתוקף. וההוכחה שיאשיהו מלך עליהם: הקבר בבית אל ״אשר בא מיהודה״. רב נחמן בר יצחק לומד מ״גם יהודה שת קציר לך בשובי שבות עמי״.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Jeremiah returned them, and Josiah reigned over them",
+    "gemara": "Rabbi Yochanan answers that Jeremiah brought the tribes back and Josiah son of Amon reigned over them. Proof that they returned: the verse “the seller shall not return to what was sold” was said about a jubilee still in force. Proof that Josiah reigned over them: the grave in Beth-El “who came from Judah.” Rav Nachman bar Yitzchak derives it from “Judah too has set a harvest for you, when I return the captivity of My people.”",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:10",
+     "quote": "מדקא מתנבא נביא כי המוכר אל הממכר לא ישוב כלומר שיבטל עוד היובל כבתחלה",
+     "he": "רבינו גרשום מסביר שמכך שהנביא מתנבא ״כי המוכר אל הממכר לא ישוב״ לומדים ששבטי ראובן וגד חזרו.",
+     "en": "Rabbeinu Gershom explains that from the prophet's saying “the seller shall not return to what was sold” we learn that the tribes of Reuben and Gad returned."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:5:1",
+     "quote": "סופכם לגלות ויהא יובל בטל ולא יחזרו שדות לבעליהן:",
+     "he": "רש״י מפרש שהנביא אמר להם שסופם לגלות והיובל יתבטל.",
+     "en": "Rashi explains that the prophet told them that in the end they would go into exile and the jubilee would lapse."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:7:1",
+     "quote": "ויאשיהו מלך יהודה מה טיבו בה:",
+     "he": "רש״י מסביר את תמיית הגמרא: בית אל הייתה של מלכי ישראל, ומה טיבו של יאשיהו מלך יהודה בה.",
+     "en": "Rashi explains the Gemara's question: Beth-El belonged to the kings of Israel, so what business did Josiah king of Judah have there?"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:12",
+     "quote": "יהודה היינו יאשיה שהיה בתחלה מלך על יהודה:",
+     "he": "רבינו גרשום מפרש ש״יהודה״ בפסוק הוא יאשיהו שהיה מלך על יהודה.",
+     "en": "Rabbeinu Gershom explains that “Judah” in the verse is Josiah, who had been king over Judah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:7:2",
+     "quote": "קצין דנו\"ן מתחלפת ברי\"ש",
+     "he": "רש״י מפרש ש״קציר״ הוא ״קצין״ כי נו״ן מתחלפת ברי״ש.",
+     "en": "Rashi explains that “katzir” is “katzin” (ruler), since nun is interchanged with resh."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 33a:5:1",
+     "quote": "וי\"ל דנוכל למצוא אותם עבדים שהיו להם קודם שגלו",
+     "he": "התוספות מקשים שלא היה זמן ליובל אחרי החזרה, ומתרצים שאפשר למצוא עבדים שהיו להם לפני שגלו.",
+     "en": "The Tosafot ask that there was no time for a jubilee after the return, and answer that one can find servants they already had before the exile."
+    },
+    {
+     "who": {
+      "he": "המאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Gittin 36b:3",
+     "quote": "כבר אמרו בערכין ל\"ג א' ירמיה החזירם ויאשיה מלך",
+     "he": "המאירי מביא את הדברים בערכין שירמיה החזירם ויאשיה מלך עליהם בדיון על נהיגת היובל בבית שני.",
+     "en": "The Meiri cites the statement in Arakhin that Jeremiah returned them and Josiah reigned over them, in discussing whether the jubilee applied in the Second Temple period."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 33a:6",
+     "quote": "אבל קשה דמאותו זמן עד צדקי' היה יותר מן ק\"כ שנה ותימה",
+     "he": "הרש״ש מקשה על תירוץ התוספות שמאותו זמן עד צדקיהו עברו יותר ממאה ועשרים שנה.",
+     "en": "The Rashash objects to the Tosafot's answer that from that time until Zedekiah more than 120 years had passed."
+    },
+    {
+     "who": {
+      "he": "ערוך לנר",
+      "en": "Arukh LaNer"
+     },
+     "ref": "Arukh LaNer on Sanhedrin 36a:9",
+     "quote": "כיון דכל השבטים חזרו אף שיחידים נשארו עדיין מ\"מ מקרי כל יושביה עליה",
+     "he": "ערוך לנר סובר שכיוון שכל השבטים חזרו, אף שיחידים נשארו, נחשב ״כל יושביה עליה״.",
+     "en": "The Arukh LaNer holds that since all the tribes returned, even though individuals remained behind, it counts as “all its inhabitants upon it.”"
+    },
+    {
+     "who": {
+      "he": "חומת אנך",
+      "en": "Chomat Anakh"
+     },
+     "ref": "Chomat Anakh on Jeremiah 34:8:1",
+     "quote": "הנה ירמיהו החזיר קצת מכל שבט מעשרת שבטים.",
+     "he": "חומת אנך כותב שירמיהו החזיר מקצת מכל שבט מעשרת השבטים.",
+     "en": "Chomat Anakh writes that Jeremiah returned some from each of the ten tribes."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    8,
+    10
+   ],
+   "he": {
+    "title": "בתי החצרים: כוח יפה שבבתים וכוח יפה שבשדות",
+    "gemara": "המשנה קובעת שבתי החצרים נגאלים מיד וכל שנים עשר חודש כבתים, ויוצאים ביובל ובגרעון כסף כשדות. ברייתא לומדת מ״על שדה הארץ יחשב״ שהוקשו לשדה אחוזה, ומ״גאולה תהיה לו״ שאינם צריכים להמתין שתי שנים.",
+    "halakha": "בבתי החצרים גואלים מיד כבתים, ואחרי שנים עשר חודש עד היובל כשדות, לפי הרמב״ם."
+   },
+   "en": {
+    "title": "Houses of the unwalled villages: the better of the houses and the better of the fields",
+    "gemara": "The Mishnah states that houses in unwalled villages are redeemed immediately and throughout the twelve months like houses, and go out in the jubilee and by deduction of money like fields. A baraita learns from “it shall be reckoned with the field of the land” that they were compared to an ancestral field, and from “it shall have redemption” that they need not wait two years.",
+    "halakha": "For houses in unwalled villages, one redeems immediately as with houses, and after twelve months until the jubilee as with fields, according to the Rambam."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:8:1",
+     "quote": "שאין להם לעיירות חומה:",
+     "he": "רש״י מגדיר ״בתי החצרים״ כבתי עיירות שאין להן חומה.",
+     "en": "Rashi defines “houses of the villages” as those of towns that have no wall."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:8:2",
+     "quote": "נגאלין מיד ואין צריך להמתין שני שנים ביד הלוקח",
+     "he": "רש״י מפרש שהכוח היפה שלהם הוא שנגאלים מיד בלי להמתין שתי שנים.",
+     "en": "Rashi explains that their advantage is that they can be redeemed immediately, without waiting two years in the buyer's hands."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:8:3",
+     "quote": "שמנכה לו הלוקח לפי שנים ששהו בידו",
+     "he": "רש״י מסביר ״גרעון כסף״: הלוקח מנכה לפי השנים ששהו בידו.",
+     "en": "Rashi explains “deduction of money”: the buyer deducts according to the years it was in his hands."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:14",
+     "quote": "נגאלין מיד לאחר שנמכרו ונגאלין כל י\"ב חדש כבתים",
+     "he": "רבינו גרשום מפרש שנגאלין מיד לאחר שנמכרו וכל שנים עשר חודש כבתים.",
+     "en": "Rabbeinu Gershom explains that they are redeemed right after being sold and throughout twelve months, like houses."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:16",
+     "quote": "שאין נחלטין ללוקח וכשנגאלין נגאלין בגרעון כסף כתורת שדות",
+     "he": "לפי רבינו גרשום הם אינם נחלטים ללוקח, וכשנגאלים הם נגאלים בגרעון כסף כשדות.",
+     "en": "According to Rabbeinu Gershom they do not become the buyer's permanently, and when redeemed it is by deduction of money, like fields."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:10",
+     "quote": "אם רצה לגאל מיד גואל כדין הבתים. הגיע י\"ב חדש ולא גאל הרי זה גואל עד",
+     "he": "הרמב״ם פוסק שאם רצה לגאול מיד גואל כדין הבתים, ואם הגיע י״ב חודש גואל עד היובל כדין השדות.",
+     "en": "The Rambam rules that if he wishes to redeem immediately he redeems as with houses, and once twelve months pass he redeems until the jubilee as with fields."
+    },
+    {
+     "who": {
+      "he": "פסקי תוספות",
+      "en": "Piskei Tosafot"
+     },
+     "ref": "Piskei Tosafot on Arakhin 79:1",
+     "quote": "בתי חצרים שאין להם חומה גואל מיד ואחר שנה ויוצאין ביובל לבעלים",
+     "he": "פסקי תוספות מסכמים: גואל מיד ואחר שנה, ויוצאים ביובל לבעלים.",
+     "en": "Piskei Tosafot summarize: one redeems immediately and after a year, and they go out to the owners in the jubilee."
+    },
+    {
+     "who": {
+      "he": "מזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 25:31:4",
+     "quote": "ואלו בתי החצרים כתיב בהו גאולה תהיה לו מיד ואינו צריך שיעמוד שתי שנים ביד",
+     "he": "המזרחי מסביר שבבתי החצרים כתוב ״גאולה תהיה לו״ מיד ואינו צריך שיעמוד שתי שנים ביד הלוקח.",
+     "en": "The Mizrachi explains that for these houses it says “redemption shall be his” immediately, without needing to stay two years with the buyer."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 63:1",
+     "quote": "שהחצרות הבנויות על פני השדה למושב האיכרים ועובדי האדמה הם כמו חלק מן השדות,",
+     "he": "המלבי״ם מביא את הרמב״ן שהחצרות הבנויות על פני השדה למושב האיכרים הן כמו חלק מן השדות.",
+     "en": "The Malbim cites the Ramban that the courtyards built on the face of the field for the farmers' dwelling are like part of the fields."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 33a:7",
+     "quote": "אמנם נ\"ל דמתניתין אתי לאשמעינן דכל יב\"ח נגאלין כבתים דהיינו בלא",
+     "he": "הרש״ש מציע שהמשנה מלמדת שבכל י״ב חודש נגאלים כבתים, כלומר בלא גירוע.",
+     "en": "The Rashash suggests that the Mishnah teaches that throughout the twelve months they are redeemed like houses, that is, without deduction."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    11,
+    21
+   ],
+   "he": {
+    "title": "רב הונא ורבי אושעיא: למה ״וביובל יצא״",
+    "gemara": "רב הונא: הפסוק נצרך למקדיש בית בבתי החצרים שגאלו אחר מיד ההקדש ופגע בו יובל בשנה שנייה: אילו דימינו לבתי ערי חומה היה נחלט ללוקח, ואילו לשדה אחוזה היה יוצא לכהנים. רב פפא: למוכר בית כזה ופגע בו יובל בשנה שנייה, שמא תידרש השלמה. ברייתא תומכת ברב הונא ומהווה תיובתא לרבי אושעיא.",
+    "halakha": "בית בבתי החצרים שהוקדש ונגאל על ידי אחר חוזר לבעליו ביובל, לפי הרמב״ם."
+   },
+   "en": {
+    "title": "Rav Huna and Rabbi Oshaya: why “and in the jubilee it shall go out”",
+    "gemara": "Rav Huna: the verse is needed for one who consecrated a house in an unwalled village, another redeemed it from the Temple treasury, and the jubilee came in the second year: if compared to walled-city houses it would become the redeemer's permanently, and if compared to an ancestral field it would go to the priests. Rav Pappa: for one who sold such a house and the jubilee fell in the second year, lest completion be required. A baraita supports Rav Huna and refutes Rabbi Oshaya.",
+    "halakha": "A house in the unwalled villages that was consecrated and redeemed by another returns to its owner in the jubilee, according to the Rambam."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:12:2",
+     "quote": "דהמקדיש שדה אחוזה וגאלה אחר יוצאה לכהנים ביובל.",
+     "he": "רש״י מבאר שהמקדיש שדה אחוזה וגאלה אחר, היא יוצאת לכהנים ביובל.",
+     "en": "Rashi explains that if one consecrated an ancestral field and another redeemed it, it goes out to the priests in the jubilee."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:21",
+     "quote": "שהרי הוחלטה לו לאחר י\"ב חדש",
+     "he": "רבינו גרשום מסביר שאילו דימינו לבתי ערי חומה, היה נחלט למי שגאלו לאחר י״ב חודש.",
+     "en": "Rabbeinu Gershom explains that if compared to walled-city houses, it would have become the redeemer's after twelve months."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:32",
+     "quote": "[והאי דקאמר רב הונא דמקדיש בית בבתי ערי חצרים וגאלו אחר מיד הקדש דיוצא מידו ביובל וחוזרת",
+     "he": "רבינו גרשום מבאר את דברי רב הונא: הבית יוצא ביובל מיד הגואל וחוזר לבעלים, וזה חולק על רבי אושעיא.",
+     "en": "Rabbeinu Gershom explains Rav Huna's statement: the house goes out from the redeemer in the jubilee and returns to its owners, and this disputes Rabbi Oshaya."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:17:2",
+     "quote": "שהלוקח כלום מיד הקדש יקום המקח בידו לעולם:",
+     "he": "רש״י מפרש את שיטת רבי אושעיא: מי שלקח מיד הקדש, המקח קם בידו לעולם.",
+     "en": "Rashi explains Rabbi Oshaya's view: whoever took from the Temple treasury, the purchase stands in his hands forever."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:20:1",
+     "quote": "להשלים לו שנה אחת משתי שנים שהיא ראויה לשהות ביד לוקח",
+     "he": "רש״י מסביר ״השלמה בעי״: להשלים לו שנה אחת משתי שנים שהשדה ראויה לשהות ביד הלוקח.",
+     "en": "Rashi explains “requires completion”: to complete for him one of the two years that the field is to remain with the buyer."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:21:1",
+     "quote": "כרב הונא דאמר לעיל מקדיש בית בבתי החצרים וגאלה אחר מיד מקדיש יוצאה לבעלים",
+     "he": "רש״י מפרש שהברייתא כרב הונא: המקדיש בית בבתי החצרים וגאלו אחר, יוצא לבעלים ביובל.",
+     "en": "Rashi explains that the baraita is like Rav Huna: if one consecrated a house in the unwalled villages and another redeemed it, it goes out to the owners in the jubilee."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 5:4",
+     "quote": "ואם היה בית החצרים והגיע היובל והוא ביד הגואל חוזר לבעליו ביובל:",
+     "he": "הרמב״ם פוסק כרב הונא שבית החצרים שהגיע היובל והוא ביד הגואל חוזר לבעליו ביובל.",
+     "en": "The Rambam rules like Rav Huna: a house in an unwalled village, when the jubilee arrives and it is in the redeemer's hands, returns to its owner in the jubilee."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 5:4:1",
+     "quote": "כרב הונא דאמר דקרא דביובל יצא אתא לומר דיצא מיד הגואל מן ההקדש ביובל וחוזר לבעליו",
+     "he": "הלחם משנה מציין שהרמב״ם פסק כרב הונא ולא כרבי אושעיא.",
+     "en": "The Lechem Mishneh notes that the Rambam ruled like Rav Huna and not like Rabbi Oshaya."
+    },
+    {
+     "who": {
+      "he": "גור אריה",
+      "en": "Gur Aryeh"
+     },
+     "ref": "Gur Aryeh on Vayikra 25:31:2",
+     "quote": "הרי שפגע בו יובל בשנה שניה למכירתו, דהוה אמינא אי לשדה אחוזה מדמינן השלמה בעי, שהרי צריך ליתן",
+     "he": "הגור אריה מבאר את תירוץ הגמרא: הכתוב נצרך כשפגע בו היובל בשנה שנייה למכירתו, שמא תידרש השלמה כשדה אחוזה.",
+     "en": "The Gur Aryeh explains the Gemara's answer: the verse is needed where the jubilee fell in the second year after the sale, lest completion be required as with an ancestral field."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 33a:9",
+     "quote": "אבל ר' אושעיא פליג גם",
+     "he": "הרש״ש מעיר שרבי אושעיא חולק גם בעניין זה.",
+     "en": "The Rashash remarks that Rabbi Oshaya disagrees on this point too."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 63:1",
+     "quote": "אם מכר בית החצרים ופגע בו יובל בשנה שניה. שאם תדינהו כבית עיר חומה דינו שיוחלט, ואם תדינהו כשדה דינו שישלים שנה",
+     "he": "המלבי״ם מביא את תירוץ רב אושעיא: אם מכר ופגע בו יובל בשנה שנייה, כבית עיר חומה יוחלט וכשדה ישלים שנה אחר היובל.",
+     "en": "The Malbim cites the answer on the page: if he sold and the jubilee fell in the second year, as a walled-city house it would be finalised, and as a field he would complete a year after the jubilee."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    13,
+    16
+   ],
+   "he": {
+    "title": "אביי: שלא יאמרו הקדש יוצא בלא פדיון",
+    "gemara": "רב זעירא שואל למה דווקא כשגאלו אחר, והרי אפילו לא גאלו. אביי משיב: שלא יאמרו שהקדש יוצא בלא פדיון. מנין? מבן לוי: אם יפה כוחו בממכרו הורע בהקדשו, ישראל שהורע כוחו בממכרו קל וחומר. והברייתא: ״ממכר״ יוצא בחינם ואין הקדש יוצא בחינם אלא בפדיון.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Abaye: lest they say consecrated property goes out without redemption",
+    "gemara": "Rav Zeira asks why only where another redeemed it, since even if none did. Abaye answers: so that they not say consecrated property goes out without redemption. From where do we know? From the Levite: if his power is improved in sale it is reduced in consecration, so for an Israelite whose power is reduced in sale, all the more so. The baraita: a “sale” goes out for free, but consecrated property goes out only by redemption.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:25",
+     "quote": "אם לא גאלה אחר אינה יוצאה לו גזירה שלא יאמרו [הקדש יוצא",
+     "he": "רבינו גרשום מסביר שאם לא גאלה אחר אינה יוצאה, גזירה שלא יאמרו שהקדש יוצא בלא פדיון.",
+     "en": "Rabbeinu Gershom explains that if no one redeemed it, it does not go out, as a decree so that people not say consecrated property goes out without redemption."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:24",
+     "quote": "יוצא לבעלים אם הקדישן דהא כתיב וביובל יצא]:",
+     "he": "רבינו גרשום מפרש את קושיית רב זעירא: אפילו לא גאלו אחר יוצא לבעלים, שהרי כתוב ״וביובל יצא״.",
+     "en": "Rabbeinu Gershom explains Rav Zeira's objection: even if no one redeemed it, it goes out to the owners, since it is written “and in the jubilee it shall go out.”"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:13:1",
+     "quote": "דלא אצטריך למכתב משום מכר הדיוט דהא אתקש לשדות:",
+     "he": "רש״י מסביר שהכתוב לא נצרך בשביל מכר הדיוט, שהרי הוקש לשדות.",
+     "en": "Rashi explains that the verse is not needed for an ordinary sale, since the houses were compared to fields."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:14:1",
+     "quote": "שגואל מיד שדה מגרש עריהם ובתי ערי חומה גואלין לעולם",
+     "he": "רש״י מבאר שיפה כוח בן לוי בממכרו: הוא גואל מיד, ובתי ערי חומה גואלין לעולם.",
+     "en": "Rashi explains the Levite's improved power in sale: he redeems immediately, and houses in walled cities are redeemed forever."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33a:14:2",
+     "quote": "שלא יוצא בלא פדיון כדמפרש לקמן:",
+     "he": "רש״י מפרש שהורע כוחו בהקדשו, שלא יוצא בלא פדיון.",
+     "en": "Rashi explains that his power is reduced in consecration, in that it does not go out without redemption."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:26",
+     "quote": "הורע כוחו בהקדשו כדאמרינן לקמן דאינו יוצא בלא פדיון",
+     "he": "רבינו גרשום מבאר שהורע כוחו בהקדשו שאינו יוצא בלא פדיון.",
+     "en": "Rabbeinu Gershom explains that his power is reduced in consecration because it does not go out without redemption."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33a:31",
+     "quote": "בחנם אלא בפדיון וכ\"ש הקדשו של ישראל שאינו יוצא מהקדש בלא",
+     "he": "רבינו גרשום מסביר שהקדש אינו יוצא בחינם אלא בפדיון, וכל שכן הקדשו של ישראל.",
+     "en": "Rabbeinu Gershom explains that consecrated property does not go out for free but only by redemption, and all the more so the Israelite's consecration."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 25:33:3",
+     "quote": "ממכר יוצא בחנם ואין הקדש יוצא בחנם אלא בפדיון קעז",
+     "he": "התורה תמימה מביא את הברייתא: ממכר יוצא בחינם ואין הקדש יוצא בחינם אלא בפדיון.",
+     "en": "The Torah Temimah cites the baraita: a sale goes out for free, but consecrated property does not go out for free, only by redemption."
+    },
+    {
+     "who": {
+      "he": "שואל ומשיב",
+      "en": "Shoel uMeshiv"
+     },
+     "ref": "Shoel uMeshiv Mahadura IV 3:20:9",
+     "quote": "וצ\"ל דעיקר המיעוט היא דעיר ובית לא ניידי",
+     "he": "השואל ומשיב מסביר שעיקר המיעוט ״בית ועיר״ הוא שאינם ניידים.",
+     "en": "The Shoel uMeshiv explains that the essence of the exclusion “house and city” is that they are not movable."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 33a:10",
+     "quote": "אבל מקרא מפורש הוא ויצא ממכר בית",
+     "he": "הרש״ש מציין שמקרא מפורש הוא ״ויצא ממכר בית״.",
+     "en": "The Rashash notes that it is an explicit verse: “and the sale of a house shall go out.”"
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    1,
+    3
+   ],
+   "he": {
+    "title": "שתי חצרות של שני בתים",
+    "gemara": "המשנה: בתי החצרים הם שתי חצרות של שני בתים, אף שהן מוקפות חומה מימות יהושע בן נון. הגמרא לומדת מ״אשר אין לו חומה״ שגם אם יש להן חומה הן כמי שאין להן, ומקשה למה לא בית וחצר אחד, ומשיבה שאילו כך היה כתוב ״חצרים״ בלבד, וחצר בלא בית נקראת קרפף.",
+    "halakha": "עיר חומה נקראת רק כשיש בה שלוש חצרות ובכל אחת שני בתים, לפי הרמב״ם."
+   },
+   "en": {
+    "title": "Two courtyards of two houses",
+    "gemara": "The Mishnah: houses of the villages are two courtyards of two houses, even if walled since the days of Joshua son of Nun. The Gemara learns from “that has no wall” that even if they have a wall they are as if they had none, asks why not one house and one courtyard, and answers that had it written only “courtyards,” a courtyard without a house is called a karpeif.",
+    "halakha": "A place is a walled city only if it has three courtyards, each with two houses, according to the Rambam."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:2",
+     "quote": "דינן כבתי חצרים ככפרים שאין להם חומה",
+     "he": "רבינו גרשום מסביר ששתי חצרות של שני בתים דינן כבתי חצרים ככפרים שאין להם חומה.",
+     "en": "Rabbeinu Gershom explains that two courtyards of two houses have the law of houses of villages, like villages with no wall."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:4",
+     "quote": "שיש להם חומה מוקפות מימות יהושע כמי שאין להם",
+     "he": "רבינו גרשום מפרש שאף אם הן מוקפות מימות יהושע הן כמי שאין להן חומה.",
+     "en": "Rabbeinu Gershom explains that even if they are walled since the days of Joshua, they are as if they have no wall."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:2:2",
+     "quote": "הואיל ואין בה כדי עיר:",
+     "he": "רש״י מסביר שהן כמי שאין להן חומה הואיל ואין בהן כדי עיר.",
+     "en": "Rashi explains that they are as if they have no wall since there is not enough there to make a city."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:3:1",
+     "quote": "אבל אי איכא שני בתים בכל חצר הוו כעיר חומה ולא הוו כבתי",
+     "he": "רש״י מפרש שאם יש שני בתים בכל חצר הן כעיר חומה ולא כבתי החצרים.",
+     "en": "Rashi explains that if there are two houses in every courtyard they are like a walled city and not like the houses of the villages."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:8",
+     "quote": "חצר שאין בו בית לא מקרי חצר אלא",
+     "he": "רבינו גרשום מסביר שחצר שאין בו בית נקראת קרפף.",
+     "en": "Rabbeinu Gershom explains that a courtyard with no house is called a karpeif."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:14",
+     "quote": "אין המקום נקרא ערי חומה עד שיהיה בו שלש חצרות או יתר ובכל חצר מהן שני",
+     "he": "הרמב״ם פוסק שהמקום אינו נקרא עיר חומה עד שיש בו שלוש חצרות ובכל חצר שני בתים.",
+     "en": "The Rambam rules that a place is not called a walled city unless it has three courtyards, each with two houses."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 33b:2",
+     "quote": "דדוקא ב' חצירות יש להם דין בתי החצרים אבל ג' חצירות",
+     "he": "הרש״ש מעיר שדווקא שתי חצרות דינן כבתי החצרים, אבל שלוש נידונות כבתי ערי חומה.",
+     "en": "The Rashash observes that only two courtyards have the law of the houses of the villages, whereas three are judged as walled-city houses."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 62:1",
+     "quote": "והם שתי חצרות של שני שני בתים.",
+     "he": "המלבי״ם מפרש ש״בתי החצרים״ הם שתי חצרות של שני בתים.",
+     "en": "The Malbim explains that “houses of the courtyards” are two courtyards of two houses each."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    4,
+    11
+   ],
+   "he": {
+    "title": "ישראל שירש את אבי אמו לוי",
+    "gemara": "המשנה: ישראל שירש את אבי אמו לוי אינו גואל כסדר הזה, וכן לוי שירש את אבי אמו ישראל. רבי: עד שיהא לוי וערי הלוים. חכמים: אין הדברים אמורים אלא בערי הלוים. הגמרא מתקנת את הנוסח, ולומדת ״מן הלוים״ שיש לוי שאינו בכלל, ומוציאה בן לוי ממזר ונתין.",
+    "halakha": "ישראל שירש את אבי אמו לוי גואל כלוים, לפי הרמב״ם."
+   },
+   "en": {
+    "title": "An Israelite who inherits his mother's father, a Levite",
+    "gemara": "The Mishnah: an Israelite who inherited his mother's father, a Levite, does not redeem in this order, and likewise a Levite who inherited his mother's father, an Israelite. Rabbi: only if he is a Levite and it is a Levite city. The Sages: these rules apply only to the Levite cities. The Gemara emends the wording and learns from “from the Levites” that some Levites are excluded, excluding the son of a Levite who is a mamzer or a nasin.",
+    "halakha": "An Israelite who inherited his mother's father, a Levite, redeems like the Levites, according to the Rambam."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:5:1",
+     "quote": "הוא המוכר לוי לאפוקי ישראל שירש את אבי אמו",
+     "he": "רש״י מפרש את דברי רבי: המוכר צריך להיות לוי, ולהוציא ישראל שירש את אבי אמו לוי.",
+     "en": "Rashi explains Rabbi's view: the seller must be a Levite, excluding an Israelite who inherited his mother's father, a Levite."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:5:3",
+     "quote": "מודו רבנן דגואל כלוי הואיל ומערי הלוים היא",
+     "he": "רש״י מסביר שלחכמים ישראל שירש את אבי אמו לוי גואל כלוי, הואיל והעיר מערי הלוים.",
+     "en": "Rashi explains that according to the Sages an Israelite who inherited his mother's father, a Levite, redeems like a Levite, since this is one of the Levite cities."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:10",
+     "quote": "דחכמים סברי דאפילו ישראל שירש ערי הלוים מוכר וגואל כתורת לוים דבערי הלוים",
+     "he": "רבינו גרשום מסביר שחכמים סוברים שאפילו ישראל שירש ערי הלוים מוכר וגואל כדין לוים.",
+     "en": "Rabbeinu Gershom explains that the Sages hold that even an Israelite who inherited Levite cities sells and redeems by the law of Levites."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:8:2",
+     "quote": "דבעינן שיהא לוי לאפוקי ישראל שירש את אבי אמו",
+     "he": "רש״י מפרש שהצורך בפסוק ״מן הלוים״ הוא כדי לדרוש שיהא לוי ולהוציא ישראל שירש.",
+     "en": "Rashi explains that the need for the verse “from the Levites” is to require that he be a Levite, excluding an Israelite who inherited."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:9:3",
+     "quote": "פרט לבן לוי שבא מן הממזרת ומן הנתינה",
+     "he": "רש״י מפרש שהמיעוט פרט לבן לוי שבא מן הממזרת ומן הנתינה.",
+     "en": "Rashi explains that the exclusion is of a Levite born from a mamzeret or a nesinah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:18",
+     "quote": "שיש ללוים שאינן בתורת גאולה זו והיינו בן לוי נתין ובן לוי",
+     "he": "רבינו גרשום מסביר ש״מן הלוים״ ממעט לוים שאינם בגאולה זו, והם בן לוי נתין ובן לוי ממזר.",
+     "en": "Rabbeinu Gershom explains that “from the Levites” excludes Levites who are not under this redemption, namely a Levite nasin and a Levite mamzer."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 13:8",
+     "quote": "ישראל שירש את אבי אמו לוי הרי זה גואל",
+     "he": "הרמב״ם פוסק שישראל שירש את אבי אמו לוי גואל כלוים.",
+     "en": "The Rambam rules that an Israelite who inherited his mother's father, a Levite, redeems like the Levites."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 25:33:1",
+     "quote": "מפני שהיא מערי הלוים אין הבדל בין שהיא ביד לוי או ישראל,",
+     "he": "התורה תמימה כותב שהגורם הוא שהעיר מערי הלוים, ואין הבדל אם היא ביד לוי או ישראל.",
+     "en": "The Torah Temimah writes that the cause is that it is from the Levite cities, and there is no difference whether it is in Levite or Israelite hands."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on Sefer Hamitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Negative Commandments 234:7",
+     "quote": "דבן לוי יורש קרקע בא\"י מאבי אמו ישראל",
+     "he": "הביאור לספר המצוות לרס״ג מציין שמן המשנה בסוף ערכין למדים שבן לוי יורש קרקע בארץ ישראל מאבי אמו ישראל.",
+     "en": "The commentary on Rasag's Sefer Hamitzvot notes that from the Mishnah at the end of Arakhin we learn that a Levite inherits land in Israel from his mother's father, an Israelite."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    12,
+    15
+   ],
+   "he": {
+    "title": "אין עושין שדה מגרש ולא מגרש שדה",
+    "gemara": "המשנה: אין עושין שדה מגרש וכו׳, ורבי אלעזר מחלק בין ערי הלוים לערי ישראל. הגמרא שואלת מניין לכולי עלמא בלוים: ״ושדה מגרש עריהם לא ימכר״. ״לא ימכר״ אינו כלל, שהרי ״גאולת עולם תהיה ללוים״, אלא ״לא ישנה״.",
+    "halakha": "בערי הלוים אין עושים עיר מגרש ולא מגרש עיר ולא מגרש שדה ולא שדה מגרש, לפי הרמב״ם."
+   },
+   "en": {
+    "title": "One does not turn a field into a migrash, or the reverse",
+    "gemara": "The Mishnah: one does not turn a field into a migrash (open land), and so on, and Rabbi Elazar distinguishes the Levite cities from the Israelite cities. The Gemara asks what source all agree on for the Levites: “the field of the open land of their cities shall not be sold.” “Shall not be sold” cannot mean not at all, since “redemption forever shall the Levites have,” so it means “shall not be changed.”",
+    "halakha": "In the Levite cities one does not turn a city into a migrash, a migrash into a city, a migrash into a field or a field into a migrash, according to the Rambam."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:12:1",
+     "quote": "מגרש הוי אלף אמה סביב לעיר מדכתיב",
+     "he": "רש״י מפרש שהמגרש הוא אלף אמה סביב לעיר.",
+     "en": "Rashi explains that the migrash is a thousand cubits around the city."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:12:2",
+     "quote": "משום יישוב ארץ ישראל והיינו חורבן שממעט את הזריעה:",
+     "he": "רש״י מפרש שאין עושים שדה מגרש משום יישוב ארץ ישראל, שזה חורבן הממעט את הזריעה.",
+     "en": "Rashi explains that one does not turn a field into migrash because of the settlement of the Land of Israel, since that is a ruin that reduces sowing."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:12:3",
+     "quote": "שמחריב את נוי העיר:",
+     "he": "רש״י מפרש שאין עושים מגרש שדה כי זה מחריב את נוי העיר.",
+     "en": "Rashi explains that one does not turn a migrash into a field because it ruins the beauty of the city."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:38",
+     "quote": "אותן אלף אמה שסביב לעיר שהן אויר לנוי העיר",
+     "he": "רבינו גרשום מסביר שאלף האמה סביב העיר הם אוויר לנוי העיר.",
+     "en": "Rabbeinu Gershom explains that the thousand cubits around the city are open air for the city's beauty."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:22",
+     "quote": "לא ישנה. מכמות שהיא:",
+     "he": "רבינו גרשום מפרש ״לא ימכר״: לא ישנה מכמות שהיא.",
+     "en": "Rabbeinu Gershom interprets “shall not be sold”: shall not be changed from what it is."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 13:5",
+     "quote": "לא ישונה אלא השדה והמגרש והעיר כל אחד משלשתן כמות שהוא",
+     "he": "הרמב״ם פוסק שאין משנים: השדה, המגרש והעיר, כל אחד כמות שהוא לעולם.",
+     "en": "The Rambam rules that nothing is changed: the field, the migrash and the city each remain as they are forever."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bava Batra 23a:3:1",
+     "quote": "לפי שהשדות רחוקין מן העיר אלף אמה כדתנן",
+     "he": "התוספות בבבא בתרא מציינים שהשדות רחוקות מן העיר אלף אמה, כמו ששנינו בערכין.",
+     "en": "Tosafot in Bava Batra note that the fields are a thousand cubits from the city, as taught in Arakhin."
+    },
+    {
+     "who": {
+      "he": "המאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Bava Batra 24b:7",
+     "quote": "שאין עושין שדה מגרש ולא מגרש",
+     "he": "המאירי בבבא בתרא מציין שבערכין התבאר שאין עושין שדה מגרש ולא מגרש שדה.",
+     "en": "The Meiri in Bava Batra notes that in Arakhin it was explained that one does not turn a field into a migrash or a migrash into a field."
+    },
+    {
+     "who": {
+      "he": "ספר מצוות גדול",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Negative Commandments, Remazim 278",
+     "quote": "שלא לשנות מגרש ערי הלוים ושדותיהן שנאמר ושדה מגרש עריהם לא",
+     "he": "ספר מצוות גדול מונה מצווה שלא לשנות את מגרש ערי הלוים, ומפרש בערכין ש״לא ימכר״ הוא לא ישתנה.",
+     "en": "The Sefer Mitzvot Gadol counts a commandment not to change the migrash of the Levite cities, and cites Arakhin that “shall not be sold” means shall not be changed."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 13:4",
+     "quote": "אין עושין בערי הלוים עיר מגרש ולא",
+     "he": "הרמב״ם פוסק שבערי הלוים אין עושין עיר מגרש ולא מגרש עיר.",
+     "en": "The Rambam rules that in the Levite cities one does not make a city a migrash or a migrash a city."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ברית משה",
+      "en": "Brit Moshe"
+     },
+     "ref": "Brit Moshe, Negative Commandments 278:1:1",
+     "quote": "מפרשה שלא למכור מגרשי הלוים לחלוטין ונגאלין לעולם וכן",
+     "he": "ברית משה מציין מחלוקת בין הספרא לגמרא בפירוש המצווה: הספרא מפרש שלא למכור לחלוטין, והגמרא שלא לשנות.",
+     "en": "Brit Moshe notes a difference between the Sifra and the Gemara in explaining the commandment: the Sifra reads it as not to sell outright, while the Gemara reads it as not to change."
+    },
+    {
+     "who": {
+      "he": "משנה למלך",
+      "en": "Mishneh LaMelech"
+     },
+     "ref": "Mishneh LaMelech on Mishneh Torah, Sabbatical Year and the Jubilee 13:5:1",
+     "quote": "אינו משום קדושה אלא משום ישוב א\"י",
+     "he": "המשנה למלך כותב שדין זה אינו משום קדושה אלא משום יישוב ארץ ישראל.",
+     "en": "The Mishneh LaMelech writes that this law is not because of holiness but because of the settlement of the Land of Israel."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    13,
+    18
+   ],
+   "he": {
+    "title": "הכהנים והלוים מוכרין לעולם וגואלין לעולם",
+    "gemara": "רבי אלעזר: הכהנים והלוים מוכרים לעולם וגואלים לעולם, שנאמר ״גאולת עולם תהיה ללוים״. הברייתא: הפסוק נצרך כי נאמר ״במספר שני תבואות ימכר לך״, ״והיה השדה בצאתו ביובל קודש לה׳״, ״וקם הבית אשר בעיר אשר לו חומה לצמיתות״, ובכל אחד ״גאולת עולם״ מלמד שלוי אינו כן.",
+    "halakha": "כהן או לוי שהקדיש גואל לעולם, לפי הרמב״ם."
+   },
+   "en": {
+    "title": "Kohanim and Levites sell forever and redeem forever",
+    "gemara": "Rabbi Elazar: Kohanim and Levites sell forever and redeem forever, as it is said “the Levites shall have redemption forever.” The baraita: the verse is needed because it says “according to the number of crop years he shall sell to you,” “and the field shall be holy to the Lord when it goes out in the jubilee,” and “the house in the walled city shall be confirmed in perpetuity,” and in each case “redemption forever” teaches that the Levite is not so.",
+    "halakha": "A kohen or Levite who consecrated redeems forever, according to the Rambam."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:13:2",
+     "quote": "שאין בתי ערי חומה שלהן נחלטין:",
+     "he": "רש״י מפרש ש״גואלין לעולם״ הוא שבתי ערי החומה שלהם אינם נחלטים.",
+     "en": "Rashi explains that “redeem forever” means that their walled-city houses are not finalised."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:20",
+     "quote": "אפילו בשנת יובל עצמו:",
+     "he": "רבינו גרשום מפרש ״מוכרין לעולם״: אפילו בשנת היובל עצמו.",
+     "en": "Rabbeinu Gershom explains “sell forever”: even in the jubilee year itself."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:21",
+     "quote": "אפילו מיד לאלתר כשמכר:",
+     "he": "רבינו גרשום מפרש ״גואלין לעולם״: אפילו מיד לאלתר כשמכר.",
+     "en": "Rabbeinu Gershom explains “redeem forever”: even immediately upon selling."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:16:1",
+     "quote": "שלא יהא מותר לגאול בפחות משתי שנים:",
+     "he": "רש״י מפרש שהלוי אינו כשדה אחוזה שאין גואלים בה בפחות משתי שנים.",
+     "en": "Rashi explains that the Levite is not like an ancestral field, which may not be redeemed in less than two years."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:17:2",
+     "quote": "אם הקדיש שדה ולא גאלה יפסידנה ביובל",
+     "he": "רש״י מפרש שלוי שהקדיש שדה ולא גאלה אינו מפסידה ביובל.",
+     "en": "Rashi explains that a Levite who consecrated a field and did not redeem it does not lose it in the jubilee."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:24",
+     "quote": "בן לוי שהקדיש את שדהו יוצא לכהנים ביובל:",
+     "he": "רבינו גרשום מסביר את ההו״א: בן לוי שהקדיש את שדהו היה יוצא לכהנים ביובל.",
+     "en": "Rabbeinu Gershom explains the initial assumption: a Levite who consecrated his field would go out to the priests in the jubilee."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 4:21",
+     "quote": "אבל אם היה המקדיש כהן או לוי הרי זה גואל לעולם.",
+     "he": "הרמב״ם פוסק שאם המקדיש כהן או לוי הוא גואל לעולם.",
+     "en": "The Rambam rules that if the one who consecrated is a kohen or a Levite he redeems forever."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Rosh Hashanah 29a:13:1",
+     "quote": "ושאר רבותיו גורסין מוכרין לעולם וגואלין לעולם",
+     "he": "התוספות בראש השנה מביאים שאר רבותיו שגורסים ״מוכרין לעולם וגואלין לעולם״.",
+     "en": "The Tosafot in Rosh Hashanah cite his other teachers, who read “sell forever and redeem forever.”"
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Rosh Hashanah 29a:1",
+     "quote": "דמקדישין איתא בפרק אין מקדישין",
+     "he": "הרשב״א מציין שמשנת ״מקדישין לעולם״ היא בפרק ״אין מקדישין״ ומשנת ״מוכרין לעולם״ בפרק האחרון של ערכין.",
+     "en": "The Rashba notes that the Mishnah “consecrate forever” is in the chapter “Ein Makdishin” and the one “sell forever” is in the last chapter of Arakhin."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 4:10:2",
+     "quote": "תנן הכהנים והלויים מקדישים לעולם וגואלים לעולם שנאמר גאולת עולם תהיה",
+     "he": "הכסף משנה מביא את המשנה בסוף ערכין: הכהנים והלוים מקדישים לעולם וגואלים לעולם.",
+     "en": "The Kessef Mishneh cites the Mishnah at the end of Arakhin: kohanim and Levites consecrate forever and redeem forever."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Behar 65:1",
+     "quote": "ויצויר גם כן שנפל להם עיר מוקפת",
+     "he": "המלבי״ם מציין שיכול להיות שנפלה ללוים עיר מוקפת חומה.",
+     "en": "The Malbim notes that it can also happen that a walled city fell to them."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    19,
+    24
+   ],
+   "he": {
+    "title": "בתי ערי חומה ללוים: ערי הלוים אינן כרכים",
+    "gemara": "הגמרא מקשה: האם יש ללוים בתי ערי חומה, והרי הערים הללו אינן כפרים קטנים ולא כרכים גדולים אלא עיירות בינוניות. רב כהנא: כאן שהוקף ולבסוף ישב, וכאן שישב ולבסוף הוקף. קושיה: האם זו חומה, והרי נדרש שהוקף ולבסוף ישב. רב יוסף בריה דרב סלא מתרגם את הדבר בבתים שנפלו להם.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Walled-city houses for the Levites: Levite cities are not large towns",
+    "gemara": "The Gemara asks whether Levites have walled-city houses, since these cities are made neither small villages nor large cities but medium towns. Rav Kahana: here it was walled and then settled, there settled and then walled. Objection: is that a wall, when it requires walled and then settled? Rav Yosef son of Rav Sala interprets the case as cities that fell to them.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:19:2",
+     "quote": "לפי שהן ערי מקלט ובעינן שיהא שם יישוב לבית מנוס לרוצחים:",
+     "he": "רש״י מסביר שאין עושים אותן קטנות כי הן ערי מקלט וצריך שיהיה שם יישוב.",
+     "en": "Rashi explains that they are not made small because they are cities of refuge and there must be a settled place for murderers to flee."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:19:3",
+     "quote": "לפי שמתקבצין שם מכל מקומות לסחורה ותהא רגל גואל הדם מצויה",
+     "he": "רש״י מסביר שאין עושים אותן כרכים גדולים כי מתקבצים שם לסחורה ורגל גואל הדם מצויה.",
+     "en": "Rashi explains that they are not made large cities because people gather there for trade and the avenger of blood would be frequently present."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 33b:27",
+     "quote": "שאין מוקפות חומה אלמא לית להו בתי ערי",
+     "he": "רבינו גרשום מסביר שהעיירות הבינוניות אינן מוקפות חומה ולכן אין להן בתי ערי חומה.",
+     "en": "Rabbeinu Gershom explains that medium towns are not walled, so they have no walled-city houses."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:20:1",
+     "quote": "ישב ולבסוף הוקף משכחת בהו שלאחר שניתנו להם בימי יהושע היקיפוה הם:",
+     "he": "רש״י מפרש שאצל הלוים מצוי המקרה של ישב ולבסוף הוקף, שהם הקיפוה אחרי שניתנה להם.",
+     "en": "Rashi explains that with the Levites the case of settled and then walled can occur: they walled it after it was given to them in Joshua's time."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 33b:24:2",
+     "quote": "כגון שנפלו להן בגורל בימי יהושע:",
+     "he": "רש״י מפרש את תרגום רב יוסף: כגון שנפלו להן בגורל בימי יהושע.",
+     "en": "Rashi explains Rav Yosef's reading: such as cities that fell to them by lot in Joshua's time."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 12:14",
+     "quote": "אבל מקום שישב ואחר כך הקף או שלא היו בו שלש חצרות של",
+     "he": "הרמב״ם פוסק שמקום שישב ואחר כך הוקף, או שלא היו בו שלוש חצרות של שני בתים, אינו עיר חומה.",
+     "en": "The Rambam rules that a place that was settled and then walled, or that lacked three courtyards of two houses, is not a walled city."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "משנה למלך",
+      "en": "Mishneh LaMelech"
+     },
+     "ref": "Mishneh LaMelech on Mishneh Torah, Murderer and the Preservation of Life 8:8:1",
+     "quote": "פשט דברי רבינו ז\"ל נראה דעיירות הם שאינן מוקפות חומה וכרכים הם המוקפים",
+     "he": "המשנה למלך מבאר שעיירות הן שאינן מוקפות חומה וכרכים הם המוקפים חומה.",
+     "en": "The Mishneh LaMelech explains that “towns” are those not surrounded by a wall and “large cities” are those surrounded by a wall."
+    },
+    {
+     "who": {
+      "he": "חידושים ומקורים מבעל מנחת חינוך",
+      "en": "Annotations of Minchat Chinukh"
+     },
+     "ref": "Annotations of Minchat Chinukh on Mishneh Torah, Sabbatical Year and the Jubilee 13:7:1",
+     "quote": "עיין בגמרא בערכין דף ל\"ג דמקשה היכי משכחת לה בתי ערי",
+     "he": "ההערות מבעל מנחת חינוך מפנות לגמרא בערכין שמקשה איך אפשר למצוא בתי ערי חומה ללוים.",
+     "en": "The annotations of the Minchat Chinukh's author refer to the Gemara in Arakhin which asks how walled-city houses can be found for the Levites."
+    }
+   ]
+  }
+ ]
+}
