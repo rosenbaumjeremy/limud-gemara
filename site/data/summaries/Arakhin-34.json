@@ -1,0 +1,626 @@
+{
+ "ref": "Arakhin 34",
+ "date": "2026-12-21",
+ "he": {
+  "overview": "דף לד, סוף מסכת ערכין, מסיים את הדיון על בתי הלוים בערי חומה ועובר לברייתא על שדה החרם של כהן. הגמרא שואלת מדוע הוצרך הכתוב ללמד שכהן שהקדיש את שדה חרמו אינו יכול לטעון שהיא שלו, ומביאה שלוש תשובות: רמי בר חמא ורב נחמן, וההיקש של הכתוב. הראשונים בדף מסבירים את מושגי היובל, המשמר והחלוקה לכהנים, ובין הראשונים והאחרונים מופיעה שאלת הקל וחומר ו״מי דמי״ בזכייה של כהן.",
+  "title": "סיכום — ערכין ל״ד א"
+ },
+ "en": {
+  "overview": "Daf 34, the end of Masechet Arakhin, finishes the discussion of Levites' houses in walled cities and turns to a baraita about a priest's devoted field. The Gemara asks why the verse needed to teach that a priest who consecrated his devoted field cannot claim it as his own, and gives answers from Rami bar Ḥama and Rav Naḥman, along with the verse's juxtaposition. The Rishonim on the daf explain the Jubilee, the priestly watch and the division among the priests, and Tosafot and the Acharonim take up the inference and the question \"are they comparable?\" about a priest's gain.",
+  "title": "Summary — Arakhin 34"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "ליחלטו"
+   ],
+   "he": {
+    "term": "ליחלטו",
+    "explanation": "חלוט פירושו שהבית נקנה לקונה לצמיתות כשלא נגאל בתוך שנה מן המכירה. הדין הוא בבתי ערי חומה, ובגמרא נשאלת השאלה אם גם בית של לוי בעיר מוקפת חומה נחלט כך, שכן לוי גואל תמיד."
+   },
+   "en": {
+    "term": "Yiḥaleṭu (becoming the buyer's permanently)",
+    "explanation": "A house that is not redeemed within a year of its sale becomes the buyer's for good; this is the law of houses in walled cities. The Gemara asks whether a Levite's house in a walled city could be taken this way before the walls are torn down, given that a Levite may always redeem."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 34a:1:3",
+    "quote": "אם מכרום קודם סתירתן ליחלטו קמ\"ל"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "שדה חרמו"
+   ],
+   "he": {
+    "term": "שדה חרמו",
+    "explanation": "שדה שהוחרמה, כלומר הוקדשה לכהנים, ובאה לידי כהן. הברייתא עוסקת בכהן כזה שהקדיש את השדה ולא גאלה, והיובל הגיע."
+   },
+   "en": {
+    "term": "Sedeh ḥermo (a field devoted to the priests)",
+    "explanation": "A field that was devoted, meaning given over to the priests, and that came into a priest's hands. The baraita deals with such a priest who consecrated the field and did not redeem it before the Jubilee."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 34a:2:2",
+    "quote": "שדה שהחרים ישראל והגיעה לחלקו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 4,
+   "anchors": [
+    "מתחלקת לכהנים"
+   ],
+   "he": {
+    "term": "יוצאה לכהנים ביובל",
+    "explanation": "שדה אחוזה שהוקדשה ולא נגאלה, וכהן גאלה מן ההקדש, יוצאה בשנת היובל מיד הגואל ומתחלקת בין כל הכהנים. על זה הדין נשענת ההשוואה שבברייתא."
+   },
+   "en": {
+    "term": "Yotze'ah la-kohanim ba-yovel (leaving to the priests at the Jubilee)",
+    "explanation": "An ancestral field that was consecrated and not redeemed, and which a priest redeemed from the Temple treasury, leaves his hands at the Jubilee and is divided among all the priests. The baraita's comparison rests on this law."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 34a:4:1",
+    "quote": "יוצאה מידו ביובל ומתחלקת לכל אחיו הכהנים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 4,
+   "anchors": [
+    "מקיש"
+   ],
+   "he": {
+    "term": "היקש",
+    "explanation": "הכתוב מקיש שדה חרמו של כהן לשדה אחוזה של ישראל, ומכאן שדינן שווה בכך שיוצאות מיד הכהן ומתחלקות לשאר הכהנים."
+   },
+   "en": {
+    "term": "Hekesh (juxtaposition)",
+    "explanation": "The verse juxtaposes the priest's devoted field with an Israelite's ancestral field, so that the two share the law that they leave the priest's hands and are divided among the other priests."
+   },
+   "source": {
+    "who": {
+     "he": "תוספות",
+     "en": "Tosafot"
+    },
+    "ref": "Tosafot on Arakhin 34a:8:1",
+    "quote": "מהיקשא דמקשינן ליה לשדה אחוזה של ישראל"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "זוכה בעלמא"
+   ],
+   "he": {
+    "term": "זוכה בעלמא",
+    "explanation": "בשדה של אחרים הכהן זוכה כחלק מכלל הכהנים, וזו זכייה שהתורה נתנה לו. בשדה חרמו הוא עצמו רוצה לקחת את כולה, ולכן הגמרא שואלת אם המקרים דומים."
+   },
+   "en": {
+    "term": "Zokheh be-alma (merely acquires)",
+    "explanation": "With others' fields the priest gains as one of the priests, a share the Torah gives him. With his own devoted field he wants to take all of it, which is why the Gemara asks whether the two cases are alike."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Arakhin 34a:10",
+    "quote": "קא זכי בעלמא. דרחמנא זכי ליה שדה אחוזה של ישראל היוצאה לכהנים עם שאר הכהנים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "ואיש את קדשיו לו יהיו"
+   ],
+   "he": {
+    "term": "ואיש את קדשיו לו יהיו",
+    "explanation": "פסוק שממנו לומדים שכהן המביא קרבנותיו נוטל את חלקיהם בעצמו ואינו נותנם לאנשי המשמר. רמי בר חמא סבור שמכאן היה אפשר לטעות ולומר שגם שדה חרמו נשארת לכהן."
+   },
+   "en": {
+    "term": "Ve-ish et kodashav lo yihyu (a man's hallowed things are his)",
+    "explanation": "A verse from which it is learned that a priest who brings his own offerings takes their portions himself and does not give them to the priestly watch. Rami bar Ḥama says that from it one might wrongly have thought the devoted field also stays with the priest."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 34a:6:1",
+    "quote": "אם יש עליו להביא חטאת או התנדב עולה או שלמים אין צריך לתתם לאנשי משמר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 8,
+   "anchors": [
+    "אחוזת עולם"
+   ],
+   "he": {
+    "term": "גאולת עולם",
+    "explanation": "אחוזתו של כהן שהקדישה נגאלת לעולם ואינה יוצאת לכהנים ביובל. רב נחמן אומר שהכתוב ״אחוזתו״ בא למעט את שדה חרמו מדין זה."
+   },
+   "en": {
+    "term": "Ge'ulat olam (perpetual redemption)",
+    "explanation": "A priest's ancestral field that he consecrated can be redeemed at any time and does not go out to the priests at the Jubilee. Rav Naḥman says the word \"his ancestral field\" excludes the devoted field from this law."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Arakhin 34a:8:2",
+    "quote": "דאחוזתו היא דיש לה גאולת עולם"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    1
+   ],
+   "he": {
+    "title": "הן ומגרשיהן: בתי הלוים בערי חומה",
+    "gemara": "הגמרא ממשיכה את השאלה כיצד יש בית של לוי בעיר מוקפת חומה: הערים וגרשיהן עומדות להיסתר, ועדיין אין להן דין חומה. רב אשי מתרץ שהיה צורך ללמד שאין הבית נחלט, ומי שיסבור שכל זמן שלא נסתרו הן נחלטות, נאמר לו שלא כך."
+   },
+   "en": {
+    "title": "\"They and their lots\": Levites' houses in walled cities",
+    "gemara": "The Gemara continues its question about a Levite's house in a walled city: the cities and their lots are to be dismantled, so they do not yet have the law of a walled city. Rav Ashi says the teaching was still needed, lest one think that until the walls are dismantled the houses are taken permanently by the buyer."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:2",
+     "quote": "הא עומדין ליסתור חומתן שהרי אין עושין אותן לא טירין ולא כרכין",
+     "he": "רבינו גרשום מסביר שהערים עומדות להיסתר, כי אין עושים אותן טירות וכרכים, ולכן עדיין אין להן דין בתי ערי חומה.",
+     "en": "Rabbeinu Gershom explains that these cities are to have their walls torn down, since they are not made into fortresses or large cities, so they do not yet have the law of houses in walled cities."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:3",
+     "quote": "מקמי דליסתרי אי מיזדבני ליחלטו קמ\"ל גאולת עולם",
+     "he": "לדבריו היה אפשר לחשוב שלפני ההיסתר, אם נמכרו, הבתים נחלטים, והברייתא מלמדת שלוי גואל לעולם.",
+     "en": "In his words, one might have thought that before the walls are dismantled a sold house is taken permanently, and the baraita teaches that a Levite redeems forever."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:1:3",
+     "quote": "אם מכרום קודם סתירתן ליחלטו קמ\"ל",
+     "he": "לפי רש״י, רב אשי אומר שהיה אפשר לחשוב שכל זמן שלא נסתרו, אם מכרום קודם סתירתן הם נחלטים, והברייתא באה להשמיענו שלא.",
+     "en": "In Rashi's explanation, Rav Ashi says one might have thought that until the walls are dismantled, a sale before then makes them permanent, and the baraita teaches otherwise."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 34a:1:1",
+     "quote": "שאני הכא כיון שהם ראויות שלא יהא להם חומה לא תועיל להם קדושת חומה שהיה קודם לכן כאילו לא היתה מעולם",
+     "he": "התוספות מקשים מה נפקא מינה אם נסתרו, והרי כבר היו מוקפות חומה. הם מתרצים, ושמא כך סבור רבי אלעזר בר' יוסי, שכיון שראויות להיות בלא חומה, קדושת החומה הקודמת אינה מועילה.",
+     "en": "Tosafot ask what difference it makes that the walls will be dismantled, since the cities were walled. They suggest that perhaps this follows Rabbi Elazar son of Rabbi Yose: because they are fit to be without a wall, the earlier sanctity of a wall does not help."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 341:1:3",
+     "quote": "ובש\"ס ערכין מקשה ע\"ח היאך משכחת לה בלוים והתני' ערים הללו",
+     "he": "המנחת חינוך מביא את שאלת הגמרא בערכין איך בתי ערי חומה שייכים בלוים, ודן בכך בהקשר דין הבית של הלוים שאינו נחלט.",
+     "en": "The Minchat Chinukh brings the Gemara's question in Arakhin about how houses in walled cities can apply to Levites, and discusses it in connection with the Levite's house not being taken permanently."
+    },
+    {
+     "who": {
+      "he": "שו״ת מהרש״ם",
+      "en": "Teshuvot Maharsham"
+     },
+     "ref": "Teshuvot Maharsham Volume III 191:5",
+     "quote": "ובתוס' שם הקשו דהא אשר לו חומה אעפ\"י שאין עכשיו ותי' דכיון דמתחלה אין ראיות שתהא להן חומה לא חלה קדושת חומה מעיקרא עליהן",
+     "he": "המהרש״ם מזכיר את קושיית התוספות ואת תירוצם, שכיון שמתחילה לא ראויות שתהיה להן חומה, לא חלה עליהן קדושת חומה, ומשתמש בכך בדיון על מתנה שניתנה בטעות.",
+     "en": "The Maharsham cites Tosafot's question and answer, that since from the outset they were not fit to have a wall, the sanctity of a wall never took hold of them, and uses this in discussing a gift given in error."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    2,
+    3
+   ],
+   "he": {
+    "title": "כשדה החרם לכהן: כהן שהקדיש שדה חרמו",
+    "gemara": "הברייתא דורשת ״כשדה החרם לכהן תהיה אחוזתו״, ללמד שכהן שהקדיש את שדה חרמו אינו יכול לומר שהיא תחת ידו ושייכת לו. הברייתא מציינת שיש היה אפשר לטעון בקל וחומר: אם אני זוכה בשל אחרים, בשל עצמי לא כל שכן. תלמוד לומר ״והיה השדה בצאתו ביובל קודש לה׳ כשדה החרם״.",
+    "halakha": "הרמב״ם פוסק שכהן שזכה בשדה חרם אחר היובל והחרימה, היא מוחרמת ויוצאת לאחיו הכהנים."
+   },
+   "en": {
+    "title": "\"As a field dedicated\": a priest who consecrated his devoted field",
+    "gemara": "The baraita expounds \"as a field dedicated, his ancestral field shall be for the priest\" to teach that a priest who consecrated his devoted field may not say it is already in his hands and so is his. It notes the argument that could be made by inference: if I gain others' fields, all the more so my own. The verse \"as a field dedicated\" teaches otherwise.",
+    "halakha": "The Rambam rules that a priest who acquired a devoted field after the Jubilee and then devoted it, the field is devoted and goes out to his fellow priests."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:5",
+     "quote": "דהאי כהן שמקדיש שדה חרמו הוי כאילו הקדיש שדה אחוזתו ולא גאלה שיוצאה לכהנים ביובל",
+     "he": "רבינו גרשום מסביר שכהן המקדיש את שדה חרמו הוא כמי שהקדיש את שדה אחוזתו ולא גאלה, שיוצאת לכהנים ביובל.",
+     "en": "Rabbeinu Gershom explains that a priest who consecrates his devoted field is like one who consecrated his ancestral field and did not redeem it, which goes out to the priests at the Jubilee."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:6",
+     "quote": "שדה שהקדישה ישראל ולא גאלה שיוצאה לכהנים אני זוכה בה",
+     "he": "לדבריו ״בשל אחרים״ הוא שדה שהקדישה ישראל ולא גאלה, שיוצאת לכהנים והכהן זוכה בה.",
+     "en": "He takes \"others' fields\" to mean a field an Israelite consecrated and did not redeem, which goes out to the priests and in which the priest gains a share."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:7",
+     "quote": "שאזכה בה שלא תצא מתחת ידי",
+     "he": "״בשל עצמי לא כל שכן״ פירושו, אזכה בה כך שלא תצא מתחת ידי.",
+     "en": "\"My own, all the more so\" means, in his words, that I would gain it so that it does not leave my hands."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:2:1",
+     "quote": "מה בא שדה החרם ללמד על שדה היוצאת לכהנים ביובל",
+     "he": "רש״י מבאר את השאלה ״מה תלמוד לומר״ כשאלה על מה בא שדה החרם ללמד, והתשובה שהוא מלמד על שדה שיוצאת לכהנים ביובל.",
+     "en": "Rashi explains the question \"what does the verse teach\" as asking what the dedicated field comes to teach, and the answer concerns a field that goes out to the priests at the Jubilee."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:2:3",
+     "quote": "אם לא יגאלנה שהרי היא שלו כשדה אחוזה ועכשיו הרי היא תחת ידי",
+     "he": "רש״י מסביר את הטענה: אם לא יגאלנה, והרי היא שלו כשדה אחוזה, ועכשיו היא תחת ידו.",
+     "en": "Rashi explains the claim: if he does not redeem it, since it is his like an ancestral field, now it is in his hands."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:3:1",
+     "quote": "אם היה שדה אחוזת ישראל יוצאה לכהנים ביובל היה לי חלק בה",
+     "he": "רש״י מפרש ״בשל אחרים אני זוכה״: אילו היתה שדה אחוזת ישראל היוצאת לכהנים ביובל, היה לכהן חלק בה.",
+     "en": "Rashi explains \"I gain others'\": were it an Israelite's ancestral field going out to the priests at the Jubilee, the priest would have a share in it."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 6:6",
+     "quote": "מְלַמֵּד שֶׁשְּׂדֵה חֶרְמוֹ לוֹ כִּשְׂדֵה אֲחֻזָּה לְיִשְׂרָאֵל",
+     "he": "הרמב״ם לומד מהפסוק ״לכהן תהיה אחוזתו״ ששדה חרמו שלו כשדה אחוזה לישראל, ואם החרימה היא מוחרמת מיד.",
+     "en": "The Rambam learns from \"for the priest shall be his ancestral field\" that his devoted field is his like an Israelite's ancestral field, and if he devoted it, it is devoted at once."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 36:7",
+     "quote": "ואם גם הוא עובד במשמר זה יטול ג\"כ חלק ואם לאו לא יטול כלל",
+     "he": "ערוך השולחן העתיד פוסק שהשדה יוצאת מידו לכל אחיו הכהנים שבמשמר, ואם הוא עובד באותו משמר הוא נוטל חלק, ואם לאו לא נוטל כלל.",
+     "en": "The Arukh HaShulchan HeAtid writes that the field goes out from him to all his fellow priests of the watch; if he serves in that watch he takes a share too, and if not he takes none."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    4,
+    5
+   ],
+   "he": {
+    "title": "ההיקש לשדה אחוזה ו״מי דמי״",
+    "gemara": "מה בא שדה החרם ללמד? הוא בא ללמד ונמצא למד: הכתוב מקיש שדה חרמו לשדה אחוזה של ישראל, ומה זו יוצאת מתחת ידו ומתחלקת לכהנים, אף שדה חרמו. הגמרא שואלת על הקל וחומר ״מי דמי״: שם הכהן זוכה בעלמא, וכאן הוא לוקח את כולה."
+   },
+   "en": {
+    "title": "The juxtaposition to an ancestral field, and \"are they comparable?\"",
+    "gemara": "What does the dedicated field come to teach? It comes to teach and itself learns: the verse juxtaposes the priest's devoted field to an Israelite's ancestral field, and as that one leaves his hands and is divided among the priests, so too his devoted field. The Gemara asks of the inference \"are they comparable?\": there the priest merely acquires, here he would take all of it."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:8",
+     "quote": "יוצאה מידו ומתחלקת לכל אחיו הכהנים",
+     "he": "רבינו גרשום מבאר שהשדה שהקדישה ישראל ולא גאלה יוצאת מיד הקדש לכהנים ביובל, וכהן שגאלה יוצאת מידו ומתחלקת לכל אחיו הכהנים.",
+     "en": "Rabbeinu Gershom explains that a field an Israelite consecrated and did not redeem goes out from the Temple treasury to the priests at the Jubilee, and when a priest redeemed it, it leaves his hands and is divided among all his fellow priests."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:10",
+     "quote": "קא זכי בעלמא. דרחמנא זכי ליה שדה אחוזה של ישראל היוצאה לכהנים עם שאר הכהנים",
+     "he": "לדבריו, שם הכהן זוכה עם שאר הכהנים מפני שהתורה זיכתה אותו.",
+     "en": "In his words, there the priest gains with the other priests because the Torah gave him the right."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:11",
+     "quote": "הכא קא שקיל ליה כוליה",
+     "he": "כאן הוא לוקח את כולה, ושואלים ממי זכה שיתפוס שדה חרמו לעצמו.",
+     "en": "Here he takes all of it, and the question is from whom he acquired the right to seize his devoted field for himself."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:4:1",
+     "quote": "יוצאה מידו ביובל ומתחלקת לכל אחיו הכהנים",
+     "he": "רש״י מפרש שאם כהן גאל שדה אחוזה מהקדש, היא יוצאת מידו ביובל ומתחלקת לכל אחיו הכהנים.",
+     "en": "Rashi explains that if a priest redeemed an ancestral field from the Temple treasury, it leaves his hands at the Jubilee and is divided among all his fellow priests."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 34a:5:1",
+     "quote": "הכא רצה לזכות משמר אחר והיא אינה מתחלקת לכהנים של משמר אחר",
+     "he": "התוספות מציינים שהיה אפשר להקשות שכשהכהן זוכה בשל אחרים הוא במשמר שלו, אבל כאן הוא רוצה לזכות במשמר אחר, ושדה כזאת אינה מתחלקת לכהני משמר אחר.",
+     "en": "Tosafot note that one could have objected that when the priest gains from others' fields it is in his own watch, whereas here he would gain in another watch, and such a field is not divided among the priests of another watch."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 34a:1",
+     "quote": "כשהוא זוכה בש\"א הוי במשמר שלו אבל הכא רוצה לזכות במשמר אחר",
+     "he": "הרש״ש מתקן את דברי התוספות: כשהוא זוכה בשל אחרים הוא במשמר שלו, אבל כאן הוא רוצה לזכות במשמר אחר.",
+     "en": "The Rashash emends Tosafot's words: when he gains from others' fields it is in his own watch, but here he wants to gain in another watch."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    6,
+    7
+   ],
+   "he": {
+    "title": "רמי בר חמא: ״ואיש את קדשיו לו יהיו״",
+    "gemara": "רמי בר חמא אומר שהפסוק היה נחוץ, כי היה אפשר לומר שמאחר שכתוב ״ואיש את קדשיו לו יהיו״ גם שדה חרמו כקדשיו. הגמרא דוחה: קדשיו אינם ברשותו, ואילו כאן השדה ברשותו."
+   },
+   "en": {
+    "title": "Rami bar Ḥama: \"A man's hallowed things shall be his\"",
+    "gemara": "Rami bar Ḥama says the verse was needed, since one might say that because it is written \"a man's hallowed things shall be his,\" his devoted field is like his hallowed things. The Gemara objects: his hallowed things are not in his possession, whereas here the field is."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:12",
+     "quote": "סד\"א כי היכי דזוכה בקדשים שנוטל חלקו עם כהן ראשון",
+     "he": "רבינו גרשום מסביר שהיה אפשר לחשוב שכשם שהכהן זוכה בקדשים ונוטל חלקו עם הכהן הראשון, כך שדה חרמו.",
+     "en": "Rabbeinu Gershom explains that one might have thought that as a priest gains in hallowed things and takes his share with the first priest, so too with his devoted field."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:13",
+     "quote": "קדשים לאו ברשותו נינהו אלא ברשות ישראל נינהו",
+     "he": "בתשובה, הקדשים אינם ברשותו אלא ברשות ישראל, ואילו שדה חרמו ברשותו.",
+     "en": "In reply, hallowed things are not in his possession but in the Israelite's, whereas his devoted field is in his possession."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:6:1",
+     "quote": "אם יש עליו להביא חטאת או התנדב עולה או שלמים אין צריך לתתם לאנשי משמר",
+     "he": "רש״י מפרש שהפסוק ״ואיש את קדשיו לו יהיו״ נדרש בבבא קמא, וממנו שכהן המביא קרבנותיו אינו צריך לתתם לאנשי המשמר.",
+     "en": "Rashi explains that the verse is expounded in Bava Kamma to teach that a priest who brings his offerings need not give them to the priestly watch."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:7:1",
+     "quote": "ולאו מכח דידיה קא שקיל להו אלא מקריב אימוריהם",
+     "he": "הוא מפרש ״קדשיו לאו ברשותו״: אין הוא נוטל אותם מכוחו אלא מקריב את האימורים.",
+     "en": "He explains \"his hallowed things are not in his possession\": he does not take them by his own power but offers up their sacrificial parts."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:7:2",
+     "quote": "מכח דידיה קא שקיל להו ולא משלחן גבוה בשכר עבודה",
+     "he": "בשדה חרמו, לעומת זאת, הוא נוטל מכוח עצמו ולא משולחן גבוה בשכר עבודה.",
+     "en": "With the devoted field, by contrast, he takes it by his own power and not from the table of the Most High as payment for service."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 34a:6:1",
+     "quote": "וי\"ל דמכל מקום ניחא ליה לאיתויי קל וחומר כך מסברא",
+     "he": "התוספות שואלים מה פירוש ״ודין הוא״ הרי אין אומרים כך מקל וחומר אלא מפסוקים, ומשיבים שבכל זאת נוח לגמרא להביא קל וחומר מסברא.",
+     "en": "Tosafot ask what \"and it is a logical inference\" means if the claim rests on verses, and answer that the Gemara still prefers to bring the inference from reasoning."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Marriage 3:1:1",
+     "quote": "דכיון דמשולחן גבוה קזכו לא שייך בו כלל גדר משפט … ועי' ערכין ד' ל\"ד ע\"א מי דמי קדשיו לאו ברשותו",
+     "he": "הצפנת פענח מסביר בעניין אחר שמה שהכהנים זוכים בו משולחן גבוה אינו שייך בו גדר משפט של זכייה, ומפנה לגמרא כאן ״קדשיו לאו ברשותו״.",
+     "en": "The Tzafnat Pa'neach, in another context, explains that what the priests gain from the table of the Most High has no legal category of acquisition, and refers to our Gemara's \"his hallowed things are not in his possession.\""
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    8,
+    8
+   ],
+   "he": {
+    "title": "רב נחמן: ״אחוזתו אין, חרמו לא״",
+    "gemara": "רב נחמן אומר שהפסוק היה נחוץ, כי היה אפשר לומר שמאחר שכתוב ״כי אחוזת עולם הוא להם״ גם שדה חרמו נחשבת אחוזתו וגואל לעולם. הפסוק ״אחוזתו״ מלמד שאחוזתו כן, חרמו לא.",
+    "halakha": "ערוך השולחן העתיד כותב שכהן שהקדיש שדה שהגיעה לו מחרמי כהנים דינו כשדה ישראל שפדאה."
+   },
+   "en": {
+    "title": "Rav Naḥman: \"His ancestral field yes, his devoted field no\"",
+    "gemara": "Rav Naḥman says the verse was needed, since one might say that because it is written \"for it is their perpetual possession,\" his devoted field is also his ancestral field and he may always redeem it. The word \"his ancestral field\" teaches that his ancestral field yes, his devoted field no.",
+    "halakha": "The Arukh HaShulchan HeAtid writes that a priest who consecrated a field that came to him from devoted things of the priests is treated like an Israelite who redeemed a field."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Arakhin 34a:14",
+     "quote": "דהדרא ליה ביובל ואינה יוצאה מידו האי נמי שדה חרמו אחוזתו היא ולא תצא מתחת ידו",
+     "he": "רבינו גרשום מסביר שהיה אפשר לחשוב שמאחר שאחוזת הכהן חוזרת אליו ביובל ואינה יוצאה מידו, כך שדה חרמו, ולכן נחוץ ההיקש.",
+     "en": "Rabbeinu Gershom explains that one might have thought that since a priest's ancestral field returns to him at the Jubilee and does not leave his hands, so too his devoted field, which is why the juxtaposition was needed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:8:1",
+     "quote": "ואם הקדישה ולא גאלה לא תצא לכהנים ביובל אלא יהא לו רשות לגאלה לעולם",
+     "he": "רש״י מבאר שהיה אפשר לחשוב שאם הקדיש את שדה חרמו ולא גאלה אינה יוצאת לכהנים ביובל, והוא רשאי לגאלה לעולם.",
+     "en": "Rashi explains that one might have thought that if he consecrated the devoted field and did not redeem it, it would not go out to the priests at the Jubilee and he could redeem it forever."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Arakhin 34a:8:2",
+     "quote": "אבל חרמו לא הויא כאחוזה ליגאל לעולם",
+     "he": "ההיקש מלמד ששדה חרמו תצא מתחת ידו ותתחלק לכהנים, ואינה כאחוזה שנגאלת לעולם.",
+     "en": "The juxtaposition teaches that the devoted field leaves his hands and is divided among the priests, and is not like an ancestral field that is redeemed forever."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 34a:8:1",
+     "quote": "קא משמע לן מאחוזתו של כהן דאחוזתו דוקא יש לה גאולת עולם ואינה מתחלקת לכהנים ביובל",
+     "he": "התוספות שואלים מדוע דורש כאן מ״אחוזתו״ והרי כבר למדו מההיקש, ומתרצים שהכוונה שרק אחוזתו של כהן יש לה גאולת עולם, ושדה חרמו מתחלקת לכהנים, וכן פירש רש״י.",
+     "en": "Tosafot ask why this is derived from \"his ancestral field\" when it was already learned from the juxtaposition, and answer that only a priest's ancestral field has perpetual redemption, while the devoted field is divided among the priests, as Rashi also explained."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 34a:2",
+     "quote": "קמ\"ל אחוזתו דאחוזתו של כהן דווקא",
+     "he": "הרש״ש מתקן את דברי התוספות וכותב שפירוש ״קמ״ל אחוזתו״ הוא שאחוזתו של כהן דווקא.",
+     "en": "The Rashash emends Tosafot, writing that the meaning of \"he teaches us 'his ancestral field'\" is that it is a priest's ancestral field specifically."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on Sefer Hamitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Negative Commandments 251:4",
+     "quote": "הרי מבואר מזה דהא דהכהנים והלוים שהקדישו מאחוזותיהם אין מתחלקת לכהנים ביובל כשל ישראל",
+     "he": "בעל הביאור מביא את סוגייתנו ואת פירוש רש״י ומסיק שדין הכהנים והלוים שהקדישו מאחוזותיהם, שאינה מתחלקת לכהנים ביובל כשל ישראל, נלמד מ״כי אחוזת עולם״.",
+     "en": "The author of this commentary brings our sugya and Rashi's explanation and concludes that the law that priests and Levites who consecrated from their ancestral fields do not have it divided among the priests at the Jubilee as an Israelite's would, derives from \"for it is a perpetual possession.\""
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 36:7",
+     "quote": "זהו בשדה אחוזה שלו ולא של אחרים שהרי כתיב לכהן תהיה אחוזתו ואין זו אחוזתו",
+     "he": "ערוך השולחן העתיד כותב שדין גאולת עולם הוא בשדה אחוזה שלו ולא של אחרים, שכתוב ״לכהן תהיה אחוזתו״ ואין זו אחוזתו.",
+     "en": "The Arukh HaShulchan HeAtid writes that perpetual redemption applies to his own ancestral field and not to others', since it is written \"his ancestral field shall be for the priest,\" and this is not his ancestral field."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 36:7",
+     "quote": "ולכן גם כהן שהקדיש שדה שהגיע לו מחרמי כהנים דינו כשדה ישראל שפדאה",
+     "he": "לכן כהן שהקדיש שדה שבאה לו מחרמי כהנים דינו כשדה ישראל שפדאה.",
+     "en": "Therefore a priest who consecrated a field that came to him from devoted things of the priests is treated like a field of an Israelite who redeemed it."
+    }
+   ]
+  }
+ ]
+}
