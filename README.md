@@ -47,8 +47,10 @@ A study companion for the daily daf. It is a static site
 - **Tools.** Each tool below can be switched on or off on its own (⚙). The explanation, Rashi and
   Tosafot are chosen in a row under "line by line" instead, since only that view shows them.
 - **Sugya structure.** Each line is colored by what it does (משנה, ציטוט משנה/ברייתא, מימרא, שאלה/קושיא,
-  תירוץ/ראיה), guessed from its key words (`classify` in `app.js`), with a side map of the
-  sugya's flow. This is a heuristic, and the page says so.
+  תירוץ/ראיה), with a side map of the sugya's flow. The colors come from the explanation: the
+  Steinsaltz says "ושואלים", "ומשיבים" and the like right before the Gemara's words (in bold), and
+  `cuesOf` in `app.js` finds those words in the line (the English does the same at a line's start).
+  Where the explanation says nothing, the key words decide (`classify`). It is a guide, and the page says so.
 - **No Aramaic word list.** It was removed on 2026-10-21 (the user found it no help); don't bring it back.
 - **Continue.** A margin on the right of the home page holds the daf yomi and the last 10 amudim opened (kept in `localStorage`, on that device only).
 - **Offline.** `sw.js` saves the site, every amud opened, and the next two days' dafim.
