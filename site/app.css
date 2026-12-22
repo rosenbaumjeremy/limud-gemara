@@ -496,7 +496,12 @@ mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card));
 /* צורת הדף from TorahApp's layout (torahView). daf.css draws the page itself, black on white
    paper in dark mode too. The commentary is in square letters unless Rashi script is chosen. */
 .tl-wrap { padding: 8px 0; overflow-x: auto; }
-.tl-daf { min-width: 680px; }
+/* their .daf and .note are also names of this site's: undo ours. The notes under the page are
+   commentaries printed in the outer margin (the Rosh on Tamid), on white paper like the page. */
+.tl-daf.daf { display: block; min-width: 680px; }
+.tl-daf .daf-notes .note { color: #222; font-size: 14px; border-right-color: var(--gold); }
+.tl-daf .daf-notes .note h3 { color: #222; }
+.tl-daf .daf-notes .note p { color: #000; }
 .tl-daf.square .daf-frame .c, .tl-daf.square .daf-notes .note p { font-family: TorahAppVilna; }
 /* the paper stays white in dark mode, so the colors stay the light mode's too */
 .tl-daf { --k-mishnah: #b8924a; --k-baraita: #7a4fa0; --k-statement: #16305c; --k-question: #b23a3a; --k-answer: #2e7d4f; --gold: #b8924a; }
