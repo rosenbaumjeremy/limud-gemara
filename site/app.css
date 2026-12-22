@@ -500,7 +500,12 @@ mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card));
 .tl-wrap { padding: 8px 0; overflow-x: auto; }
 .tl-daf { min-width: 680px; }
 .tl-daf.square .daf-frame .c, .tl-daf.square .daf-notes .note p { font-family: TorahAppVilna; }
-.tl-daf .tk { background: color-mix(in srgb, var(--k) 17%, #fff); border-radius: 2px; }
+/* the paper stays white in dark mode, so the colors stay the light mode's too */
+.tl-daf { --k-mishnah: #b8924a; --k-baraita: #7a4fa0; --k-statement: #16305c; --k-question: #b23a3a; --k-answer: #2e7d4f; --gold: #b8924a; }
+.tl-daf .tk { background: color-mix(in srgb, var(--k) 22%, #fff); border-radius: 2px; }
+.tl-daf .is-rashi b { color: color-mix(in srgb, var(--gold) 80%, #000); }
+.tl-daf .is-tosafot b { color: var(--k-baraita); }
+.tl-daf .lit { background: rgb(255 196 0 / .42); box-shadow: 0 0 0 1px rgb(255 196 0 / .42); border-radius: 2px; }
 .tl-daf .tk.k-plain { background: none; }
 
 /* Powered by Sefaria badge */

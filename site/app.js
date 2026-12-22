@@ -101,7 +101,7 @@ const T = {
     viewLines: "שורה אחר שורה", viewPage: "צורת הדף", printed: "הדף המודפס",
     pageNote: "הגמרא באמצע, רש״י לצד הכריכה ותוספות בצד החיצון, כמו בדפוס וילנא. הסידור מחושב מהטקסט, ולכן השורות אינן זהות לדף המודפס. לחיצה על שורה פותחת את ההסבר שלה.",
     vilnaNote: "הדף כמו בדפוס וילנא: כל שורה במקומה ובמילים שבדף המודפס (לפי הסריקה; ייתכנו מעט שורות שזזה בהן מילה). הטקסט מספריא. לחיצה על מילה בגמרא פותחת את ההסבר; מעבר על רש״י או תוספות מאיר את כל הדיבור.",
-    torahNote: "הדף כמו בדפוס וילנא, שורה אחר שורה, מתוך פריסת הדף של TorahApp. לחיצה על הגמרא פותחת את ההסבר ומסמנת את רש״י ותוספות שעליה; לחיצה על פירוש מסמנת אותו ואת הגמרא שלו.",
+    torahNote: "הדף כמו בדפוס וילנא, שורה אחר שורה, מתוך פריסת הדף של TorahApp. מעבר על רש״י או תוספות מאיר את כל הדיבור ואת המילים שהוא מפרש. לחיצה על הגמרא פותחת את ההסבר ומסמנת את רש״י ותוספות שעליה; לחיצה על פירוש מסמנת אותו ואת הגמרא שלו.",
     squareLetters: "אותיות מרובעות", rashiLetters: "כתב רש״י",
     scanFail: "לא הצלחנו לטעון את סריקת הדף.",
     scanCredit: "דפוס וילנא של האלמנה והאחים ראם (1880–1886) · סריקה: הספרייה הלאומית, דרך ספריא · לחיצה מגדילה",
@@ -136,7 +136,7 @@ const T = {
     viewLines: "Line by line", viewPage: "Page view", printed: "Printed page",
     pageNote: "Gemara in the middle, Rashi toward the binding and Tosafot on the outer side, as in the Vilna Shas. The layout is computed from the text, so its lines don't match the printed page. Tap a line for its explanation.",
     vilnaNote: "The page as the Vilna Shas prints it: every line in its place, with the words of the printed line (read from the scan; a few lines may have a word moved). The text is Sefaria's. Tap a Gemara word for its explanation; Rashi and Tosafot light up a whole comment.",
-    torahNote: "The page as the Vilna Shas prints it, line for line, from TorahApp's daf layout. Tap the Gemara for its explanation and to mark the Rashi and Tosafot on it; tap a comment to mark it and its Gemara.",
+    torahNote: "The page as the Vilna Shas prints it, line for line, from TorahApp's daf layout. Point at a Rashi or Tosafot to light all of it and the words it explains. Tap the Gemara for its explanation and to mark the Rashi and Tosafot on it; tap a comment to mark it and its Gemara.",
     squareLetters: "Square letters", rashiLetters: "Rashi script",
     scanFail: "Couldn't load the page scan.",
     scanCredit: "Romm Vilna edition (1880–1886) · scan: National Library of Israel, via Sefaria · tap to zoom",
@@ -715,10 +715,15 @@ let dafScript = null;
 function loadDafScript() {
   return dafScript ||= new Promise((resolve, reject) => {
     const css = el("link", { rel: "stylesheet", href: TORAHAPP + "/html/daf.css" }), js = el("script", { src: TORAHAPP + "/html/daf.js" });
-    const fail = () => { css.remove(); js.remove(); dafScript = null; reject(new Error("daf.js")); };
+    let settled = false;       // once it has loaded, nothing may take the styles away again
+    const fail = () => { if (settled) return; settled = true; clearTimeout(timer); css.remove(); js.remove(); dafScript = null; reject(new Error("daf.js")); };
     const ready = Promise.all([css, js].map(x => new Promise(ok => { x.addEventListener("load", ok); x.addEventListener("error", fail); })));
-    ready.then(() => typeof mountDaf === "function" ? resolve() : fail());
-    setTimeout(fail, 10000);     // does nothing once it has loaded
+    const timer = setTimeout(fail, 10000);
+    ready.then(() => {
+      if (settled) return;
+      if (typeof mountDaf !== "function") return fail();
+      settled = true; clearTimeout(timer); resolve();
+    });
     document.head.append(css, js);
   });
 }
@@ -750,7 +755,9 @@ function torahView(amud, ref, { page, chapters }) {
   };
   // A printed line says which letters of which lines it holds (sourceRanges), so each word's
   // kind is found by its middle letter. Words of one kind in a row are wrapped together.
+  let spots = [];                // the Gemara's words on the page: { w: element, seg, at: its middle letter in the line }
   function color() {
+    spots = [];
     const lines = new Map(page.blocks.filter(b => b.blockId.startsWith("gemara"))
       .map(b => [b.blockId, b.sections.flatMap(s => s.lines && s.lines.length ? s.lines.slice(0, s.lineCount) : [])]));
     for (const p of box.querySelectorAll(".g[data-b] p[data-l]")) {
@@ -759,17 +766,21 @@ function torahView(amud, ref, { page, chapters }) {
       const words = line.text.split(" ");
       for (const a of line.abbreviations || []) if (a.expansion && a.word < words.length) words[a.word] = a.expansion;
       let at = 0;
-      const kinds = words.map(w => {
+      const kinds = words.map((w, i) => {
         const n = letterCount(w); let mid = at + n / 2; at += n;
         if (!n) return null;
         for (const [b, r, from, to] of line.sourceRanges) {
-          if (mid < to - from) { const seg = segOf(b, r); return seg && !seg.hadran ? kindAt(seg, from + mid) : null; }
+          if (mid < to - from) {
+            const seg = segOf(b, r), e = seg && p.querySelector(`[data-w="${i}"]:not([data-q])`);
+            if (e) spots.push({ w: e, seg, at: from + mid });
+            return seg && !seg.hadran ? kindAt(seg, from + mid) : null;
+          }
           mid -= to - from;
         }
         return null;
       });
       kinds.forEach((k, i) => { if (!k && !letterCount(words[i])) kinds[i] = kinds[i - 1] || null; });   // a dash goes with the word before
-      for (const run of p.querySelectorAll("[data-r]")) {
+      if (S.colorText) for (const run of p.querySelectorAll("[data-r]")) {
         let group = null, kind = null, spaces = [];
         for (const n of [...run.childNodes]) {
           if (n.nodeType === 3 && !n.textContent.trim()) { spaces.push(n); continue; }
@@ -791,9 +802,51 @@ function torahView(amud, ref, { page, chapters }) {
     if (!first) throw new Error("a newer page format");
     // an old browser without style-src-attr drops the lines' places, and they would pile up
     if (!first.style.width) throw new Error("no style attributes");
-    if (S.colorText) color();
+    color();
+    link();
     await done;
   }
+
+  // Pointing at a comment lights all of it and the Gemara's words it opens with (the whole line
+  // when they aren't found); pointing at those words lights the comment, and at other words of
+  // the Gemara their line. On a touch screen a tap does it for a moment.
+  let targets = new Map();       // element -> everything that lights with it
+  function link() {
+    targets = new Map();
+    const comments = new Map();  // "rashi_on_temurah 2b:1:2" -> its pieces, line by line
+    for (const p of box.querySelectorAll(".c p[data-refs]")) {
+      const refs = p.dataset.refs.split(" ");
+      p.classList.add(refs[0].startsWith("rashi") ? "is-rashi" : refs[0].startsWith("tosafot") ? "is-tosafot" : "is-other");
+      for (const x of p.querySelectorAll("[data-r]")) {
+        const key = `${refs[x.dataset.r * 2]} ${refs[x.dataset.r * 2 + 1]}`;
+        if (!comments.has(key)) comments.set(key, []);
+        comments.get(key).push(x);
+      }
+    }
+    const lineWords = new Map();
+    for (const x of spots) { if (!lineWords.has(x.seg)) lineWords.set(x.seg, []); lineWords.get(x.seg).push(x); }
+    for (const list of lineWords.values()) { const all = list.map(x => x.w); all.forEach(w => targets.set(w, all)); }
+    for (const [key, pieces] of comments) {
+      const [name, at] = key.split(" "), [d, n, k] = at.split(":");
+      const seg = d === `${daf}${side}` ? amud.segs[n - 1] : null, list = lineWords.get(seg) || [];
+      const text = seg && (name.startsWith("rashi_on") ? seg.rashi : name.startsWith("tosafot_on") ? seg.tosafot : [])[k - 1];
+      const hit = text && findWords(el("span", {}, seg.txt), openingWords(text));
+      const [a, b] = hit ? hit.map(x => letterCount(seg.txt.slice(0, x))) : [0, 0];
+      const words = list.filter(x => x.at > a && x.at < b).map(x => x.w);
+      const both = [...pieces, ...(words.length ? words : list.map(x => x.w))];
+      pieces.forEach(x => targets.set(x, both));
+      words.forEach(w => {       // Rashi and Tosafot on the same words light together
+        const had = linked.get(w) || []; linked.set(w, [...had, ...both]); targets.set(w, linked.get(w));
+      });
+    }
+    linked = new Map();
+  }
+  let linked = new Map(), lit = [], timer = 0;
+  const light = list => { lit.forEach(x => x.classList.remove("lit")); lit = list || []; lit.forEach(x => x.classList.add("lit")); };
+  const under = e => targets.get(e.target.closest(".g [data-w]")) || targets.get(e.target.closest(".c [data-r]"));
+  box.addEventListener("pointerover", e => { if (e.pointerType !== "touch") { clearTimeout(timer); light(under(e)); } });
+  box.addEventListener("pointerleave", e => { if (e.pointerType !== "touch") light(); });
+  box.addEventListener("click", e => { clearTimeout(timer); light(under(e)); timer = setTimeout(light, 2500); });
   const btns = [[false, t("squareLetters")], [true, t("rashiLetters")]].map(([v, label]) =>
     el("button", { type: "button", class: S.rashiScript === v ? "on" : "", onclick: e => {
       S.rashiScript = v; saveSettings();
