@@ -1,0 +1,1242 @@
+{
+ "ref": "Temurah 2",
+ "date": "2026-12-22",
+ "he": {
+  "overview": "הדף פותח את מסכת תמורה: ״הכל ממירין״ — האם לכתחילה או דיעבד, ומה כולל ״הכל״ (יורש לרבי מאיר, ואשה). בעמוד א׳ נחלקו רבי מאיר ורבי יהודה אם יורש סומך וממיר, ובמקור הסמיכה ו״בעלי חוברין״. בעמוד ב׳ הגמרא עוסקת באשה, בקטן שהגיע לעונת נדרים ובגוי, ובקדשי גוים ו״בתר מקדיש או בתר מתכפר״. הראשונים והאחרונים דנים בגרסאות רש״י בעניין עונש שוה בכל, בהבדל בין הלכה מן התורה למדרבנן בקדשי נכרים, ובפסיקת הרמב״ם.",
+  "title": "סיכום — תמורה ב׳"
+ },
+ "en": {
+  "overview": "The daf opens Tractate Temurah: “everyone substitutes” — ab initio or after the fact, and whom “everyone” includes (an heir for Rabbi Meir, and a woman). On amud a Rabbi Meir and Rabbi Yehuda dispute whether an heir leans and substitutes, and the source of semikhah and of “partners.” On amud b the Gemara treats a woman, a minor at the age of vows and a gentile, a gentile’s sacred things, and “follow the consecrator or the one atoning.” The Rishonim and Acharonim discuss Rashi’s versions on a punishment equal for all, the difference between Torah and rabbinic law for gentile offerings, and the Rambam’s rulings.",
+  "title": "Summary — Temurah 2"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "תְּחִילַּת הֶקְדֵּשׁ",
+    "סוֹף הֶקְדֵּשׁ"
+   ],
+   "he": {
+    "term": "תחילת הקדש וסוף הקדש",
+    "explanation": "רבי יהודה לומד דין של תמורה (תחילת הקדש) מדין סמיכה (סוף הקדש), ומכאן שכמו שיורש אינו סומך כך אינו ממיר. ההגדרה של ״תחילה״ ו״סוף״ תלויה בעניין שבו דנים."
+   },
+   "en": {
+    "term": "Beginning and end of consecration",
+    "explanation": "Rabbi Yehuda learns the law of temurah (the beginning of consecration) from semikhah (the end), so that as an heir does not lean, he does not substitute. What counts as “beginning” and “end” depends on the topic under discussion."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 2a:7:3",
+    "quote": "דהיינו סמיכה דהויא סמוך לשחיטה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 9,
+   "anchors": [
+    "בַּעֲלֵי חוֹבְרִין"
+   ],
+   "he": {
+    "term": "בעלי חוברין",
+    "explanation": "שנים או שלושה שנשתתפו בקרבן אחד. לרבי מאיר כולם סומכים, כי כל אחד נקרא ״קרבנו״; לרבי יהודה אין סמיכה לשותפים."
+   },
+   "en": {
+    "term": "Ba'alei chovrin (partners in an offering)",
+    "explanation": "Two or three people who share one offering. For Rabbi Meir all of them lean, since each is called “his offering”; for Rabbi Yehuda partners do not lean."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 2a:9:2",
+    "quote": "שאם נשתתפו ב' או ג' על קרבן אחד"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 3,
+   "anchors": [
+    "נָפְקָא לֵיהּ מִ"
+   ],
+   "he": {
+    "term": "וי״ו מוסיף",
+    "explanation": "לרבי מאיר ריבוי האשה בא מהאות ו׳ ב״ואם״, כי אפשר היה לכתוב ״אם המר ימיר״. רבי יהודה אינו דורש וי״ו."
+   },
+   "en": {
+    "term": "Vav hamosif (the extra vav)",
+    "explanation": "For Rabbi Meir the inclusion of a woman comes from the vav in “ve’im,” since it could have said “im hamer yamir.” Rabbi Yehuda does not expound a vav."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 2b:3:2",
+    "quote": "מדמצי למכתב אם המר ימיר וכתיב ואם"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 5,
+   "anchors": [
+    "עוֹנֶשׁ דְּשָׁוֶה"
+   ],
+   "he": {
+    "term": "עונש שוה בכל",
+    "explanation": "הכלל ״השוה הכתוב אשה לאיש לכל עונשין״ חל לפי הגמרא בעונש השווה ביחיד ובציבור. בתמורה ציבור ושותפין אינם עושים תמורה, ולכן נדרש ריבוי נפרד לאשה."
+   },
+   "en": {
+    "term": "A punishment equal for all",
+    "explanation": "The rule “the verse equated woman to man for all punishments” applies, per the Gemara, to a punishment shared by individual and community. In temurah the community and partners do not make temurah, so a separate inclusion for women is needed."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 2b:5:2",
+    "quote": "בהאי עונש הוא דהושוו זה לזה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 6,
+   "anchors": [
+    "עוֹנַת נְדָרִים"
+   ],
+   "he": {
+    "term": "עונת נדרים ומופלא סמוך לאיש",
+    "explanation": "קטן בן י״ב שנה (בת י״א) היודע לשם מי נדר — נדרו והקדשו חלים, אף שעדיין אינו גדול לכל דבר. לפני גיל זה אין לדבריו תוקף."
+   },
+   "en": {
+    "term": "Onat nedarim and mufla samuch le'ish",
+    "explanation": "A twelve-year-old boy (eleven for a girl) who knows in whose name he vowed — his vow and consecration take effect, though he is not yet an adult for all purposes. Before that age his words have no force."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 2b:6:1",
+    "quote": "לרבות מופלא הסמוך לאיש כגון בן י\"ב שנה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 9,
+   "anchors": [
+    "לֹא נֶהֱנִין וְלֹא מוֹעֲלִין"
+   ],
+   "he": {
+    "term": "קדשי גוים — לא נהנין ולא מועלין",
+    "explanation": "לפי הברייתא אין מעילה בקדשי גוים, ואין איסור הנאה בהם מדאורייתא; רש״י מסביר שהאיסור הוא מדרבנן בלבד."
+   },
+   "en": {
+    "term": "Gentile’s sacred things — not enjoyed, no me'ilah",
+    "explanation": "Per the baraita there is no me’ilah for a gentile’s sacred things; Rashi explains that the prohibition of benefit is only rabbinic."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 2b:9:1",
+    "quote": "משום דלא אסור בהנאה אלא מדרבנן"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 11,
+   "anchors": [
+    "בָּתַר מַקְדִּישׁ אָזְלִינַן"
+   ],
+   "he": {
+    "term": "בתר מקדיש או בתר מתכפר",
+    "explanation": "כשהקדש מופרש על ידי אחד לכפרת אחר, השאלה היא מי קובע את הדין: המקדיש או המתכפר. כאן: גוי שהקדיש לכפרת ישראל."
+   },
+   "en": {
+    "term": "After the consecrator or the one atoning",
+    "explanation": "When one person sets aside an offering for another’s atonement, the question is whose status decides the law — the consecrator or the one atoning. Here: a gentile who consecrated for an Israelite’s atonement."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 2b:11:3",
+    "quote": "שהפרישו עובד כוכבים לצורך ישראל שיתכפר בו ישראל"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    4
+   ],
+   "he": {
+    "title": "הכל ממירין — לכתחילה או דיעבד",
+    "gemara": "המשנה אומרת ״הכל ממירין״, אחד אנשים ואחד נשים, אך ״לא שאדם רשאי להמיר״, ואם המיר — מומר וסופג ארבעים. הגמרא מקשה: ״הכל ממירין״ משמע לכתחילה, ואילו ״לא שאדם רשאי״ הוא דיעבד, והרי הפסוק ״לא יחליפנו ולא ימיר אותו״ אוסר. רב יהודה מתרץ שהמשנה שונה ״הכל מתפיסין בתמורה״.",
+    "halakha": "הרמב״ם פוסק שהממיר, בין בזדון בין בשגגה, עושה תמורה ולוקה (משנה תורה, הלכות תמורה א׳:ב׳)."
+   },
+   "en": {
+    "title": "“Everyone substitutes” — ab initio or after the fact",
+    "gemara": "The Mishnah says that everyone substitutes, men and women alike, yet a person may not substitute; if he does, the substitution takes effect and he receives forty lashes. The Gemara asks that “everyone substitutes” sounds like ab initio while “a person may not” is after the fact, and the verse “he shall not exchange it, nor substitute it” forbids it. Rav Yehuda answers that the Mishnah means “everyone makes an animal take on temurah-status.”",
+    "halakha": "The Rambam rules that whoever substitutes, knowingly or by mistake, makes a temurah and is lashed (Mishneh Torah, Substitution 1:2)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:1:4",
+     "quote": "משום לאו דלא ימיר",
+     "he": "רש״י: הארבעים שהוא סופג הם משום הלאו ״לא ימיר״.",
+     "en": "Rashi: the forty lashes come from the prohibition “he shall not substitute.”"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:4:1",
+     "quote": "שתופסת קדושת תמורה בבהמה בין על פי אנשים בין על פי נשים",
+     "he": "רש״י מפרש ״מתפיסין בתמורה״: קדושת תמורה תופסת בבהמה בין על פי אנשים בין על פי נשים.",
+     "en": "Rashi explains “make temurah take effect”: the holiness of temurah takes hold of the animal whether through men or through women."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 2a:1",
+     "quote": "הכל שאמרו תהא זו תחת זו נתפס זה תחת זה וזהו פירוש הכל ממירין",
+     "he": "רבינו גרשום: כל מי שאמר ״תהא זו תחת זו״ — נתפס זה תחת זה, וזהו פירוש ״הכל ממירין״.",
+     "en": "Rabbeinu Gershom: whoever says “let this be in place of that,” the one is taken in place of the other, and this is the meaning of “everyone substitutes.”"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 2a:1:2",
+     "quote": "ותרי לאוי צריכי חד בקרבן שלו וחד בשל חבירו",
+     "he": "התוספות שואלים למה לא שנינו שמונים מלקות, ומתרצים: שני הלאוין נצרכים, אחד בקרבן שלו ואחד בקרבן חבירו.",
+     "en": "Tosafot ask why the Mishnah does not teach eighty lashes, and answer that the two prohibitions are needed, one for his own offering and one for his fellow’s."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 2a:2:1",
+     "quote": "דאי דיעבד תרתי דיעבד למה לי",
+     "he": "התוספות: ״הכל ממירין״ הוא לכתחילה, שאילו היה דיעבד, לא היה צריך שני לשונות של דיעבד.",
+     "en": "Tosafot: “everyone substitutes” must be ab initio, for if it were after the fact, why would two after-the-fact statements be needed?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Chullin 2a:4:1",
+     "quote": "ונראה לרבינו תם דשינויא דהכא הוי כההיא דתמורה",
+     "he": "בתוספות בחולין: רבינו תם סובר שהתירוץ שם דומה לזה שבתמורה.",
+     "en": "In Tosafot on Chullin: Rabbeinu Tam holds that the answer there is like the one in Temurah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Chullin 2b:5:1",
+     "quote": "לאשמועינן דלוקין על לאו שאין בו מעשה",
+     "he": "רש״י בחולין: וסופג את הארבעים בא ללמד שלוקין על לאו שאין בו מעשה.",
+     "en": "Rashi on Chullin: “and he receives forty” teaches that one is lashed for a prohibition with no act."
+    },
+    {
+     "who": {
+      "he": "ריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Chullin 2b:4",
+     "quote": "ל\"ק מידי דהתם הכל מתפיסין בתמורה קתני",
+     "he": "הריטב״א: לפי רבינו תם אין שם קושיה, כי שם שנינו ״הכל מתפיסין בתמורה״.",
+     "en": "Ritva: according to Rabbeinu Tam there is no difficulty, since there the text reads “everyone makes temurah take effect.”"
+    },
+    {
+     "who": {
+      "he": "ספר מצוות גדול",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Negative Commandments 345:1",
+     "quote": "הכל מתפיסין בתמורה אחד אנשים ואחד נשים",
+     "he": "סמ״ג מביא את הלאו של להמיר, ושונה: ״הכל מתפיסין בתמורה אחד אנשים ואחד נשים״.",
+     "en": "The Semag lists the prohibition against substituting and cites: “everyone makes temurah take effect, men and women alike.”"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:2",
+     "quote": "הֲרֵי זֶה עוֹשֶׂה תְּמוּרָה וְלוֹקֶה",
+     "he": "הרמב״ם: הממיר בזדון או בשגגה עושה תמורה ולוקה.",
+     "en": "The Rambam: one who substitutes, knowingly or by mistake, makes a temurah and is lashed."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהר״ם",
+      "en": "Maharam"
+     },
+     "ref": "Maharam on Chullin 2a:8",
+     "quote": "אין פירוש הכל ממירין לשון לכתחלה אלא ר\"ל הכל מתפיסין בתמורה",
+     "he": "המהר״ם מבאר את התוספות: אין פירוש ״הכל ממירין״ לכתחילה אלא ״הכל מתפיסין בתמורה״.",
+     "en": "The Maharam explains Tosafot: “everyone substitutes” does not mean ab initio but “everyone makes temurah take effect.”"
+    },
+    {
+     "who": {
+      "he": "חדושי הלכות",
+      "en": "Chidushei Halachot"
+     },
+     "ref": "Chidushei Halachot on Chullin 2a:1",
+     "quote": "בגמרא שלפנינו בריש תמורה ליתא הגירסא הכי",
+     "he": "בחדושי הלכות: בגמרא שלפנינו בתחילת תמורה אין הגירסה כפי שהביאו התוספות.",
+     "en": "Chidushei Halachot: in our Gemara at the start of Temurah the text is not as Tosafot cite it."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    7
+   ],
+   "he": {
+    "title": "יורש ממיר — מחלוקת ר׳ מאיר ור׳ יהודה",
+    "gemara": "״הכל״ בא לרבות יורש, שלא כרבי יהודה. במשנה נחלקו: לרבי מאיר יורש סומך ויורש ממיר, ולרבי יהודה אינו סומך ואינו ממיר. רבי יהודה לומד תחילת הקדש (תמורה) מסוף הקדש (סמיכה).",
+    "halakha": "הרמב״ם: מי שמת והניח עולה או שלמים — יורשו מביאו וסומך עליו (הלכות מעשה הקרבנות ג׳:ט׳), והיורש ממיר (הלכות תמורה א׳:ה׳)."
+   },
+   "en": {
+    "title": "An heir substitutes — Rabbi Meir and Rabbi Yehuda",
+    "gemara": "“Everyone” comes to include an heir, against Rabbi Yehuda. In the Mishnah Rabbi Meir says an heir leans and an heir substitutes; Rabbi Yehuda says an heir neither leans nor substitutes. Rabbi Yehuda learns the beginning of consecration (temurah) from its end (semikhah).",
+    "halakha": "The Rambam: if one died and left an olah or shelamim, his heir brings it and leans on it (Sacrificial Procedure 3:9), and an heir substitutes (Substitution 1:5)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:5:1",
+     "quote": "שהמיר בקרבן שהפריש אביו בחייו שתמורתו תמורה",
+     "he": "רש״י: יורש שהמיר בקרבן שהפריש אביו בחייו — תמורתו תמורה.",
+     "en": "Rashi: an heir who substituted for an offering his father set aside in his lifetime — his substitution is a temurah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:6:1",
+     "quote": "על קרבן אביו שהפרישו אביו בחייו ולא הספיק להקריבו עד שמת",
+     "he": "רש״י: יורש סומך על קרבן שאביו הפריש ולא הספיק להקריבו עד שמת.",
+     "en": "Rashi: an heir leans on his father’s offering that the father set aside and did not manage to offer before he died."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:7:3",
+     "quote": "דהיינו סמיכה דהויא סמוך לשחיטה",
+     "he": "רש״י: ״סוף הקדש״ הוא סמיכה, שהיא סמוך לשחיטה; ובנזיר נקראת תמורה ״סוף הקדש״ משום שלא עסקו שם בסמיכה.",
+     "en": "Rashi: “the end of consecration” is semikhah, which is right before slaughter; in Nazir temurah is called “the end” because semikhah is not discussed there."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 2a:7:1",
+     "quote": "דהיינו סמיכה דהוא סמוך לשחיטה",
+     "he": "התוספות מביאים את לשון רש״י: סוף הקדש הוא סמיכה הסמוכה לשחיטה.",
+     "en": "Tosafot quote Rashi: the end of consecration is semikhah, which is adjacent to slaughter."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 2a:4",
+     "quote": "ומה סוף הקדש יורש אינו סומך דכתיב על ראש קרבנו ולא קרבן אביו",
+     "he": "רבינו גרשום: ר׳ יהודה מקיש — מה סוף הקדש יורש אינו סומך, ״על ראש קרבנו״ ולא קרבן אביו, כך אין יורש ממיר.",
+     "en": "Rabbeinu Gershom: Rabbi Yehuda compares — as at the end of consecration an heir does not lean, since it says “on the head of his offering” and not his father’s, so too an heir does not substitute."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Menachot 93a:11:1",
+     "quote": "הכל לאיתויי יורש ותימה הא תנא ליה רישא",
+     "he": "התוספות במנחות מקשים על ״הכל לאיתויי יורש״: והרי שנה זאת במשנה הראשונה.",
+     "en": "Tosafot on Menachot ask about “everyone includes an heir”: the Mishnah already taught this earlier."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Zevachim 6a:2:1",
+     "quote": "משום דר' יוחנן אית ליה הלכה כסתם משנה",
+     "he": "התוספות בזבחים: רבי יוחנן סובר ״הלכה כסתם משנה״, ולכן יורש ממיר.",
+     "en": "Tosafot on Zevachim: Rabbi Yochanan holds that the halakha follows an unattributed Mishnah, hence an heir substitutes."
+    },
+    {
+     "who": {
+      "he": "תוספות רי״ד",
+      "en": "Tosafot Rid"
+     },
+     "ref": "Tosafot Rid on Pesachim 98a:1",
+     "quote": "ורבנן דאמרי יורש וסומך ומימר מושם דרביי' קרא כדאמרינן בריש תמורה",
+     "he": "תוספות רי״ד: חכמים אומרים שיורש סומך וממיר משום שהכתוב ריבה, כמו שאמרו בתחילת תמורה.",
+     "en": "Tosafot Rid: the Sages say an heir leans and substitutes because the verse included him, as stated at the start of Temurah."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:5",
+     "quote": "הִנִּיחַ בְּהֵמָה לִשְׁנֵי בָּנָיו וּמֵת הֲרֵי זוֹ קְרֵבָה",
+     "he": "הרמב״ם: הניח בהמה לשני בניו ומת — היא קרבה ואין ממירין בה, שהרי הם שותפין.",
+     "en": "The Rambam: if he left an animal to his two sons and died, it is offered and they do not substitute in it, since they are partners."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 3:9",
+     "quote": "מִי שֶׁמֵּת וְהִנִּיחַ קָרְבָּנוֹ עוֹלָה אוֹ שְׁלָמִים הֲרֵי יוֹרְשׁוֹ מְבִיאוֹ וְסוֹמֵךְ עָלָיו",
+     "he": "הרמב״ם: מי שמת והניח קרבנו עולה או שלמים — יורשו מביאו וסומך עליו.",
+     "en": "The Rambam: if one died and left his offering an olah or shelamim, his heir brings it and leans on it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sacrificial Procedure 3:9:3",
+     "quote": "כיון דסתם לן תנא התם ובפרק שתי מדות ובריש ערכין דלא כוותיה נקטינן כסתם מתניתין",
+     "he": "הכסף משנה: אף שבתמורה סובר ר׳ יהודה שיורש אינו סומך, הרמב״ם פוסק כסתם משנה.",
+     "en": "Kessef Mishneh: though in Temurah Rabbi Yehuda holds an heir does not lean, we follow the unattributed Mishnah, as the Rambam does."
+    },
+    {
+     "who": {
+      "he": "קרית ספר",
+      "en": "Kiryat Sefer"
+     },
+     "ref": "Kiryat Sefer on Mishneh Torah, Sacrificial Procedure 3:9:1",
+     "quote": "יורש סומך ומביא נסכים דכתי' בתמורה המר ימיר לרבות את היורש",
+     "he": "קרית ספר: יורש סומך ומביא נסכים, כי בתמורה נאמר ״המר ימיר״ לרבות את היורש, ולומדים סוף הקדש מתחילתו.",
+     "en": "Kiryat Sefer: an heir leans and brings libations, since Temurah says “shall surely substitute” to include the heir, and the end of consecration is learned from its beginning."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    8,
+    11
+   ],
+   "he": {
+    "title": "מקור הסמיכה, ״בעלי חוברין״ ו״המר ימיר״",
+    "gemara": "מניין שיורש אינו סומך? שלוש פעמים ״קרבנו״ בשלמים: לא קרבן גוי, לא קרבן חבירו ולא קרבן אביו. לרבי מאיר ״קרבנו״ בא לרבות בעלי חוברין. לרבי יהודה אין בעלי חוברין, או שקרבן גוי וקרבן חבירו מקרא אחד. ורבי מאיר לומד יורש ממיר מ״אם המר ימיר״."
+   },
+   "en": {
+    "title": "The source of semikhah, “partners” and “shall surely substitute”",
+    "gemara": "From where is it that an heir does not lean? “His offering” is written three times regarding shelamim: not a gentile’s, not his fellow’s, not his father’s. For Rabbi Meir the word comes to include partners in a single offering. Rabbi Yehuda either has no semikhah for partners or learns a gentile’s and a fellow’s from one verse. Rabbi Meir learns that an heir substitutes from “im hamer yamir.”"
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:8:2",
+     "quote": "בשלמים בפ' ויקרא מואם זבח שלמים קרבנו עד ואם עז קרבנו ובשלשתם כתיב סמיכה",
+     "he": "רש״י: שלוש הפעמים ״קרבנו״ בשלמים בפרשת ויקרא, ובשלושתן כתובה סמיכה.",
+     "en": "Rashi: the three “his offering”s are in the shelamim section of Vayikra, and in all three semikhah is written."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:9:2",
+     "quote": "שאם נשתתפו ב' או ג' על קרבן אחד קרינא אכל חד וחד קרבנו וכולן סומכין בו",
+     "he": "רש״י: בעלי חוברין — אם נשתתפו שנים או שלושה בקרבן אחד, קוראים בכל אחד ״קרבנו״, וכולם סומכים.",
+     "en": "Rashi: partners — if two or three shared one offering, each is called “his offering” and all lean."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:10:1",
+     "quote": "דלא הוי חלוט אכל אחד ואחד",
+     "he": "רש״י: לרבי יהודה אין סמיכה לבעלי חוברין, כיון שהקרבן אינו חלוט לכל אחד ואחד.",
+     "en": "Rashi: Rabbi Yehuda has no semikhah for partners, since the offering is not wholly each one’s."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:10:2",
+     "quote": "דמשמע קרבנו ולא שליח בין של ישראל בין של עובד כוכבים",
+     "he": "רש״י מפרש את ״מחד קרא נפקא״: ״קרבנו״ משמע ולא שליח, בין של ישראל בין של עובד כוכבים.",
+     "en": "Rashi on “from one verse”: “his offering” implies not an agent, whether of a Jew or of a gentile."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2a:11:1",
+     "quote": "לרבות את היורש דתמורתו תמורה",
+     "he": "רש״י: ״המר ימיר״ בא לרבות את היורש, שתמורתו תמורה.",
+     "en": "Rashi: “hamer yamir” comes to include the heir, whose substitution is a temurah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 2a:5",
+     "quote": "שאם הקריבו שנים או שלשה קרבן אחד כולן סומכין עליו",
+     "he": "רבינו גרשום: בעלי חוברין — אם הקריבו שנים או שלושה קרבן אחד, כולם סומכים עליו.",
+     "en": "Rabbeinu Gershom: partners — if two or three offered one offering, all lean on it."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 2a:8:1",
+     "quote": "אין בקרבן עובד כוכבים סמיכה כלל",
+     "he": "התוספות: ״קרבנו״ נצרך כדי ללמד שאין בקרבן עובד כוכבים סמיכה כלל, אפילו על ידי הכהנים.",
+     "en": "Tosafot: “his offering” is needed to teach that a gentile’s offering has no semikhah at all, even through the priests."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 2a:11:1",
+     "quote": "אין השותפין סומכין כדאמר לקמן",
+     "he": "התוספות: אילו נדרש ״קרבנו״ למעט, אפשר שהיה מתמעט יורש; עתה נדרש לרבות בעלי חוברין.",
+     "en": "Tosafot: without “hamer yamir” the word “his offering” would more naturally exclude the heir; now it is read to include partners."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Menachot 93a:8:1",
+     "quote": "אחד סומך על ידי כולן",
+     "he": "התוספות במנחות מביאים פירוש רש״י: אחד סומך על ידי כולם.",
+     "en": "Tosafot on Menachot cite Rashi’s explanation: one leans for all of them."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Arakhin 2b:1:1",
+     "quote": "אין ישראל סומך על קרבן עובד כוכבים ולא על קרבן חבירו",
+     "he": "התוספות בערכין: אין ישראל סומך על קרבן עובד כוכבים או על קרבן חבירו — שניהם מ״קרבנו\" אחד.",
+     "en": "Tosafot on Arakhin: a Jew does not lean on a gentile’s or on his fellow’s offering."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 2a:2",
+     "quote": "אית לן למעוטי מק\"ו דתנופה",
+     "he": "הרש״ש: למעט שותפין מסמיכה אנו לומדים בקל וחומר מתנופה.",
+     "en": "Rashash: that partners do not lean we derive by a kal vachomer from the waving offering."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:10:8",
+     "quote": "מהדמשמע בכל אופן שתהיה ההמרה ואף ביורש",
+     "he": "התורה תמימה: ״המר ימיר״ לרבות היורש, מכיוון שהכפל משמע בכל אופן שתהיה ההמרה.",
+     "en": "Torah Temimah: “hamer yamir” includes the heir, since the doubled verb implies substitution in any manner."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 72:1",
+     "quote": "מקור הנלוה אל הפעל בא לרבות כל אופן שתעשה הפעולה",
+     "he": "המלבי״ם: מקור הנלווה לפועל בא לרבות כל אופן שבו נעשית הפעולה.",
+     "en": "Malbim: an infinitive attached to a verb comes to include every manner in which the action is done."
+    },
+    {
+     "who": {
+      "he": "משנה למלך",
+      "en": "Mishneh LaMelech"
+     },
+     "ref": "Mishneh LaMelech on Mishneh Torah, Appraisals and Devoted Property 4:5:1",
+     "quote": "ואמרינן דחד דרש מהכפל וחד דרש מוא\"ו הנוספת בואם",
+     "he": "המשנה למלך: בתמורה אמרו שאחד נדרש מהכפל ואחד מוי״ו ״ואם״.",
+     "en": "Mishneh LaMelech: in Temurah it says that one inclusion is from the doubling and one from the extra vav of “ve’im.”"
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    1,
+    5
+   ],
+   "he": {
+    "title": "האשה בתמורה ו״השוה הכתוב אשה לאיש״",
+    "gemara": "רבי יהודה לומד אשה מ״המר ימיר״, ולרבי מאיר מ״ואם״ (וי״ו לא דריש רבי יהודה). הגמרא מקשה: והרי ״השוה הכתוב אשה לאיש לכל עונשין״! ומתרצת: הייתי אומר שהלכה זו בעונש השווה ביחיד ובציבור, אבל כאן ציבור ושותפין אינם עושים תמורה — אשה כי עבדה לא לקיא.",
+    "halakha": "הרמב״ם: אחד אנשים ואחד נשים, אם המירו עושין תמורה (הלכות תמורה א׳:ז׳)."
+   },
+   "en": {
+    "title": "A woman and temurah, and “the verse equated woman and man”",
+    "gemara": "Rabbi Yehuda learns a woman from “hamer yamir,” Rabbi Meir from “ve’im” (Rabbi Yehuda does not expound a vav). The Gemara objects: the verse equates a woman to a man for all punishments! It answers that one might have said this applies to a punishment equal for individual and community, but here the community and partners do not make temurah, so a woman too would not be lashed.",
+    "halakha": "The Rambam: men and women alike, if they substituted they make a temurah (Substitution 1:7)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:2:2",
+     "quote": "דכתיב לא יחליפנו דהיינו לשון זכר ולא כתיב לא תחליפנו",
+     "he": "רש״י: ״כל הענין בלשון זכר״ — כתוב ״לא יחליפנו״ ולא ״לא תחליפנו״.",
+     "en": "Rashi: the whole passage is in masculine form — “lo yachalifenu,” not “lo tachalifenu.”"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:3:2",
+     "quote": "מדמצי למכתב אם המר ימיר וכתיב ואם",
+     "he": "רש״י: לרבי מאיר לומדים אשה מוי״ו, שהיה אפשר לכתוב ״אם המר ימיר״ וכתוב ״ואם״.",
+     "en": "Rashi: for Rabbi Meir the woman is learned from the vav, since it could have said “im hamer yamir” and it says “ve’im.”"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:5:1",
+     "quote": "אבל לאו שאין בו מעשה כגון תמורה דבדיבורא תליא מילתא אימא לא תילקי",
+     "he": "רש״י (גרסה אחת): ההשוואה היא בעונשין שיש בהם מעשה, ותמורה תלויה בדיבור — לכן צריך ריבוי.",
+     "en": "Rashi (one version): the equation applies to punishments with an act, and temurah depends on speech — hence the inclusion is needed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:5:2",
+     "quote": "בהאי עונש הוא דהושוו זה לזה אבל הכא בתמורה אין צבור עושין תמורה",
+     "he": "רש״י (גרסה אחרת): ההשוואה בעונש השווה ביחיד ובציבור, ואילו בתמורה אין ציבור עושין תמורה.",
+     "en": "Rashi (another version): the equation is in a punishment shared by individual and community, whereas in temurah the community does not make temurah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 2b:1",
+     "quote": "נפקא להון אשה מואם המר מוי\"ו דמאם דמיותר",
+     "he": "רבינו גרשום: לחכמים (ר׳ מאיר) לומדים אשה מוי״ו של ״ואם״, שהיא מיותרת.",
+     "en": "Rabbeinu Gershom: for the Sages (Rabbi Meir) a woman is learned from the extra vav of “ve’im.”"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 2b:2",
+     "quote": "הני מילי דהשוה הכתוב אשה לאיש בעונש (דלא) דשוה בכל בין ביחיד בין בצבור",
+     "he": "רבינו גרשום: הכלל ״השוה הכתוב אשה לאיש״ נאמר בעונש השווה לכל, ביחיד ובציבור.",
+     "en": "Rabbeinu Gershom: the rule that the verse equated woman to man was said of a punishment equal for all, individual and community."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Menachot 51b:11:1",
+     "quote": "גבי ואם המר ימיר אמרינן וי\"ו לא דריש",
+     "he": "התוספות במנחות מציינים שבתחילת תמורה נאמר שר׳ יהודה לא דורש וי״ו.",
+     "en": "Tosafot on Menachot note that at the start of Temurah it says Rabbi Yehuda does not expound a vav."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Moed Katan 8a:5:1",
+     "quote": "איהו גופיה לא דריש וי\"ו דואם המר ימיר",
+     "he": "התוספות במועד קטן: הוא עצמו אינו דורש וי״ו ב״ואם המר ימיר״, ושמא דורשו לדרשה אחרת.",
+     "en": "Tosafot on Moed Katan: he himself does not expound the vav of “ve’im hamer yamir,” and perhaps he expounds it for another teaching."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Sukkah 28b:1:1",
+     "quote": "לענין פרשה שנאמרה בלשון זכר הוא דאמרינן השוה הכתוב אשה לאיש",
+     "he": "התוספות בסוכה: ״השוה הכתוב אשה לאיש״ נאמר לגבי פרשה שנאמרה בלשון זכר, כמו בראש תמורה.",
+     "en": "Tosafot on Sukkah: “the verse equated woman to man” is said of a passage written in masculine form, as at the start of Temurah."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Menachot 93a:9:2",
+     "quote": "בכמה מקומות בעי קרא למעט אשה",
+     "he": "התוספות במנחות: במקומות רבים הכתוב ממעט אשה, ומקשים מדוע נצרך כאן ריבוי.",
+     "en": "Tosafot on Menachot: in many places the verse excludes a woman, and they ask why inclusion is needed here."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 2a:1:1",
+     "quote": "איצטריך קרא לרבויי נשים",
+     "he": "התוספות: בהכל ממירין שונה ״אחד אנשים ואחד נשים״, כי כל הפרשה בלשון זכר ונדרש פסוק לרבות נשים.",
+     "en": "Tosafot: “Everyone substitutes” adds “men and women” because the whole passage is in masculine form and a verse is needed to include women."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:7",
+     "quote": "אִם הֵמִירוּ עוֹשִׂין תְּמוּרָה",
+     "he": "הרמב״ם: אחד אנשים ואחד נשים, אם המירו עושין תמורה.",
+     "en": "The Rambam: men and women alike, if they substituted they make a temurah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 2b:1",
+     "quote": "דדריש ממלת המר לחודה דהוא מקור ומשמש לזכר ולנקבה",
+     "he": "הרש״ש: אפשר שלומדים אשה ממלת ״המר״ לבדה, שהיא מקור המשמש לזכר ולנקבה.",
+     "en": "Rashash: perhaps the woman is learned from the word “hamer” alone, an infinitive used for both male and female."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 2b:2",
+     "quote": "והרמב\"ם בריש ה' תמורה פסק דגם בקרבן ציבור אם המיר לוקה",
+     "he": "הרש״ש: הרמב״ם פסק שגם בקרבן ציבור, אם המיר — לוקה.",
+     "en": "Rashash: the Rambam ruled that even with a communal offering, if one substituted he is lashed."
+    },
+    {
+     "who": {
+      "he": "שואל ומשיב",
+      "en": "Shoel uMeshiv"
+     },
+     "ref": "Shoel uMeshiv Mahadura V 79:16",
+     "quote": "דרבינו לא גריס רק דה\"מ בלאו השוה בכל",
+     "he": "השואל ומשיב: הלחם משנה כתב שהרמב״ם גורס רק ״הני מילי בלאו השוה בכל״.",
+     "en": "Shoel uMeshiv: the Lechem Mishneh wrote that the Rambam reads only “this applies to a prohibition equal for all.”"
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 8:2:3",
+     "quote": "והנה בתמורה מביא רש\"י עוד גירסא",
+     "he": "המנחת חינוך מציין שרש״י מביא בתמורה גירסה נוספת.",
+     "en": "Minchat Chinukh notes that Rashi brings another version in Temurah."
+    },
+    {
+     "who": {
+      "he": "ברית משה",
+      "en": "Brit Moshe"
+     },
+     "ref": "Brit Moshe, Negative Commandments 345:1:1",
+     "quote": "כיון דרש\"י הביא שם גם גירסא אחרת בתירוצו של הגמ'",
+     "he": "ברית משה: מכיוון שרש״י הביא גם גירסה אחרת, אפשר שהרמב״ם לא רצה להכריע ביניהן.",
+     "en": "Brit Moshe: since Rashi brought another version, the Rambam perhaps did not wish to decide between them."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Emor 1:1",
+     "quote": "שצריך לרבות אשה גבי תמורה מפני שהוא עונש שאינו שוה בכל",
+     "he": "המלבי״ם: מה שאמרו בתמורה שצריך לרבות אשה, מפני שזהו עונש שאינו שוה בכל.",
+     "en": "Malbim: what Temurah says, that a woman must be included, is because it is a punishment not equal for all."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:10:8",
+     "quote": "ואם – לרבות את האשה לתמורה מדלכאורה",
+     "he": "התורה תמימה: ״ואם״ לרבות את האשה לתמורה, ומציע ביאור נוסף על פי הקשר לפרשת הערכין.",
+     "en": "Torah Temimah: “ve’im” includes the woman for temurah, and he offers a further explanation from the connection to the section on valuations."
+    },
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Chullin 1:1:1",
+     "quote": "התם איצטריך למתני כדפי' בריש תמורה משום דכל הפרשה כולה נאמרה בלשון זכר",
+     "he": "תוספות יום טוב מביא את התוספות: בתמורה היה צורך לשנות ״נשים״ כי הפרשה כולה בלשון זכר.",
+     "en": "Tosafot Yom Tov cites Tosafot: in Temurah “women” had to be taught because the whole passage is in masculine form."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    6,
+    8
+   ],
+   "he": {
+    "title": "קטן וגוי — האם ממירים",
+    "gemara": "רמי בר חמא שואל: קטן שהגיע לעונת נדרים, האם ממיר? מצד ״מופלא סמוך לאיש״ שהקדשו קדוש — או שמא כיון שאינו בר עונשין לא מתפיס בתמורה. ואם קטן עושה תמורה, גוי מהו — שהרי ״איש איש״ לרבות גוים נדרים ונדבות, אך אינו בא לכלל עונשין.",
+    "halakha": "הרמב״ם: קטן שהגיע לעונת נדרים והמיר — ספק אם עושה תמורה (הלכות תמורה א׳:ח׳). בשולחן ערוך: בן י״ב ויום אחד היודע לשם מי נדר — נדרו נדר (יורה דעה רל״ג:א׳)."
+   },
+   "en": {
+    "title": "A minor and a gentile — do they substitute?",
+    "gemara": "Rami bar Chama asks: a minor who has reached the age of vows — does he substitute? On one side, “a mufla who is close to adulthood” has valid consecration; on the other, since he is not liable to punishment he does not cause temurah. If a minor does, what of a gentile — “ish ish” includes gentiles for vows and freewill offerings, but he does not come into the category of punishments.",
+    "halakha": "The Rambam: a minor who reached the age of vows and substituted — it is doubtful whether it is a temurah (Substitution 1:8). The Shulchan Arukh: a boy of twelve and a day who knows in whose name he vowed — his vow is a vow (Yoreh De’ah 233:1)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:6:1",
+     "quote": "לרבות מופלא הסמוך לאיש כגון בן י\"ב שנה",
+     "he": "רש״י: ״כי יפליא\" בא לרבות מופלא הסמוך לאיש, כגון בן י״ב שנה היודע לשם מי נדר — נדרו נדר והקדשו הקדש.",
+     "en": "Rashi: “ki yafli” includes a mufla close to adulthood, such as a twelve-year-old who knows in whose name he vowed — his vow is a vow and his consecration a consecration."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:7:1",
+     "quote": "דלאו בר עונשין הוא",
+     "he": "רש״י: קטן אינו בר עונשין עד י״ג שנה.",
+     "en": "Rashi: a minor is not liable to punishments until thirteen."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:7:2",
+     "quote": "מאן דאיתיה בכלל לא יחליפנו ולא ימיר כגון בר עונשין איתיה נמי בכלל והיה הוא ותמורתו",
+     "he": "רש״י: מי שנכלל ב״לא יחליפנו ולא ימיר״, כבר עונשין, נכלל גם ב״והיה הוא ותמורתו״.",
+     "en": "Rashi: one included in “lo yachalifenu velo yamir” — a person liable to punishment — is also included in “vehayah hu utemurato.”"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:8:3",
+     "quote": "דעובד כוכבים לא לקי לעולם אבל קטן אתי לכלל עונשין כשהוא בן י\"ג שנה ויום אחד",
+     "he": "רש״י: גוי אינו לוקה לעולם, אבל קטן בא לכלל עונשין בגיל י״ג ויום אחד.",
+     "en": "Rashi: a gentile is never lashed, but a minor comes into punishments at thirteen and a day."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 2b:3",
+     "quote": "לי\"ב שנים דנדריו נבדקין",
+     "he": "רבינו גרשום: קטן שהגיע לעונת נדרים הוא בן י״ב שנים, שנדריו נבדקין.",
+     "en": "Rabbeinu Gershom: reaching the age of vows means twelve years, when his vows are examined."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 2b:4",
+     "quote": "מדאקדושי מקדיש מופלא הסמוך לאיש דנודר היינו מקדיש",
+     "he": "רבינו גרשום: מכיוון שמופלא הסמוך לאיש מקדיש, כך ממיר.",
+     "en": "Rabbeinu Gershom: since a mufla close to adulthood consecrates, so he substitutes."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Vows 11:4",
+     "quote": "שֶׁהַמֻּפְלָא הַסָּמוּךְ לְאִישׁ הֶקְדֵּשׁוֹ וְנִדְרוֹ נֵדֶר",
+     "he": "הרמב״ם: מדברי תורה, המופלא הסמוך לאיש הקדשו הקדש ונדרו נדר, אך אינו לוקה עד שיגדיל ויביא שתי שערות.",
+     "en": "The Rambam: by Torah law the vow and consecration of a mufla close to adulthood are valid, but he is not lashed until he is grown and has two hairs."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:8",
+     "quote": "יֵשׁ בּוֹ סָפֵק אִם עוֹשֶׂה תְּמוּרָה אוֹ אֵינוֹ עוֹשֶׂה תְּמוּרָה",
+     "he": "הרמב״ם: קטן שהגיע לעונת נדרים והמיר — ספק אם עושה תמורה.",
+     "en": "The Rambam: a minor who reached the age of vows and substituted — it is doubtful whether it is a temurah."
+    },
+    {
+     "who": {
+      "he": "טור",
+      "en": "Tur"
+     },
+     "ref": "Tur, Yoreh De'ah 233",
+     "quote": "אם יודעין לשם מי נדרו ונשבעו נדריהם נדר ושבועתם שבועה",
+     "he": "הטור: קטן בן י״ב ויום אחד שיודע לשם מי נדר — נדרו נדר, אך אינו לוקה עד שיגדיל.",
+     "en": "The Tur: a boy of twelve and a day who knows in whose name he vowed — his vow is a vow, but he is not lashed until he is grown."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 233:1",
+     "quote": "אם יודעים לשם מי נדרו ונשבעו נדריהם נדר ושבועתם שבועה",
+     "he": "השולחן ערוך: קטן בן י״ב ויום אחד שיודע לשם מי נדר — נדרו נדר ושבועתו שבועה.",
+     "en": "Shulchan Arukh: a boy of twelve and a day who knows in whose name he vowed — his vow is a vow and his oath an oath."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:2:4",
+     "quote": "לרבות מופלא סמוך לאיש דהקדשו הקדש",
+     "he": "התורה תמימה: ״כי יפליא״ לרבות מופלא סמוך לאיש שהקדשו הקדש.",
+     "en": "Torah Temimah: “ki yafli” includes a mufla close to adulthood, whose consecration is valid."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 2b:3",
+     "quote": "ובאמת ממירה אף שאינה סומכת",
+     "he": "הרש״ש: בגוי אין ללמוד מסמיכה, שהרי אשה ממירה אף שאינה סומכת.",
+     "en": "Rashash: for the gentile one cannot learn from semikhah, for a woman substitutes though she does not lean."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on the Sefer Hamitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Negative Commandments 219:12",
+     "quote": "הרי להדיא דהתפסת תמורה קרי לה עונש",
+     "he": "המבאר על ספר המצוות לרס״ג: מסוגיית הגמרא ברור שהגמרא קוראת להתפסת תמורה ״עונש״.",
+     "en": "The commentator on the Rasag’s Sefer Hamitzvot: from this sugya it is explicit that the Gemara calls making temurah take effect a “punishment.”"
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    9,
+    12
+   ],
+   "he": {
+    "title": "קדשי גוים, ו״בתר מקדיש או בתר מתכפר״",
+    "gemara": "ברייתא: קדשי גוים לא נהנין ולא מועלין, אין חייבין עליהם משום פיגול נותר וטמא, אין עושין תמורה ואין מביאין נסכים; ר׳ יוסי רואה להחמיר בכולן, ובקדשי בדק הבית מועלין. ממנה אפשר לפשוט שאין גוי עושה תמורה, אך רמי בר חמא שואל על גוי שהקדיש ומתכפר ישראל — האם הולכים אחר המקדיש או אחר המתכפר. לפי ר׳ אבהו בשם ר׳ יוחנן, המתכפר עושה תמורה.",
+    "halakha": "הרמב״ם: קדשי נכרים אינם עושים תמורה מן התורה, ומדברי סופרים הנכרי שהמיר — תמורה; הקדיש נכרי בהמה שיתכפר בה ישראל והמיר — ספק תמורה (הלכות תמורה א׳:ו׳). המתכפר הוא שעושה תמורה, לא המקדיש (שם א׳:ד׳)."
+   },
+   "en": {
+    "title": "A gentile’s offerings, and “follow the consecrator or the one atoning”",
+    "gemara": "A baraita: a gentile’s sacred things are not enjoyed and one is not liable for me’ilah, one is not liable for piggul, notar or tamei, they do not make temurah, and one does not bring libations for them; Rabbi Yosei sees stringency in all of them, and for bedek ha-bayit me’ilah applies. This could settle that a gentile does not make temurah, but Rami bar Chama asks about a gentile who consecrated for an Israelite’s atonement — do we follow the consecrator or the one atoning? Per Rabbi Abahu in the name of Rabbi Yochanan, the one atoning makes temurah.",
+    "halakha": "The Rambam: a gentile’s sacred things do not make temurah by Torah law, but by rabbinic law a gentile who substituted makes a temurah; if a gentile consecrated an animal for an Israelite’s atonement and substituted, it is a doubtful temurah (Substitution 1:6). It is the one atoning who makes temurah, not the consecrator (ibid. 1:4)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:9:1",
+     "quote": "משום דלא אסור בהנאה אלא מדרבנן",
+     "he": "רש״י: ״לא נהנין ולא מועלין״ — כי אין איסור הנאה בהם אלא מדרבנן.",
+     "en": "Rashi: “not enjoyed and no me’ilah” — since the prohibition of benefit in them is only rabbinic."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:9:3",
+     "quote": "אבל בהדי קרבנו מביאין כדאמרינן במסכת שקלים",
+     "he": "רש״י: ״אין מביאין נסכים\" — בפני עצמן; עם קרבנו מביאים, כדאמרו בשקלים.",
+     "en": "Rashi: “no libations” means by themselves; with his offering they are brought, as stated in Shekalim."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:10:1",
+     "quote": "חוץ מן הנסכים דודאי אין מביאין",
+     "he": "רש״י: ר׳ יוסי רואה להחמיר בכולן, חוץ מן הנסכים שודאי אין מביאים.",
+     "en": "Rashi: Rabbi Yosei is stringent in all of them except libations, which are certainly not brought."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:11:3",
+     "quote": "שהפרישו עובד כוכבים לצורך ישראל שיתכפר בו ישראל",
+     "he": "רש״י: ״מתכפר ישראל״ — שהפרישו עובד כוכבים לצורך ישראל שיתכפר בו.",
+     "en": "Rashi: “an Israelite atoning” — one that a gentile set aside for the sake of an Israelite to atone with it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:12:3",
+     "quote": "דבתר המתכפר אזלינן",
+     "he": "רש״י: ר׳ יוחנן — ״מתכפר עושה תמורה״, שהולכים אחר המתכפר.",
+     "en": "Rashi: Rabbi Yochanan — “the one atoning makes temurah”: we follow the one atoning."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 2b:12:2",
+     "quote": "אבל מימר אינו מוסיף חומש",
+     "he": "רש״י: המקדיש מוסיף חומש כשפודה, אבל הממיר אינו מוסיף חומש.",
+     "en": "Rashi: the consecrator adds a fifth when redeeming, but one who substitutes does not add a fifth."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 2b:8",
+     "quote": "הקדיש עובד כוכבים להתכפר ישראל לפטור חובתו של ישראל",
+     "he": "רבינו גרשום: רמי בר חמא שואל על גוי שהקדיש להתכפר ישראל, לפטור חובתו של ישראל.",
+     "en": "Rabbeinu Gershom: Rami bar Chama asks about a gentile who consecrated for an Israelite’s atonement, to discharge the Israelite’s obligation."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 2b:10",
+     "quote": "ומתכפר עושה תמורה. אלמא בתר מתכפר אזלינן",
+     "he": "רבינו גרשום: ״מתכפר עושה תמורה״ — מכאן שהולכים אחר המתכפר.",
+     "en": "Rabbeinu Gershom: “the one atoning makes temurah” — so we follow the one atoning."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 2b:9:1",
+     "quote": "אבל ודאי קרבנו טעון נסכים",
+     "he": "התוספות מביאים את רש״י: קרבנו של גוי טעון נסכים משל ציבור, ואין מביאים נסכים בפני עצמם.",
+     "en": "Tosafot cite Rashi: a gentile’s offering does require libations, from the community, but libations are not brought by themselves."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 2b:10:2",
+     "quote": "וא\"ת ודילמא לרבי יוסי קבעי דאמר בכולן להחמיר",
+     "he": "התוספות שואלים: אולי רמי בר חמא שאל לפי ר׳ יוסי?",
+     "en": "Tosafot ask: perhaps Rami bar Chama asked according to Rabbi Yosei, who is stringent in all?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Sotah 23a:7:1",
+     "quote": "מתכפר עושה תמורה והכא היא מתכפרת במנחה זו",
+     "he": "התוספות בסוטה: שם נאמר ״מתכפר עושה תמורה״, ודנים בדין המתכפר במנחה.",
+     "en": "Tosafot on Sotah cite “the one atoning makes temurah” and discuss the one atoning with a minchah."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:6",
+     "quote": "אֵין קָדְשֵׁי נָכְרִים עוֹשִׂין תְּמוּרָה מִן הַתּוֹרָה אֲבָל מִדִּבְרֵי סוֹפְרִים שֶׁהַנָּכְרִי שֶׁהֵמִיר הֲרֵי זוֹ תְּמוּרָה",
+     "he": "הרמב״ם: אין קדשי נכרים עושין תמורה מן התורה, אבל מדברי סופרים הנכרי שהמיר — תמורה.",
+     "en": "The Rambam: a gentile’s sacred things do not make temurah by Torah law, but by rabbinic law a gentile who substituted makes a temurah."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:4",
+     "quote": "הַמִּתְכַּפֵּר הוּא שֶׁעוֹשֶׂה תְּמוּרָה אֲבָל לֹא הַמַּקְדִּישׁ",
+     "he": "הרמב״ם: המתכפר הוא שעושה תמורה, לא המקדיש.",
+     "en": "The Rambam: it is the one atoning who makes temurah, not the one who consecrated."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Trespass 5:15",
+     "quote": "אִם קָדְשֵׁי מִזְבֵּחַ הֵן אֵין בָּהֶן מְעִילָה מִן הַתּוֹרָה",
+     "he": "הרמב״ם: אם קדשי מזבח הם — אין בהם מעילה מן התורה.",
+     "en": "The Rambam: if they are altar-sacred things, there is no me’ilah in them by Torah law."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrifices Rendered Unfit 18:24",
+     "quote": "קָדְשֵׁי עַכּוּ\"ם אֵין חַיָּבִין עֲלֵיהֶם מִשּׁוּם פִּגּוּל וְנוֹתָר וְטָמֵא",
+     "he": "הרמב״ם: אין חייבין על קדשי עכו״ם משום פיגול, נותר וטמא.",
+     "en": "The Rambam: one is not liable for a gentile’s sacred things for piggul, notar or tamei."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 7:2",
+     "quote": "אֶחָד הַמַּקְדִּישׁ עַצְמוֹ אוֹ אִשְׁתּוֹ אוֹ הַיּוֹרֵשׁ מוֹסִיפִים חֹמֶשׁ",
+     "he": "הרמב״ם: המקדיש עצמו, אשתו או היורש מוסיפים חומש.",
+     "en": "The Rambam: the consecrator himself, his wife or his heir add a fifth."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Substitution 1:6:4",
+     "quote": "איכא למימר התם מדאורייתא אבל מדברי סופרים נכרי ממיר",
+     "he": "הכסף משנה: דברי הגמרא בתחילת תמורה מדאורייתא, אבל מדברי סופרים נכרי ממיר.",
+     "en": "Kessef Mishneh: what the Gemara says at the start of Temurah is by Torah law, but by rabbinic law a gentile substitutes."
+    },
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Substitution 1:6:3",
+     "quote": "משמע דמפרש כהראב\"ד דהבעיא הוי בקרבן עכו\"ם",
+     "he": "הר המוריה: מלשון רש״י משמע שמפרש כהראב״ד שהבעיה בקרבן עכו״ם.",
+     "en": "Har HaMoriyah: from Rashi’s wording he seems to explain, like the Raavad, that the question concerns a gentile’s offering."
+    },
+    {
+     "who": {
+      "he": "בן אריה",
+      "en": "Ben Aryeh"
+     },
+     "ref": "Ben Aryeh on Mishneh Torah, Substitution 1:6:1",
+     "quote": "וקרוב יותר לומר דהרמב\"ם פסק כר' יוסי",
+     "he": "בן אריה: קרוב יותר שהרמב״ם פסק כר׳ יוסי, ו״להחמיר״ שלו מדרבנן.",
+     "en": "Ben Aryeh: it is closer that the Rambam ruled like Rabbi Yosei, and his “to be stringent” is rabbinic."
+    },
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sacrifices Rendered Unfit 18:24:1",
+     "quote": "פלוגתא דר\"ש ור' יוסי ופסק כר\"ש וצריך טעם למה",
+     "he": "הכסף משנה: הרמב״ם פסק כר״ש ולא כר׳ יוסי, ומבקש את הטעם, ומציע שזהו מתוך בעיית רמי בר חמא.",
+     "en": "Kessef Mishneh: the Rambam ruled like Rabbi Shimon rather than Rabbi Yosei, and he seeks the reason, suggesting it is from Rami bar Chama’s question."
+    },
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Zevachim 4:5:3",
+     "quote": "בריש תמורה איתא בכל הספרים בההיא ברייתא דברי ר\"ש",
+     "he": "מלאכת שלמה: בתחילת תמורה בכל הספרים כתוב בברייתא ״דברי ר״ש״.",
+     "en": "Melekhet Shelomoh: at the start of Temurah all books have “the words of Rabbi Shimon” in that baraita."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 2b:4",
+     "quote": "חוץ מן הנסכים דודאי אין מביאין",
+     "he": "הרש״ש מעיר על רש״י ״חוץ מן הנסכים״ ומציע שאפשר לפרש כרבי יהודה הנשיא במנחות.",
+     "en": "Rashash comments on Rashi’s “except libations” and suggests reading it like the baraita in Menachot."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 2b:5",
+     "quote": "אבל מימר אינו מוסיף חומש",
+     "he": "הרש״ש מצטט את רש״י ומעיר שביומא ובזבחים מפרש שהדין בא לאפוקי המתכפר.",
+     "en": "Rashash cites Rashi’s “but a substitution adds no fifth,” and notes that in Yoma and Zevachim the point is to exclude the one atoning."
+    }
+   ]
+  }
+ ]
+}
