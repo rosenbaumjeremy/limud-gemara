@@ -1,0 +1,17 @@
+/* "Connect to Claude": the Daily Learning MCP connector (same block on every Daily Learning site). */
+.mcpbtn{cursor:pointer}
+.mcpbtn.mcpown{text-decoration:none;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid #b8924a;border-radius:999px;color:inherit;font-weight:600;font-size:14px;white-space:nowrap}
+.mcpbtn.mcpown:hover,.mcpbtn.mcpown:focus-visible{background:#b8924a;color:#1e1406;outline:none}
+.mcpbtn .mcps{display:none}
+.mcpbtn .mcpi{width:16px;height:16px;flex:none;margin-inline-end:6px;vertical-align:-3px}
+@media(max-width:560px){.mcpbtn .mcpl{display:none}.mcpbtn .mcps{display:inline}}
+dialog.mcpdlg{width:min(520px,calc(100vw - 32px));border:0;border-top:4px solid #b8924a;border-radius:14px;padding:20px 22px;background:#faf9f6;color:#1e1c1a;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 20px 60px rgba(0,0,0,.3);text-align:start}
+dialog.mcpdlg::backdrop{background:rgba(15,20,30,.45)}
+dialog.mcpdlg h2{margin:0 0 8px;font:700 21px/1.25 "Frank Ruhl Libre",Georgia,serif;color:#16305c}
+dialog.mcpdlg p{margin:.4em 0;font-size:15.5px}
+dialog.mcpdlg .mcprow{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+dialog.mcpdlg input{flex:1 1 260px;min-height:44px;padding:8px 10px;border:1px solid #d8d2c6;border-radius:10px;background:#fff;color:#1e1c1a;font:14.5px ui-monospace,Consolas,monospace}
+dialog.mcpdlg .mcpgo{min-height:44px;padding:0 18px;border:0;border-radius:10px;background:#16305c;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+dialog.mcpdlg .mcpnote{color:#6c6862;font-size:13.5px}
+dialog.mcpdlg .mcpx{position:absolute;top:8px;inset-inline-end:8px;width:44px;height:44px;border:0;background:none;color:#6c6862;font-size:26px;cursor:pointer;line-height:1}
+dialog.mcpdlg button:focus-visible,dialog.mcpdlg input:focus-visible{outline:3px solid #b8924a;outline-offset:2px}

@@ -243,6 +243,13 @@ function modeOf(mode, core0, enHtml) {
   if (/^GEMARA:/.test(en0) || /^גמ[׳']/.test(core0)) mode = "gemara";
   return mode;
 }
+// What an amud starts with when nothing before it says. Every masechet opens with its Mishnah,
+// and in many of them (Berakhot, Eruvin, Yevamot...) Sefaria has no heading מתני׳ there. Tamid's
+// Mishnah opens on 25b, which Sefaria doesn't serve as a whole page, and runs on to 26a.
+function startMode(ref) {
+  const p = parseRef(ref), m = masechet(p.m);
+  return ref === "Tamid 26a" || m && m.first === `${p.daf}${p.amud}` ? "mishnah" : "gemara";
+}
 function settle(segs, startPrev) {
   // a line that opens by answering the question the line before left open is an answer
   segs.forEach((s, i) => {
@@ -352,7 +359,7 @@ async function amudEnd(ref) {
     getJSON(`${API}/v3/texts/Steinsaltz_on_${u}`).catch(() => null)]);
   const st0 = st && (st.versions || []).find(v => v.language === "he");
   const he = base.versions.find(v => v.language === "he"), en = base.versions.find(v => v.language === "en");
-  let mode = "gemara";
+  let mode = startMode(ref);
   const segs = he.text.map((h, i) => {
     const txt = plain(h), core0 = txt.replace(NIKUD, "");
     mode = modeOf(mode, core0, en && en.text[i] || "");
@@ -507,7 +514,7 @@ async function loadAmud(ref) {
   if (!he || !Array.isArray(he.text) || !he.text.length) throw new Error("no text");
   const st0 = ver(st, "he"), ra0 = ver(ra, "he"), to0 = ver(to, "he");
   const list = x => Array.isArray(x) ? x.flat(Infinity).filter(Boolean) : x ? [x] : [];
-  let mode = end ? end.mode : "gemara";
+  let mode = end ? end.mode : startMode(ref);
   const segs = he.text.map((h, i) => {
     const txt = plain(h), core0 = txt.replace(NIKUD, "");
     const enHtml = en && en.text[i] || "";
