@@ -620,7 +620,7 @@ async function amudView(ref) {
   const sum = await getJSON(summaryUrl(ref)).catch(() => null);
   MUSAGIM = ((sum && sum.musagim) || []).filter(m => m.amud === parseRef(ref).amud);
 
-  const head = el("div", { class: "reader-head" }, el("h2", {}, refName(ref)), fullButton());
+  const head = el("div", { class: "reader-head" }, el("h2", {}, refName(ref)), ravButton(ref), fullButton());
   const views = el("div", { class: "reader-views" },
     el("div", { class: "seg-switch view-switch" }, [["lines", t("viewLines")], ["page", t("viewPage")]].map(([v, label]) =>
       el("button", { type: "button", class: S.view === v ? "on" : "", onclick: () => { S.view = v; saveSettings(); amudView(ref); } }, label))),
@@ -671,16 +671,19 @@ async function amudView(ref) {
 
 // צורת הדף: the amud laid out like the Vilna page (daf-layout.js). Every line of the
 // Gemara opens its explanation.
-function dafView(amud, ref) {
+// `opt` (used by rav.js): pick(seg) is called on a tap instead of opening the explanation; plain
+// leaves the colors out. Each page view also gives words(i): where line i is on the page.
+function dafView(amud, ref, opt = {}) {
+  const tap = opt.pick || lineSheet;
   const page = el("div", { class: "daf-page" });
   const wrap = el("div", { class: "daf-wrap" }, page,
     el("p", { class: "daf-note" }, t("pageNote")));
 
   function nodes() {
     const main = el("span", {}, amud.segs.map(seg => [
-      markMusagim(el("span", { class: "dseg k-" + seg.kind + perekClass(seg), "data-i": seg.i, onclick: () => lineSheet(seg) },
-        S.structure ? el("span", { class: "dot", title: KINDS[seg.kind][S.lang] }) : null,
-        coloredLine(seg)), seg.i), " "]));
+      markMusagim(el("span", { class: "dseg k-" + seg.kind + perekClass(seg), "data-i": seg.i, onclick: () => tap(seg) },
+        S.structure && !opt.plain ? el("span", { class: "dot", title: KINDS[seg.kind][S.lang] }) : null,
+        opt.plain ? gemaraLine(seg.txt) : coloredLine(seg)), seg.i), " "]));
     const comments = key => el("span", {}, amud.segs.flatMap(seg => seg[key].map((c, k) => {
       const p = plain(c), cut = p.search(/\s[–-]\s/);
       return [el("span", { class: "cm", "data-c": `${key}-${seg.i}-${k}` }, cut > 0 ? [el("b", {}, p.slice(0, cut)), p.slice(cut)] : p), " "];
@@ -711,7 +714,8 @@ function dafView(amud, ref) {
     if (!page.isConnected) return window.removeEventListener("resize", again);
     clearTimeout(timer); timer = setTimeout(draw, 200);
   });
-  return { el: wrap, draw };
+  const words = i => [...page.querySelectorAll(`.dseg[data-i="${i}"]`)].map(w => ({ w }));
+  return { el: wrap, draw, words };
 }
 
 // ---- the printed page from TorahApp's Daf Layout API (https://torahlm.org/daf/api) ----
@@ -750,7 +754,7 @@ async function torahLayout(ref) {
   } catch (err) { return null; }
 }
 const letterCount = s => (s.match(/[א-ת]/g) || []).length;
-function torahView(amud, ref, { page, chapters }) {
+function torahView(amud, ref, { page, chapters }, opt = {}) {
   const box = el("div", { class: "tl-daf", dir: "ltr" });
   const wrap = el("div", { class: "tl-wrap" }, box, el("p", { class: "daf-note" }, t("torahNote")));
   const { daf, amud: side } = parseRef(ref), book = page.pageId.split("/")[0];
@@ -789,7 +793,7 @@ function torahView(amud, ref, { page, chapters }) {
         return null;
       });
       kinds.forEach((k, i) => { if (!k && !letterCount(words[i])) kinds[i] = kinds[i - 1] || null; });   // a dash goes with the word before
-      if (S.colorText) for (const run of p.querySelectorAll("[data-r]")) {
+      if (S.colorText && !opt.plain) for (const run of p.querySelectorAll("[data-r]")) {
         let group = null, kind = null, spaces = [];
         for (const n of [...run.childNodes]) {
           if (n.nodeType === 3 && !n.textContent.trim()) { spaces.push(n); continue; }
@@ -805,7 +809,7 @@ function torahView(amud, ref, { page, chapters }) {
     box.classList.toggle("square", !S.rashiScript);
     const done = mountDaf(box, page, { select: true, chapters, onSelect: sel => {
       const seg = sel && !sel.comment && sel.passage && segOf(sel.passage.book, sel.passage.ref);
-      if (seg) lineSheet(seg);
+      if (seg) (opt.pick || lineSheet)(seg);
     } });
     const first = box.querySelector(".daf-frame p");
     if (!first) throw new Error("a newer page format");
@@ -862,7 +866,8 @@ function torahView(amud, ref, { page, chapters }) {
       draw();
     } }, label));
   const tools = el("div", { class: "line-opts" }, el("span", { class: "line-opts-label" }, `${t("rashi")} · ${t("tosafot")}`), el("div", { class: "seg-switch" }, btns));
-  return { el: wrap, draw, tools };
+  const words = i => spots.filter(x => x.seg.i === i).map(x => ({ w: x.w, at: x.at, kind: kindAt(x.seg, x.at) }));
+  return { el: wrap, draw, tools, words };
 }
 
 // The page exactly as printed: data/vilna/<Masechet>-<amud>.json, written from Sefaria's scan of
@@ -871,7 +876,7 @@ function torahView(amud, ref, { page, chapters }) {
 // placed there and their words spread to the line's printed width.
 const vilnaUrl = ref => { const p = parseRef(ref); return `data/vilna/${p.m.replace(/ /g, "_")}-${p.daf}${p.amud}.json`; };
 
-function vilnaView(amud, ref, data) {
+function vilnaView(amud, ref, data, opt = {}) {
   const page = el("div", { class: "vl-page", style: `width:${data.w}px;height:${data.h}px;--fg:${data.font.g}px;--fc:${data.font.c}px;--fh:${data.font.h || data.font.g}px` });
   const box = el("div", { class: "vl-box" }, page);
   const wrap = el("div", { class: "daf-wrap vl-wrap" }, box, el("p", { class: "daf-note" }, t("vilnaNote")));
@@ -902,7 +907,7 @@ function vilnaView(amud, ref, data) {
       if (l.k === "g") {
         const seg = id == null ? null : amud.segs[id];
         if (!seg) return el("span", { class: "vw" }, w);        // the catchword
-        const span = el("span", { class: "vw dseg k-" + kindOf(seg), onclick: () => lineSheet(seg) }, w);
+        const span = el("span", { class: "vw dseg k-" + kindOf(seg), onclick: () => (opt.pick || lineSheet)(seg) }, w);
         add("g" + id, span);
         span.addEventListener("mouseenter", () => light(["g" + id], true));
         span.addEventListener("mouseleave", () => light(["g" + id], false));
@@ -960,7 +965,7 @@ function vilnaView(amud, ref, data) {
     box.style.height = data.h * k + "px";
   }
   window.addEventListener("resize", scale);
-  return { el: wrap, draw: () => { scale(); fit(); } };
+  return { el: wrap, draw: () => { scale(); fit(); }, words: i => (groups.get("g" + i) || []).map(w => ({ w })) };
 }
 
 // Scroll to a line of the Gemara (line view or page view) and flash it.
@@ -1461,8 +1466,11 @@ function route() {
   closeSheet();
   chrome();
   const [name, arg] = location.hash.slice(1).split("/");
+  ravLeave();
+  document.body.classList.toggle("rav-on", name === "rav" && !!arg);
   if (name !== "daf") { shownRef = null; if (isFull()) setFull(false); }
   if (name === "daf" && arg) return amudView(fromRoute(decodeURIComponent(arg)));
+  if (name === "rav" && arg) return ravView(fromRoute(decodeURIComponent(arg)));
   if (name === "shas") return shasView(arg && decodeURIComponent(arg).replace(/_/g, " "));
   if (name === "sum" && arg) return sumView(decodeURIComponent(arg).replace(/_/g, " "));
   return homeView();

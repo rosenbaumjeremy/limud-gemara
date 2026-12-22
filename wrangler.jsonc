@@ -1,9 +1,29 @@
 {
   // Cloudflare Workers project (Workers Builds): pushing to main deploys.
-  // Static site with no server-side logic - site/ is the finished output.
+  // Static site - site/ is the finished output. The live site has no server-side logic; without it
+  // the "Say it to the Rav" button doesn't show.
   "name": "limud-gemara",
   "compatibility_date": "2026-10-15",
   "assets": {
     "directory": "./site"
+  },
+  "env": {
+    // The draft with the Rav: its own Worker, with its own address, beside the live site.
+    //   npx wrangler deploy --env draft
+    //   npx wrangler secret put ANTHROPIC_API_KEY --env draft
+    //   npx wrangler secret put RAV_CODE --env draft
+    "draft": {
+      "name": "limud-gemara-draft",
+      "main": "worker/index.js",
+      "assets": { "directory": "./site", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+      "vars": {
+        // claude-haiku-5-5 (cheapest) or claude-sonnet-5-6
+        "RAV_MODEL": "claude-haiku-5-5",
+        // masechtot the Rav doesn't teach, by their English names; the site itself still shows them
+        "RAV_CLOSED": "Yevamot, Ketubot, Sotah, Niddah"
+      },
+      // at most 20 answers a minute from one address
+      "ratelimits": [{ "name": "RAV_LIMIT", "namespace_id": "6131", "simple": { "limit": 20, "period": 60 } }]
+    }
   }
 }

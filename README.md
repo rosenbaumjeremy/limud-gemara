@@ -62,7 +62,36 @@ A study companion for the daily daf. It is a static site
 - **Continue.** A margin on the right of the home page holds the daf yomi and the last 10 amudim opened (kept in `localStorage`, on that device only).
 - **Offline.** `sw.js` saves the site, every amud opened, and the next two days' dafim.
 
+- **Say it to the Rav** (`#rav/<amud>`, draft). For children reviewing: the daf (the same page view) is on one
+  side and the Rav on the other. A line is pulled out of the daf, the child explains it aloud or by typing, and the
+  Rav (Claude) says what was right and asks about what is missing. An amud is cut into pieces and a long line into
+  parts automatically (`ravPieces`, `ravParts`). A line gets its question/answer color on the daf only once it was
+  explained. The button shows only where the server below is set up, so the live site is unchanged without it.
+
+## The Rav's server (draft)
+
+`worker/index.js` answers `/api/rav`; `worker/rules.js` is how he judges and speaks. The page sends only the place on the
+daf and the child's words; the server reads the text, explanation and Rashi (Rashbam from Bava Batra 29a) from Sefaria
+itself. It needs the family code, takes 20 requests a minute from one address, and stores and logs nothing the child says.
+
+It runs as its own Worker, `limud-gemara-draft`, beside the live site. From a computer with Node:
+
+```sh
+git clone -b rav-draft https://github.com/rosenbaumjeremy/limud-gemara && cd limud-gemara
+npx wrangler deploy --env draft
+npx wrangler secret put ANTHROPIC_API_KEY --env draft   # from platform.claude.com; set a monthly spend limit there
+npx wrangler secret put RAV_CODE --env draft            # the family or class code
+```
+
+In `wrangler.jsonc`, `RAV_MODEL` is the model (Haiku 5.5, or `claude-sonnet-5-6`) and `RAV_CLOSED` the masechtot he doesn't teach.
+To try it locally, put the two secrets in `.dev.vars` (never committed) and run `npx wrangler dev --env draft`.
+
+Before opening it beyond the family: Anthropic's guidelines for organizations serving minors (saying it is an AI, privacy law,
+moderation, monitoring), and the non-commercial license of the Davidson/Steinsaltz text and of TorahApp's page.
+
 ## Files
+
+- `site/rav.js`, `site/rav.css`: the Rav's page
 
 - `site/app.js`: the whole app (views, Sefaria loading, classifier, summaries and musagim, progress)
 - `site/data/masechtot.json`: Bavli tractates and their first and last amud, built by `scripts/build_masechtot.py`
