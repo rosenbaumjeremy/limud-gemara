@@ -101,6 +101,8 @@ const T = {
     viewLines: "שורה אחר שורה", viewPage: "צורת הדף", printed: "הדף המודפס",
     pageNote: "הגמרא באמצע, רש״י לצד הכריכה ותוספות בצד החיצון, כמו בדפוס וילנא. הסידור מחושב מהטקסט, ולכן השורות אינן זהות לדף המודפס. לחיצה על שורה פותחת את ההסבר שלה.",
     vilnaNote: "הדף כמו בדפוס וילנא: כל שורה במקומה ובמילים שבדף המודפס (לפי הסריקה; ייתכנו מעט שורות שזזה בהן מילה). הטקסט מספריא. לחיצה על מילה בגמרא פותחת את ההסבר; מעבר על רש״י או תוספות מאיר את כל הדיבור.",
+    torahNote: "הדף כמו בדפוס וילנא, שורה אחר שורה, מתוך פריסת הדף של TorahApp. לחיצה על הגמרא פותחת את ההסבר ומסמנת את רש״י ותוספות שעליה; לחיצה על פירוש מסמנת אותו ואת הגמרא שלו.",
+    squareLetters: "אותיות מרובעות", rashiLetters: "כתב רש״י",
     scanFail: "לא הצלחנו לטעון את סריקת הדף.",
     scanCredit: "דפוס וילנא של האלמנה והאחים ראם (1880–1886) · סריקה: הספרייה הלאומית, דרך ספריא · לחיצה מגדילה",
   },
@@ -134,6 +136,8 @@ const T = {
     viewLines: "Line by line", viewPage: "Page view", printed: "Printed page",
     pageNote: "Gemara in the middle, Rashi toward the binding and Tosafot on the outer side, as in the Vilna Shas. The layout is computed from the text, so its lines don't match the printed page. Tap a line for its explanation.",
     vilnaNote: "The page as the Vilna Shas prints it: every line in its place, with the words of the printed line (read from the scan; a few lines may have a word moved). The text is Sefaria's. Tap a Gemara word for its explanation; Rashi and Tosafot light up a whole comment.",
+    torahNote: "The page as the Vilna Shas prints it, line for line, from TorahApp's daf layout. Tap the Gemara for its explanation and to mark the Rashi and Tosafot on it; tap a comment to mark it and its Gemara.",
+    squareLetters: "Square letters", rashiLetters: "Rashi script",
     scanFail: "Couldn't load the page scan.",
     scanCredit: "Romm Vilna edition (1880–1886) · scan: National Library of Israel, via Sefaria · tap to zoom",
   },
@@ -149,7 +153,7 @@ const KINDS = {
 };
 
 // the starting settings; each tool can be switched on or off in the settings (⚙)
-const DEFAULTS = { v: 3, lang: "he", view: "lines", explain: "tap", rashi: false, tosafot: false, structure: true, colorText: true, nikud: true };
+const DEFAULTS = { v: 3, lang: "he", view: "lines", explain: "tap", rashi: false, tosafot: false, structure: true, colorText: true, nikud: true, rashiScript: false };
 const SAVED = store.get("settings", {});
 delete SAVED.level;   // the levels are gone; what a student set by hand stays
 delete SAVED.meforshim;   // the daf's summary is always shown when there is one
@@ -614,10 +618,21 @@ async function amudView(ref) {
     el("button", { type: "button", class: "btn ghost", onclick: () => scanSheet(ref) }, t("printed")));
 
   if (S.view === "page") {
+    const here = location.hash, moved = () => location.hash !== here || S.view !== "page";
+    const show = page => {
+      setView(el("section", { class: "reader" + (S.colorText ? " colortext" : "") }, head, views, page.tools || null, readerMain(ref, [colorKey(), page.el]), navButtons(ref)));
+      return page.draw();
+    };
+    const layout = await torahLayout(ref);
+    if (moved()) return;
+    if (layout) {
+      try { await show(torahView(amud, ref, layout)); return; }
+      catch (err) { console.warn("daf layout", err); if (moved()) return; }
+    }
+    // no layout (offline, or the page isn't published): the page made from the scan, or the computed one
     const vilna = await getJSON(vilnaUrl(ref)).catch(() => null);
-    const page = vilna ? vilnaView(amud, ref, vilna) : dafView(amud, ref);
-    setView(el("section", { class: "reader" + (S.colorText ? " colortext" : "") }, head, views, readerMain(ref, [colorKey(), page.el]), navButtons(ref)));
-    page.draw();
+    if (moved()) return;
+    show(vilna ? vilnaView(amud, ref, vilna) : dafView(amud, ref));
     return;
   }
   const lineBody = () => {
@@ -688,6 +703,105 @@ function dafView(amud, ref) {
     clearTimeout(timer); timer = setTimeout(draw, 200);
   });
   return { el: wrap, draw };
+}
+
+// ---- the printed page from TorahApp's Daf Layout API (https://torahlm.org/daf/api) ----
+// Their script draws the page; this colors the Gemara's words by what they do and opens the
+// explanation on a tap. Their terms: fetch a page when it is shown, never save it (so not
+// getJSON's cache, not sw.js, and no copy in this repo) and keep the credit line at the page's
+// foot, which mountDaf draws. The Gemara's text there is CC-BY-NC.
+const TORAHAPP = "https://daf.torahapp.org";
+let dafScript = null;
+function loadDafScript() {
+  return dafScript ||= new Promise((resolve, reject) => {
+    const css = el("link", { rel: "stylesheet", href: TORAHAPP + "/html/daf.css" }), js = el("script", { src: TORAHAPP + "/html/daf.js" });
+    const fail = () => { css.remove(); js.remove(); dafScript = null; reject(new Error("daf.js")); };
+    const ready = Promise.all([css, js].map(x => new Promise(ok => { x.addEventListener("load", ok); x.addEventListener("error", fail); })));
+    ready.then(() => typeof mountDaf === "function" ? resolve() : fail());
+    setTimeout(fail, 10000);     // does nothing once it has loaded
+    document.head.append(css, js);
+  });
+}
+async function torahLayout(ref) {
+  if (!navigator.onLine) return null;
+  const p = parseRef(ref), get = url => {
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 8000);
+    return fetch(url, { signal: stop.signal }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).finally(() => clearTimeout(timer));
+  };
+  try {
+    const [page, chapters] = await Promise.all([
+      get(`https://torahlm.org/json/daf/${p.m.toLowerCase().replace(/ /g, "_")}/${p.daf}${p.amud}`),
+      get(TORAHAPP + "/data/chapters.json").catch(() => null), loadDafScript()]);
+    return page.data && page.data.blocks ? { page: page.data, chapters } : null;
+  } catch (err) { return null; }
+}
+const letterCount = s => (s.match(/[א-ת]/g) || []).length;
+function torahView(amud, ref, { page, chapters }) {
+  const box = el("div", { class: "tl-daf", dir: "ltr" });
+  const wrap = el("div", { class: "tl-wrap" }, box, el("p", { class: "daf-note" }, t("torahNote")));
+  const { daf, amud: side } = parseRef(ref), book = page.pageId.split("/")[0];
+  // "2b:3" -> the third line of this amud
+  const segOf = (b, r) => { const m = String(r).match(/^(\d+[ab]):(\d+)/); return b === book && m && m[1] === `${daf}${side}` ? amud.segs[m[2] - 1] : null; };
+  const ends = new Map();        // a line's parts as [the letter it ends at, kind]
+  const kindAt = (seg, n) => {
+    if (!ends.has(seg)) { let at = 0; ends.set(seg, partsOf(seg).map(([txt, k]) => [at += letterCount(txt), k])); }
+    const hit = ends.get(seg).find(([end]) => n < end) || ends.get(seg).at(-1);
+    return hit && hit[1] || seg.kind;
+  };
+  // A printed line says which letters of which lines it holds (sourceRanges), so each word's
+  // kind is found by its middle letter. Words of one kind in a row are wrapped together.
+  function color() {
+    const lines = new Map(page.blocks.filter(b => b.blockId.startsWith("gemara"))
+      .map(b => [b.blockId, b.sections.flatMap(s => s.lines && s.lines.length ? s.lines.slice(0, s.lineCount) : [])]));
+    for (const p of box.querySelectorAll(".g[data-b] p[data-l]")) {
+      const line = (lines.get(p.closest("[data-b]").dataset.b) || [])[p.dataset.l];
+      if (!line || !line.sourceRanges) continue;
+      const words = line.text.split(" ");
+      for (const a of line.abbreviations || []) if (a.expansion && a.word < words.length) words[a.word] = a.expansion;
+      let at = 0;
+      const kinds = words.map(w => {
+        const n = letterCount(w); let mid = at + n / 2; at += n;
+        if (!n) return null;
+        for (const [b, r, from, to] of line.sourceRanges) {
+          if (mid < to - from) { const seg = segOf(b, r); return seg && !seg.hadran ? kindAt(seg, from + mid) : null; }
+          mid -= to - from;
+        }
+        return null;
+      });
+      kinds.forEach((k, i) => { if (!k && !letterCount(words[i])) kinds[i] = kinds[i - 1] || null; });   // a dash goes with the word before
+      for (const run of p.querySelectorAll("[data-r]")) {
+        let group = null, kind = null, spaces = [];
+        for (const n of [...run.childNodes]) {
+          if (n.nodeType === 3 && !n.textContent.trim()) { spaces.push(n); continue; }
+          const k = n.nodeType === 1 && n.dataset.w != null && n.dataset.q == null ? kinds[n.dataset.w] : null;
+          if (k && k === kind) group.append(...spaces, n);
+          else if (k) { group = el("span", { class: "tk k-" + k }); n.before(group); group.append(n); }
+          kind = k; spaces = [];
+        }
+      }
+    }
+  }
+  async function draw() {
+    box.classList.toggle("square", !S.rashiScript);
+    const done = mountDaf(box, page, { select: true, chapters, onSelect: sel => {
+      const seg = sel && !sel.comment && sel.passage && segOf(sel.passage.book, sel.passage.ref);
+      if (seg) lineSheet(seg);
+    } });
+    const first = box.querySelector(".daf-frame p");
+    if (!first) throw new Error("a newer page format");
+    // an old browser without style-src-attr drops the lines' places, and they would pile up
+    if (!first.style.width) throw new Error("no style attributes");
+    if (S.colorText) color();
+    await done;
+  }
+  const btns = [[false, t("squareLetters")], [true, t("rashiLetters")]].map(([v, label]) =>
+    el("button", { type: "button", class: S.rashiScript === v ? "on" : "", onclick: e => {
+      S.rashiScript = v; saveSettings();
+      btns.forEach(b => b.classList.toggle("on", b === e.currentTarget));
+      draw();
+    } }, label));
+  const tools = el("div", { class: "line-opts" }, el("span", { class: "line-opts-label" }, `${t("rashi")} · ${t("tosafot")}`), el("div", { class: "seg-switch" }, btns));
+  return { el: wrap, draw, tools };
 }
 
 // The page exactly as printed: data/vilna/<Masechet>-<amud>.json, written from Sefaria's scan of

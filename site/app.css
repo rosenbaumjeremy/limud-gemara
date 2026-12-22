@@ -495,6 +495,14 @@ mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card));
 .colortext .vl-page .vw.dseg { background: color-mix(in srgb, var(--k) 16%, color-mix(in srgb, var(--card) 95%, var(--muted))); }
 .colortext .vl-page .vw.dseg.k-plain { background: none; }
 
+/* צורת הדף from TorahApp's layout (torahView). daf.css draws the page itself, black on white
+   paper in dark mode too. The commentary is in square letters unless Rashi script is chosen. */
+.tl-wrap { padding: 8px 0; overflow-x: auto; }
+.tl-daf { min-width: 680px; }
+.tl-daf.square .daf-frame .c, .tl-daf.square .daf-notes .note p { font-family: TorahAppVilna; }
+.tl-daf .tk { background: color-mix(in srgb, var(--k) 17%, #fff); border-radius: 2px; }
+.tl-daf .tk.k-plain { background: none; }
+
 /* Powered by Sefaria badge */
 .poweredby { text-align: center; padding: 8px 16px 28px; }
 .poweredby a { display: inline-block; line-height: 0; border-radius: 9px; }

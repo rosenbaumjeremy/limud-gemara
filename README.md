@@ -9,7 +9,14 @@ A study companion for the daily daf. It is a static site
   can open any amud in the Bavli.
 - **Reader.** Each line of the vocalized Aramaic (William Davidson edition) has, under it, the
   Steinsaltz explanation (Hebrew) or the Davidson English, plus Rashi and Tosafot, all from Sefaria's API.
-- **צורת הדף (page view).** The reader's second view. For an amud that has
+- **צורת הדף (page view).** The reader's second view: the Vilna page line for line, from TorahApp's
+  [Daf Layout API](https://torahlm.org/daf/api) (`torahView` in `app.js`), drawn by their `daf.js`, with the
+  questions and answers colored and a tap opening the explanation. Rashi and Tosafot are in square
+  letters (the user's choice), with a switch to Rashi script. **Their terms:** fetch a page only when
+  it is shown, never save or copy it (so it isn't kept offline or in this repo), and keep the
+  TorahApp credit at the page's foot. Their Gemara text is CC-BY-NC: non-commercial only. Niddah
+  isn't there yet (2026-12-22).
+- **צורת הדף, fallback.** Offline, or when TorahApp has no page. For an amud that has
   `site/data/vilna/<Masechet>-<daf><amud>.json`, it is the Vilna page exactly as printed: every line
   of the Gemara, Rashi and Tosafot in its place on the page, with the words of the printed line, the
   running head, the catchword and Tosafot's big opening words, all in square letters (Frank Ruhl
