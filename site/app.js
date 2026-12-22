@@ -823,7 +823,6 @@ function torahView(amud, ref, { page, chapters }) {
     const comments = new Map();  // "rashi_on_temurah 2b:1:2" -> its pieces, line by line
     for (const p of box.querySelectorAll(".c p[data-refs]")) {
       const refs = p.dataset.refs.split(" ");
-      p.classList.add(refs[0].startsWith("rashi") ? "is-rashi" : refs[0].startsWith("tosafot") ? "is-tosafot" : "is-other");
       for (const x of p.querySelectorAll("[data-r]")) {
         const key = `${refs[x.dataset.r * 2]} ${refs[x.dataset.r * 2 + 1]}`;
         if (!comments.has(key)) comments.set(key, []);

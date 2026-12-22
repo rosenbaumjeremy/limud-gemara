@@ -299,8 +299,6 @@ details > summary { cursor: pointer; font-weight: 600; }
 .daf-page .dseg:hover { background: var(--accent-soft); }
 .daf-page .dseg .dot { width: 7px; height: 7px; vertical-align: middle; margin-inline-end: 3px; }
 .daf-page .cm b { font-weight: 700; }
-.dr-outer .cm b { color: var(--k-baraita); }
-.dr-inner .cm b { color: var(--gold); }
 .daf-note { color: var(--muted); font-size: 13px; text-align: center; margin: 12px 0 0; }
 .daf-fallback { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 16px; }
 .daf-fallback > div { font-family: var(--serif); text-align: justify; }
@@ -503,8 +501,8 @@ mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card));
 /* the paper stays white in dark mode, so the colors stay the light mode's too */
 .tl-daf { --k-mishnah: #b8924a; --k-baraita: #7a4fa0; --k-statement: #16305c; --k-question: #b23a3a; --k-answer: #2e7d4f; --gold: #b8924a; }
 .tl-daf .tk { background: color-mix(in srgb, var(--k) 22%, #fff); border-radius: 2px; }
-.tl-daf .is-rashi b { color: color-mix(in srgb, var(--gold) 80%, #000); }
-.tl-daf .is-tosafot b { color: var(--k-baraita); }
+/* the ד"ה of Rashi and Tosafot are bold only, never colored (the user's choice) */
+.tl-daf .c b { font-weight: 700; }
 .tl-daf .lit { background: rgb(255 196 0 / .42); box-shadow: 0 0 0 1px rgb(255 196 0 / .42); border-radius: 2px; }
 .tl-daf .tk.k-plain { background: none; }
 
