@@ -244,11 +244,10 @@ function modeOf(mode, core0, enHtml) {
   return mode;
 }
 // What an amud starts with when nothing before it says. Every masechet opens with its Mishnah,
-// and in many of them (Berakhot, Eruvin, Yevamot...) Sefaria has no heading מתני׳ there. Tamid's
-// Mishnah opens on 25b, which Sefaria doesn't serve as a whole page, and runs on to 26a.
+// and in many of them (Berakhot, Eruvin, Yevamot...) Sefaria has no heading מתני׳ there.
 function startMode(ref) {
   const p = parseRef(ref), m = masechet(p.m);
-  return ref === "Tamid 26a" || m && m.first === `${p.daf}${p.amud}` ? "mishnah" : "gemara";
+  return m && m.first === `${p.daf}${p.amud}` ? "mishnah" : "gemara";
 }
 function settle(segs, startPrev) {
   // a line that opens by answering the question the line before left open is an answer
@@ -351,11 +350,14 @@ function cuesOf(txt, st, en) {
 }
 const partsOf = seg => parts(seg.txt, seg.kind, seg.prev, seg.cues);
 
+// Sefaria answers "no text" for Tamid 25b as a page, but gives its lines (three) when asked for lines
+const gemaraUrl = u => `${API}/v3/texts/${u === "Tamid.25b" ? "Tamid.25b.1-20" : u}?version=hebrew&version=english`;
+
 // How an amud ends: its mode and what its last line is doing (for the amud after it).
 async function amudEnd(ref) {
   const u = ref.replace(/ (\d+[ab])$/, ".$1").replace(/ /g, "_");
   const [base, st] = await Promise.all([
-    getJSON(`${API}/v3/texts/${u}?version=hebrew&version=english`),
+    getJSON(gemaraUrl(u)),
     getJSON(`${API}/v3/texts/Steinsaltz_on_${u}`).catch(() => null)]);
   const st0 = st && (st.versions || []).find(v => v.language === "he");
   const he = base.versions.find(v => v.language === "he"), en = base.versions.find(v => v.language === "en");
@@ -503,7 +505,7 @@ async function loadAmud(ref) {
   const opt = url => getJSON(url).catch(() => null);
   const before = neighbour(ref, -1);
   const [base, st, ra, to, end] = await Promise.all([
-    getJSON(`${API}/v3/texts/${u}?version=hebrew&version=english`),
+    getJSON(gemaraUrl(u)),
     opt(`${API}/v3/texts/Steinsaltz_on_${u}`),
     opt(`${API}/v3/texts/Rashi_on_${u}`),
     opt(`${API}/v3/texts/Tosafot_on_${u}`),
@@ -534,7 +536,7 @@ async function loadAmud(ref) {
     };
   });
   settle(segs, end && end.mode === "gemara" ? end.prev : null);
-  return { ref: base.ref || ref, segs };
+  return { ref: (base.ref || ref).replace(/:.*$/, ""), segs };
 }
 
 // ---------- where the student stopped ----------
