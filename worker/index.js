@@ -10,7 +10,7 @@
 // Secrets (npx wrangler secret put NAME --env draft): ANTHROPIC_API_KEY, RAV_CODE (the family/class code).
 // Settings (wrangler.jsonc): RAV_MODEL, RAV_CLOSED.
 import MASECHTOT from "../site/data/masechtot.json";
-import { RULES, RAVS, LEVELS } from "./rules.js";
+import { RULES, LEVELS } from "./rules.js";
 
 const SEFARIA = "https://www.sefaria.org/api/v3/texts/";
 const MAX_LINES = 16;      // the longest piece the page makes is shorter than this
@@ -71,7 +71,7 @@ export function check(q) {
   return {
     masechet, page: `${m[2]}${m[3]}`, ref: q.ref, from, to, words, final: q.final === true,
     line: q.final === true ? null : int(q.line, from, to), part: q.part ? text(q.part, 1500) : "",
-    lang: q.lang === "he" ? "he" : "en", level: int(q.level ?? 0, 0, LEVELS.length - 1), rav: int(q.rav ?? 0, 0, RAVS.length - 1),
+    lang: q.lang === "he" ? "he" : "en", level: int(q.level ?? 0, 0, LEVELS.length - 1),
     tries: int(q.tries ?? 1, 1, 99),
     talk: (Array.isArray(q.talk) ? q.talk : []).slice(-8).map(x => ({ who: x.who === "rav" ? "rav" : "kid", t: text(x.t, 1500) })),
   };
@@ -112,15 +112,13 @@ async function readLines({ masechet, page, from, to }) {
 
 export function prompt(ask, lines, here) {
   const full = l => `Line ${l.n}\nGemara: ${l.gemara}\nExplanation (English): ${l.en || "(none)"}\nExplanation (Hebrew, Steinsaltz): ${l.he || "(none)"}${l.com ? `\n${l.who}: ${l.com}` : ""}`;
-  const rav = RAVS[ask.rav];
   const before = here ? lines.filter(l => l.n < here.n).slice(-5) : [];
   const text = ask.final
     ? "THE WHOLE PIECE. The child is now saying all of it over. Judge the flow: what is said, what is asked, what is answered. Small details may be missing.\n\n" + lines.map(full).join("\n\n")
     : (before.length ? "EARLIER LINES, for context only\n" + before.map(l => `${l.n}. ${l.gemara}\n${l.en}`).join("\n") + "\n\n" : "")
       + "THE LINE THE CHILD IS EXPLAINING NOW\n" + full(here)
       + (ask.part ? `\n\nThe line is long, so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:\n${ask.part}` : "");
-  return `Your name: ${rav.name}. Your way of teaching: ${rav.way}
-Level: ${LEVELS[ask.level]}
+  return `Level: ${LEVELS[ask.level]}
 Answer in ${ask.lang === "he" ? "simple modern Hebrew, without nikud, speaking in the plural (אתם) so it fits a boy or a girl" : "simple English, keeping common Gemara words"}.
 Daf: ${ask.ref}
 

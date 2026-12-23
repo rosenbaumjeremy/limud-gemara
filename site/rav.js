@@ -2,13 +2,13 @@
 // "Say it to the Rav" (#rav/<amud>): the daf on one side, the Rav on the other. A line is pulled
 // out of the daf, the child explains it aloud or by typing, and the Rav answers (worker/index.js).
 // Loaded before app.js; it uses app.js's helpers only once the page is running.
-// Kept on this device: the level, the Rav's name, the family code and which lines were explained.
+// Kept on this device: the level, the family code and which lines were explained.
 // What the child says is not kept anywhere.
 
-const RAV_NAMES = [["Rav Pashut", "הרב פשוט"], ["Rav Chazara", "הרב חזרה"], ["Reb Shakla", "רב שקלא"], ["Rav Binah", "הרב בינה"]];   // same order as worker/rules.js
+const RAV_NAME = { en: "Rav Pashut", he: "הרב פשוט" };   // who he is: worker/rules.js
 const RT = {
   en: {
-    open: "Say it to the Rav", back: r => `Back to ${r}`, levels: ["First year of Gemara", "A few years in", "Strong learner"], level: "Level", name: "The Rav's name",
+    open: "Say it to the Rav", back: r => `Back to ${r}`, levels: ["First year of Gemara", "A few years in", "Strong learner"], level: "Level",
     start: "Shalom! Which piece did you learn? Choose one here, or tap a line on the daf.", piece: (n, k) => `Piece ${n} · ${k} ${k === 1 ? "line" : "lines"}`, pieceDone: "All explained",
     first: "Read this line out loud. Then tell me, in your own words, what it says.", next1: "Here's the next line. What does it say, in your own words?", part: "This line is long, so let's take it in parts. What does this part say?",
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
@@ -24,7 +24,7 @@ const RT = {
     e: { busy: "The Rav needs a short break. Try again in a minute.", offline: "There's no internet, so the Rav can't hear you.", refused: "The Rav can't answer that. Try telling him what the line says.", mic: "The microphone didn't work. You can type instead.", x: "The Rav didn't catch that. Your words are still here, so try again." },
   },
   he: {
-    open: "לספר לרב", back: r => `חזרה ל${r}`, levels: ["שנה ראשונה בגמרא", "כבר כמה שנים", "לומדים חזקים"], level: "רמה", name: "השם של הרב",
+    open: "לספר לרב", back: r => `חזרה ל${r}`, levels: ["שנה ראשונה בגמרא", "כבר כמה שנים", "לומדים חזקים"], level: "רמה",
     start: "שלום! איזה קטע למדתם? בחרו כאן, או לחצו על שורה בדף.", piece: (n, k) => `קטע ${n} · ${k === 1 ? "שורה אחת" : k + " שורות"}`, pieceDone: "הכול הוסבר",
     first: "קראו את השורה בקול, ואז ספרו לי במילים שלכם מה כתוב בה.", next1: "הנה השורה הבאה. מה כתוב בה, במילים שלכם?", part: "השורה הזאת ארוכה, אז נלמד אותה בחלקים. מה כתוב בחלק הזה?",
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
@@ -107,7 +107,7 @@ function ravParts(txt) {
 // ---------- the view ----------
 
 let RV = null;              // the amud being reviewed
-const ravSettings = () => ({ level: 0, name: 0, voice: null, code: "", ...store.get("rav", {}) });
+const ravSettings = () => ({ level: 0, voice: null, code: "", ...store.get("rav", {}) });
 const ravSave = change => store.set("rav", { ...ravSettings(), ...change });
 
 function ravLeave() {
@@ -148,8 +148,7 @@ async function ravView(ref) {
   const dafBtn = el("button", { type: "button", class: "rv-daftoggle", onclick: () => { root.classList.toggle("nodaf"); dafBtn.textContent = root.classList.contains("nodaf") ? rt().showDaf : rt().hideDaf; } }, rt().hideDaf);
   const root = el("div", { class: "rv" },
     el("div", { class: "rv-bar" }, el("a", { href: "#daf/" + toRoute(ref) }, (S.lang === "he" ? "→ " : "← ") + rt().back(refName(ref))),
-      el("div", { class: "rv-opts" }, dafBtn, pick(rt().levels, cfg.level, rt().level, v => ravSave({ level: v })),
-        pick(RAV_NAMES.map(n => n[S.lang === "he" ? 1 : 0]), cfg.name, rt().name, v => { ravSave({ name: v }); ravDraw(); }))),
+      el("div", { class: "rv-opts" }, dafBtn, pick(rt().levels, cfg.level, rt().level, v => ravSave({ level: v })))),
     el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
   RV.el = { root, daf, work };
   setView(root);
@@ -225,7 +224,7 @@ function ravPull() {
 function ravDraw() {
   const x = rt(), cfg = ravSettings(), step = ravStep(), piece = RV.piece == null ? null : RV.pieces[RV.piece];
   const btn = (label, on, cls = "", props = {}) => el("button", { type: "button", class: cls, onclick: on, ...props }, label);
-  const name = RAV_NAMES[cfg.name][S.lang === "he" ? 1 : 0];
+  const name = RAV_NAME[S.lang];
   const talk = step ? RV.talk[step.key] || [] : [], last = talk.at(-1), rav = last && last.who === "rav" ? last : null, kid = talk.findLast(m => m.who === "kid");
   const locked = !!RV.info && !RV.closed && !cfg.code;
   const words = RV.closed ? x.closed : !RV.info ? x.off : locked ? x.codeT + "." : RV.busy ? x.think : rav ? rav.t
@@ -307,7 +306,7 @@ async function ravAsk(words, stuck) {
   me.busy = true; me.error = ""; ravDraw();
   const a = await ravPost({
     ref: me.ref, from: piece.segs[0] + 1, to: piece.segs.at(-1) + 1, line: step.final ? undefined : step.seg + 1, final: !!step.final, part: step.of > 1 ? step.txt : "",
-    words, lang: S.lang, level: cfg.level, rav: cfg.name, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
+    words, lang: S.lang, level: cfg.level, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
   }, cfg.code);
   if (id !== me.askId || RV !== me) return;      // moved to another line meanwhile
   me.busy = false;

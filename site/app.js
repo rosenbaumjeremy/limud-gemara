@@ -952,8 +952,8 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
     // an old browser without style-src-attr drops the lines' places, and they would pile up
     if (!first.style.width) throw new Error("no style attributes");
     color();
-    if (S.structure || S.colorText) brackets();
-    terms();
+    // with the Rav (plain), a tap takes the whole line, and brackets would give its role away
+    if (!opt.plain) { if (S.structure || S.colorText) brackets(); terms(); }
     link();
     await done;
   }

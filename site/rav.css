@@ -61,9 +61,10 @@ body.rav-on .poweredby { margin-top: 0; }
 .rv-pieces .rv-gem { display: block; font-size: 20px; line-height: 1.5; }
 .rv-pieces small { font-size: 14px; color: var(--soft); } .rv-pieces .done { background: var(--tint); } .rv-pieces .done small { color: var(--good); font-weight: 600; }
 
-/* the lines on the daf */
-.rv-scroll .rv-done { background: color-mix(in srgb, var(--k, #2e7d4f) 32%, #fff); }
-.rv-scroll .rv-now, .rv-scroll .rv-now.rv-done { background: #ffd95e; color: #1c0b12; box-shadow: 0 0 0 2px #ffd95e; border-radius: 2px; }
+/* the lines on the daf: the paper is white in dark mode too, so the light colors */
+.rv-scroll { --f-mishnah: #ffe88a; --f-statement: #cbe0ff; --f-question: #ffcbb8; --f-answer: #e0f4a3; --f-proof: #ffcfef; }
+.rv-scroll .rv-done { background: var(--f, #e0f4a3); }
+.rv-scroll .rv-now, .rv-scroll .rv-now.rv-done { background: #7a1c38; color: #fff; box-shadow: 0 0 0 2px #7a1c38; border-radius: 2px; }   /* none of the parts' colors */
 
 @media (max-width: 860px) {
   .rv-grid { grid-template-columns: minmax(0, 1fr); }
