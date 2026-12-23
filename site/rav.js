@@ -14,14 +14,16 @@ const RT = {
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
     v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
     exp: "Show the explanation", hideExp: "Hide the explanation", noCom: w => `There is no ${w} on this line.`, com: { Rashi: "Rashi", Rashbam: "Rashbam" },
-    ph: "This line says that…", phf: "The whole piece is about…", mic: "Talk to the Rav", micDone: "I'm done talking", send: "Tell the Rav", stuck: "I'm stuck", stuckSay: "I'm stuck. Can you help me start?",
+    ph: "This line says that…", phf: "The whole piece is about…", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Tell the Rav", stuck: "I'm stuck", stuckSay: "I'm stuck. Can you help me start?",
     next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", nextPiece: "Next piece", pieces: "All the pieces", said: "You said: ", again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
     where: (a, b) => `Line ${a} of ${b}`, partOf: (a, b) => `, part ${a} of ${b}`, whole: "The whole piece", count: (a, b) => `${a} of ${b} explained`, hideDaf: "Hide the daf", showDaf: "Show the daf",
     ai: "The Rav is a computer (AI), not a real rabbi, and it can make mistakes. Ask your rebbi or a parent about anything important. Don't tell it private things.",
     codeT: "A grown-up starts the Rav", codeP: "Type the family or class code. This device will remember it.", codeL: "Code", codeB: "Start", codeBad: "That code isn't right.",
     codeN: "For parents: what your child says is sent to Claude (AI) for an answer and isn't saved by this site. If they use the microphone, the browser turns speech into text; in Chrome, Google does that.",
     closed: "The Rav doesn't teach this masechet here. Learn it with your rebbi or a parent.", off: "The Rav can't answer right now. You can still use Rashi and the explanation to check yourself.",
-    e: { busy: "The Rav needs a short break. Try again in a minute.", offline: "There's no internet, so the Rav can't hear you.", refused: "The Rav can't answer that. Try telling him what the line says.", mic: "The microphone didn't work. You can type instead.", x: "The Rav didn't catch that. Your words are still here, so try again." },
+    e: { busy: "The Rav needs a short break. Try again in a minute.", offline: "There's no internet, so the Rav can't hear you.", refused: "The Rav can't answer that. Try telling him what the line says.", mic: "The microphone didn't work in this browser. Try Chrome, or type instead.",
+      denied: "The microphone is blocked. Click the icon beside the web address, allow the microphone, and reload the page.", nomic: "No microphone was found. Check that one is connected and turned on.",
+      quiet: "I didn't hear anything. Check that the right microphone is on, then try again.", net: "This browser can't turn speech into text here. Open the page in Chrome, or type instead.", x: "The Rav didn't catch that. Your words are still here, so try again." },
   },
   he: {
     open: "לספר לרב", back: r => `חזרה ל${r}`, levels: ["שנה ראשונה בגמרא", "כבר כמה שנים", "לומדים חזקים"], level: "רמה",
@@ -30,14 +32,16 @@ const RT = {
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
     v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
     exp: "להראות את הביאור", hideExp: "להסתיר את הביאור", noCom: w => `אין ${w} על השורה הזאת.`, com: { Rashi: "רש״י", Rashbam: "רשב״ם" },
-    ph: "בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", send: "לספר לרב", stuck: "נתקעתי", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
+    ph: "בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לספר לרב", stuck: "נתקעתי", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
     next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", nextPiece: "לקטע הבא", pieces: "כל הקטעים", said: "אמרתם: ", again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
     where: (a, b) => `שורה ${a} מתוך ${b}`, partOf: (a, b) => `, חלק ${a} מתוך ${b}`, whole: "כל הקטע", count: (a, b) => `${a} מתוך ${b} הוסברו`, hideDaf: "להסתיר את הדף", showDaf: "להראות את הדף",
     ai: "הרב הוא מחשב (בינה מלאכותית) ולא רב אמיתי, והוא יכול לטעות. בדבר חשוב שואלים את הרב בכיתה או את ההורים. לא מספרים לו דברים פרטיים.",
     codeT: "מבוגר מפעיל את הרב", codeP: "הקלידו את הקוד של המשפחה או הכיתה. המכשיר הזה יזכור אותו.", codeL: "קוד", codeB: "להתחיל", codeBad: "הקוד לא נכון.",
     codeN: "להורים: מה שהילדים אומרים נשלח ל-Claude (בינה מלאכותית) כדי לענות, ולא נשמר באתר. כשמשתמשים במיקרופון, הדפדפן הופך דיבור לטקסט; ב-Chrome עושה זאת Google.",
     closed: "הרב לא מלמד כאן את המסכת הזאת. לומדים אותה עם הרב בכיתה או עם ההורים.", off: "הרב לא יכול לענות עכשיו. אפשר להיעזר ברש״י ובביאור כדי לבדוק את עצמכם.",
-    e: { busy: "הרב צריך הפסקה קצרה. נסו שוב בעוד דקה.", offline: "אין אינטרנט, ולכן הרב לא שומע אתכם.", refused: "הרב לא יכול לענות על זה. נסו לספר לו מה כתוב בשורה.", mic: "המיקרופון לא עבד. אפשר להקליד.", x: "הרב לא קלט. המילים שלכם עדיין כאן, אפשר לנסות שוב." },
+    e: { busy: "הרב צריך הפסקה קצרה. נסו שוב בעוד דקה.", offline: "אין אינטרנט, ולכן הרב לא שומע אתכם.", refused: "הרב לא יכול לענות על זה. נסו לספר לו מה כתוב בשורה.", mic: "המיקרופון לא עבד בדפדפן הזה. נסו ב-Chrome, או הקלידו.",
+      denied: "המיקרופון חסום. לחצו על הסמל ליד כתובת האתר, אשרו את המיקרופון וטענו את הדף מחדש.", nomic: "לא נמצא מיקרופון. בדקו שהוא מחובר ופועל.",
+      quiet: "לא שמעתי כלום. בדקו שהמיקרופון הנכון פועל ונסו שוב.", net: "הדפדפן הזה לא יכול להפוך דיבור לטקסט. פתחו את הדף ב-Chrome, או הקלידו.", x: "הרב לא קלט. המילים שלכם עדיין כאן, אפשר לנסות שוב." },
   },
 };
 const rt = () => RT[S.lang];
@@ -115,7 +119,7 @@ function ravLeave() {
   RV.askId++; RV.busy = false; ravStopMic();
   if (window.speechSynthesis) speechSynthesis.cancel();
 }
-function ravStopMic() { if (RV && RV.mic) { const m = RV.mic; RV.mic = null; m.onresult = m.onend = m.onerror = null; try { m.abort(); } catch (err) { /* already stopped */ } } }
+function ravStopMic() { if (RV && RV.mic) { const m = RV.mic; RV.mic = null; m.onstart = m.onresult = m.onend = m.onerror = null; try { m.abort(); } catch (err) { /* already stopped */ } } }
 
 async function ravView(ref) {
   const here = location.hash, moved = () => location.hash !== here;
@@ -227,14 +231,14 @@ function ravDraw() {
   const name = RAV_NAME[S.lang];
   const talk = step ? RV.talk[step.key] || [] : [], last = talk.at(-1), rav = last && last.who === "rav" ? last : null, kid = talk.findLast(m => m.who === "kid");
   const locked = !!RV.info && !RV.closed && !cfg.code;
-  const words = RV.closed ? x.closed : !RV.info ? x.off : locked ? x.codeT + "." : RV.busy ? x.think : rav ? rav.t
+  const words = RV.closed ? x.closed : !RV.info ? x.off : locked ? x.codeT + "." : RV.busy ? x.think : RV.mic ? (RV.mic.on ? x.hearing : x.asking) : rav ? rav.t
     : !step ? x.start : step.final ? x.final : step.of > 1 ? x.part : RV.step ? x.next1 : x.first;
   const face = RV.busy ? "think" : RV.mic ? "listen" : rav && rav.v === "got_it" ? "happy" : "";
   const fig = art(RAV_ART); fig.setAttribute("class", "rv-rav " + face); RV.fig = fig;
   const canSpeak = !!window.speechSynthesis;
   const stage = el("div", { class: "rv-stage" }, art(SHELF_ART), fig,
     el("div", { class: "rv-bub" + (!RV.busy && rav && rav.v === "got_it" ? " good" : "") }, el("b", {}, name + (!RV.busy && rav && x.v[rav.v] ? " · " + x.v[rav.v] : "")),
-      el("p", { "aria-live": "polite" }, words), rav && !RV.busy && canSpeak ? btn(x.again, () => ravSpeak(rav.t), "rv-link") : null));
+      el("p", { "aria-live": "polite" }, words), rav && !RV.busy && !RV.mic && canSpeak ? btn(x.again, () => ravSpeak(rav.t), "rv-link") : null));
   const body = el("div", { class: "rv-body" });
   RV.el.work.replaceChildren(stage, body);
 
@@ -339,11 +343,16 @@ function ravMic(Mic) {
     me.draft = before + heard;
     const box = document.getElementById("rv-box"); if (box) box.value = me.draft;
   };
-  m.onerror = e => { if (e.error !== "no-speech" && e.error !== "aborted") { bad = true; me.error = rt().e.mic; } };
+  m.onstart = () => { m.on = true; if (RV === me && me.mic === m) ravDraw(); };
+  m.onerror = e => {
+    if (e.error === "aborted") return;
+    const why = { "not-allowed": "denied", "service-not-allowed": "net", "audio-capture": "nomic", network: "net", "no-speech": "quiet" }[e.error] || "mic";
+    bad = why !== "quiet"; me.error = rt().e[why];
+  };
   m.onend = () => {       // also when the browser stops by itself; then the words wait to be sent
     me.mic = null;
     if (RV !== me) return;
-    if (m.finish && heard.trim() && !bad) ravAsk(me.draft); else ravDraw();
+    if (m.finish && heard.trim() && !bad) ravAsk(me.draft); else { if (!heard.trim() && !me.error) me.error = rt().e.quiet; ravDraw(); }
   };
   me.error = "";
   try { m.start(); me.mic = m; } catch (err) { me.error = rt().e.mic; }
