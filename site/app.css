@@ -302,7 +302,6 @@ details > summary { cursor: pointer; font-weight: 600; }
 .daf-wrap { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 16px; overflow-x: auto; }
 .daf-head { display: flex; justify-content: space-between; font-family: var(--serif); font-weight: 700; color: var(--muted); margin-bottom: 8px; }
 .daf-page .dseg { cursor: pointer; border-radius: 3px; }
-.daf-page .dseg:hover { background: var(--accent-soft); }
 .daf-page .dseg .dot { width: 7px; height: 7px; vertical-align: middle; margin-inline-end: 3px; }
 .daf-page .cm b { font-weight: 700; }
 .daf-note { color: var(--muted); font-size: 13px; text-align: center; margin: 12px 0 0; }
@@ -375,7 +374,6 @@ details > summary { cursor: pointer; font-weight: 600; }
 
 /* musagim: the daf's key terms, marked in the text */
 mark.musag { background: var(--gold-soft); color: inherit; border-bottom: 2px solid var(--gold); border-radius: 2px; cursor: pointer; padding: 0 1px; }
-mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card)); }
 .sum-group { margin-top: 14px; }
 /* no summary for this daf: no side column either (summaryPanel adds has-sum when there is one) */
 .reader-main:not(.has-sum) > .side { display: none; }
@@ -525,7 +523,6 @@ mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card));
 .tl-daf.daf .daf-fit { overflow: clip; }
 /* a key term of the daf, and the words a button in the summary jumps to */
 .tl-daf .musag-w { cursor: pointer; box-shadow: inset 0 -2.5px 0 #a86200; }
-.tl-daf .musag-w:hover { background: rgb(168 98 0 / .25); }
 .tl-daf .flash-word { background: #ffe14d; box-shadow: 0 0 0 2.5px #a86200; border-radius: 2px; }
 .tl-daf .lit { background: rgb(255 196 0 / .42); box-shadow: 0 0 0 1px rgb(255 196 0 / .42); border-radius: 2px; }
 .tl-daf .tk.k-plain { background: none; }
