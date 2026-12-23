@@ -68,6 +68,10 @@ body.rav-on .poweredby { margin-top: 0; }
 .rv-scroll .rv-done { background: var(--f, #e0f4a3); }
 /* the line being explained: black on a pale blue, with a blue line under it */
 .rv-scroll .rv-now { background: #e8effb; box-shadow: 0 2px 0 #2f5aa8; }
+/* with the text colored by structure, every word keeps its own shade and the blue line alone marks it */
+.colortext .rv-scroll .rv-now, .colortext .rv-scroll .rv-done { background: none; }
+.colortext .rv-scroll .rv-now { position: relative; z-index: 1; box-shadow: 0 2.5px 0 #2f5aa8; }
+.colortext .rv-scroll .vl-page .vw.dseg:not(.k-plain) { background: var(--f); }
 
 @media (max-width: 860px) {
   .rv-grid { grid-template-columns: minmax(0, 1fr); }

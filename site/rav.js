@@ -149,14 +149,14 @@ async function ravView(ref) {
   Object.assign(RV, { times: RV.times || {}, amud, com, who, info, closed: !!info && info.closed.includes(p.m), page: null, busy: false });
 
   const daf = el("div", { class: "rv-scroll", tabindex: "0", "aria-label": refName(ref) }), work = el("section", { class: "rv-side" });
-  const root = el("div", { class: "rv" }, el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
+  const root = el("div", { class: "rv" + (S.colorText ? " colortext" : "") }, el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
   RV.el = { root, daf, work };
   setView(root);
   if (RV.piece == null) ravBegin();
   ravDraw(); ravShowLine();
   if (!again) ravHello();
 
-  const opt = { plain: true, pick: seg => ravPick(seg) };
+  const opt = { points: S.nikud, pick: seg => ravPick(seg) };
   const show = async page => { daf.replaceChildren(page.el); await page.draw(); RV.page = page; ravMark(true); };
   const layout = await torahLayout(ref);
   if (moved() || !root.isConnected) return;
@@ -198,8 +198,8 @@ function ravGo(piece, step) {
   ravDraw(); ravShowLine(); ravMark(true); ravPull();
 }
 
-// Color the daf: the line being explained is marked, and an explained line takes the color of what
-// it does (question, answer...), which would give the answer away any earlier.
+// Mark the line being explained on the daf. Where the reader has the text's colors turned off, an
+// explained line takes the color of what it does (question, answer...).
 function ravMark(scroll) {
   if (!RV.page) return;
   const step = ravStep(), now = [];

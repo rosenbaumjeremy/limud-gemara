@@ -777,8 +777,8 @@ async function amudView(ref) {
 
 // צורת הדף: the amud laid out like the Vilna page (daf-layout.js). Every line of the
 // Gemara opens its explanation.
-// `opt` (used by rav.js): pick(seg) is called on a tap instead of opening the explanation; plain
-// leaves the colors out. Each page view also gives words(i): where line i is on the page.
+// `opt` (used by rav.js): pick(seg) is called on a tap instead of opening the explanation; points
+// keeps the nikud on the printed page. Each page view also gives words(i): where line i is on the page.
 function dafView(amud, ref, opt = {}) {
   const tap = opt.pick || lineSheet;
   const page = el("div", { class: "daf-page" });
@@ -788,8 +788,8 @@ function dafView(amud, ref, opt = {}) {
   function nodes() {
     const main = el("span", {}, amud.segs.map(seg => [
       markMusagim(el("span", { class: "dseg k-" + seg.kind + perekClass(seg), "data-i": seg.i, onclick: () => tap(seg) },
-        S.structure && !opt.plain ? el("span", { class: "dot", title: KINDS[seg.kind][S.lang] }) : null,
-        opt.plain ? gemaraLine(seg.txt) : coloredLine(seg)), seg.i), " "]));
+        S.structure ? el("span", { class: "dot", title: KINDS[seg.kind][S.lang] }) : null,
+        coloredLine(seg)), seg.i), " "]));
     const comments = key => el("span", {}, amud.segs.flatMap(seg => seg[key].map((c, k) => {
       const p = plain(c), cut = p.search(/\s[–-]\s/);
       return [el("span", { class: "cm", "data-c": `${key}-${seg.i}-${k}` }, cut > 0 ? [el("b", {}, p.slice(0, cut)), p.slice(cut)] : p), " "];
@@ -864,13 +864,13 @@ async function torahLayout(ref) {
 // (points); so the nikud is taken out here and mountDaf is called with points. It drops a dash
 // even then, so each one is put on the end of the word before it: as U+2015, since the page's font has
 // the other dashes blank, after two hair spaces, which don't stretch when the line is justified.
-function allPunctuation(page, segOf) {
+function allPunctuation(page, segOf, points) {
   const bare = x => {
     if (typeof x === "string") return x.replace(NIKUD, "");
     if (x && typeof x === "object") for (const k of Object.keys(x)) x[k] = bare(x[k]);
     return x;
   };
-  bare(page);
+  if (points) page.blocks.forEach(b => b.role === "gemara" || bare(b)); else bare(page);
   const DASH = "\u200a\u200a\u2015";
   for (const b of page.blocks) if (b.role === "gemara")
     for (const l of b.sections.flatMap(x => x.lines || [])) if (l.text) {
@@ -895,7 +895,7 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
   const { daf, amud: side } = parseRef(ref), book = page.pageId.split("/")[0];
   // "2b:3" -> the third line of this amud
   const segOf = (b, r) => { const m = String(r).match(/^(\d+[ab]):(\d+)/); return b === book && m && m[1] === `${daf}${side}` ? amud.segs[m[2] - 1] : null; };
-  allPunctuation(page, segOf);
+  allPunctuation(page, segOf, opt.points);
   const ends = new Map();        // a line's parts as [the letter it ends at, kind]
   const kindAt = (seg, n) => {
     if (!ends.has(seg)) { let at = 0; ends.set(seg, partsOf(seg).map(([txt, k]) => [at += letterCount(txt), k])); }
@@ -929,7 +929,7 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
         return null;
       });
       kinds.forEach((k, i) => { if (!k && !letterCount(words[i])) kinds[i] = kinds[i - 1] || null; });   // a dash goes with the word before
-      if (S.colorText && !opt.plain) for (const run of p.querySelectorAll("[data-r]")) {
+      if (S.colorText) for (const run of p.querySelectorAll("[data-r]")) {
         let group = null, kind = null, spaces = [];
         for (const n of [...run.childNodes]) {
           if (n.nodeType === 3 && !n.textContent.trim()) { spaces.push(n); continue; }
@@ -952,8 +952,8 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
     // an old browser without style-src-attr drops the lines' places, and they would pile up
     if (!first.style.width) throw new Error("no style attributes");
     color();
-    // with the Rav (plain), a tap takes the whole line, and brackets would give its role away
-    if (!opt.plain) { if (S.structure || S.colorText) brackets(); terms(); }
+    if (S.structure || S.colorText) brackets();
+    if (!opt.pick) terms();       // with the Rav a tap takes the whole line
     link();
     await done;
   }
