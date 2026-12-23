@@ -534,7 +534,8 @@ function quoteRanges(txt) {
   for (let m; (m = INTRO.exec(s));) {
     const from = m.index + m[0].length;
     // "מיתיבי: ״הבקר אור...״" brings a verse, not a mishnah or baraita: no brackets
-    if (s[from] === "״" && !/תנ|ת״ר/.test(m[1])) continue;
+    // (nor do "תנא אקרא קאי, דכתיב: ״בשכבך״" and "לתני: ״משעת...״")
+    if (/כתיב|שנאמר|קרא/.test(m[1]) || s[from] === "״" && !/תניא|תנן|תנו רבנן|ת״ר/.test(m[1])) continue;
     let to = s.length;
     BACK.lastIndex = from;
     const b = BACK.exec(s);
@@ -853,27 +854,43 @@ async function torahLayout(ref) {
     return page.data && page.data.blocks ? { page: page.data, chapters } : null;
   } catch (err) { return null; }
 }
-// Sefaria's text introduces a quote with a colon ("אמר: ״לוקה״"). daf.js takes out the quotation
-// marks, commas, "?" and "!" that the print doesn't have, but not these colons. In the Vilna a colon
-// ends a passage, so only one before גמ׳, מתני׳ or הדרן, or at the page's end, stays. Rashi's and Tosafot's
-// colons (the end of a comment) are the print's own.
-function dropColons(page) {
-  const lines = page.blocks.filter(b => b.role === "gemara").flatMap(b => b.sections.flatMap(s => s.lines || [])).filter(l => l.text);
-  lines.forEach((l, i) => {
-    l.text = l.text.replace(/:(?=\s|$)/g, (m, at) => {
-      const rest = l.text.slice(at + 1).trim() || (lines[i + 1] ? lines[i + 1].text : "");
-      return !rest || /^(גמ|מתני|הדרן)/.test(rest.replace(NIKUD, "")) ? ":" : "";
-    });
-  });
+// The page shows Sefaria's punctuation in full (the user's choice). daf.js takes the commas,
+// quotation marks, "?" and "!" out to look like the print, unless it is asked to keep the nikud
+// (points); so the nikud is taken out here and mountDaf is called with points. It drops a dash
+// even then, so each one is put on the end of the word before it: as U+2015, since the page's font has
+// the other dashes blank, after two hair spaces, which don't stretch when the line is justified.
+function allPunctuation(page, segOf) {
+  const bare = x => {
+    if (typeof x === "string") return x.replace(NIKUD, "");
+    if (x && typeof x === "object") for (const k of Object.keys(x)) x[k] = bare(x[k]);
+    return x;
+  };
+  bare(page);
+  const DASH = "\u200a\u200a\u2015";
+  for (const b of page.blocks) if (b.role === "gemara")
+    for (const l of b.sections.flatMap(x => x.lines || [])) if (l.text) {
+      const words = l.text.split(" ");
+      words.forEach((w, i) => {
+        if (/^[—–-]$/.test(w)) { if (i && !words[i - 1].endsWith(DASH)) words[i - 1] += DASH; }
+        else if (w.includes("—")) words[i] = w.replace(/—/g, "\u2015");
+      });
+      // the layout's text leaves a dash out where a line of the page ends
+      const [book, ref, , to] = (l.sourceRanges || []).at(-1) || [], seg = book && segOf(book, ref), end = words.length - 1;
+      if (seg && !/[—–\u2015-]$/.test(words[end])) {
+        const m = new RegExp(`^(?:[^א-ת]*[א-ת]){${to}}([^א-ת]*)`).exec(seg.txt);
+        if (m && /[—–]/.test(m[1])) words[end] += DASH;
+      }
+      l.text = words.join(" ");
+    }
 }
 const letterCount = s => (s.match(/[א-ת]/g) || []).length;
 function torahView(amud, ref, { page, chapters }) {
-  dropColons(page);
   const box = el("div", { class: "tl-daf", dir: "ltr" });
   const wrap = el("div", { class: "tl-wrap" }, box, el("p", { class: "daf-note" }, t("torahNote")));
   const { daf, amud: side } = parseRef(ref), book = page.pageId.split("/")[0];
   // "2b:3" -> the third line of this amud
   const segOf = (b, r) => { const m = String(r).match(/^(\d+[ab]):(\d+)/); return b === book && m && m[1] === `${daf}${side}` ? amud.segs[m[2] - 1] : null; };
+  allPunctuation(page, segOf);
   const ends = new Map();        // a line's parts as [the letter it ends at, kind]
   const kindAt = (seg, n) => {
     if (!ends.has(seg)) { let at = 0; ends.set(seg, partsOf(seg).map(([txt, k]) => [at += letterCount(txt), k])); }
@@ -921,7 +938,7 @@ function torahView(amud, ref, { page, chapters }) {
   }
   async function draw() {
     box.classList.toggle("square", !S.rashiScript);
-    const done = mountDaf(box, page, { select: true, chapters, onSelect: sel => {
+    const done = mountDaf(box, page, { select: true, points: true, chapters, onSelect: sel => {
       const seg = sel && !sel.comment && sel.passage && segOf(sel.passage.book, sel.passage.ref);
       if (seg) lineSheet(seg);
     } });

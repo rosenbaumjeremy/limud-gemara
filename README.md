@@ -12,7 +12,8 @@ A study companion for the daily daf. It is a static site
 - **צורת הדף (page view).** The reader's second view: the Vilna page line for line, from TorahApp's
   [Daf Layout API](https://torahlm.org/daf/api) (`torahView` in `app.js`), drawn by their `daf.js`, with the
   questions and answers colored and a tap opening the explanation. Rashi and Tosafot are in square
-  letters (the user's choice), with a switch to Rashi script. **Their terms:** fetch a page only when
+  letters (the user's choice), with a switch to Rashi script. The Gemara shows Sefaria's punctuation in
+  full, without nikud (`allPunctuation`; the user's choice). **Their terms:** fetch a page only when
   it is shown, never save or copy it (so it isn't kept offline or in this repo), and keep the
   TorahApp credit at the page's foot. Their Gemara text is CC-BY-NC: non-commercial only. Niddah
   isn't there yet (2026-12-22).

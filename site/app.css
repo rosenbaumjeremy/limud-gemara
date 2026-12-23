@@ -16,14 +16,14 @@
   --serif: "Frank Ruehl CLM", "SBL Hebrew", "Taamey Frank CLM", "Times New Roman", serif;
 
   /* what each line of the sugya is doing */
-  --k-mishnah: #b07a00;
-  --k-baraita: #7a2fc0;
-  --k-statement: #1a5fd0;
-  --k-question: #d42a2a;
-  --k-answer: #13863c;
-  --k-proof: #8a35d6;
+  --k-mishnah: #a86200;
+  --k-baraita: #7b2d9b;
+  --k-statement: #3f5fc4;
+  --k-question: #cf3f1c;
+  --k-answer: #5a780c;
+  --k-proof: #a8328f;
   /* the shade behind the words */
-  --f-mishnah: #ffe680; --f-statement: #a9d3ff; --f-question: #ffb3b3; --f-answer: #a5efb0; --f-proof: #dfc1ff;
+  --f-mishnah: #ffd873; --f-statement: #c0cffa; --f-question: #ffb59c; --f-answer: #d3e68c; --f-proof: #f3bfe2;
   --k-plain: #a8a39a;
 }
 @media (prefers-color-scheme: dark) {
@@ -31,9 +31,9 @@
     --bg: #15171c; --card: #1e2128; --ink: #ebe7df; --muted: #a29d94; --line: #343841;
     --accent: #8fb0e8; --accent-soft: #263248; --gold: #d4b06c; --gold-soft: #3a3222;
     --good: #6cc191; --good-soft: #1f3529; --bad: #e88080; --bad-soft: #3d2424;
-    --k-mishnah: #f0c04a; --k-baraita: #c79bff; --k-statement: #7fb4ff; --k-question: #ff8585;
-    --k-answer: #5fd888; --k-proof: #cf9dff;
-    --f-mishnah: #6e5400; --f-statement: #1d4f94; --f-question: #8c2b2b; --f-answer: #14683a; --f-proof: #62389a;
+    --k-mishnah: #f5b94a; --k-baraita: #d29bf0; --k-statement: #a3b8ff; --k-question: #ff9673;
+    --k-answer: #bcd860; --k-proof: #f0a0dc;
+    --f-mishnah: #7a5200; --f-statement: #3a4b91; --f-question: #96381d; --f-answer: #55651a; --f-proof: #7d3269;
     --k-plain: #6d6a64;
   }
 }
@@ -510,8 +510,8 @@ mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card));
 .tl-daf .daf-notes .note p { color: #000; }
 .tl-daf.square .daf-frame .c, .tl-daf.square .daf-notes .note p { font-family: TorahAppVilna; }
 /* the paper stays white in dark mode, so the colors stay the light mode's too */
-.tl-daf { --k-mishnah: #b07a00; --k-baraita: #7a2fc0; --gold: #b8924a;
-  --f-mishnah: #ffe680; --f-statement: #a9d3ff; --f-question: #ffb3b3; --f-answer: #a5efb0; --f-proof: #dfc1ff; }
+.tl-daf { --k-mishnah: #a86200; --k-baraita: #7b2d9b; --gold: #b8924a;
+  --f-mishnah: #ffd873; --f-statement: #c0cffa; --f-question: #ffb59c; --f-answer: #d3e68c; --f-proof: #f3bfe2; }
 .tl-daf .tk { background: var(--f); border-radius: 2px; }
 .tl-daf .qo, .tl-daf .qc { position: relative; }
 .tl-daf .qo::before, .tl-daf .qc::after { content: ""; position: absolute; width: .3em; height: .55em; border: 0 solid; pointer-events: none; }
