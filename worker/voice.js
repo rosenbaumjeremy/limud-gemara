@@ -38,7 +38,7 @@ export async function hear(req, env, url, { json, fail }) {
 
 export async function say(req, env, { fail }) {
   let q; try { q = await req.json(); } catch { return fail("bad_request", 400); }
-  const text = typeof q.text === "string" ? q.text.trim().slice(0, 1500) : "", lang = q.lang === "he" ? "he" : "en";
+  const text = typeof q.text === "string" ? q.text.trim().slice(0, 3000) : "", lang = q.lang === "he" ? "he" : "en";
   if (!text) return fail("bad_request", 400);
   const audio = body => new Response(body, { headers: { "content-type": "audio/mpeg", "cache-control": "no-store", "x-content-type-options": "nosniff" } });
   if (eleven(env)) {

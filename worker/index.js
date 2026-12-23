@@ -14,6 +14,7 @@
 import MASECHTOT from "../site/data/masechtot.json";
 import { RULES, LEVELS } from "./rules.js";
 import { hear, say, voices } from "./voice.js";
+import { aloud } from "./nikud.js";
 
 const SEFARIA = "https://www.sefaria.org/api/v3/texts/";
 const MAX_LINES = 16;      // the longest piece the page makes is shorter than this
@@ -135,7 +136,7 @@ export function prompt(ask, lines, here) {
       + "THE LINE THE CHILD IS EXPLAINING NOW\n" + full(here)
       + (ask.part ? `\n\nThe line is long, so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:\n${ask.part}` : "");
   return `Level: ${LEVELS[ask.level]}
-Answer in ${ask.lang === "he" ? "simple modern Hebrew, without nikud, speaking in the plural (אתם) so it fits a boy or a girl" : "simple English, keeping common Gemara words"}.
+Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write \"say\" without nikud, and \"aloud\" as exactly the same words with full, correct nikud, for a voice to read" : "simple English, keeping common Gemara words, written in English letters"}.
 Daf: ${ask.ref}
 
 ${text}
@@ -156,8 +157,8 @@ async function answer(env, ask, lines, here) {
       model: env.RAV_MODEL || "claude-haiku-5-5", max_tokens: 2000, system: RULES,
       messages: [{ role: "user", content: prompt(ask, lines, here) }],
       output_config: { format: { type: "json_schema", schema: {
-        type: "object", additionalProperties: false, required: ["verdict", "say"],
-        properties: { verdict: { type: "string", enum: VERDICTS }, say: { type: "string" } } } } },
+        type: "object", additionalProperties: false, required: ["verdict", "say", ...(ask.lang === "he" ? ["aloud"] : [])],
+        properties: { verdict: { type: "string", enum: VERDICTS }, say: { type: "string" }, ...(ask.lang === "he" ? { aloud: { type: "string" } } : {}) } } } },
     }),
   }).catch(() => null);
   if (!res || !res.ok) { console.warn("claude", res && res.status); return fail(res && res.status === 429 ? "busy" : "rav", 502); }
@@ -166,6 +167,7 @@ async function answer(env, ask, lines, here) {
   try {
     const a = JSON.parse(out.content.filter(c => c.type === "text").map(c => c.text).join(""));
     if (!VERDICTS.includes(a.verdict) || !String(a.say || "").trim()) throw 0;
-    return json({ verdict: a.verdict, say: String(a.say).trim().slice(0, 1500) });
+    const text = String(a.say).trim().slice(0, 1500);
+    return json({ verdict: a.verdict, say: text, aloud: ask.lang === "he" ? aloud(text, String(a.aloud || "").trim().slice(0, 3000), here, lines) : text });
   } catch { return fail("rav", 502); }
 }

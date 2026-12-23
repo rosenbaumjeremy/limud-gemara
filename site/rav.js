@@ -32,7 +32,7 @@ const RT = {
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
     v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
     exp: "להראות את הביאור", hideExp: "להסתיר את הביאור", noCom: w => `אין ${w} על השורה הזאת.`, com: { Rashi: "רש״י", Rashbam: "רשב״ם" },
-    ph: "בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שלום! אני הרב פשוט. בואו נראה מה כתוב בגמרא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לספר לרב", stuck: "נתקעתי", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
+    ph: "בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שָׁלוֹם! אֲנִי הָרַב פָּשׁוּט. בּוֹאוּ נִרְאֶה מָה כָּתוּב בַּגְּמָרָא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לספר לרב", stuck: "נתקעתי", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
     prev: "הקודמת", skip: "הבאה", next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", said: "אמרתם: ", again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
     partOf: (a, b) => `חלק ${a} מתוך ${b}`, whole: "כל הקטע", count: (a, b) => `הוסברו ${a} מתוך ${b} שורות`, hideDaf: "להסתיר את הדף", showDaf: "להראות את הדף",
     ai: "הרב הוא מחשב (בינה מלאכותית) ולא רב אמיתי, והוא יכול לטעות. בדבר חשוב שואלים את הרב בכיתה או את ההורים. לא מספרים לו דברים פרטיים.",
@@ -257,7 +257,7 @@ function ravDraw() {
   const canSpeak = ravCanSpeak();
   const stage = el("div", { class: "rv-stage" }, art(SHELF_ART), fig,
     el("div", { class: "rv-bub" + (!RV.busy && rav && rav.v === "got_it" ? " good" : "") }, el("b", {}, name + (!RV.busy && rav && x.v[rav.v] ? " · " + x.v[rav.v] : "")),
-      el("p", { "aria-live": "polite" }, words), rav && !RV.busy && !RV.mic && canSpeak ? btn(x.again, () => ravSpeak(rav.t), "rv-link") : null));
+      el("p", { "aria-live": "polite" }, words), rav && !RV.busy && !RV.mic && canSpeak ? btn(x.again, () => ravSpeak(rav.aloud || rav.t), "rv-link") : null));
   const old = RV.el.work.querySelector(".rv-body"), was = old ? old.scrollTop : 0;
   const list = el("ol", { class: "rv-lines" }), body = el("div", { class: "rv-body" });
   const bar = el("div", { class: "rv-where" });
@@ -351,7 +351,7 @@ async function ravAsk(words, stuck) {
     me.error = rt().e[a.error] || rt().e.x; if (!stuck) me.draft = words;
     return ravDraw();
   }
-  talk.push({ who: "kid", t: words }, { who: "rav", t: a.say, v: a.verdict });
+  talk.push({ who: "kid", t: words }, { who: "rav", t: a.say, aloud: a.aloud, v: a.verdict });
   if (!stuck) me.draft = "";
   if (a.verdict === "got_it") {
     me.got[step.key] = 1;
@@ -359,7 +359,7 @@ async function ravAsk(words, stuck) {
     store.set("rav-done", Object.fromEntries(Object.entries(all).slice(-30)));
   }
   ravDraw(); ravMark(); ravSee();
-  if (ravSettings().voice) ravSpeak(a.say);
+  if (ravSettings().voice) ravSpeak(a.aloud || a.say);
 }
 
 // ---------- ears and voice ----------
