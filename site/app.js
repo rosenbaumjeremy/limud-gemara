@@ -853,8 +853,22 @@ async function torahLayout(ref) {
     return page.data && page.data.blocks ? { page: page.data, chapters } : null;
   } catch (err) { return null; }
 }
+// Sefaria's text introduces a quote with a colon ("אמר: ״לוקה״"). daf.js takes out the quotation
+// marks, commas, "?" and "!" that the print doesn't have, but not these colons. In the Vilna a colon
+// ends a passage, so only one before גמ׳, מתני׳ or הדרן, or at the page's end, stays. Rashi's and Tosafot's
+// colons (the end of a comment) are the print's own.
+function dropColons(page) {
+  const lines = page.blocks.filter(b => b.role === "gemara").flatMap(b => b.sections.flatMap(s => s.lines || [])).filter(l => l.text);
+  lines.forEach((l, i) => {
+    l.text = l.text.replace(/:(?=\s|$)/g, (m, at) => {
+      const rest = l.text.slice(at + 1).trim() || (lines[i + 1] ? lines[i + 1].text : "");
+      return !rest || /^(גמ|מתני|הדרן)/.test(rest.replace(NIKUD, "")) ? ":" : "";
+    });
+  });
+}
 const letterCount = s => (s.match(/[א-ת]/g) || []).length;
 function torahView(amud, ref, { page, chapters }) {
+  dropColons(page);
   const box = el("div", { class: "tl-daf", dir: "ltr" });
   const wrap = el("div", { class: "tl-wrap" }, box, el("p", { class: "daf-note" }, t("torahNote")));
   const { daf, amud: side } = parseRef(ref), book = page.pageId.split("/")[0];
