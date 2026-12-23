@@ -23,10 +23,14 @@ export async function hear(req, env, url, { json, fail }) {
   let bin = ""; for (let i = 0; i < audio.length; i += 0x8000) bin += String.fromCharCode(...audio.subarray(i, i + 0x8000));
   const lang = url.searchParams.get("lang") === "he" ? "he" : "en";
   try {
-    const out = await env.AI.run("@cf/openai/whisper-large-v3-turbo", {
-      audio: btoa(bin), language: lang, vad_filter: true, condition_on_previous_text: false, initial_prompt: WORDS[lang] });
-    const text = String(out && out.text || "").trim();
-    return json({ text: WORDS[lang].includes(text) ? "" : text.slice(0, 2000) });       // it can echo the hints when it heard nothing
+    // The child may speak Hebrew on the English page, or mix the two: Whisper finds the language
+    // itself. When it takes the words for some third language, it is asked again in the page's own.
+    const both = `${WORDS.en} ${WORDS.he}`, listen = extra => env.AI.run("@cf/openai/whisper-large-v3-turbo", {
+      audio: btoa(bin), vad_filter: true, condition_on_previous_text: false, initial_prompt: both, ...extra });
+    let out = await listen({});
+    const found = out && out.transcription_info && out.transcription_info.language, text = o => String(o && o.text || "").trim();
+    if ((found && !/^(en|he|iw|english|hebrew)$/i.test(found)) || /[^\u0000-\u024f\u0590-\u05ff\u2000-\u206f]/.test(text(out))) out = await listen({ language: lang, initial_prompt: WORDS[lang] });
+    return json({ text: both.includes(text(out)) ? "" : text(out).slice(0, 2000) });       // it can echo the hints when it heard nothing
   } catch (err) { console.warn("hear", String(err)); return fail("hear", 502); }
 }
 
