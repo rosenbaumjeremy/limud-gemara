@@ -6,6 +6,7 @@
 // Cloud Text-to-Speech), the same men in both languages; Aura on Cloudflare (English only). Before both, ElevenLabs in both languages when its two secrets
 // are set: ELEVENLABS_API_KEY and ELEVENLABS_VOICE_ID (a voice that was designed, or a real
 // person's only with his permission).
+import { spoken } from "./sounds.js";
 import { account, listen as google } from "./google.js";
 const AURA = ["pluto", "zeus", "saturn", "atlas"];       // men's voices, to choose from
 const GOOGLE = ["Charon", "Algieba", "Orus", "Iapetus"];      // en-US-Chirp3-HD-Charon, he-IL-Chirp3-HD-Charon...
@@ -59,13 +60,16 @@ export async function say(req, env, { fail }) {
     console.warn("elevenlabs", res && res.status);
   }
   if (env.GOOGLE_TTS_KEY) {
-    const code = lang === "he" ? "he-IL" : "en-US", who = GOOGLE.includes(q.voice) ? q.voice : GOOGLE[0];
+    // by sounds: the pointed Hebrew is said by the English voice, exactly as it is pointed (sounds.js)
+    const exact = q.sounds === "h" || q.sounds === "x" ? spoken(text, q.sounds) : null;
+    const code = lang === "he" && !exact ? "he-IL" : "en-US", who = GOOGLE.includes(q.voice) ? q.voice : GOOGLE[0];
+    const name = lang === "he" && !exact && /^Wavenet-[BD]$/.test(q.voice) ? `he-IL-${q.voice}` : `${code}-Chirp3-HD-${who}`;
     const res = await fetch((env.GOOGLE_URL || "https://texttospeech.googleapis.com") + "/v1/text:synthesize", {
       method: "POST", headers: { "x-goog-api-key": env.GOOGLE_TTS_KEY, "content-type": "application/json" },
-      body: JSON.stringify({ input: { text }, voice: { languageCode: code, name: `${code}-Chirp3-HD-${who}` }, audioConfig: { audioEncoding: "MP3" } }) }).catch(() => null);
+      body: JSON.stringify({ input: exact || { text }, voice: { languageCode: code, name }, audioConfig: { audioEncoding: "MP3" } }) }).catch(() => null);
     const out = res && res.ok ? await res.json().catch(() => null) : null;
     if (out && out.audioContent) return audio(Uint8Array.from(atob(out.audioContent), c => c.charCodeAt(0)));
-    console.warn("google", res && res.status);
+    console.warn("google", res && res.status, res && !res.ok ? (await res.text()).slice(0, 300) : "");
   }
   if (lang === "en" && env.AI) {
     try { return audio(await env.AI.run("@cf/deepgram/aura-2-en", { text, speaker: AURA.includes(q.voice) ? q.voice : AURA[0], encoding: "mp3" })); }
