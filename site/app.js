@@ -101,7 +101,7 @@ const T = {
     viewLines: "שורה אחר שורה", viewPage: "צורת הדף", printed: "הדף המודפס",
     pageNote: "הגמרא באמצע, רש״י לצד הכריכה ותוספות בצד החיצון, כמו בדפוס וילנא. הסידור מחושב מהטקסט, ולכן השורות אינן זהות לדף המודפס. לחיצה על שורה פותחת את ההסבר שלה.",
     vilnaNote: "הדף כמו בדפוס וילנא: כל שורה במקומה ובמילים שבדף המודפס (לפי הסריקה; ייתכנו מעט שורות שזזה בהן מילה). הטקסט מספריא. לחיצה על מילה בגמרא פותחת את ההסבר; מעבר על רש״י או תוספות מאיר את כל הדיבור.",
-    torahNote: "הדף כמו בדפוס וילנא, שורה אחר שורה, מתוך פריסת הדף של TorahApp. מעבר על רש״י או תוספות מאיר את כל הדיבור ואת המילים שהוא מפרש. לחיצה על הגמרא פותחת את ההסבר ומסמנת את רש״י ותוספות שעליה; לחיצה על פירוש מסמנת אותו ואת הגמרא שלו.",
+    torahNote: "הדף כמו בדפוס וילנא, שורה אחר שורה, מתוך פריסת הדף של TorahApp. מעבר על רש״י או תוספות מאיר את כל הדיבור. לחיצה על הגמרא פותחת את ההסבר ומסמנת את רש״י ותוספות שעליה; לחיצה על פירוש מסמנת אותו ואת הגמרא שלו.",
     squareLetters: "אותיות מרובעות", rashiLetters: "כתב רש״י",
     scanFail: "לא הצלחנו לטעון את סריקת הדף.",
     scanCredit: "דפוס וילנא של האלמנה והאחים ראם (1880–1886) · סריקה: הספרייה הלאומית, דרך ספריא · לחיצה מגדילה",
@@ -136,7 +136,7 @@ const T = {
     viewLines: "Line by line", viewPage: "Page view", printed: "Printed page",
     pageNote: "Gemara in the middle, Rashi toward the binding and Tosafot on the outer side, as in the Vilna Shas. The layout is computed from the text, so its lines don't match the printed page. Tap a line for its explanation.",
     vilnaNote: "The page as the Vilna Shas prints it: every line in its place, with the words of the printed line (read from the scan; a few lines may have a word moved). The text is Sefaria's. Tap a Gemara word for its explanation; Rashi and Tosafot light up a whole comment.",
-    torahNote: "The page as the Vilna Shas prints it, line for line, from TorahApp's daf layout. Point at a Rashi or Tosafot to light all of it and the words it explains. Tap the Gemara for its explanation and to mark the Rashi and Tosafot on it; tap a comment to mark it and its Gemara.",
+    torahNote: "The page as the Vilna Shas prints it, line for line, from TorahApp's daf layout. Point at a Rashi or Tosafot to light all of it. Tap the Gemara for its explanation and to mark the Rashi and Tosafot on it; tap a comment to mark it and its Gemara.",
     squareLetters: "Square letters", rashiLetters: "Rashi script",
     scanFail: "Couldn't load the page scan.",
     scanCredit: "Romm Vilna edition (1880–1886) · scan: National Library of Israel, via Sefaria · tap to zoom",
@@ -1000,9 +1000,8 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
     if (m) { e.stopPropagation(); musagSheet(m); }
   }, true);
 
-  // Pointing at a comment lights all of it and the Gemara's words it opens with (the whole line
-  // when they aren't found); pointing at those words lights the comment, and at other words of
-  // the Gemara their line. On a touch screen a tap does it for a moment.
+  // Pointing at a comment, or at the Gemara's words it opens with, lights the whole comment. Only
+  // Rashi and Tosafot light, never the Gemara (the user's choice). A tap does it for a moment.
   let targets = new Map();       // element -> everything that lights with it
   function link() {
     targets = new Map();
@@ -1017,7 +1016,6 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
     }
     const lineWords = new Map();
     for (const x of spots) { if (!lineWords.has(x.seg)) lineWords.set(x.seg, []); lineWords.get(x.seg).push(x); }
-    for (const list of lineWords.values()) { const all = list.map(x => x.w); all.forEach(w => targets.set(w, all)); }
     for (const [key, pieces] of comments) {
       const [name, at] = key.split(" "), [d, n, k] = at.split(":");
       const seg = d === `${daf}${side}` ? amud.segs[n - 1] : null, list = lineWords.get(seg) || [];
@@ -1025,10 +1023,9 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
       const hit = text && findWords(el("span", {}, seg.txt), openingWords(text));
       const [a, b] = hit ? hit.map(x => letterCount(seg.txt.slice(0, x))) : [0, 0];
       const words = list.filter(x => x.at > a && x.at < b).map(x => x.w);
-      const both = [...pieces, ...(words.length ? words : list.map(x => x.w))];
-      pieces.forEach(x => targets.set(x, both));
+      pieces.forEach(x => targets.set(x, pieces));
       words.forEach(w => {       // Rashi and Tosafot on the same words light together
-        const had = linked.get(w) || []; linked.set(w, [...had, ...both]); targets.set(w, linked.get(w));
+        const had = linked.get(w) || []; linked.set(w, [...had, ...pieces]); targets.set(w, linked.get(w));
       });
     }
     linked = new Map();
@@ -1089,12 +1086,10 @@ function vilnaView(amud, ref, data, opt = {}) {
         if (!seg) return el("span", { class: "vw" }, w);        // the catchword
         const span = el("span", { class: "vw dseg k-" + kindOf(seg), onclick: () => (opt.pick || lineSheet)(seg) }, w);
         add("g" + id, span);
-        span.addEventListener("mouseenter", () => light(["g" + id], true));
-        span.addEventListener("mouseleave", () => light(["g" + id], false));
         return span;
       }
       if (id == null) return el("span", { class: "vw cm" }, w);    // carried over from the amud before
-      const key = `${l.k}-${id[0]}-${id[1]}`, keys = [key, "g" + id[0]];
+      const key = `${l.k}-${id[0]}-${id[1]}`, keys = [key];
       const span = el("span", { class: "vw cm" + (l.k === "t" && (l.first || []).includes(j) ? " dh" : "") }, w);
       add(key, span);
       span.addEventListener("mouseenter", () => light(keys, true));
@@ -1293,11 +1288,11 @@ function linkCommentary(amud, root) {
       const line = lineEl(j), hit = line && findWords(line, openingWords(c));
       if (hit) { words = wrapRange(line, hit[0], hit[1], () => el("span", { class: "cref" })); break; }
     }
-    const targets = words.length ? words : [lineEl(i)].filter(Boolean);
     // in the line view the comment may sit in a folded Rashi/Tosafot section: light its heading too
     const folded = comment.closest("details");
     const heading = folded && folded.querySelector("summary");
-    const both = [comment, ...targets, heading].filter(Boolean);
+    // only the comment lights, never the Gemara (the user's choice)
+    const both = [comment, heading].filter(Boolean);
     const on = () => both.forEach(x => x.classList.add("lit")), off = () => both.forEach(x => x.classList.remove("lit"));
     for (const x of [comment, ...words]) { x.addEventListener("mouseenter", on); x.addEventListener("mouseleave", off); }
     // no hover on a touch screen: a tap on the comment lights them for a moment
