@@ -8,11 +8,11 @@
 const RAV_NAME = { en: "Rav Pashut", he: "הרב פשוט" };   // who he is: worker/rules.js
 const RT = {
   en: {
-    open: "Say it to the Rav", back: r => `Back to ${r}`, levels: ["First year of Gemara", "A few years in", "Strong learner"], level: "Level",
+    open: "חברותא", back: r => `Back to ${r}`, levels: ["First year of Gemara", "A few years in", "Strong learner"], level: "Level",
    
     first: "Read this line out loud. Then tell me, in your own words, what it says.", next1: "Here's the next line. What does it say, in your own words?", part: "This line is long, so let's take it in parts. What does this part say?",
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
-    v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
+    hi: "Shalom!", say1: "Read it, then say what it means.", set: "Settings", typeIt: "Type", expS: "Explanation", hintS: "Hint", again2: "Say it again", aiS: "AI, not a real rabbi. It can make mistakes.", v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
     exp: "Show the explanation", hideExp: "Hide the explanation", noCom: w => `There is no ${w} on this line.`, com: { Rashi: "Rashi", Rashbam: "Rashbam" },
     ph: "Or type here: this line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Hello! I'm Rav Pashut. Come, let's learn אֵלּוּ מְצִיאוֹת, and see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening, in Hebrew and English. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Send", stuck: "Give me a hint", stuckSay: "I'm stuck. Can you help me start?",
     prev: "Previous", skip: "Next", next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", said: "You said: ", ears: "What the microphone caught", times: (h, t, v) => `Seconds: hearing ${h}, first sentence ${t}, voice ${v}`, again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
@@ -26,11 +26,11 @@ const RT = {
       quiet: "I didn't hear anything. Check that the right microphone is on, then try again.", net: "This browser can't turn speech into text here. Open the page in Chrome, or type instead.", x: "The Rav didn't catch that. Your words are still here, so try again." },
   },
   he: {
-    open: "לספר לרב", back: r => `חזרה ל${r}`, levels: ["שנה ראשונה בגמרא", "כבר כמה שנים", "לומדים חזקים"], level: "רמה",
+    open: "חברותא", back: r => `חזרה ל${r}`, levels: ["שנה ראשונה בגמרא", "כבר כמה שנים", "לומדים חזקים"], level: "רמה",
    
     first: "קראו את השורה בקול, ואז ספרו לי במילים שלכם מה כתוב בה.", next1: "הנה השורה הבאה. מה כתוב בה, במילים שלכם?", part: "השורה הזאת ארוכה, אז נלמד אותה בחלקים. מה כתוב בחלק הזה?",
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
-    v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
+    hi: "שלום!", say1: "קראו, ואז אמרו מה זה אומר.", set: "הגדרות", typeIt: "להקליד", expS: "ביאור", hintS: "רמז", again2: "להגיד שוב", aiS: "בינה מלאכותית, לא רב אמיתי. יכולה לטעות.", v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
     exp: "להראות את הביאור", hideExp: "להסתיר את הביאור", noCom: w => `אין ${w} על השורה הזאת.`, com: { Rashi: "רש״י", Rashbam: "רשב״ם" },
     ph: "או להקליד כאן: בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שָׁלוֹם! אֲנִי הָרַב פָּשׁוּט. בּוֹאוּ נִרְאֶה מָה כָּתוּב בַּגְּמָרָא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב, בעברית ובאנגלית. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לשלוח", stuck: "אפשר רמז?", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
     prev: "הקודמת", skip: "הבאה", next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", said: "אמרתם: ", ears: "מה שהמיקרופון קלט", times: (h, t, v) => `שניות: שמיעה ${h}, משפט ראשון ${t}, קול ${v}`, again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
@@ -59,8 +59,8 @@ const RAV_ART = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 226" c
 <g fill="none" stroke="#4b4452" stroke-width="3"><circle cx="88" cy="97" r="14"/><circle cx="132" cy="97" r="14"/><path d="M102 95q8-5 16 0M74 94l-11-3M146 94l11-3"/></g>
 <g class="brow" stroke="#dcdce4" stroke-width="6" stroke-linecap="round" fill="none"><path d="M78 79q9-6 19-1M123 78q10-5 19 1"/></g>
 <path d="M66 68c-2-40 6-54 24-52 10 1 12 5 20 5s10-4 20-5c18-2 26 12 24 52z" fill="#24222c"/><path d="M130 16c18-2 26 12 24 52h-20c4-18 3-38-4-52z" fill="#15131c"/><path d="M65 56h90v13H65z" fill="#0d0b12"/><ellipse cx="110" cy="70" rx="74" ry="9" fill="#1b1922"/></g></svg>`;
-const SHELF_ART = `<svg xmlns="http://www.w3.org/2000/svg" class="rv-shelf" width="100%" height="100%" aria-hidden="true"><defs><pattern id="rv-books" width="168" height="120" patternUnits="userSpaceOnUse"><rect width="168" height="120" fill="#0d1f3f" opacity=".6"/><rect y="108" width="168" height="12" fill="#081630" opacity=".7"/>
-<g opacity=".55"><path fill="#2a4a80" d="M4 22h24v86H4zM86 26h22v82H86z"/><path fill="#1d3a6b" d="M30 30h18v78H30z"/><path fill="#3a5f9c" d="M50 16h34v92H50zM140 24h24v84h-24z"/><path fill="#24508a" d="M110 34h28v74h-28z"/><path fill="#b8924a" opacity=".55" d="M4 36h24v3H4zM4 88h24v3H4zM50 32h34v4H50zM50 44h34v2H50zM86 40h22v3H86zM110 48h28v3h-28zM110 90h28v3h-28zM140 38h24v3h-24zM30 44h18v2H30z"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#rv-books)"/></svg>`;
+const SOUND_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg>`;
+const GEAR_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.4"/><circle cx="8" cy="17" r="2.4"/></svg>`;
 const MIC_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="24" viewBox="0 0 18 24" fill="currentColor" aria-hidden="true"><rect x="5" width="8" height="14" rx="4"/><path d="M1 10v1a8 8 0 0 0 16 0v-1h-2v1a6 6 0 0 1-12 0v-1zM8 19h2v5H8z"/></svg>`;
 const art = src => document.importNode(new DOMParser().parseFromString(src, "image/svg+xml").documentElement, true);
 
@@ -123,6 +123,7 @@ function ravStopMic() { if (RV && RV.mic) { const m = RV.mic; RV.mic = null; m.o
 
 async function ravView(ref) {
   const here = location.hash, moved = () => location.hash !== here;
+  const again = !!(RV && RV.el && RV.el.root.isConnected && RV.ref === ref);       // only drawn again, as when the language is changed
   setView(loadingBox());
   const info = await ravStatus();
   let amud;
@@ -148,18 +149,12 @@ async function ravView(ref) {
   Object.assign(RV, { times: RV.times || {}, amud, com, who, info, closed: !!info && info.closed.includes(p.m), page: null, busy: false });
 
   const daf = el("div", { class: "rv-scroll", tabindex: "0", "aria-label": refName(ref) }), work = el("section", { class: "rv-side" });
-  const cfg = ravSettings();
-  const pick = (items, v, label, on) => el("select", { "aria-label": label, onchange: e => on(+e.target.value) }, items.map((x, i) => el("option", { value: i, selected: i === v }, x)));
-  const dafBtn = el("button", { type: "button", class: "rv-daftoggle", onclick: () => { root.classList.toggle("nodaf"); dafBtn.textContent = root.classList.contains("nodaf") ? rt().showDaf : rt().hideDaf; } }, rt().hideDaf);
-  const root = el("div", { class: "rv" },
-    el("div", { class: "rv-bar" }, el("a", { href: "#daf/" + toRoute(ref) }, (S.lang === "he" ? "→ " : "← ") + rt().back(refName(ref))),
-      el("div", { class: "rv-opts" }, dafBtn, pick(rt().levels, cfg.level, rt().level, v => ravSave({ level: v })),
-        info && (info.voices || {})[S.lang]?.length > 1 ? pick(info.voices[S.lang].map((_, i) => rt().voiceN(i + 1)), Math.min(cfg.who || 0, info.voices[S.lang].length - 1), rt().voice, v => { ravSave({ who: v }); if (ravSettings().code) ravSpeak(rt().sample); }) : null)),
-    el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
+  const root = el("div", { class: "rv" }, el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
   RV.el = { root, daf, work };
   setView(root);
   if (RV.piece == null) ravBegin();
   ravDraw(); ravShowLine();
+  if (!again) ravHello();
 
   const opt = { plain: true, pick: seg => ravPick(seg) };
   const show = async page => { daf.replaceChildren(page.el); await page.draw(); RV.page = page; ravMark(true); };
@@ -169,6 +164,14 @@ async function ravView(ref) {
   const vilna = await getJSON(vilnaUrl(ref)).catch(() => null);
   if (moved() || !root.isConnected) return;
   await show(vilna ? vilnaView(amud, ref, vilna, opt) : dafView(amud, ref, opt));
+}
+
+// He says hello over the side panel for two seconds, and goes.
+function ravHello() {
+  const fig = art(RAV_ART); fig.setAttribute("class", "rv-rav happy");
+  const box = el("div", { class: "rv-hello", onclick: () => box.remove() }, fig, el("b", {}, rt().hi), el("span", {}, RAV_NAME[S.lang]));
+  RV.el.root.querySelector(".rv-grid").append(box);
+  setTimeout(() => box.classList.add("bye"), 2000); setTimeout(() => box.remove(), 2400);
 }
 
 const ravStep = () => RV.piece == null ? null : RV.pieces[RV.piece].steps[RV.step];
@@ -248,73 +251,83 @@ function ravPull() {
 function ravDraw() {
   const x = rt(), cfg = ravSettings(), step = ravStep(), piece = RV.piece == null ? null : RV.pieces[RV.piece];
   const btn = (label, on, cls = "", props = {}) => el("button", { type: "button", class: cls, onclick: on, ...props }, label);
-  const name = RAV_NAME[S.lang];
   const talk = step ? RV.talk[step.key] || [] : [], last = talk.at(-1), rav = last && last.who === "rav" ? last : null, kid = talk.findLast(m => m.who === "kid");
-  const locked = !!RV.info && !RV.closed && !cfg.code;
-  const words = RV.closed ? x.closed : !RV.info ? x.off : locked ? x.codeT + "." : RV.busy ? x.think : RV.mic ? (RV.mic.on ? x.hearing : x.asking) : rav ? rav.t
-    : !step || step.final ? x.final : step.of > 1 ? x.part : RV.step ? x.next1 : x.first;
-  const face = RV.busy ? "think" : RV.mic ? "listen" : rav && rav.v === "got_it" ? "happy" : "";
-  const fig = art(RAV_ART); fig.setAttribute("class", "rv-rav " + face); RV.fig = fig;
-  const canSpeak = ravCanSpeak();
-  const stage = el("div", { class: "rv-stage" }, art(SHELF_ART), fig,
-    el("div", { class: "rv-bub" + (!RV.busy && rav && rav.v === "got_it" ? " good" : "") }, el("b", {}, name + (!RV.busy && rav && x.v[rav.v] ? " · " + x.v[rav.v] : "")),
-      el("p", { "aria-live": "polite", dir: S.lang === "he" ? "rtl" : "ltr" }, words), rav && !RV.busy && !RV.mic && canSpeak ? btn(x.again, () => ravSpeak(rav.aloud || rav.t), "rv-link") : null));
+  const ok = !!RV.info && !RV.closed, locked = ok && !cfg.code, canSpeak = ravCanSpeak();
   const old = RV.el.work.querySelector(".rv-body"), was = old ? old.scrollTop : 0;
-  const list = el("ol", { class: "rv-lines" }), body = el("div", { class: "rv-body" });
-  const bar = el("div", { class: "rv-where" });
-  RV.el.work.replaceChildren(stage, bar, body);
-  if (locked) return body.append(ravCodeForm());
-
   const real = RV.amud.segs.filter(q => !q.hadran), n = real.filter(q => ravDone(q.i)).length;
-  bar.append(el("span", {}, x.count(n, real.length)), el("span", { class: "rv-steps" },
-    btn(x.prev, () => ravMove(-1), "", { disabled: !step || (RV.piece === 0 && RV.step === 0) }), btn(x.skip, () => ravMove(1), "", { disabled: !step || (RV.piece === RV.pieces.length - 1 && RV.step === piece.steps.length - 1) })));
+  const list = el("ol", { class: "rv-lines" }), body = el("div", { class: "rv-body" });
+
+  // one slim bar: back to the daf, how far, previous and next, settings
+  const bar = el("div", { class: "rv-top" },
+    el("a", { href: "#daf/" + toRoute(RV.ref), "aria-label": x.back(refName(RV.ref)) }, "✕"),
+    el("span", { "aria-label": x.count(n, real.length) }, `${n} / ${real.length}`),
+    btn(S.lang === "he" ? "›" : "‹", () => ravMove(-1), "", { "aria-label": x.prev, disabled: !step || (RV.piece === 0 && RV.step === 0) }),
+    btn(S.lang === "he" ? "‹" : "›", () => ravMove(1), "", { "aria-label": x.skip, disabled: !step || (RV.piece === RV.pieces.length - 1 && RV.step === piece.steps.length - 1) }),
+    btn(art(GEAR_ART), () => { RV.set = !RV.set; ravDraw(); }, "rv-gear", { "aria-label": x.set, "aria-expanded": String(!!RV.set) }));
+  RV.el.work.replaceChildren(bar, ...(RV.set ? [settings()] : []), body, el("p", { class: "rv-ai" }, x.aiS));
+  if (!ok) body.append(el("p", { class: "rv-err" }, RV.closed ? x.closed : x.off));
+  if (locked) return body.append(el("h2", {}, x.codeT), ravCodeForm());
   body.append(list);
 
   // every line of the amud; the one being explained is open, the others open on a tap
   RV.pieces.forEach((p, i) => {
     for (const q of p.segs) {
       const seg = RV.amud.segs[q], here = step && step.seg === q, done = ravDone(q);
-      const roles = done ? [...new Set(partsOf(seg).map(([, k]) => k))].filter(k => KINDS[k] && k !== "plain") : [];
-      const tag = roles.length ? el("small", {}, roles.map((k, m) => [m ? " + " : "", el("b", { class: "k-" + k }, KINDS[k][S.lang])])) : null;
-      list.append(here ? el("li", { class: "rv-open-line", "aria-current": "step" }, ravWork(seg)) : el("li", {}, btn([
-        el("span", { class: "rv-gem", lang: "he", dir: "rtl" }, S.nikud ? seg.txt : seg.txt.replace(NIKUD, "")), tag], () => ravPick(seg), done ? "done k-" + (roles[0] || "plain") : "")));
+      const role = done ? (partsOf(seg).map(([, k]) => k).find(k => KINDS[k] && k !== "plain") || "plain") : "";
+      list.append(here ? el("li", { class: "rv-open-line", "aria-current": "step" }, open(seg)) : el("li", {}, btn(
+        el("span", { class: "rv-gem", lang: "he", dir: "rtl" }, S.nikud ? seg.txt : seg.txt.replace(NIKUD, "")), () => ravPick(seg), done ? "done k-" + role : "")));
     }
-    const k = p.steps.length - 1, here = step === p.steps[k];
-    list.append(here ? el("li", { class: "rv-open-line", "aria-current": "step" }, ravWork(null)) : el("li", {}, btn(x.toFinal + (RV.got[p.steps[k].key] ? " ✓" : ""), () => ravGo(i, k), "rv-whole")));
+    const k = p.steps.length - 1;
+    list.append(step === p.steps[k] ? el("li", { class: "rv-open-line", "aria-current": "step" }, open(null)) : el("li", {}, btn(x.toFinal + (RV.got[p.steps[k].key] ? " ✓" : ""), () => ravGo(i, k), "rv-whole")));
   });
-  body.append(el("p", { class: "rv-note" }, x.ai));
-  body.scrollTop = was; ravTimes(); if (ravMoving) fig.classList.add("talking");
+  body.scrollTop = was; ravTimes(); ravLips(ravMoving);
 
-  // the open line: its text, the help, what was said, and the ways to answer
-  function ravWork(seg) {
-    const box = [], ok = !!RV.info && !RV.closed, add = (...k) => box.push(...k);
+  // the open line: its text, his answer, and one big button
+  function open(seg) {
+    const box = [], add = (...k) => box.push(...k), flip = k => () => { RV.open = RV.open === k ? "" : k; ravDraw(); };
     if (seg) {
-      if (step.of > 1) add(el("div", { class: "rv-part" }, x.partOf(step.k + 1, step.of)));
+      if (step.of > 1) add(el("small", {}, x.partOf(step.k + 1, step.of)));
       add(el("p", { class: "rv-line rv-gem", lang: "he", dir: "rtl" }, S.nikud ? step.txt : step.txt.replace(NIKUD, "")));
-      const flip = k => () => { RV.open = RV.open === k ? "" : k; ravDraw(); };
-      add(el("div", { class: "rv-row" }, btn(x.com[RV.who], flip("com"), "", { "aria-expanded": String(RV.open === "com") }), btn(RV.open === "exp" ? x.hideExp : x.exp, flip("exp"), "", { "aria-expanded": String(RV.open === "exp") })));
-      if (RV.open === "com") { const c = RV.com[step.seg] || []; add(el("div", { class: "rv-help" }, c.length ? c.map(h => el("p", { class: "rv-gem", lang: "he", dir: "rtl" }, plain(h))) : el("p", {}, x.noCom(x.com[RV.who])))); }
-      if (RV.open === "exp") { const html = S.lang === "he" ? seg.st || seg.en : seg.en || seg.st, he = html === seg.st; add(el("div", { class: "rv-help", lang: he ? "he" : "en", dir: he ? "rtl" : "ltr" }, clean(html))); }
-    } else add(el("b", {}, x.whole));
-    if (kid) add(el("p", { class: "rv-said" }, x.said + kid.t));
-    if (kid && kid.both) add(el("details", { class: "rv-note" }, el("summary", {}, x.ears), kid.both.any != null ? el("p", { dir: "auto" }, kid.both.any || "–") : [el("p", { dir: "auto" }, "English: " + (kid.both.en || "–")), el("p", { dir: "auto" }, "עברית: " + (kid.both.he || "–"))]));
-    if (rav && !RV.busy) add(el("p", { class: "rv-note", id: "rv-times" }, ""));
-    if (!RV.busy && RV.got[step.key]) {
-      const all = ravAll(), to = all[all.findIndex(([i, k]) => i === RV.piece && k === RV.step) + 1], nx = to && RV.pieces[to[0]].steps[to[1]];
-      if (nx) add(el("div", { class: "rv-row" }, btn(nx.final ? x.toFinal : nx.k ? x.nextPart : x.next, () => ravMove(1), "rv-main")));
     }
-    const field = el("textarea", { id: "rv-box", dir: "auto", placeholder: step.final ? x.phf : x.ph, "aria-label": x.send });
-    field.value = RV.draft;
-    const send = btn(x.send, () => ravAsk(RV.draft), "", { hidden: !RV.draft.trim() || !!RV.mic, disabled: RV.busy || !ok });
-    field.addEventListener("input", () => { RV.draft = field.value; send.hidden = !RV.draft.trim() || !!RV.mic; });
-    field.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!RV.mic) ravAsk(RV.draft); } });
-    const Mic = ravRecorder() || window.SpeechRecognition || window.webkitSpeechRecognition;
-    add(field, el("div", { class: "rv-row" },
-      Mic && ok ? btn([art(MIC_ART), RV.mic ? x.micDone : x.mic], () => ravMic(Mic), "rv-main rv-mic" + (RV.mic ? " on" : ""), { disabled: RV.busy }) : null, send,
-      btn(x.stuck, () => ravAsk(x.stuckSay, true), "", { disabled: RV.busy || !ok || !!RV.mic }),
-      canSpeak && ok ? btn(cfg.voice ? x.voff : x.von, () => { ravSave({ voice: !cfg.voice }); if (cfg.voice) ravHush(); ravDraw(); }, "rv-link") : null));
+    if (kid && !RV.mic) add(el("p", { class: "rv-said" }, x.said + kid.t));
+    const words = RV.busy ? x.think : RV.mic ? (RV.mic.on ? x.hearing : x.asking) : rav ? rav.t : step.final ? x.final : x.say1;
+    add(el("div", { class: "rv-answer" + (RV.busy || RV.mic || !rav ? " quiet" : rav.v === "got_it" ? " good" : "") },
+      !RV.busy && !RV.mic && rav && x.v[rav.v] ? el("b", {}, x.v[rav.v]) : null, el("p", { "aria-live": "polite", dir: S.lang === "he" ? "rtl" : "ltr" }, words),
+      rav && !RV.busy && !RV.mic && canSpeak ? btn(art(SOUND_ART), () => ravSpeak(rav.aloud || rav.t), "rv-hear", { "aria-label": x.again }) : null));
     if (RV.error) add(el("p", { class: "rv-err", role: "alert" }, RV.error));
+
+    const Mic = ravRecorder() || window.SpeechRecognition || window.webkitSpeechRecognition, got = !RV.busy && !RV.mic && RV.got[step.key];
+    const all = ravAll(), to = all[all.findIndex(([i, k]) => i === RV.piece && k === RV.step) + 1], nx = to && RV.pieces[to[0]].steps[to[1]];
+    if (got && nx) add(btn(nx.final ? x.toFinal : nx.k ? x.nextPart : x.next, () => ravMove(1), "rv-main"));
+    if (Mic && ok) add(btn([art(MIC_ART), RV.mic ? x.micDone : got ? x.again2 : x.mic], () => ravMic(Mic), (got && nx ? "" : "rv-main ") + "rv-mic" + (RV.mic ? " on" : ""), { disabled: RV.busy }));
+    if (RV.typing || !Mic || RV.draft) {
+      const field = el("textarea", { id: "rv-box", dir: "auto", rows: "2", placeholder: step.final ? x.phf : x.ph.replace(/^[^:]*: /, ""), "aria-label": x.typeIt });
+      field.value = RV.draft;
+      const send = btn(x.send, () => ravAsk(RV.draft), "", { hidden: !RV.draft.trim() || !!RV.mic, disabled: RV.busy || !ok });
+      field.addEventListener("input", () => { RV.draft = field.value; send.hidden = !RV.draft.trim() || !!RV.mic; });
+      field.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!RV.mic) ravAsk(RV.draft); } });
+      add(field, send);
+    }
+    const link = (label, on, open, off) => btn(label, on, "rv-link" + (open ? " open" : ""), { "aria-expanded": open == null ? null : String(open), disabled: !!off });
+    add(el("div", { class: "rv-links" },
+      seg ? [link(x.com[RV.who], flip("com"), RV.open === "com"), link(x.expS, flip("exp"), RV.open === "exp")] : null,
+      link(x.hintS, () => ravAsk(x.stuckSay, true), null, RV.busy || !ok || RV.mic),
+      Mic ? link(x.typeIt, () => { RV.typing = !RV.typing; ravDraw(); if (RV.typing) document.getElementById("rv-box").focus(); }, !!RV.typing) : null));
+    if (seg && RV.open === "com") { const c = RV.com[step.seg] || []; add(el("div", { class: "rv-help" }, c.length ? c.map(h => el("p", { class: "rv-gem", lang: "he", dir: "rtl" }, plain(h))) : el("p", {}, x.noCom(x.com[RV.who])))); }
+    if (seg && RV.open === "exp") { const html = S.lang === "he" ? seg.st || seg.en : seg.en || seg.st, he = html === seg.st; add(el("div", { class: "rv-help", lang: he ? "he" : "en", dir: he ? "rtl" : "ltr" }, clean(html))); }
     return box;
+  }
+
+  function settings() {
+    const pick = (items, v, label, on) => el("label", {}, label, el("select", { onchange: e => on(+e.target.value) }, items.map((t, i) => el("option", { value: i, selected: i === v }, t))));
+    const men = RV.info && (RV.info.voices || {})[S.lang] || [], root = RV.el.root;
+    return el("div", { class: "rv-set" },
+      pick(x.levels, cfg.level, x.level, v => ravSave({ level: v })),
+      men.length > 1 ? pick(men.map((_, i) => x.voiceN(i + 1)), Math.min(cfg.who || 0, men.length - 1), x.voice, v => { ravSave({ who: v }); if (ravSettings().code) ravSpeak(x.sample); }) : null,
+      canSpeak && ok ? btn(cfg.voice ? x.voff : x.von, () => { ravSave({ voice: !cfg.voice }); if (cfg.voice) ravHush(); ravDraw(); }) : null,
+      btn(root.classList.contains("nodaf") ? x.showDaf : x.hideDaf, () => { root.classList.toggle("nodaf"); ravDraw(); }, "rv-daftoggle"),
+      kid && kid.both ? el("p", { class: "rv-note", dir: "auto" }, x.ears + ": " + (kid.both.any ?? [kid.both.en, kid.both.he].filter(Boolean).join(" / "))) : null,
+      el("p", { class: "rv-note", id: "rv-times" }, ""), el("p", { class: "rv-note" }, x.ai));
   }
 }
 
@@ -370,8 +383,7 @@ async function ravAsk(words, stuck, heard) {
     if (!mine() || !e.part) return;
     if (!parts) me.times.think = performance.now() - began;
     parts += (parts ? " " : "") + e.part;
-    const bub = me.el.work.querySelector(".rv-bub p"); if (bub) bub.textContent = parts;      // shown, and said, as it comes
-    me.fig.classList.remove("think");
+    const bub = me.el.work.querySelector(".rv-answer p"); if (bub) { bub.textContent = parts; bub.parentNode.classList.remove("quiet"); }      // shown, and said, as it comes
     if (ravSettings().voice) voice.say(e.aloud);
   });
   if (!mine()) return;                           // moved to another line meanwhile
@@ -497,7 +509,7 @@ function ravHush() {
   ravLips(false);
 }
 let ravMoving = false;
-const ravLips = on => { ravMoving = on; if (RV && RV.fig) RV.fig.classList.toggle("talking", on); };
+const ravLips = on => { ravMoving = on; const b = document.querySelector(".rv-hear"); if (b) b.classList.toggle("on", on); };       // the loudspeaker beats while he speaks
 // A sentence cut where it changes between Hebrew and English, so that each stretch is read by the
 // same man in its own language: [[lang, text]...]
 function ravStretches(text) {
@@ -552,5 +564,5 @@ const ravDevice = (text, lang) => new Promise(over => {
 });
 // how long each step of the last answer took, under "what the microphone caught"
 function ravTimes() {
-  const at = document.getElementById("rv-times"), s = n => n == null ? "–" : (n / 1000).toFixed(1); if (at) at.textContent = rt().times(s(RV.times.hear), s(RV.times.think), s(RV.times.voice));
+  const at = document.getElementById("rv-times"), s = n => n == null ? "–" : (n / 1000).toFixed(1); if (at && RV.times.think) at.textContent = rt().times(s(RV.times.hear), s(RV.times.think), s(RV.times.voice));
 }
