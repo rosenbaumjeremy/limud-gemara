@@ -1,0 +1,1177 @@
+{
+ "ref": "Temurah 3",
+ "date": "2026-12-23",
+ "he": {
+  "overview": "הדף הראשון של תמורה מסיים את הבעיה של הקדש עובד כוכבים להתכפר ישראל ואחר כך דן בדיני קדשי עובדי כוכבים: אין בהם מעילה מדאורייתא, אין פיגול נותר וטמא, אין תמורה ונסכים, ובקדשי בדק הבית יש מעילה. בהמשך הגמרא דנה בכלל של רב שאין לוקין על לאו שאין בו מעשה, ובשלושת היוצאים מן הכלל: נשבע, מימר ומקלל חברו בשם. בעמוד ב׳ נדונים מקור המלקות בשבועה (׳לא ינקה׳), הגדרת שבועת שקר (׳אכלתי׳ ו׳לא אכלתי׳) ומקור המלקות במקלל חברו בשם. הראשונים והאחרונים דנים בעיקר בהסבר מעשה בדיבור, בדעת רבי יוחנן ובמחלוקת רש״י והתוספות בשאלת ׳מאי שנא׳.",
+  "title": "סיכום — תמורה ג׳"
+ },
+ "en": {
+  "overview": "The opening daf of Temurah finishes the question of a non-Jew's dedication for a Jew's atonement and then turns to the laws of non-Jews' sanctified items: no me'ilah by Torah law, no piggul, notar and tamei, no temurah or libations, while for bedek habayit there is me'ilah. The Gemara then treats Rav's rule that there are no lashes for a prohibition with no act, and its three exceptions: swearing, mimar and cursing a fellow with the Name. Amud b discusses the source of lashes for an oath ('lo yenakeh'), the definition of a false oath ('I ate'/'I did not eat'), and the source of lashes for cursing a fellow with the Name. The Rishonim and Acharonim mostly discuss how speech can count as an act, Rabbi Yochanan's view, and the dispute of Rashi and Tosafot over 'ma'i shena'.",
+  "title": "Summary — Temurah 3"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "טובת הנאה שלו"
+   ],
+   "he": {
+    "term": "טובת הנאה",
+    "explanation": "הזכות של התורם תרומה לבחור לאיזה כהן ליתן אותה, ואפשר שיקבל תמורתה תשלום. בסוגיה היא נדונה לגבי תרומה של ישראל על פירות חברו ולגבי מי נחשב ׳בעלים׳."
+   },
+   "en": {
+    "term": "Tovat hana'ah (benefit of choice)",
+    "explanation": "The donor's right to choose which kohen receives the terumah, and possibly to receive a payment for the choice. Here it is discussed in the context of terumah separated from another's produce."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 3a:1:1",
+    "quote": "שיכול ליתנו לכל כהן שירצה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "לא מועלין"
+   ],
+   "he": {
+    "term": "מעילה",
+    "explanation": "איסור הנאה מהקדש: מי שנהנה מקדשים במזיד או בשוגג עובר על ׳מעל׳ וחייב לשלם ולהביא אשם. הגמרא קובעת שבקדשי גויים אין מעילה מדאורייתא."
+   },
+   "en": {
+    "term": "Me'ilah (misuse of sacred property)",
+    "explanation": "The prohibition of deriving benefit from hekdesh. The Gemara says there is no me'ilah by Torah law in non-Jews' sanctified items."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 3a:3",
+    "quote": "לא מועלין בהן מדאורייתא"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 12,
+   "anchors": [
+    "קדשי בדק הבית"
+   ],
+   "he": {
+    "term": "קדשי בדק הבית",
+    "explanation": "קדשים שהוקדשו לתיקון בית המקדש ולא למזבח; קדושתם קדושת דמים ולא קדושת הגוף. לפי הגמרא מועלים בהם גם אם הקדישם עובד כוכבים."
+   },
+   "en": {
+    "term": "Kodshei bedek habayit (Temple upkeep consecrations)",
+    "explanation": "Items consecrated for the upkeep of the Temple, not the altar; their sanctity is sanctity of value, not of the body. Per the Gemara there is me'ilah even if a non-Jew consecrated them."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Trespass 5:15",
+    "quote": "אם לבדק הבית הקדישו מועלין בהן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 13,
+   "anchors": [
+    "לא תעשה"
+   ],
+   "he": {
+    "term": "לאו שאין בו מעשה",
+    "explanation": "איסור לא תעשה שאפשר לעבור עליו בלי פעולה, כגון בדיבור. הכלל: אין לוקין עליו, חוץ משלושה מקרים (נשבע, מימר, מקלל חברו בשם)."
+   },
+   "en": {
+    "term": "A prohibition with no act (lav she'ein bo ma'aseh)",
+    "explanation": "A negative commandment that can be violated without any action, e.g. by speech. The rule: no lashes, except three cases (swearing, mimar, cursing a fellow with the Name)."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 18:2",
+    "quote": "כל לאו שאין בו מעשה אין לוקין עליו חוץ מנשבע"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 3,
+   "anchors": [
+    "שבועת שקר"
+   ],
+   "he": {
+    "term": "שבועת שוא ושבועת שקר",
+    "explanation": "שבועת שוא: נשבע לשנות את הידוע (למשל שאבן היא זהב). שבועת שקר: נלמדת מ׳לשוא׳ שנכתב פעמיים, ולפי רבי אבהו היא ב׳אכלתי׳ ו׳לא אכלתי׳, שנשבע על העבר."
+   },
+   "en": {
+    "term": "Shevuat shav and shevuat sheker (vain and false oaths)",
+    "explanation": "Vain oath: swearing to change what is known (e.g. that a stone is gold). False oath: derived from 'lashav' written twice; per Rabbi Abahu it applies to 'I ate'/'I did not eat', a past-tense oath."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 3b:1",
+    "quote": "היינו נשבע לשנות את הידוע לאדם אמר על עמוד של אבן שהוא של זהב"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 5,
+   "anchors": [
+    "התראת ספק"
+   ],
+   "he": {
+    "term": "התראת ספק",
+    "explanation": "התראה שאינה בשעת מעשה ושאפשר לומר עליה ׳שכחתי׳ או ׳עדיין יש לי זמן׳; אין לוקים עליה."
+   },
+   "en": {
+    "term": "Hatra'at safek (uncertain warning)",
+    "explanation": "A warning not given at the moment of the act, where he can say 'I forgot' or 'I still have time'; no lashes are given on it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 3b:5:1",
+    "quote": "יכול לומר אין לי בית מיחוש בהתראה זו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 8,
+   "anchors": [
+    "שבועת בִּיטּוּי",
+    "שבועת ביטוי"
+   ],
+   "he": {
+    "term": "שבועת ביטוי",
+    "explanation": "שבועה על העתיד, ׳לבטא בשפתים להרע או להיטיב׳: על זדונה מכות, ועל שגגתה קרבן עולה ויורד."
+   },
+   "en": {
+    "term": "Shevuat bitui (oath of expression)",
+    "explanation": "An oath about the future, 'to express with the lips, to do evil or good': deliberate violation carries lashes, inadvertent violation an olah ve'yored sacrifice."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 3b:8:3",
+    "quote": "דקאמר קרא לבטא בשפתים להרע או להיטיב"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    2
+   ],
+   "he": {
+    "title": "הקדש עובד כוכבים להתכפר ישראל – בעיית תמורה",
+    "gemara": "הגמרא מסיימת דיון על טובת הנאה של התורם, ואחר כך מבארת שהספק של רמי בר חמא הוא אם דרוש שהבהמה תהיה מתחילתה ועד סופה ברשות מי שראוי לעשות תמורה; השאלה נשארת בתיקו.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "A non-Jew's dedication for a Jew's atonement – the question of temurah",
+    "gemara": "The Gemara ends a discussion of the donor's tovat hana'ah, and then explains the doubt: must an animal be, from beginning to end, in the hands of one who may make a temurah? The question is left unresolved (teiku).",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3a:1:1",
+     "quote": "שיכול ליתנו לכל כהן שירצה",
+     "he": "רש״י מבאר שטובת ההנאה היא של התורם, שיכול ליתנה לכל כהן שירצה.",
+     "en": "Rashi explains that the tovat hana'ah belongs to the donor, who may give it to any kohen he wishes."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3a:2:2",
+     "quote": "אבל הכא בהקדיש עובד כוכבים להתכפר ישראל",
+     "he": "רש״י: הספק הוא כשעובד כוכבים הקדיש להתכפר ישראל – האם בעינן שמתחילת ההקדש ועד סופו יהיה ברשות אדם הראוי לעשות תמורה.",
+     "en": "Rashi: the doubt is where a non-Jew dedicated an animal for a Jew's atonement – must it be, from the start of the dedication to its end, in the hands of one fit to make a temurah?"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 3a:2",
+     "quote": "אבל הקדיש עובד כוכבים להתכפר ישראל",
+     "he": "רבינו גרשום: כשעובד כוכבים הקדיש להתכפר ישראל, הבהמה לא הייתה מתחילה ועד סוף ברשות המתכפר, ולכן נשאר ספק אם יכול לעשות תמורה.",
+     "en": "Rabbeinu Gershom: when a non-Jew dedicated for a Jew's atonement, the animal was not from start to end in the atoned party's hands, so it stays unresolved whether he can make a temurah."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 4:2",
+     "quote": "וטובת הנאה שלו שנותנה לכל כהן שירצה",
+     "he": "הרמב״ם בהלכות תרומות: טובת ההנאה של התורם נתונה לכל כהן שירצה.",
+     "en": "Rambam (Heave Offerings): the donor's tovat hana'ah may be given to any kohen he wishes."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Substitution 1:6:3",
+     "quote": "בריש תמורה בעיא דלא איפשיטא",
+     "he": "הכסף משנה מציין שדברי הרמב״ם על הקדש הנכרי מבוססים על הבעיה שבתחילת תמורה, שלא נפשטה.",
+     "en": "Kessef Mishneh notes that Rambam's ruling on a non-Jew's dedication rests on the question at the start of Temurah, which was not resolved."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    3,
+    7
+   ],
+   "he": {
+    "title": "קדשי עובדי כוכבים – מעילה, הנאה, פיגול נותר וטמא",
+    "gemara": "קדשי גויים אינם נהנים ואינם מועלים: אין הנאה מדרבנן, ואין מעילה מדאורייתא, כי גזירה שוה ׳חטא חטא׳ מתרומה, ובתרומה כתוב ׳בני ישראל׳. כן אין חיוב פיגול, נותר וטמא, בלימוד ׳חילול חילול׳ ו׳עון עון׳.",
+    "halakha": "הרמב״ם בהלכות מעילה פוסק שבקדשי מזבח של עכו״ם אין מעילה מן התורה, אך אסור ליהנות בהם מדברי סופרים."
+   },
+   "en": {
+    "title": "Consecrated items of non-Jews – me'ilah, benefit, piggul, notar and tamei",
+    "gemara": "Items consecrated by non-Jews: no benefit is forbidden by Torah law, only rabbinically, and there is no me'ilah by Torah law, since the gezeirah shavah 'chet chet' comes from terumah, where 'children of Israel' is written. Likewise there is no liability for piggul, notar and tamei, learned through 'chillul chillul' and 'avon avon'.",
+    "halakha": "Rambam (Trespass) rules that altar-offerings of non-Jews carry no me'ilah by Torah law, but benefit from them is forbidden rabbinically."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 3a:3",
+     "quote": "לא מועלין בהן מדאורייתא",
+     "he": "רבינו גרשום: אין מועלים בהן מדאורייתא, ובכל זאת לא נהנים מהם מדרבנן.",
+     "en": "Rabbeinu Gershom: there is no me'ilah in them by Torah law, yet benefit is forbidden rabbinically."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Trespass 5:15",
+     "quote": "אבל אסור להנות בהן מדברי סופרים",
+     "he": "הרמב״ם: בקדשי מזבח של עכו״ם אין מעילה מן התורה, אבל אסור ליהנות מהם מדברי סופרים.",
+     "en": "Rambam: for non-Jews' altar-offerings there is no me'ilah by Torah law, but benefit is forbidden by words of the Sages."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 3a:3:1",
+     "quote": "כיון דאין בהן קדושה לענין פיגול נותר וטמא אין בו קדושה נמי לענין הנאה דאורייתא",
+     "he": "התוספות מקשים מדוע ההנאה אסורה רק מדרבנן, ומיישבים: כיון שאין בהם קדושה לענין פיגול, נותר וטמא, אין בהם קדושה גם לענין הנאה דאורייתא.",
+     "en": "Tosafot ask why the benefit is only rabbinically forbidden and answer: since they have no sanctity regarding piggul, notar and tamei, they have none regarding Torah-law benefit either."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 3a:6:1",
+     "quote": "ונילף נותר חילול חילול מטמא ששימש בטומאה",
+     "he": "התוספות מקשים בשם הר״ם: למה לא נלמד נותר מטמא ששימש בטומאה, כאשר קדשי עובדי כוכבים אינם קרבים בטומאה.",
+     "en": "Tosafot, citing the Rabbi Meir, ask: why not learn notar from a tamei person who served in impurity, given that non-Jews' offerings are not offered in impurity?"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3a:6:1",
+     "quote": "דבקדשי עובדי כוכבים אין בהן משום נותר",
+     "he": "רש״י: בקדשי עובדי כוכבים אין חיוב משום נותר, כי ׳חילול׳ נלמד מטומאה, שנאמר בה ׳בני ישראל׳.",
+     "en": "Rashi: in non-Jews' sanctified items there is no liability for notar, as 'chillul' is learned from tum'ah, where 'children of Israel' is written."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Trespass 5:15:1",
+     "quote": "בפ' ב\"ש (זבחים מ\"ה) ובריש תמורה",
+     "he": "הכסף משנה מציין שדין הרמב״ם במעילה בקדשי עכו״ם מקורו בזבחים מ״ה ובתחילת תמורה.",
+     "en": "Kessef Mishneh points to Zevachim 45 and the start of Temurah as the sources for Rambam's law of me'ilah in non-Jews' consecrated items."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 3a:1",
+     "quote": "דכתיב איש איש מבית ישראל כו' שנאמר אשר יקריבו לה'",
+     "he": "הרש״ש מתקן את גרסת רש״י בסוגיה: ׳דכתיב איש איש מבית ישראל … אשר יקריבו לה׳׳.",
+     "en": "Rashash corrects the text of Rashi in this sugya: 'for it is written: any man of the house of Israel … who offers to the Lord'."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    8,
+    11
+   ],
+   "he": {
+    "title": "תמורה ונסכים בקדשי עובדי כוכבים; דעת רבי יוסי",
+    "gemara": "אין עושין תמורה, שנאמר ׳דבר אל בני ישראל׳, ובלשון אחרת מפני שתמורה הוקשה למעשר בהמה ולמעשר דגן. אין מביאים נסכים, אך קרבנו טעון נסכים (רבי שמעון), לפי הברייתא ׳אזרח׳ ו׳ככה׳. רבי יוסי: רואה אני בכולן להחמיר, כי ׳לה׳׳ כתוב בהם.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Temurah and libations for non-Jews' offerings; the view of Rabbi Yose",
+    "gemara": "Non-Jews cannot make temurah, since 'speak to the children of Israel' is written; in another version because temurah is compared to animal tithe and to grain tithe. Libations are not brought on their behalf, but their offering requires libations (Rabbi Shimon), per the baraita on 'ezrach' and 'kachah'. Rabbi Yose: I see stringency in all of them, as 'to the Lord' is written.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3a:9:3",
+     "quote": "הכי נמי נימא גבי תמורת בהמה שהרי הוקשו כולן זה לזה",
+     "he": "רש״י: כיון שתמורה, מעשר בהמה ומעשר דגן הוקשו זה לזה, כשם שבמעשר דגן כתוב ׳בני ישראל׳ כך גם בתמורה – ישראל ולא עובדי כוכבים.",
+     "en": "Rashi: since temurah, animal tithe and grain tithe are compared to one another, just as 'children of Israel' is written regarding grain tithe, so too for temurah – Israel and not non-Jews."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 3a:9:1",
+     "quote": "והיינו רבי שמעון דאית ליה הך דרשה אבל רבנן פליגי עליה ולישנא קמא שייך לרבנן",
+     "he": "התוספות: הלשון האחרונה היא כרבי שמעון שיש לו את הדרשה, והרבנים חולקים עליו, והלשון הראשונה שייכת לרבנן.",
+     "en": "Tosafot: the later version is like Rabbi Shimon, who has this derivation; the Rabbis disagree, and the first version belongs to the Rabbis."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3a:10:1",
+     "quote": "זהו ישראל ולא העובד כוכבים מביא נסכים כלל",
+     "he": "רש״י: ׳אזרח׳ הוא ישראל, ולא העובד כוכבים מביא נסכים כלל.",
+     "en": "Rashi: 'ezrach' means a Jew, and a non-Jew does not bring libations at all."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3a:11:1",
+     "quote": "דדיינין להו בתורת שאר קדשים דמועלין בהן וחייבין עליהן משום פגול",
+     "he": "רש״י, בהסבר דעת רבי יוסי: דנים אותם כשאר קדשים – מועלים בהן וחייבים עליהם משום פגול.",
+     "en": "Rashi, explaining Rabbi Yose: they are treated like other sacred items – there is me'ilah in them and liability for piggul."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Menachot 73b:15:1",
+     "quote": "ברוב ספרים לא גרסי' עליהם אבל בספר רבינו גרשם כתוב עליהם",
+     "he": "התוספות במנחות מציינים שברוב הספרים לא גרסינן ׳עליהם׳ במשפט על הנסכים, אך בספר רבינו גרשום כתוב ׳עליהם׳.",
+     "en": "Tosafot (Menachot) note that most books lack the word 'aleihem' in this passage on libations, but it is written in Rabbeinu Gershom's text."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Substitution 1:12:4",
+     "quote": "ובזה אתי שפיר דפסק רבינו לעיל סעיף ו' דאין קדשי עכו\"ם עושין תמורה",
+     "he": "ההר המוריה מציין שהסוגיה בזבחים מ״ה כרבי שמעון, ומכאן ששיטת הרמב״ם שאין קדשי עכו״ם עושין תמורה מתיישבת.",
+     "en": "Har HaMoriyah notes that the Zevachim 45 sugya follows Rabbi Shimon, and this makes sense of Rambam's ruling that non-Jews' dedications do not make temurah."
+    },
+    {
+     "who": {
+      "he": "מעשה רקח",
+      "en": "Maaseh Rokeach"
+     },
+     "ref": "Maaseh Rokeach on Substitution 1:6:1",
+     "quote": "פלוגתא דר' שמעון ור' יוסי בפ\"ק דתמורה וזבחים דף מ\"ה ורבינו פסק כאן כר\"ש",
+     "he": "המעשה רקח: זו מחלוקת רבי שמעון ורבי יוסי בתחילת תמורה ובזבחים מ״ה, והרמב״ם פסק כאן כרבי שמעון.",
+     "en": "Maaseh Rokeach: this is the dispute of Rabbi Shimon and Rabbi Yose at the start of Temurah and in Zevachim 45, and Rambam rules here like Rabbi Shimon."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    12,
+    12
+   ],
+   "he": {
+    "title": "קדשי בדק הבית – מעילה בקדושת דמים",
+    "gemara": "בקדשי בדק הבית של עובדי כוכבים מועלים, כי גזירה שוה ׳חטא חטא׳ מתרומה היא בדומה לתרומה שקדושתה קדושת הגוף, ובקדשי בדק הבית, שקדושתם קדושת דמים, אין מעילה לפי הלימוד.",
+    "halakha": "הרמב״ם: אם הקדישו עובדי כוכבים לבדק הבית, מועלים בהם."
+   },
+   "en": {
+    "title": "Consecrations for Temple upkeep (bedek habayit)",
+    "gemara": "There is me'ilah in a non-Jew's bedek habayit consecration; the gezeirah shavah 'chet chet' from terumah applies only to items like terumah, whose sanctity is sanctity of the body, whereas bedek habayit has the sanctity of value.",
+    "halakha": "Rambam: if non-Jews consecrated for Temple upkeep, there is me'ilah in them."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 3a:12:1",
+     "quote": "הא דמעטינן הכא קדשי בדק הבית היינו משום דכתיב הכא לה'",
+     "he": "התוספות מקשים מדוע ממעטים כאן קדשי בדק הבית, ומתרצים שזה משום שכתוב כאן ׳לה׳׳.",
+     "en": "Tosafot ask why bedek habayit is excluded here, and answer: because 'to the Lord' is written here."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Sanhedrin 84a:11:1",
+     "quote": "דקדשי עובדי כוכבים לא מועלין בהן דגמרינן חט חט מתרומה",
+     "he": "התוספות בסנהדרין: קדשי עובדי כוכבים לא מועלין בהן, שגומרים ׳חטא חטא׳ מתרומה, ובתרומה כתוב ׳בני ישראל׳.",
+     "en": "Tosafot (Sanhedrin): non-Jews' sanctified items have no me'ilah, as 'chet chet' is learned from terumah, in which 'children of Israel' is written."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Trespass 5:15",
+     "quote": "אם לבדק הבית הקדישו מועלין בהן",
+     "he": "הרמב״ם: קדשי עכו״ם שהוקדשו לבדק הבית – מועלים בהם.",
+     "en": "Rambam: if non-Jews' sanctified items were consecrated for Temple upkeep, there is me'ilah in them."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Makkot 21b:1",
+     "quote": "חטא חטא מתרומה כדאמרי' בסנהדרין ובתמורה",
+     "he": "הרמב״ן במכות מביא את הגזירה שוה ׳חטא חטא׳ מתרומה כפי שנאמר בסנהדרין ובתמורה.",
+     "en": "Ramban (Makkot) cites the gezeirah shavah 'chet chet' from terumah as stated in Sanhedrin and Temurah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Trespass 5:15:1",
+     "quote": "קדשי עכו\"ם אם לבדק הבית הקדישו מועלין בהם",
+     "he": "הכסף משנה על הרמב״ם: ׳קדשי עכו״ם אם לבדק הבית הקדישו מועלין בהם׳ – ומציין שהמקור בזבחים ובתחילת תמורה.",
+     "en": "Kessef Mishneh on Rambam: 'if non-Jews consecrated for Temple upkeep, there is me'ilah' – with the sources in Zevachim and at the start of Temurah."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    13,
+    19
+   ],
+   "he": {
+    "title": "לאו שאין בו מעשה – רב ורבי יהודה; נשבע, מימר ומקלל",
+    "gemara": "רב: בכל לא תעשה, עשה מעשה – חייב, לא עשה – פטור. מהרי מימר מתקשים, ורב מתרץ שהמשנה כרבי יהודה. רבי יוסי הגלילי: חוץ מנשבע, ומימר ומקלל חברו בשם, שחייבים אף בלא מעשה.",
+    "halakha": "הרמב״ם: כל לאו שאין בו מעשה אין לוקין עליו חוץ מנשבע וממיר ומקלל את חברו בשם."
+   },
+   "en": {
+    "title": "A prohibition with no act – Rav and Rabbi Yehudah; the oath-taker, the mimar and the one who curses",
+    "gemara": "Rav: for every Torah prohibition, if one did an act he is liable, if not he is exempt. The case of mimar is raised against this, and Rav answers that the Mishnah follows Rabbi Yehudah. Rabbi Yose HaGlili: except for one who swears, one who substitutes, and one who curses his fellow with the Name, who are liable even without an act.",
+    "halakha": "Rambam: for a prohibition with no act one is not lashed, except for the one who swears, the mimar, and one who curses his fellow with the Name."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3a:14:1",
+     "quote": "דבדיבורא תליא מילתא",
+     "he": "רש״י: במימר הדבר תלוי בדיבור בלבד, ולכן הקושיה היא מהו לאו שאין בו מעשה.",
+     "en": "Rashi: in mimar the matter depends on speech alone, hence the challenge that it is a prohibition with no act."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 18:2",
+     "quote": "כל לאו שאין בו מעשה אין לוקין עליו חוץ מנשבע",
+     "he": "הרמב״ם: לאו שאין בו מעשה אין לוקין עליו, חוץ מנשבע, מימר ומקלל חברו בשם.",
+     "en": "Rambam: a prohibition with no act is not punished by lashes, except for the oath-taker, mimar and one who curses his fellow with the Name."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:1",
+     "quote": "מפי השמועה למדו שכל מצות לא תעשה שאין בה מעשה אין לוקין עליה",
+     "he": "הרמב״ם בהלכות תמורה: מפי השמועה למדו שאין לוקין על לאו שאין בו מעשה, חוץ משלושת אלה.",
+     "en": "Rambam (Substitution): the rule that one is not lashed for a prohibition with no act, apart from these three, was learned from the tradition."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 3a:14:1",
+     "quote": "אמאי לא פריך הכי נמי ממוציא שם רע ועדים זוממין דלאו שאין בו מעשה ולקי",
+     "he": "התוספות מקשים: מדוע לא הקשו גם ממוציא שם רע ועדים זוממין, שהם לאו שאין בו מעשה ולוקין.",
+     "en": "Tosafot ask: why not also challenge from the one who slanders and from conspiring witnesses, prohibitions with no act that carry lashes?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Shevuot 21a:5:1",
+     "quote": "לא תיתני מימר דבדיבור קעביד מעשה",
+     "he": "התוספות בשבועות מביאים שרבי יוחנן אמר לתנא שלא יזכיר מימר, כי בדיבור הוא עושה מעשה.",
+     "en": "Tosafot (Shevuot) cite that Rabbi Yochanan told the tanna not to list mimar, since by speech he performs an act."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Shevuot 21a:1",
+     "quote": "ובתוס' הקשו מפני מה לא מנו בהדי הני עדים זוממין ומוציא שם רע",
+     "he": "הרשב״א מביא את קושיית התוספות מדוע לא נמנו עדים זוממין ומוציא שם רע עם אלה.",
+     "en": "Rashba cites Tosafot's question why conspiring witnesses and the slanderer were not counted with these."
+    },
+    {
+     "who": {
+      "he": "רבינו חננאל",
+      "en": "Rabbeinu Chananel"
+     },
+     "ref": "Rabbeinu Chananel on Shevuot 21a:3",
+     "quote": "ומפורש בתחלת מסכת תמורה כי המימר דבורו עושה מעשה הוא",
+     "he": "רבינו חננאל: מפורש בתחילת תמורה שהמימר – דיבורו עושה מעשה.",
+     "en": "Rabbeinu Chananel: it is explicit at the start of Temurah that for mimar, his speech performs an act."
+    },
+    {
+     "who": {
+      "he": "ספר החינוך",
+      "en": "Sefer HaChinukh"
+     },
+     "ref": "Sefer HaChinukh 351:3",
+     "quote": "ואל תהרהר דמשום עקימת שפתים הוא דהויא מעשה",
+     "he": "ספר החינוך: אל תחשוב שהלקאה בנשבע היא משום שעקימת שפתיים היא מעשה.",
+     "en": "Sefer HaChinukh: do not think that lashes are because moving the lips is an act."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 3a:3",
+     "quote": "תימה הכי מימר ילפינן מקרא בפרט דלקי",
+     "he": "הרש״ש תמה על דברי התוספות על מימר, ומציע למחוק את המילים ׳או מימר׳.",
+     "en": "Rashash is puzzled by Tosafot's comment on mimar and proposes deleting the words 'or mimar'."
+    },
+    {
+     "who": {
+      "he": "הגר״א",
+      "en": "Vilna Gaon"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 27:4",
+     "quote": "והרי הממיר והנשבע לשקר לאו שאין בו מעשה",
+     "he": "הגר״א מביא את הירושלמי שהממיר והנשבע לשקר הם לאו שאין בו מעשה.",
+     "en": "Vilna Gaon cites the Yerushalmi: the one who substitutes and the one who swears falsely are prohibitions with no act."
+    },
+    {
+     "who": {
+      "he": "ערוך לנר",
+      "en": "Arukh LaNer"
+     },
+     "ref": "Arukh LaNer on Sanhedrin 65b:11",
+     "quote": "בפירוש קאמר ר\"י עקימת פיו הוי מעשה",
+     "he": "הערוך לנר מדגיש שרבי יוחנן אמר במפורש שעקימת פיו היא מעשה.",
+     "en": "Arukh LaNer stresses that Rabbi Yochanan said explicitly that the movement of the mouth is an act."
+    },
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Substitution 1:1:3",
+     "quote": "ועיין במרן מה שהקשה ע\"ז הא מימר יש בו מעשה",
+     "he": "ההר המוריה מציין את קושיית הכסף משנה על הרמב״ם, שבמימר יש מעשה.",
+     "en": "Har HaMoriyah notes the Kessef Mishneh's question on Rambam that in mimar there is an act."
+    },
+    {
+     "who": {
+      "he": "קריית ספר",
+      "en": "Kiryat Sefer"
+     },
+     "ref": "Kiryat Sefer on Mishneh Torah, Substitution 1:1:1",
+     "quote": "כדילפינן מדכתיב אם לא תשמור לעשות",
+     "he": "הקרית ספר: הלימוד שאין לוקין על לאו שאין בו מעשה הוא מ׳אם לא תשמור לעשות׳.",
+     "en": "Kiryat Sefer: the rule that lashes are not given for a prohibition with no act is learned from 'if you do not observe to do'."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    19,
+    3
+   ],
+   "he": {
+    "title": "נשבע – ׳לא ינקה׳, שבועת שוא ושבועת שקר",
+    "gemara": "׳נשבע׳ נלמד מ׳כי לא ינקה ה׳׳: בית דין של מעלה אין מנקין, אבל של מטה מלקין ומנקין. אביי משיב לרב פפא שאם לא כן ׳ה׳׳ מיותר. שבועת שוא כתובה, ושבועת שקר נלמדת מ׳לשוא׳ ׳לשוא׳ שתי פעמים.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "The oath-taker – 'lo yenakeh', false oath and vain oath",
+    "gemara": "'One who swears' is derived from 'for the Lord will not cleanse': the heavenly court does not cleanse him, but the earthly court lashes and cleanses him. Abaye answers Rav Pappa that otherwise the word 'the Lord' would be superfluous. A vain oath is explicit, and a false oath is derived from 'lashav' repeated twice.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:1:1",
+     "quote": "דכתיב כי לא ינקה ה'",
+     "he": "רש״י: ׳אין מנקין אותו׳ – שכתוב ׳כי לא ינקה ה׳׳.",
+     "en": "Rashi: 'they do not cleanse him' – for it is written 'for the Lord will not cleanse'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:3:1",
+     "quote": "כגון נשבע לשנות את הידוע לאדם",
+     "he": "רש״י: שבועת שוא היא כגון שנשבע לשנות את הידוע לאדם.",
+     "en": "Rashi: a vain oath is, for example, swearing to change what is known to people."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 3b:1",
+     "quote": "היינו נשבע לשנות את הידוע לאדם אמר על עמוד של אבן שהוא של זהב",
+     "he": "רבינו גרשום מביא דוגמה: מי שאמר על עמוד אבן שהוא זהב.",
+     "en": "Rabbeinu Gershom gives an example: one who says of a stone pillar that it is gold."
+    },
+    {
+     "who": {
+      "he": "רבינו חננאל",
+      "en": "Rabbeinu Chananel"
+     },
+     "ref": "Rabbeinu Chananel on Shevuot 3b:1",
+     "quote": "מה שבועת שוא שהוא לשעבר ולוקין עליה",
+     "he": "רבינו חננאל: שבועת שוא היא על העבר, ולוקין עליה.",
+     "en": "Rabbeinu Chananel: a vain oath refers to the past, and one is lashed for it."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Sefer HaMitzvot, Negative Commandments 61:1",
+     "quote": "גם כן הוא שמשבועת שקר היא העברת שבועת ביטוי",
+     "he": "הרמב״ם בספר המצוות: מתמורה ג׳ מתבאר שמשבועת שקר היא העברת שבועת ביטוי.",
+     "en": "Rambam (Sefer HaMitzvot): from Temurah 3 it is clear that 'false oath' means violating an oath of expression (shevuat bitui)."
+    },
+    {
+     "who": {
+      "he": "ר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Nedarim 7b:4:3",
+     "quote": "מדמי הזכרת שם לבטלה לשבועת שקר",
+     "he": "הר״ן בנדרים: בתמורה מדמים הזכרת שם לבטלה לשבועת שקר.",
+     "en": "Ran (Nedarim): in Temurah, taking the Name in vain is likened to a false oath."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Shevuot 21a:6:1",
+     "quote": "וא\"ת אמאי לא נפקא לן בריש אלו הן הלוקין",
+     "he": "התוספות בשבועות שואלים מדוע לא למדים את הדין כבר מתחילת ׳אלו הן הלוקין׳.",
+     "en": "Tosafot (Shevuot) ask why the law was not already learned at the start of 'Elu Hen HaLokin'."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "קריית ספר",
+      "en": "Kiryat Sefer"
+     },
+     "ref": "Kiryat Sefer on Mishneh Torah, Substitution 1:1:1",
+     "quote": "ב\"ד של מעלה אין מנקין אותו אבל ב\"ד של מטה מלקין אותו ומנקין אותו",
+     "he": "הקרית ספר מביא את דברי הגמרא: בית דין של מעלה אין מנקין אותו, אבל של מטה מלקין אותו ומנקין אותו.",
+     "en": "Kiryat Sefer brings the Gemara: the heavenly court does not cleanse him, but the earthly court lashes and cleanses him."
+    },
+    {
+     "who": {
+      "he": "הגהות יעב״ץ",
+      "en": "Haggahot Ya'avetz"
+     },
+     "ref": "Haggahot Ya'avetz on Temurah 3b:1",
+     "quote": "התם הא מעשה כצ\"ל",
+     "he": "הגהות יעב״ץ מתקן את הגרסה בגמרא: ׳התם הא מעשה׳.",
+     "en": "Haggahot Ya'avetz emends the Gemara's text to read 'there is an act there'."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    4,
+    13
+   ],
+   "he": {
+    "title": "שבועת שקר – ׳אכלתי׳ ו׳לא אכלתי׳; רבי ישמעאל ורבי עקיבא",
+    "gemara": "רבי אבהו מקשה מה היא שבועת שקר; נקבע שהיא ב׳אכלתי׳ ו׳לא אכלתי׳, שהרי ב׳אוכל׳ ולא אכל אין לוקים (התראת ספק, או לאו שאין בו מעשה). רבא: ׳שקר דומה לשוא׳. רבי ירמיה מקשה ממשנת שבועות, ומתרצים כרבי ישמעאל או כרבי עקיבא.",
+    "halakha": "הרמב״ם: אמר שבועה שלא אוכל ככר זו, שבועה שלא אוכלנה ואכלה – אינו חייב אלא אחת."
+   },
+   "en": {
+    "title": "A false oath – 'I ate' and 'I did not eat'; Rabbi Yishmael and Rabbi Akiva",
+    "gemara": "Rabbi Abahu asks what a false oath is; it is established to be 'I ate'/'I did not eat', since for 'I will eat' and he did not, there are no lashes (unclear warning, or no act). Rava: 'false is like vain'. Rabbi Yirmeyah challenges from a Mishnah in Shevuot, and it is resolved like Rabbi Yishmael or Rabbi Akiva.",
+    "halakha": "Rambam: if one swore he would not eat this loaf, and again that he would not eat it, and then ate it – he is liable only once."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:5:1",
+     "quote": "יכול לומר אין לי בית מיחוש בהתראה זו",
+     "he": "רש״י: ׳התראת ספק׳ – כי הנשבע שיאכל יכול לומר שאין לו בית מיחוש בהתראה זו, כי יש לו עוד שהות.",
+     "en": "Rashi: 'unclear warning' – one who swore to eat can say the warning is not pressing, as he still has time."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 3b:2",
+     "quote": "ואם עבר היום ולא אכלה יכול לומר שכחתיה",
+     "he": "רבינו גרשום: אם עבר היום ולא אכל, יכול לומר ששכח.",
+     "en": "Rabbeinu Gershom: if the day passed and he did not eat, he can say that he forgot."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:6:1",
+     "quote": "דהכא ליכא שום מעשה דהא לשעבר נשבע",
+     "he": "רש״י: בשבועת שקר על העבר אין שום מעשה, כי נשבע לשעבר.",
+     "en": "Rashi: in a false oath about the past there is no act at all, since he swore about the past."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 3b:5",
+     "quote": "מה שוא לשעבר שנשבעין לשנות את הידוע לאדם",
+     "he": "רבינו גרשום: שקר דומה לשוא – כשם ששוא הוא לשעבר, כך שקר הוא לשעבר, היינו אכלתי ולא אכלתי.",
+     "en": "Rabbeinu Gershom: false is like vain – as vain is about the past, so false is about the past, i.e. 'I ate' and 'I did not eat'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:7:3",
+     "quote": "אף שקר לשעבר דהיינו אכלתי ולא אכלתי לאפוקי אוכל ולא אכל שהוא להבא",
+     "he": "רש״י: ׳שקר לשעבר׳ הוא אכלתי ולא אכלתי, ולא אוכל ולא אכל שהוא להבא.",
+     "en": "Rashi: a past 'false' oath is 'I ate' and 'I did not eat', not 'I will eat' and he did not, which is about the future."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:8:2",
+     "quote": "דאין שבועה חלה על שבועה",
+     "he": "רש״י: מי שנשבע כמה פעמים שלא יאכל ככר ואכל – חייב אחת, כי אין שבועה חלה על שבועה.",
+     "en": "Rashi: one who swore several times not to eat a loaf and ate it is liable once, as an oath does not take effect on an oath."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 3b:8:1",
+     "quote": "ודוקא נקט שבועה שלא אוכל תחילה",
+     "he": "התוספות: דווקא נקט ׳שבועה שלא אוכל׳ תחילה, כי אם אמר ׳שלא אוכלנה׳ ואחר כך ׳שלא אוכל׳ חייב שתים.",
+     "en": "Tosafot: the Mishnah specifically says 'I will not eat' first, since if he said 'I will not eat it' and then 'I will not eat', he would be liable twice."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 3b:13:1",
+     "quote": "ולא נהירא דאי אמר למעוטי אוכל ולא אכל לא קשיא מידי",
+     "he": "התוספות חולקים על רש״י: לא נראה, כי אם נאמר למעט ׳אוכל ולא אכל׳, אין קושיה.",
+     "en": "Tosafot disagree with Rashi: it is not right, for if it were said to exclude 'I will eat' and he did not, there would be no difficulty."
+    },
+    {
+     "who": {
+      "he": "רבינו חננאל",
+      "en": "Rabbeinu Chananel"
+     },
+     "ref": "Rabbeinu Chananel on Shevuot 3b:1",
+     "quote": "ושני' מתני' לעולם ר' ישמעאל היא",
+     "he": "רבינו חננאל בשבועות: המשנה היא לעולם כרבי ישמעאל.",
+     "en": "Rabbeinu Chananel (Shevuot): the Mishnah is in every case according to Rabbi Yishmael."
+    },
+    {
+     "who": {
+      "he": "ריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Shevuot 4a:4",
+     "quote": "אכלתי ולא אכלתי שוא ולוקה משום לא ינקה ה' אבל ב\"ד מלקין אותו ומנקין אותו",
+     "he": "הריטב״א: לפי רב דימי, ׳אכלתי ולא אכלתי׳ הוא שוא ולוקה משום ׳לא ינקה ה׳׳.",
+     "en": "Ritva: according to Rav Dimi, 'I ate' and 'I did not eat' is vain and carries lashes because of 'the Lord will not cleanse'."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Oaths 4:9",
+     "quote": "אינו חייב אלא אחת",
+     "he": "הרמב״ם: האומר שבועה שלא אוכל ככר זו ושוב שלא אוכלנה ואכלה – אינו חייב אלא אחת.",
+     "en": "Rambam: one who swore he would not eat this loaf and again that he would not eat it, and ate it, is liable only once."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 3b:3",
+     "quote": "אינו מדוייק דשבועת העדות היא ג\"כ בעולה ויורד",
+     "he": "הרש״ש: דברי רש״י אינם מדויקים, כי גם שבועת העדות היא בעולה ויורד.",
+     "en": "Rashash: Rashi's words are not precise, since the oath of testimony too carries an olah ve'yored."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 3b:4",
+     "quote": "ותמוה דבזה ליכא פלוגתא דלכ\"ע חייב בקרבן וזהו להיטיב דכתיב בקרא",
+     "he": "הרש״ש תמה על רש״י ועל התוספות: בזה אין מחלוקת, שהכול מודים שחייב בקרבן, וכוונת הגמרא למעט ממלקות.",
+     "en": "Rashash is puzzled by Rashi and Tosafot: here there is no dispute, since all agree he brings a sacrifice, and the Gemara's intent is to exclude from lashes."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    14,
+    14
+   ],
+   "he": {
+    "title": "׳מימר׳ – ׳בדיבורו עשה מעשה׳",
+    "gemara": "רבי יוחנן אמר לתנא לא לשנות ׳מימר׳, כי בדיבורו עשה מעשה.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Mimar – 'by his speech he performed an act'",
+    "gemara": "Rabbi Yochanan told the tanna not to teach 'mimar', because by his speech he performed an act.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:14:2",
+     "quote": "שעושה מחולין קדשים",
+     "he": "רש״י: בדיבורו עושה מחולין קדשים.",
+     "en": "Rashi: by his speech he turns unconsecrated into consecrated."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 3b:12",
+     "quote": "משום דבדבורו עשה מעשה. שמקדיש בהמת חולין",
+     "he": "רבינו גרשום: בדיבורו עשה מעשה, שמקדיש בהמת חולין.",
+     "en": "Rabbeinu Gershom: by his speech he performed an act, as he consecrates an unconsecrated animal."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Chiddushei Ramban on Bava Metzia 90b:1",
+     "quote": "דיבורא דאית ביה מעשה הוא",
+     "he": "הרמב״ן בבבא מציעא: מימר הוא ׳דיבורא דאית ביה מעשה׳ ולכן נחשב לאו שיש בו מעשה.",
+     "en": "Ramban (Bava Metzia): mimar is 'speech with an act in it', hence a prohibition that has an act."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bava Metzia 90b:13:1",
+     "quote": "דבדיבוריה קעביד מעשה שהולכת ודשה בלא אכילה",
+     "he": "התוספות בבבא מציעא: רבי יוחנן אמר שעקימת פיו מעשה משום שבדיבורו עושה מעשה, והפרה דשה בלא אכילה.",
+     "en": "Tosafot (Bava Metzia): Rabbi Yochanan treats the movement of the mouth as an act only because by his speech he does an act – the cow threshes without eating."
+    },
+    {
+     "who": {
+      "he": "מאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Bava Metzia 91a:1",
+     "quote": "ושמא תאמר עקימת שפתים הוי מעשה והלא ר' יוחנן עצמו אמר",
+     "he": "המאירי בבבא מציעא מקשה: שמא תאמר שעקימת שפתיים היא מעשה, והרי רבי יוחנן עצמו אמר שנשבע, מימר ומקלל אינם מעשה.",
+     "en": "Meiri (Bava Metzia) asks: perhaps you say moving the lips is an act – but Rabbi Yochanan himself said that the oath-taker, mimar and the curser involve no act."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Substitution 1:1:3",
+     "quote": "ועיין במרן מה שהקשה ע\"ז הא מימר יש בו מעשה דבדבורו עביד מעשה כדאיתא שם בש\"ס",
+     "he": "ההר המוריה: הכסף משנה הקשה על הרמב״ם שבמימר יש מעשה, כי בדיבורו עושה מעשה כדאיתא בש״ס.",
+     "en": "Har HaMoriyah: Kessef Mishneh asked on Rambam that mimar involves an act, since by speech he performs an act, as stated in the Talmud."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    15,
+    20
+   ],
+   "he": {
+    "title": "מקלל חברו בשם – ׳והפלא׳, שבועת אמת ו׳ובשמו תשבע׳",
+    "gemara": "מקלל חברו בשם נלמד מ׳אם לא תשמור … והפלא ה׳ את מכותך׳ – הפלאה היא מלקות. מקשים: אולי אפילו שבועת אמת? ׳שבועת ה׳ תהיה בין שניהם׳. ׳ובשמו תשבע׳ בא לרב גידל ולשבועת אמת. ׳ליראה׳ בא למקלל, כי מקלל עושה שני איסורים ולא מספיקה לו מלקות.",
+    "halakha": "הרמב״ם: מותר להישבע על המצוה לעשותה כדי לזרז את עצמו. בשולחן ערוך: המקלל אחד מישראל בשם, אם היה בעדים והתראה, לוקה."
+   },
+   "en": {
+    "title": "One who curses his fellow with the Name – 'vehifla', a true oath and 'uvishmo tishava'",
+    "gemara": "Cursing a fellow with the Name is derived from 'if you do not observe … then the Lord will make your plagues wonderful' – 'wonderful' means lashes. Challenge: perhaps even a true oath? 'The oath of the Lord shall be between them.' 'And by His name you shall swear' comes for Rav Gidel and for a true oath. 'To fear' comes for the curser, since he does two wrongs and lashes alone do not suffice.",
+    "halakha": "Rambam: one may swear to perform a mitzvah in order to motivate oneself. Shulchan Arukh: one who curses a Jew with the Name, if with witnesses and warning, receives lashes."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:15:1",
+     "quote": "וכתיב והפלא ה' את מכותך שיטול מכות והיינו מלקות",
+     "he": "רש״י: ׳והפלא ה׳ את מכותך׳ – שיטול מכות, והיינו מלקות.",
+     "en": "Rashi: 'the Lord will make your plagues wonderful' – he will take blows, namely lashes."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 3b:15:1",
+     "quote": "אם לא תשמור לעשות והפלא ואזהרתיה מהכא לא תקלל חרש",
+     "he": "התוספות: העונש נלמד מ׳אם לא תשמור לעשות והפלא׳, והאזהרה היא מ׳לא תקלל חרש׳.",
+     "en": "Tosafot: the punishment is learned from 'if you do not observe to do … make wonderful', and the warning from 'do not curse the deaf'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:16:1",
+     "quote": "דקא מזהר קרא דאפילו שבועת אמת לא ליעבד בשם שמים",
+     "he": "רש״י: הפסוק מזהיר שאפילו שבועת אמת לא ייעשה בשם שמים.",
+     "en": "Rashi: the verse warns that even a true oath should not be made in the Name of Heaven."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:17:1",
+     "quote": "שלא יהא תובעו ממון",
+     "he": "רש״י: שבועת אמת נועדה לפייס את חברו, שלא יהא תובעו ממון.",
+     "en": "Rashi: a true oath is to appease his fellow, so that he not claim money from him."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 3b:14",
+     "quote": "אלא משום הכי צריך שבועה כדי להפיס דעתו של בעל הבית",
+     "he": "רבינו גרשום: ׳שבועת ה׳ תהיה׳ אינה היתר לכתחילה, אלא צריך שבועה כדי להפיס דעת בעל הבית.",
+     "en": "Rabbeinu Gershom: 'the oath of the Lord shall be' is not a lechatchilah permission – an oath is needed to appease the owner."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:18:2",
+     "quote": "דתרי קראי כתיבי ובשמו תשבע חד בואתחנן וחד בוהיה עקב",
+     "he": "רש״י: ׳ובשמו תשבע׳ כתוב פעמיים, אחד בואתחנן ואחד בעקב.",
+     "en": "Rashi: 'and by His name you shall swear' is written twice, once in Va'etchanan and once in Eikev."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 3b:19",
+     "quote": "אבל מקלל את חברו בשם לא תיסגי ליה במלקות דתרתי עביד",
+     "he": "רבינו גרשום: מוציא שם לבטלה – די לו במלקות, אבל מקלל חברו בשם עושה שני דברים ואינו מסתפק במלקות.",
+     "en": "Rabbeinu Gershom: one who takes the Name in vain – lashes suffice; one who curses his fellow with the Name does two things and lashes do not suffice."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 3b:20:1",
+     "quote": "אפילו הכי לא נתכפר עדיין במלקות לחודיה",
+     "he": "רש״י: אף על פי שנלקה, עדיין לא נתכפר במלקות לבדה.",
+     "en": "Rashi: even though he was lashed, he has not yet been atoned by the lashes alone."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction 26:3",
+     "quote": "אינו לוקה עד שיקלל בשם מן השמות",
+     "he": "הרמב״ם: המקלל אינו לוקה עד שיקלל בשם מן השמות או בכינוי.",
+     "en": "Rambam: the curser is not lashed until he curses with one of the Names or a kinnui."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Oaths 11:3",
+     "quote": "ומותר לאדם להשבע על המצוה לעשותה כדי לזרז את עצמו",
+     "he": "הרמב״ם: מותר להישבע על מצוה כדי לזרז את עצמו.",
+     "en": "Rambam: it is permitted to swear to perform a mitzvah in order to motivate oneself."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Oaths 12:11",
+     "quote": "ליראה את השם הנכבד והנורא",
+     "he": "הרמב״ם: אסור גם להזכיר שם לבטלה, מן הפסוק ׳ליראה את השם הנכבד והנורא׳.",
+     "en": "Rambam: it is forbidden even to mention a Name in vain, from the verse 'to fear the glorious and awesome Name'."
+    },
+    {
+     "who": {
+      "he": "הטור",
+      "en": "Tur"
+     },
+     "ref": "Tur, Choshen Mishpat 27",
+     "quote": "ואינו חייב בכל אלו עד שיקלל בשם או באחד מהכינויים",
+     "he": "הטור: אינו חייב עד שיקלל בשם או באחד מהכינויים.",
+     "en": "Tur: he is not liable until he curses with the Name or one of its kinnuyim."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 27:1",
+     "quote": "אם היה בעדי' והתראה לוקה",
+     "he": "השולחן ערוך: המקלל מישראל בשם – אם היה בעדים והתראה, לוקה.",
+     "en": "Shulchan Arukh: one who curses a Jew with the Name – if with witnesses and warning, he receives lashes."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 203:6",
+     "quote": "מצוה לישבע ולנדור כדי לזרז עצמו",
+     "he": "השולחן ערוך: אם ירא שיתקפו יצרו, מצוה לישבע ולנדור כדי לזרז עצמו.",
+     "en": "Shulchan Arukh: if he fears his inclination, it is a mitzvah to swear or vow to motivate himself."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 3b:2",
+     "quote": "חד ובשמו תשבע אתא לשבועת אמת",
+     "he": "הרש״ש מעיר שלפי המסקנה אחד מ׳ובשמו תשבע׳ בא לשבועת אמת, ומביא את גרסת הרמב״ן.",
+     "en": "Rashash notes that per the conclusion, one 'uvishmo tishava' comes for a true oath, and brings Ramban's alternate text."
+    },
+    {
+     "who": {
+      "he": "הגר״א",
+      "en": "Vilna Gaon"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 27:4",
+     "quote": "והרי הממיר והנשבע לשקר לאו שאין בו מעשה",
+     "he": "הגר״א, בסעיף על המקלל, מביא את הירושלמי שדן אם המקלל לוקה, והממיר והנשבע לשקר כדוגמה.",
+     "en": "Vilna Gaon, on the curser, brings the Yerushalmi's discussion of whether the curser is lashed, with mimar and the false swearer as a comparison."
+    }
+   ]
+  }
+ ]
+}
