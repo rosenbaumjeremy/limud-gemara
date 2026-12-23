@@ -12,7 +12,8 @@ A study companion for the daily daf. It is a static site
 - **צורת הדף (page view).** The reader's second view: the Vilna page line for line, from TorahApp's
   [Daf Layout API](https://torahlm.org/daf/api) (`torahView` in `app.js`), drawn by their `daf.js`, with the
   questions and answers colored and a tap opening the explanation. Rashi and Tosafot are in square
-  letters (the user's choice), with a switch to Rashi script. **Their terms:** fetch a page only when
+  letters (the user's choice), with a switch to Rashi script. The Gemara shows Sefaria's punctuation in
+  full, without nikud (`allPunctuation`; the user's choice). **Their terms:** fetch a page only when
   it is shown, never save or copy it (so it isn't kept offline or in this repo), and keep the
   TorahApp credit at the page's foot. Their Gemara text is CC-BY-NC: non-commercial only. Niddah
   isn't there yet (2026-12-22).
@@ -54,10 +55,13 @@ A study companion for the daily daf. It is a static site
 - **Tools.** Each tool below can be switched on or off on its own (⚙). The explanation, Rashi and
   Tosafot are chosen in a row under "line by line" instead, since only that view shows them.
 - **Sugya structure.** Each line is colored by what it does (משנה, ציטוט משנה/ברייתא, מימרא, שאלה/קושיא,
-  תירוץ/ראיה), with a side map of the sugya's flow. The colors come from the explanation: the
+  תירוץ, ראיה), with a side map of the sugya's flow. The colors come from the explanation: the
   Steinsaltz says "ושואלים", "ומשיבים" and the like right before the Gemara's words (in bold), and
   `cuesOf` in `app.js` finds those words in the line (the English does the same at a line's start).
-  Where the explanation says nothing, the key words decide (`classify`). It is a guide, and the page says so.
+  Where the explanation says nothing, the key words decide (`classify`). A new section ("§" in the
+  English, "שנינו במשנה" in the Hebrew) opens as a statement, and an answer that brings a source is a
+  proof (`proofs`), but a verse that is itself the reply to a question is an answer. Corner brackets mark a quoted mishnah or baraita (`quoteRanges`, `setQuotes`), in
+  both views. It is a guide, and the page says so.
 - **No Aramaic word list.** It was removed on 2026-10-21 (the user found it no help); don't bring it back.
 - **Continue.** A margin on the right of the home page holds the daf yomi and the last 10 amudim opened (kept in `localStorage`, on that device only).
 - **Offline.** `sw.js` saves the site, every amud opened, and the next two days' dafim.

@@ -146,9 +146,10 @@ const T = {
 // What each line of the sugya is doing. Colors are in app.css (.k-<kind>).
 const KINDS = {
   mishnah:    { he: "משנה",   en: "Mishnah",    dHe: "המשנה שהגמרא דנה בה", dEn: "the Mishnah under discussion" },
-  statement:  { he: "מימרא",  en: "Statement",  dHe: "דברי אמורא או תנא, מעשה, או מסקנה (הלכה, תיקו, תיובתא)", dEn: "a teaching of an Amora or Tanna, a story, or a conclusion (halakha, unresolved, refuted)" },
+  statement:  { he: "מימרא",  en: "Statement",  dHe: "דברי אמורא או תנא, פתיחת עניין חדש (גם כשמצטטים מהמשנה), מעשה, או מסקנה (הלכה, תיקו, תיובתא)", dEn: "a teaching of an Amora or Tanna, the opening of a new section (also when it quotes the Mishnah), a story, or a conclusion (halakha, unresolved, refuted)" },
   question:   { he: "שאלה / קושיא", en: "Question / Challenge", dHe: "הגמרא שואלת (מה, מניין, למה) או מקשה על מה שנאמר", dEn: "the Gemara asks what, why or from where, or challenges what was said" },
-  answer:     { he: "תירוץ / ראיה", en: "Answer / Proof", dHe: "יישוב הקושיא, או ראיה ממקור או מפסוק", dEn: "resolving the challenge, or support from a source or a verse" },
+  answer:     { he: "תירוץ", en: "Answer", dHe: "תשובה לשאלה או יישוב הקושיא", dEn: "answering the question or resolving the challenge" },
+  proof:      { he: "ראיה", en: "Proof", dHe: "ראיה ממשנה, מברייתא או מפסוק (תא שמע, דתנן, דתניא, דכתיב)", dEn: "support from a mishnah, a baraita or a verse (come and hear, as we learned, as it is written)" },
   plain:      { he: "המשך",   en: "Continuation", dHe: "המשך הדיון", dEn: "the discussion continues" },
 };
 
@@ -249,19 +250,30 @@ function startMode(ref) {
   const p = parseRef(ref), m = masechet(p.m);
   return m && m.first === `${p.daf}${p.amud}` ? "mishnah" : "gemara";
 }
+// The English marks the start of a new section with "§"; the explanation of a line quoted from
+// the Mishnah to discuss it opens "שנינו במשנה".
+const newSection = s => /^\s*§/.test(s.en.replace(/<[^>]+>/g, "")) ||
+  /^\s*([א-ת]{1,2}\s+)?(ו?עוד )?שנינו (עוד )?ב(משנה|משנתנו)(?![א-ת])/.test((s.st || "").replace(/<[^>]+>/g, "").replace(NIKUD, ""));
 function settle(segs, startPrev) {
   // a line that opens by answering the question the line before left open is an answer
   segs.forEach((s, i) => {
     const p = segs[i - 1];
     s.cues = s.hadran || s.kind === "mishnah" ? [] : cuesOf(s.txt, s.st, s.en);
+    // A new section starts afresh, whatever the line before was doing: its opening (a line quoted
+    // from the Mishnah, a sage's words) is a statement, unless it is itself a question.
+    const fresh = s.fresh = !s.hadran && s.kind !== "mishnah" && newSection(s);
+    if (fresh && !(s.cues[0] && s.cues[0].at === 0 && s.cues[0].k === "question")) {
+      if (s.cues[0] && s.cues[0].at === 0) s.cues.shift();
+      s.cues.unshift({ at: 0, k: "statement" });
+    }
     if (s.cues.length && s.cues.at(-1).at === Infinity) s.tail = s.cues.pop().k.replace("?", "") || null;
-    s.prev = s.hadran ? null : p ? (p.tail || partsOf(p).at(-1)[1]) : startPrev;
+    s.prev = s.hadran || fresh ? null : p ? (p.tail || partsOf(p).at(-1)[1]) : startPrev;
     // "ושואלים:" closing the explanation of the line before speaks of this one
-    if (p && p.tail && !s.hadran && s.kind !== "mishnah" && !(s.cues[0] && s.cues[0].at === 0)) s.cues.unshift({ at: 0, k: p.tail });
+    if (p && p.tail && !fresh && !s.hadran && s.kind !== "mishnah" && !(s.cues[0] && s.cues[0].at === 0)) s.cues.unshift({ at: 0, k: p.tail });
     const first = partsOf(s).map(x => x[1]);
-    if (s.cues.length) { s.kind = first.find(k => k !== "plain") || "plain"; return; }
+    if (s.cues.length || s.kind === "answer") { s.kind = first.find(k => k !== "plain") || "plain"; return; }
     if (s.kind === "plain" && !s.hadran) s.kind = first.find(k => k !== "plain") || "plain";
-    else if (s.kind === "statement" && first[0] === "answer") s.kind = "answer";
+    else if (s.kind === "statement" && (first[0] === "answer" || first[0] === "proof")) s.kind = first[0];
   });
 }
 // ---- what the explanation says each phrase is doing ----
@@ -272,8 +284,9 @@ function settle(segs, startPrev) {
 // challenge, otherwise an answer. After "מבררים" (they clarify) a new part starts, and its own words
 // say what it is. The last cue before the bold words is the one that counts.
 const CUES = [
-  [/(^|[^א-ת])ו?(שואלים|מקשים|תמהים|תוהים|שואל|מקשה|לשאול|להקשות|לתמוה|(וצדדי|צדדי|והסבר|הסבר) (ה?שאלה|ה?בעיה|ה?ספק))(?![א-ת])/g, "question"],
-  [/(^|[^א-ת])ו?(משיבים|מתרצים|עונים|משיב|מתרץ|להשיב|לתרץ|תשובה|מביאים (ראיה|הוכחה|סיוע))(?![א-ת])/g, "answer"],
+  [/(^|[^א-ת])ו?(שואלים|מקשים|תמהים|תוהים|שואל|מקשה|לשאול|(?<!אין )להקשות|לתמוה|(וצדדי|צדדי|והסבר|הסבר) (ה?שאלה|ה?בעיה|ה?ספק))(?![א-ת])/g, "question"],
+  [/(^|[^א-ת])ו?(משיבים|מתרצים|עונים|משיב|מתרץ|השיב|השיבו|תירץ|תירצו|להשיב|לתרץ|תשובה)(?![א-ת])/g, "answer"],
+  [/(^|[^א-ת])ו?(מביאים|מביא|מציעים|הביאו) (לכך |לזה |לדבר )?(ראיה|הוכחה|סיוע)(?![א-ת])/g, "proof"],
   [/(^|[^א-ת])ו?(דוחים|מציעים|מסבירים|דוחה|לדחות)(?![א-ת])/g, "answer?"],
   [/(^|[^א-ת])ו?(מבררים|לברר)(?![א-ת])/g, "?"],
 ];
@@ -281,6 +294,7 @@ const CUES = [
 const CUES_EN = [
   [/\bGemara (then |further |also )?(asks|challenges|objects|questions|wonders|is puzzled|inquires|raises (a|an|another) (dilemma|objection|contradiction|question|difficulty))\b/g, "question"],
   [/\bGemara (then |further |also )?(answers|replies|resolves)\b/g, "answer"],
+  [/\b(answered|replied)\b[^.]*:\s*$/g, "answer"],                  // "Rav Dimi answered: ..."
   [/\bGemara (then |further |also )?(responds|rejects|refutes|explains|suggests|counters)\b/g, "answer?"],
 ];
 function lastCue(gap, cues) {
@@ -333,7 +347,7 @@ function cuesOf(txt, st, en) {
         let q = i; while (q < n && to[q] < 0) q++;
         // words that didn't match, just before one that did, still belong to the new part
         const at = q < n && q - i < 4 ? (i === 0 ? 0 : Math.max(done + 1, to[q] - (q - i))) : -1;
-        if (at >= 0) out.push({ at: at === 0 ? 0 : line[at].at, k });
+        if (at >= 0) out.push({ at: at === 0 ? 0 : line[at].at, k: k === "proof" ? "answer" : k, proof: k === "proof" });
       }
       if (to[i] >= 0) done = to[i];
     });
@@ -348,7 +362,55 @@ function cuesOf(txt, st, en) {
   // two cues at one word: the later one counts
   return out.filter((c, i) => !(out[i + 1] && out[i + 1].at === c.at));
 }
-const partsOf = seg => parts(seg.txt, seg.kind, seg.prev, seg.cues);
+// The answers of a line are then told apart: bringing a source (תא שמע, דתנן, דתניא, דכתיב) is a proof.
+const SOURCE = /^ו?ל?(תא שמע|ת״ש|תניא נמי הכי|מסייע ליה|סייעתא|כ?ד(?:תנן|תניא|תנינא|כתיב|תנו רבנן)|שנאמר|אמר קרא|דאמר קרא|אמר רחמנא|נאמר)(?![א-ת])/;
+const SOURCE_IN = /(?<=[\s—])ו?ל?(תא שמע|ת״ש|תניא נמי הכי|כ?ד(?:תנן|תניא|תנינא|כתיב)|שנאמר|אמר קרא|דאמר קרא)(?![א-ת])/;
+const VERSE = /^ו?(כ?דכתיב|שנאמר|ד?אמר קרא|אמר רחמנא|נאמר)(?![א-ת])/;
+function proofs(ps, prev, cues) {
+  const out = [];
+  let last = prev, at = 0;
+  for (const [b, k] of ps) {
+    const start = at; at += b.length;
+    if (k !== "answer") { out.push([b, last = k]); continue; }
+    // b without its nikud, and where each of its letters is in b
+    let s = ""; const map = [];
+    for (let i = 0; i < b.length; i++) if (!/[\u0591-\u05C7]/.test(b[i])) { s += b[i]; map.push(i); }
+    map.push(b.length);
+    const lead = s.match(/^\s*((גמ׳|גמ')\s*)?/)[0].length, head = s.slice(lead);
+    const cue = cues.find(c => c.at === start);
+    // the rest of a baraita or mishnah brought as a proof is still the proof
+    const goesOn = last === "proof" && !cue && classify(head.replace(/\s+$/, ""), "gemara") === "plain";
+    let from = SOURCE.test(head) || goesOn || cue && cue.proof ? 0 : -1;
+    if (from < 0) { const m = SOURCE_IN.exec(s); if (m) from = m.index; }
+    // "מאי טעמא? אמר קרא...", "מנלן? אמר רבי יונתן, אמר קרא...": a verse that is itself the reply to
+    // the question is the answer (the user's choice); one that backs up an answer is a proof
+    if (from >= 0 && !goesOn && (last === "question" || cue && !cue.proof) && VERSE.test(s.slice(from).trim().replace(/^(גמ׳|גמ')\s*/, "")) &&
+        (from <= lead || /^\s*ו?(אמר|אמרי|א״ר|אר)\s[^:.?!״]{2,60}[,:]\s*$/.test(s.slice(lead, from)))) {
+      const next = /(?<=[\s—])ו?ל?(תא שמע|ת״ש|תניא נמי הכי|כ?ד(?:תנן|תניא|תנינא))(?![א-ת])/.exec(s.slice(from));
+      from = next ? from + next.index : -1;
+    }
+    if (from < 0) { out.push([b, last = "answer"]); continue; }
+    // the same with a dash for the question mark: "מאי טעמיה דרבי נתן — דכתיב..."
+    if (from > 0 && VERSE.test(s.slice(from)) && /^ו?(מאי טעמ|מנלן|מנא לן|מאי קרא)[^.?!]*—\s*$/.test(s.slice(lead, from))) {
+      out.push([b.slice(0, map[from]), "question"], [b.slice(map[from]), last = "answer"]);
+      continue;
+    }
+    // a verse is proof to the end of its sentence, or until the argument picks up again
+    let to = s.length;
+    if (VERSE.test(s.slice(from).trim())) {
+      const end = /[.?!](?=\s+\S)|,(?=\s+(ואי|אלא|ואם|והכא|והאי)\s)/.exec(s.slice(from));
+      if (end) to = from + end.index + 1;
+    }
+    if (from > 0) out.push([b.slice(0, map[from]), "answer"]);
+    out.push([b.slice(map[from], map[to]), last = "proof"]);
+    if (to < s.length) out.push([b.slice(map[to]), last = "answer"]);
+  }
+  return out;
+}
+const partsOf = seg => {
+  const cues = seg.cues || [], asAnswer = k => k === "proof" ? "answer" : k;
+  return proofs(parts(seg.txt, asAnswer(seg.kind), asAnswer(seg.prev), cues), seg.prev, cues);
+};
 
 // Sefaria answers "no text" for Tamid 25b as a page, but gives its lines (three) when asked for lines
 const gemaraUrl = u => `${API}/v3/texts/${u === "Tamid.25b" ? "Tamid.25b.1-20" : u}?version=hebrew&version=english`;
@@ -398,6 +460,17 @@ function pieces(txt) {
   }
   return out;
 }
+function askingClause(b) {
+  let s = ""; const map = [];
+  for (let i = 0; i < b.length; i++) if (!/[\u0591-\u05C7]/.test(b[i])) { s += b[i]; map.push(i); }
+  if (!/^\s*((גמ׳|גמ')\s*)?ו?(אמר|אמרי|א״ר|איתמר|תנו רבנן|תניא|יתיב|הוה|מעשה|דרש|תני|תנן)(\s|:)/.test(s)) return 0;
+  const first = s.indexOf(":"), cuts = [...s.matchAll(/[,:.—]\s+(?=\S)/g)].map(m => m.index + m[0].length);
+  const asks = cuts.filter(c => ASKWORD.test(s.slice(c)));
+  const why = cuts.find(c => /^ו?ד?אי (סלקא|לא|אמרת)/.test(s.slice(c)) && c > first + 2);
+  const cut = why || asks.at(-1) || s.lastIndexOf(": ") + 2;
+  // a bare "אמר רב הונא:" before the question isn't a statement of its own
+  return cut > 1 && (cut > first + 2 || !/^\s*ו?(אמר|אמרי|א״ר)\s/.test(s)) ? map[cut] : 0;
+}
 function parts(txt, kind, prev, cues = []) {
   if (kind === "mishnah" || !txt) return [[txt, kind]];
   // the line is cut where the explanation says a question or an answer starts, then at "?" and "!"
@@ -406,6 +479,12 @@ function parts(txt, kind, prev, cues = []) {
     if (j > 0 && !b.trim()) { ps[ps.length - 1] += b; return; }     // the space before the next part
     ps.push(b); said.push(j === 0 ? (cues.find(c => c.at === x) || {}).k : null);
   }));
+  // "אמר אביי: כל מילתא... מהני, דאי סלקא דעתך לא מהני — אמאי לקי?" opening a section: the
+  // statement, and then only its closing clause asks
+  if (said[0] === "statement" && /\?\s*$/.test(ps[0])) {
+    const cut = askingClause(ps[0]);
+    if (cut > 0) { ps.splice(0, 1, ps[0].slice(0, cut), ps[0].slice(cut)); said.splice(1, 0, "question"); }
+  }
   const out = [];
   let quoting = false, last = prev, held = [];
   ps.forEach((b, j) => {
@@ -420,7 +499,7 @@ function parts(txt, kind, prev, cues = []) {
     // the source a challenge ends with ("תיקשי לך קרא! דכתיב...") is still the challenge
     const goesOn = j > 0 && last === "question" && /!\s*$/.test(ps[j - 1]) && /^(דכתיב|דתנן|דתניא|שנאמר)(\s|[:,])/.test(s);
     let k;
-    if (said[j] === "question" || said[j] === "answer") { out.push([b, last = said[j]]); held.forEach(h => out[h][1] = last); held = []; return; }
+    if (said[j] === "question" || said[j] === "answer" || said[j] === "statement" && !/[?!]\s*$/.test(b)) { out.push([b, last = said[j]]); held.forEach(h => out[h][1] = last); held = []; return; }
     if (goesOn) { out.push([b, "question"]); return; }
     if (said[j] === "answer?" && !/[?!]\s*$/.test(b) && classify(s, "gemara") !== "question") { out.push([b, last = "answer"]); return; }
     if (/\?\s*$/.test(b)) k = "question";
@@ -442,8 +521,9 @@ function parts(txt, kind, prev, cues = []) {
 
 // Where the Gemara quotes a mishnah (תנן) or a baraita (תניא, מיתיבי...): from after the
 // colon of the opening formula to where the Gemara's own Aramaic picks up again.
-const INTRO = /(?<=^|[.?!:]\s+|\s—\s+|^גמ׳\s+)(ו?(?:כד|ד)?(?:תנו רבנן|ת״ר|תניא|תנן|תנינא|תנא|תני|מיתיבי|איתיביה|איתיבה|ורמינהו|והתניא|והתנן|תא שמע|ת״ש)(?:\s[^:.?!״]{0,40}?)?):\s*/g;
-const BACK = /(?:[.?!]|\s—)(?=\s+ו?(?:מאי|אלמא|קתני|מדקתני|אי אמרת|בשלמא|קשיא|תיובתא|שמע מינה|ש״מ|הכא במאי|תרגמה|לימא|מכלל|תיקו|לא,|אלא|אמרי|אמר רב |אמר רבא|אמר אביי|אמר ליה|הכי קאמר|והא|מי כתיב|ואי|איני|למימרא|היינו|ותו|אמאי)[\s,:.?!])/g;
+// "דתנן", "כדתניא", "לכדתנן" bring a source in mid-sentence too, the others only where a clause starts.
+const INTRO = /(?<=^|[.?!:,]\s+|\s—\s+|^גמ׳\s+|\s(?=ו?ל?כ?ד(?:תנן|תניא|תנינא|תני)[\s:,]))(ו?ל?(?:כד|ד)?(?:תנו רבנן|ת״ר|תניא|תנן|תנינא|תנא|תני|מיתיבי|איתיביה|איתיבה|ורמינהו|והתניא|והתנן|תא שמע|ת״ש)(?:\s[^:.?!״]{0,40}?)?):\s*/g;
+const BACK = /,(?=\s+(?:אלמא|הא לא|הא קודם|אבל קודם שנ)[\s,])|(?:[.?!]|\s—)(?=\s+ו?\[?(?:טעמא|הא|דילמא|דלמא|או דלמא|או דילמא|אי נמי|התם|הכי|הני|תסתיים|אימורי|תהוי|דאי|דהא|דכיון|ש?מסייע ליה|אמר רבינא|אמר רבה|אמר רב\s|שאני|אשה נמי|מאי|אלמא|קתני|מדקתני|אי אמרת|בשלמא|קשיא|תיובתא|שמע מינה|ש״מ|הכא במאי|תרגמה|לימא|מכלל|תיקו|לא,|אלא|אמרי|אמר רב |אמר רבא|אמר אביי|אמר ליה|הכי קאמר|והא|מי כתיב|ואי|איני|למימרא|היינו|ותו|אמאי)[\s,:.?!])/g;
 function quoteRanges(txt) {
   let s = "";
   const map = [];
@@ -454,7 +534,8 @@ function quoteRanges(txt) {
   for (let m; (m = INTRO.exec(s));) {
     const from = m.index + m[0].length;
     // "מיתיבי: ״הבקר אור...״" brings a verse, not a mishnah or baraita: no brackets
-    if (s[from] === "״") continue;
+    // (nor do "תנא אקרא קאי, דכתיב: ״בשכבך״" and "לתני: ״משעת...״")
+    if (/כתיב|שנאמר|קרא/.test(m[1]) || s[from] === "״" && !/תניא|תנן|תנו רבנן|ת״ר/.test(m[1])) continue;
     let to = s.length;
     BACK.lastIndex = from;
     const b = BACK.exec(s);
@@ -465,6 +546,29 @@ function quoteRanges(txt) {
   }
   return out;
 }
+// The quotes of every line of an amud (seg.quotes). A source that runs to the end of its line can
+// go on in the next ones: "״של זו בזו...״", "רבי יעקב אומר: ...". Then only its last line closes it.
+function setQuotes(segs) {
+  let open = null;
+  for (const s of segs) {
+    s.quotes = s.kind === "mishnah" || s.hadran ? [] : quoteRanges(s.txt);
+    const bare = s.txt.replace(NIKUD, "");
+    const more = open && !s.fresh && !s.hadran && s.kind !== "mishnah" && !(s.cues[0] && s.cues[0].at === 0) && !(s.quotes[0] && s.quotes[0].from < 25) &&
+      (/^״/.test(bare) || /^ו?(\S+ ){1,5}?(אומר|אומרים)(:|\s)/.test(bare)) && !/[?!]/.test(bare.split(/[.:]/)[0]);
+    if (more) {
+      BACK.lastIndex = 0;
+      const b = BACK.exec(bare), end = b ? b.index + (b[0][0] === " " ? 0 : 1) : bare.length;
+      let to = 0;               // the same place in the pointed text
+      for (let n = 0; to < s.txt.length && n < end; to++) if (!/[\u0591-\u05C7]/.test(s.txt[to])) n++;
+      while (to < s.txt.length && /[\u0591-\u05C7]/.test(s.txt[to])) to++;
+      open.goesOn = true;
+      s.quotes = s.quotes.filter(q => q.from >= to);
+      s.quotes.unshift({ from: 0, to, src: open.src, goneOn: true });
+    }
+    const last = s.quotes.at(-1);
+    open = last && !s.txt.slice(last.to).trim() ? last : null;
+  }
+}
 
 // The end of one perek (הדרן) and the start of the next stand out from the text around them.
 const perekClass = seg => seg.hadran ? " hadran" : seg.opening ? " perek-start" : "";
@@ -472,7 +576,7 @@ const perekClass = seg => seg.hadran ? " hadran" : seg.opening ? " perek-start" 
 // The line of Gemara, colored part by part, with corner brackets around quoted sources
 // (the same marks as the tikkun's half-page corners): gold for a mishnah, purple for a baraita.
 function coloredLine(seg) {
-  const ps = partsOf(seg), qs = seg.kind === "mishnah" || !(S.structure || S.colorText) ? [] : quoteRanges(seg.txt);
+  const ps = partsOf(seg), qs = S.structure || S.colorText ? seg.quotes || [] : [];
   const cuts = new Set([0, seg.txt.length]);
   let at = 0;
   const spans = ps.map(([txt, k]) => { const p = { a: at, b: at + txt.length, k }; at = p.b; cuts.add(p.a); return p; });
@@ -480,7 +584,7 @@ function coloredLine(seg) {
   const open = seg.opening ? seg.txt.indexOf(seg.opening) : -1;
   if (open >= 0) { cuts.add(open); cuts.add(open + seg.opening.length); }
   const pos = [...cuts].sort((x, y) => x - y), out = [];
-  const mark = (x, end) => qs.filter(q => (end ? q.to : q.from) === x)
+  const mark = (x, end) => qs.filter(q => (end ? q.to : q.from) === x && !(end ? q.goesOn : q.goneOn))
     .forEach(q => out.push(el("span", { class: `qb ${end ? "close" : "open"} q-${q.src}`, "aria-hidden": "true" })));
   for (let j = 0; j < pos.length - 1; j++) {
     const x = pos[j], y = pos[j + 1];
@@ -536,6 +640,7 @@ async function loadAmud(ref) {
     };
   });
   settle(segs, end && end.mode === "gemara" ? end.prev : null);
+  setQuotes(segs);
   return { ref: (base.ref || ref).replace(/:.*$/, ""), segs };
 }
 
@@ -606,6 +711,7 @@ let shownRef = null;
 async function amudView(ref) {
   if (ref !== shownRef) resetFolds();   // a new amud; switching views keeps what was folded
   shownRef = ref;
+  pageWords = null;
   setView(loadingBox());
   let amud;
   try { amud = await loadAmud(ref); }
@@ -753,6 +859,35 @@ async function torahLayout(ref) {
     return page.data && page.data.blocks ? { page: page.data, chapters } : null;
   } catch (err) { return null; }
 }
+// The page shows Sefaria's punctuation in full (the user's choice). daf.js takes the commas,
+// quotation marks, "?" and "!" out to look like the print, unless it is asked to keep the nikud
+// (points); so the nikud is taken out here and mountDaf is called with points. It drops a dash
+// even then, so each one is put on the end of the word before it: as U+2015, since the page's font has
+// the other dashes blank, after two hair spaces, which don't stretch when the line is justified.
+function allPunctuation(page, segOf) {
+  const bare = x => {
+    if (typeof x === "string") return x.replace(NIKUD, "");
+    if (x && typeof x === "object") for (const k of Object.keys(x)) x[k] = bare(x[k]);
+    return x;
+  };
+  bare(page);
+  const DASH = "\u200a\u200a\u2015";
+  for (const b of page.blocks) if (b.role === "gemara")
+    for (const l of b.sections.flatMap(x => x.lines || [])) if (l.text) {
+      const words = l.text.split(" ");
+      words.forEach((w, i) => {
+        if (/^[—–-]$/.test(w)) { if (i && !words[i - 1].endsWith(DASH)) words[i - 1] += DASH; }
+        else if (w.includes("—")) words[i] = w.replace(/—/g, "\u2015");
+      });
+      // the layout's text leaves a dash out where a line of the page ends
+      const [book, ref, , to] = (l.sourceRanges || []).at(-1) || [], seg = book && segOf(book, ref), end = words.length - 1;
+      if (seg && !/[—–\u2015-]$/.test(words[end])) {
+        const m = new RegExp(`^(?:[^א-ת]*[א-ת]){${to}}([^א-ת]*)`).exec(seg.txt);
+        if (m && /[—–]/.test(m[1])) words[end] += DASH;
+      }
+      l.text = words.join(" ");
+    }
+}
 const letterCount = s => (s.match(/[א-ת]/g) || []).length;
 function torahView(amud, ref, { page, chapters }, opt = {}) {
   const box = el("div", { class: "tl-daf", dir: "ltr" });
@@ -760,6 +895,7 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
   const { daf, amud: side } = parseRef(ref), book = page.pageId.split("/")[0];
   // "2b:3" -> the third line of this amud
   const segOf = (b, r) => { const m = String(r).match(/^(\d+[ab]):(\d+)/); return b === book && m && m[1] === `${daf}${side}` ? amud.segs[m[2] - 1] : null; };
+  allPunctuation(page, segOf);
   const ends = new Map();        // a line's parts as [the letter it ends at, kind]
   const kindAt = (seg, n) => {
     if (!ends.has(seg)) { let at = 0; ends.set(seg, partsOf(seg).map(([txt, k]) => [at += letterCount(txt), k])); }
@@ -807,7 +943,7 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
   }
   async function draw() {
     box.classList.toggle("square", !S.rashiScript);
-    const done = mountDaf(box, page, { select: true, chapters, onSelect: sel => {
+    const done = mountDaf(box, page, { select: true, points: true, chapters, onSelect: sel => {
       const seg = sel && !sel.comment && sel.passage && segOf(sel.passage.book, sel.passage.ref);
       if (seg) (opt.pick || lineSheet)(seg);
     } });
@@ -816,9 +952,53 @@ function torahView(amud, ref, { page, chapters }, opt = {}) {
     // an old browser without style-src-attr drops the lines' places, and they would pile up
     if (!first.style.width) throw new Error("no style attributes");
     color();
+    if (S.structure || S.colorText) brackets();
+    terms();
     link();
     await done;
   }
+
+  // the corner brackets around a quoted mishnah or baraita (as in coloredLine), drawn beside the
+  // quote's first and last words so that they take no room in the printed line
+  function brackets() {
+    const bySeg = new Map();
+    for (const x of spots) { if (!bySeg.has(x.seg)) bySeg.set(x.seg, []); bySeg.get(x.seg).push(x); }
+    for (const [seg, list] of bySeg) {
+      list.sort((x, y) => x.at - y.at);
+      for (const q of seg.quotes || []) {
+        const a = letterCount(seg.txt.slice(0, q.from)), b = letterCount(seg.txt.slice(0, q.to));
+        const inside = list.filter(x => x.at > a && x.at < b);
+        if (!inside.length) continue;
+        if (!q.goneOn) inside[0].w.classList.add("qo", "qo-" + q.src);
+        if (!q.goesOn) inside.at(-1).w.classList.add("qc", "qc-" + q.src);
+      }
+    }
+  }
+
+  // The daf's key terms (MUSAGIM): their words are underlined, and a tap opens the term's
+  // explanation instead of the line's.
+  let termOf = new Map();        // word element -> its term
+  function terms() {
+    termOf = new Map();
+    const wordsOfLine = n => spots.filter(x => x.seg === amud.segs[n - 1]).sort((x, y) => x.at - y.at);
+    for (const m of MUSAGIM) for (const anchor of m.anchors) {
+      const seg = amud.segs[m.line - 1], hit = seg && anchorRange(seg.txt, anchor);
+      if (!hit) continue;
+      const [a, b] = hit.map(x => letterCount(seg.txt.slice(0, x)));
+      for (const x of wordsOfLine(m.line)) if (x.at > a && x.at < b) {
+        x.w.classList.add("musag-w"); x.w.title = m[S.lang === "he" ? "he" : "en"].term; termOf.set(x.w, m);
+      }
+    }
+    pageWords = (n, term) => {
+      const own = term ? [...termOf].filter(([, m]) => m === term).map(([w]) => w) : [];
+      return own.length ? own : wordsOfLine(n).map(x => x.w);
+    };
+  }
+  // before daf.js's own click, which would open the line
+  box.addEventListener("click", e => {
+    const m = termOf.get(e.target.closest("[data-w]"));
+    if (m) { e.stopPropagation(); musagSheet(m); }
+  }, true);
 
   // Pointing at a comment lights all of it and the Gemara's words it opens with (the whole line
   // when they aren't found); pointing at those words lights the comment, and at other words of
@@ -968,8 +1148,18 @@ function vilnaView(amud, ref, data, opt = {}) {
   return { el: wrap, draw: () => { scale(); fit(); }, words: i => (groups.get("g" + i) || []).map(w => ({ w })) };
 }
 
+// On TorahApp's page a line of the Gemara is words here and there in the printed lines, not an
+// element: torahView sets this to a function giving the words of line n (or of a term in it).
+let pageWords = null;
 // Scroll to a line of the Gemara (line view or page view) and flash it.
-function jumpToLine(n) {
+function jumpToLine(n, term) {
+  const words = pageWords ? pageWords(n, term) : [];
+  if (words.length) {
+    words[0].scrollIntoView({ behavior: "smooth", block: "center", inline: "center" });
+    words.forEach(w => w.classList.add("flash-word"));
+    setTimeout(() => words.forEach(w => w.classList.remove("flash-word")), 3500);
+    return;
+  }
   const seg = document.getElementById("s" + (n - 1)) || document.querySelector(`.dseg[data-i="${n - 1}"]`);
   if (!seg) return;
   seg.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -1003,6 +1193,18 @@ function squash(text) {
   return { s: chars.join(""), map };
 }
 
+// [start, end] of an anchor's words in `full`, or null
+function anchorRange(full, anchor) {
+  const { s, map } = squash(full), needle = squash(anchor).s, at = needle ? s.indexOf(needle) : -1;
+  if (at < 0) return null;
+  // the match skips ו and י, so take back any that open or close the phrase's words
+  const skipped = c => isMark(c) || c === "ו" || c === "י";
+  let start = map[at], end = map[at + needle.length - 1] + 1;
+  while (start > 0 && skipped(full[start - 1])) start--;
+  while (end < full.length && skipped(full[end])) end++;
+  return [start, end];
+}
+
 // Wrap each term's anchor words in line i of the Gemara (inside root) in a clickable mark.
 function markMusagim(root, i) {
   const list = MUSAGIM.filter(m => m.line === i + 1);
@@ -1010,16 +1212,10 @@ function markMusagim(root, i) {
   const nodes = [], walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   let full = "";
   while (walker.nextNode()) { nodes.push({ n: walker.currentNode, at: full.length }); full += walker.currentNode.data; }
-  const { s, map } = squash(full), hits = [];
+  const hits = [];
   for (const m of list) for (const a of m.anchors) {
-    const needle = squash(a).s, at = needle ? s.indexOf(needle) : -1;
-    if (at < 0) continue;
-    // the match skips ו and י, so take back any that open or close the phrase's words
-    const vowel = c => c === "ו" || c === "י";
-    let start = map[at], end = map[at + needle.length - 1] + 1;
-    while (start > 0 && (isMark(full[start - 1]) || vowel(full[start - 1]))) start--;
-    while (end < full.length && (isMark(full[end]) || vowel(full[end]))) end++;
-    hits.push([start, end, m]);
+    const hit = anchorRange(full, a);
+    if (hit) hits.push([...hit, m]);
   }
   // last hit first, and within it the last text node first, so earlier offsets stay valid
   hits.sort((x, y) => y[0] - x[0]);
@@ -1150,10 +1346,10 @@ function summaryPanel(ref) {
     const lines = tp => tp.amud.length > 1
       ? [[tp.lines[0], tp.amud[0]], [tp.lines[1], tp.amud[1]]]
       : Array.from({ length: tp.lines[1] - tp.lines[0] + 1 }, (_, k) => [tp.lines[0] + k, tp.amud]);
-    const line = ([n, amud]) => {
+    const line = ([n, amud], term) => {
       const label = `${amud === "a" ? (L === "he" ? "ע״א" : "a") : (L === "he" ? "ע״ב" : "b")} ${n}`;
       return amud === p.amud
-        ? el("button", { type: "button", class: "chip-btn", onclick: () => jumpToLine(n) }, label)
+        ? el("button", { type: "button", class: "chip-btn", onclick: () => jumpToLine(n, term) }, label)
         : el("span", { class: "chip-btn off" }, label);
     };
     const opinion = o => el("li", {},
@@ -1161,7 +1357,7 @@ function summaryPanel(ref) {
       el("a", { class: "small", href: `https://www.sefaria.org/${encodeURIComponent(o.ref.replace(/ /g, "_"))}`, target: "_blank", rel: "noopener" }, t("mfOpen")));
     const topic = (tp, open) => el("details", { class: "sum-topic", open },
       el("summary", {}, tp[L].title),
-      el("div", { class: "sum-lines" }, lines(tp).map(line)),
+      el("div", { class: "sum-lines" }, lines(tp).map(x => line(x))),
       el("p", { class: "sum-gemara" }, el("b", {}, t("sumGemara")), " ", tp[L].gemara),
       tp.rishonim.length ? [el("h4", {}, t("rishonim")), el("ul", {}, tp.rishonim.map(opinion))] : null,
       tp.acharonim.length ? [el("h4", {}, t("acharonim")), el("ul", {}, tp.acharonim.map(opinion))] : null,
@@ -1176,7 +1372,7 @@ function summaryPanel(ref) {
       d.musagim && d.musagim.length ? group("musagim", `${t("musagim")} (${d.musagim.length})`,
         d.musagim.map(m => el("details", { class: "sum-topic" },
           el("summary", {}, m[L].term),
-          el("div", { class: "sum-lines" }, line([m.line, m.amud])),
+          el("div", { class: "sum-lines" }, line([m.line, m.amud], m)),
           musagBody(m)))) : null,
       group("sugyot", `${t("sugyot")} (${d.topics.length})`, [
         here.map(tp => topic(tp, false)),
@@ -1322,7 +1518,7 @@ function flowMap(amud) {
 }
 
 // A label for every kind of part in the line, in order: a line that asks and answers gets
-// both שאלה / קושיא and תירוץ / ראיה (the same pieces coloredLine colors).
+// both שאלה / קושיא and תירוץ (the same pieces coloredLine colors).
 function kindTags(seg) {
   const kinds = [...new Set(partsOf(seg).map(p => p[1]))];
   const shown = kinds.length > 1 ? kinds.filter(k => k !== "plain") : kinds;
