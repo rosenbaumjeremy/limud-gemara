@@ -18,3 +18,7 @@ export function reader(here, lines, amud = []) {
   if (here) { const own = new Map(known); known.clear(); add(here.gemara); for (const [k, w] of own) if (!known.has(k)) known.set(k, w); }     // the line itself comes first
   return say => say.replace(WORD, w => EASY.has(bare(w)) ? w : tidy(known.get(bare(w)) || FULL[bare(w)] || w));
 }
+
+// Gemara words that the Rav still wrote in English letters go into Hebrew ones, or the English voice would read them.
+const LATIN = { siman: "סימן", simanim: "סימנים", metziah: "מציאה", metzia: "מציאה", metziot: "מציאות", metzios: "מציאות", eilu: "אלו", "ve-eilu": "ואלו", "ve'eilu": "ואלו", "v'eilu": "ואלו", veeilu: "ואלו", shelo: "שלו", chayav: "חייב", patur: "פטור", mutar: "מותר", assur: "אסור", asur: "אסור", lehakhriz: "להכריז", lehachriz: "להכריז", "l'hachriz": "להכריז", hefker: "הפקר", "ye'ush": "ייאוש", yeush: "ייאוש", kushya: "קושיא", teiku: "תיקו", pshat: "פשט", machloket: "מחלוקת", machlokes: "מחלוקת", baraita: "ברייתא", sugya: "סוגיה" };
+export const hebrewLetters = s => s.replace(/[a-z]+(?:['’-][a-z]+)*/gi, w => LATIN[w.toLowerCase().replace(/’/g, "'")] || w);

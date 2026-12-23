@@ -17,7 +17,7 @@ import MASECHTOT from "../site/data/masechtot.json";
 import { RULES, LEVELS } from "./rules.js";
 import { hear, say, voices } from "./voice.js";
 import { account, token } from "./google.js";
-import { reader } from "./nikud.js";
+import { reader, hebrewLetters } from "./nikud.js";
 
 const SEFARIA = "https://www.sefaria.org/api/v3/texts/";
 const MAX_LINES = 16;      // the longest piece the page makes is shorter than this
@@ -223,7 +223,7 @@ async function relay(body, ask, nikud, send) {
       if (done && !told[name]) { told[name] = v; await send({ [name]: name === "heard" ? v.slice(0, 2000) : v }); }
     }
     const [say, done] = field(buf, "say"), [whole] = sentences(say, done || end);
-    for (; said < whole.length; said++) await send({ part: whole[said], aloud: nikud(whole[said]) });
+    for (; said < whole.length; said++) await send({ part: hebrewLetters(whole[said]), aloud: nikud(hebrewLetters(whole[said])) });
   };
   const dec = new TextDecoder(), from = body.getReader();
   for (;;) {
@@ -242,7 +242,7 @@ async function relay(body, ask, nikud, send) {
     if (more) await step(false);
   }
   if (stop !== "end_turn") return send({ error: stop === "refusal" ? "refused" : "rav" });
-  const a = JSON.parse(buf), say = String(a.say || "").trim().slice(0, 3000);
+  const a = JSON.parse(buf), say = hebrewLetters(String(a.say || "").trim().slice(0, 3000));
   if (!VERDICTS.includes(a.verdict) || !say) return send({ error: "rav" });
   await step(true);
   await send({ done: true, verdict: a.verdict, heard: ask.heard ? String(a.heard || "").trim().slice(0, 2000) || undefined : undefined, say, aloud: nikud(say) });
