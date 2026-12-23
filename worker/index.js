@@ -19,7 +19,8 @@ const json = (data, status = 200) => new Response(JSON.stringify(data), {
 const fail = (code, status) => json({ error: code }, status);
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, given) {
+    const env = settings(given);
     const url = new URL(req.url);
     if (url.pathname !== "/api/rav") return url.pathname.startsWith("/api/") ? fail("not_found", 404) : env.ASSETS.fetch(req);
     const ready = !!(env.ANTHROPIC_API_KEY && env.RAV_CODE);
@@ -50,6 +51,15 @@ export default {
   },
 };
 
+// the two secrets are typed by hand in Cloudflare: anthropic_api_key and Rav_Code are fine too
+function settings(given) {
+  const env = { ...given };
+  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE"]) {
+    const key = Object.keys(given).find(k => k.toUpperCase() === name);
+    env[name] = key && String(given[key]).trim();
+  }
+  return env;
+}
 const closed = env => String(env.RAV_CLOSED || "").split(",").map(s => s.trim()).filter(Boolean);
 
 const typed = v => { try { return decodeURIComponent(v || ""); } catch { return ""; } };
