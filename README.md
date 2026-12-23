@@ -76,7 +76,7 @@ A study companion for the daily daf. It is a static site
 
 `worker/index.js` answers `/api/rav`; `worker/rules.js` is how he judges and speaks. The page sends only the place on the
 daf and the child's words; the server reads the text, explanation and Rashi (Rashbam from Bava Batra 29a) from Sefaria
-itself. It needs the family code, takes 60 requests a minute from one address, and stores and logs nothing the child says.
+itself. It needs the family code, takes 120 requests a minute from one address, and stores and logs nothing the child says.
 
 It runs as its own Worker, `limud-gemara-draft`, beside the live site. From a computer with Node:
 

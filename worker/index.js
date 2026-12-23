@@ -1,7 +1,9 @@
 // The Rav: a child explains a line of Gemara and Claude answers as a rebbi.
 //
 //   GET  /api/rav   -> { ready, closed }   can the Rav answer here, and which masechtot are closed to him
-//   POST /api/rav   -> { verdict, say }    one answer
+//   POST /api/rav   -> one answer, as it is written: a JSON object a line,
+//                      { heard }, { verdict }, { part, aloud } a sentence at a time, then { done, heard, verdict, say, aloud } or { error }
+//   POST /api/rav   { ref, warm: true }    fetches an amud's text ahead, so that the first answer needn't wait for it
 //   POST /api/rav/hear  a recording (wav) -> { text }     the child's words (Whisper, on Cloudflare)
 //   POST /api/rav/say   { text, lang, voice } -> audio    the Rav's voice (voice.js)
 //
@@ -14,7 +16,7 @@
 import MASECHTOT from "../site/data/masechtot.json";
 import { RULES, LEVELS } from "./rules.js";
 import { hear, say, voices } from "./voice.js";
-import { aloud } from "./nikud.js";
+import { reader, plainHebrew } from "./nikud.js";
 
 const SEFARIA = "https://www.sefaria.org/api/v3/texts/";
 const MAX_LINES = 16;      // the longest piece the page makes is shorter than this
@@ -47,6 +49,7 @@ export default {
     } catch { return fail("bad_request", 400); }
     if (ask.hello) return json({ ok: true });      // the page checking a code that was just typed
     if (closed(env).includes(ask.masechet.en)) return fail("closed", 403);
+    if (ask.warm) { await texts(ask).catch(() => {}); return json({ ok: true }); }
 
     let lines;
     try { lines = await readLines(ask); } catch (err) { console.warn("sefaria", String(err)); return fail("text", 502); }
@@ -80,6 +83,7 @@ export function check(q) {
   if (q && q.hello === true) return { hello: true };
   const m = /^(.+) (\d{1,3})([ab])$/.exec(String(q.ref)), masechet = m && MASECHTOT.find(x => x.en === m[1]);
   if (!masechet) throw new Error("ref");
+  if (q.warm === true) return { warm: true, masechet, page: `${m[2]}${m[3]}` };
   const int = (v, lo, hi) => { if (!Number.isInteger(v) || v < lo || v > hi) throw new Error("number"); return v; };
   const text = (v, max) => { if (typeof v !== "string") throw new Error("text"); return v.trim().slice(0, max); };
   const from = int(q.from, 1, 200), to = int(q.to, from, from + MAX_LINES - 1);
@@ -114,11 +118,20 @@ async function sefaria(path, optional) {
 // From daf 29a of Bava Batra on, the commentary beside the Gemara is the Rashbam's
 export const commentary = (masechet, page) => masechet === "Bava Batra" && parseInt(page) >= 29 ? "Rashbam" : "Rashi";
 
-async function readLines({ masechet, page, from, to }) {
+const shelf = new Map();       // the last amudim read here, besides Cloudflare's own cache
+function texts({ masechet, page }) {
   const u = `${masechet.en.replace(/ /g, "_")}.${page}`, who = commentary(masechet.en, page);
-  const [base, st, ra] = await Promise.all([
-    sefaria(`${u === "Tamid.25b" ? "Tamid.25b.1-20" : u}?version=hebrew&version=english`),
-    sefaria(`Steinsaltz_on_${u}`, true), sefaria(`${who}_on_${u}`, true)]);
+  if (!shelf.has(u)) {
+    const got = Promise.all([
+      sefaria(`${u === "Tamid.25b" ? "Tamid.25b.1-20" : u}?version=hebrew&version=english`),
+      sefaria(`Steinsaltz_on_${u}`, true), sefaria(`${who}_on_${u}`, true)]);
+    got.catch(() => shelf.delete(u));
+    shelf.set(u, got); if (shelf.size > 20) shelf.delete(shelf.keys().next().value);
+  }
+  return shelf.get(u);
+}
+async function readLines({ masechet, page, from, to }) {
+  const who = commentary(masechet.en, page), [base, st, ra] = await texts({ masechet, page });
   const of = (d, lang) => (d?.versions || []).find(v => v.language === lang)?.text || [];
   const he = of(base, "he"), en = of(base, "en"), sz = of(st, "he"), com = of(ra, "he");
   return he.slice(from - 1, to).map((h, k) => { const i = from - 1 + k;
@@ -137,7 +150,7 @@ export function prompt(ask, lines, here) {
       + "THE LINE THE CHILD IS EXPLAINING NOW\n" + full(here)
       + (ask.part ? `\n\nThe line is long, so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:\n${ask.part}` : "");
   return `Level: ${LEVELS[ask.level]}
-Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write \"say\" without nikud, and \"aloud\" as exactly the same words with full, correct nikud, for a voice to read" : "simple English, keeping common Gemara words, written in English letters"}.
+Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write \"say\" with full, correct nikud, because a voice reads it, and in full spelling (ktiv male)" : "simple English, keeping common Gemara words, written in English letters"}.
 Daf: ${ask.ref}
 
 ${text}
@@ -153,25 +166,75 @@ Each version is good for the parts in its own language, and garbles, translates 
 }
 
 const VERDICTS = ["got_it", "almost", "not_yet", "talk"];
+// The value of one text field in JSON that is still being written: [text so far, is it finished]
+export function field(buf, name) {
+  const at = new RegExp(`"${name}"\\s*:\\s*"`).exec(buf);
+  if (!at) return ["", false];
+  let i = at.index + at[0].length; const from = i;
+  while (i < buf.length && buf[i] !== '"') i += buf[i] === "\\" ? 2 : 1;
+  const done = i < buf.length;
+  let raw = buf.slice(from, Math.min(i, buf.length)); if (!done) raw = raw.replace(/\\(u[0-9a-f]{0,3})?$/i, "");      // half an escape
+  try { return [JSON.parse(`"${raw}"`), done]; } catch { return ["", false]; }
+}
+// the whole sentences at the start of a text: [[sentence...], what is left]
+export function sentences(text, end) {
+  const out = []; let rest = text, m;
+  while ((m = /^\s*[^.!?]*[.!?]+["״”')]*(?=\s)/.exec(rest))) { out.push(m[0].trim()); rest = rest.slice(m[0].length); }
+  if (end && rest.trim()) { out.push(rest.trim()); rest = ""; }
+  return [out, rest];
+}
+
 async function answer(env, ask, lines, here) {
   const res = await fetch((env.ANTHROPIC_URL || "https://api.anthropic.com") + "/v1/messages", {
     method: "POST",
     headers: { "content-type": "application/json", "anthropic-version": "2026-10-21", "x-api-key": env.ANTHROPIC_API_KEY },
     body: JSON.stringify({
-      model: env.RAV_MODEL || "claude-haiku-5-5", max_tokens: 2000, system: RULES,
+      model: env.RAV_MODEL || "claude-haiku-5-5", max_tokens: 3000, stream: true, system: RULES,
       messages: [{ role: "user", content: prompt(ask, lines, here) }],
-      output_config: { format: { type: "json_schema", schema: {
-        type: "object", additionalProperties: false, required: [...(ask.heard ? ["heard"] : []), "verdict", "say", ...(ask.lang === "he" ? ["aloud"] : [])],
-        properties: { ...(ask.heard ? { heard: { type: "string" } } : {}), verdict: { type: "string", enum: VERDICTS }, say: { type: "string" }, ...(ask.lang === "he" ? { aloud: { type: "string" } } : {}) } } } },
+      // low effort: he still thinks when a child's answer is hard to judge, but seldom, and answers sooner
+      output_config: { effort: env.RAV_EFFORT || "low", format: { type: "json_schema", schema: {
+        type: "object", additionalProperties: false, required: [...(ask.heard ? ["heard"] : []), "verdict", "say"],
+        properties: { ...(ask.heard ? { heard: { type: "string" } } : {}), verdict: { type: "string", enum: VERDICTS }, say: { type: "string" } } } } },
     }),
   }).catch(() => null);
   if (!res || !res.ok) { console.warn("claude", res && res.status); return fail(res && res.status === 429 ? "busy" : "rav", 502); }
-  const out = await res.json();
-  if (out.stop_reason !== "end_turn") return fail(out.stop_reason === "refusal" ? "refused" : "rav", 502);
-  try {
-    const a = JSON.parse(out.content.filter(c => c.type === "text").map(c => c.text).join(""));
-    if (!VERDICTS.includes(a.verdict) || !String(a.say || "").trim()) throw 0;
-    const text = String(a.say).trim().slice(0, 1500);
-    return json({ verdict: a.verdict, heard: ask.heard ? String(a.heard || "").trim().slice(0, 2000) || undefined : undefined, say: text, aloud: ask.lang === "he" ? aloud(text, String(a.aloud || "").trim().slice(0, 3000), here, lines) : text });
-  } catch { return fail("rav", 502); }
+  const { readable, writable } = new TransformStream(), out = writable.getWriter(), enc = new TextEncoder();
+  const send = o => out.write(enc.encode(JSON.stringify(o) + "\n"));
+  // not awaited: the answer goes out while it is being written
+  relay(res.body, ask, reader(here, lines), send).catch(err => { console.warn("claude", String(err)); return send({ error: "rav" }); }).catch(() => {}).finally(() => out.close().catch(() => {}));
+  return new Response(readable, { headers: { "content-type": "application/x-ndjson; charset=utf-8", "cache-control": "no-store, no-transform", "x-content-type-options": "nosniff" } });
+}
+
+async function relay(body, ask, nikud, send) {
+  const he = ask.lang === "he", show = s => he ? plainHebrew(s) : s, read = s => he ? nikud(s) : s;
+  let buf = "", wire = "", stop = "", said = 0, told = {};
+  const step = async end => {
+    for (const name of ask.heard ? ["heard", "verdict"] : ["verdict"]) {
+      const [v, done] = field(buf, name);
+      if (done && !told[name]) { told[name] = v; await send({ [name]: name === "heard" ? v.slice(0, 2000) : v }); }
+    }
+    const [say, done] = field(buf, "say"), [whole] = sentences(say, done || end);
+    for (; said < whole.length; said++) await send({ part: show(whole[said]), aloud: read(whole[said]) });
+  };
+  const dec = new TextDecoder(), from = body.getReader();
+  for (;;) {
+    const { value, done } = await from.read();
+    if (done) break;
+    wire += dec.decode(value, { stream: true });
+    const events = wire.split("\n"); wire = events.pop();
+    let more = false;
+    for (const e of events) {
+      if (!e.startsWith("data:")) continue;
+      const d = JSON.parse(e.slice(5));
+      if (d.type === "error") throw new Error(d.error && d.error.type);
+      if (d.type === "message_delta" && d.delta) stop = d.delta.stop_reason || stop;
+      if (d.type === "content_block_delta" && d.delta && d.delta.type === "text_delta") { buf += d.delta.text; more = true; }
+    }
+    if (more) await step(false);
+  }
+  if (stop !== "end_turn") return send({ error: stop === "refusal" ? "refused" : "rav" });
+  const a = JSON.parse(buf), say = String(a.say || "").trim().slice(0, 3000);
+  if (!VERDICTS.includes(a.verdict) || !say) return send({ error: "rav" });
+  await step(true);
+  await send({ done: true, verdict: a.verdict, heard: ask.heard ? String(a.heard || "").trim().slice(0, 2000) || undefined : undefined, say: show(say), aloud: read(say) });
 }

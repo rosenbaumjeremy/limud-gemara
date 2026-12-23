@@ -15,7 +15,7 @@ const RT = {
     v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
     exp: "Show the explanation", hideExp: "Hide the explanation", noCom: w => `There is no ${w} on this line.`, com: { Rashi: "Rashi", Rashbam: "Rashbam" },
     ph: "This line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Shalom! I'm Rav Pashut. Come, let's see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening, in Hebrew and English. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Tell the Rav", stuck: "I'm stuck", stuckSay: "I'm stuck. Can you help me start?",
-    prev: "Previous", skip: "Next", next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", said: "You said: ", ears: "What the microphone caught", again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
+    prev: "Previous", skip: "Next", next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", said: "You said: ", ears: "What the microphone caught", times: (h, t, v) => `Seconds: hearing ${h}, first sentence ${t}, voice ${v}`, again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
     partOf: (a, b) => `Part ${a} of ${b}`, whole: "The whole piece", count: (a, b) => `${a} of ${b} lines explained`, hideDaf: "Hide the daf", showDaf: "Show the daf",
     ai: "The Rav is a computer (AI), not a real rabbi, and it can make mistakes. Ask your rebbi or a parent about anything important. Don't tell it private things.",
     codeT: "A grown-up starts the Rav", codeP: "Type the family or class code. This device will remember it.", codeL: "Code", codeB: "Start", codeBad: "That code isn't right.",
@@ -33,7 +33,7 @@ const RT = {
     v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
     exp: "להראות את הביאור", hideExp: "להסתיר את הביאור", noCom: w => `אין ${w} על השורה הזאת.`, com: { Rashi: "רש״י", Rashbam: "רשב״ם" },
     ph: "בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שָׁלוֹם! אֲנִי הָרַב פָּשׁוּט. בּוֹאוּ נִרְאֶה מָה כָּתוּב בַּגְּמָרָא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב, בעברית ובאנגלית. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לספר לרב", stuck: "נתקעתי", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
-    prev: "הקודמת", skip: "הבאה", next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", said: "אמרתם: ", ears: "מה שהמיקרופון קלט", again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
+    prev: "הקודמת", skip: "הבאה", next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", said: "אמרתם: ", ears: "מה שהמיקרופון קלט", times: (h, t, v) => `שניות: שמיעה ${h}, משפט ראשון ${t}, קול ${v}`, again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
     partOf: (a, b) => `חלק ${a} מתוך ${b}`, whole: "כל הקטע", count: (a, b) => `הוסברו ${a} מתוך ${b} שורות`, hideDaf: "להסתיר את הדף", showDaf: "להראות את הדף",
     ai: "הרב הוא מחשב (בינה מלאכותית) ולא רב אמיתי, והוא יכול לטעות. בדבר חשוב שואלים את הרב בכיתה או את ההורים. לא מספרים לו דברים פרטיים.",
     codeT: "מבוגר מפעיל את הרב", codeP: "הקלידו את הקוד של המשפחה או הכיתה. המכשיר הזה יזכור אותו.", codeL: "קוד", codeB: "להתחיל", codeBad: "הקוד לא נכון.",
@@ -144,7 +144,8 @@ async function ravView(ref) {
     });
     RV = { ref, pieces, piece: null, step: 0, talk: {}, askId: 0, draft: "", open: "", error: "", got: (store.get("rav-done", {})[ref] || {}) };
   }
-  Object.assign(RV, { amud, com, who, info, closed: !!info && info.closed.includes(p.m), page: null, busy: false });
+  if (info && ravSettings().code) ravPost({ ref, warm: true }, ravSettings().code);       // so the first answer is quick
+  Object.assign(RV, { times: RV.times || {}, amud, com, who, info, closed: !!info && info.closed.includes(p.m), page: null, busy: false });
 
   const daf = el("div", { class: "rv-scroll", tabindex: "0", "aria-label": refName(ref) }), work = el("section", { class: "rv-side" });
   const cfg = ravSettings();
@@ -282,7 +283,7 @@ function ravDraw() {
     list.append(here ? el("li", { class: "rv-open-line", "aria-current": "step" }, ravWork(null)) : el("li", {}, btn(x.toFinal + (RV.got[p.steps[k].key] ? " ✓" : ""), () => ravGo(i, k), "rv-whole")));
   });
   body.append(el("p", { class: "rv-note" }, x.ai));
-  body.scrollTop = was;
+  body.scrollTop = was; ravTimes(); if (ravMoving) fig.classList.add("talking");
 
   // the open line: its text, the help, what was said, and the ways to answer
   function ravWork(seg) {
@@ -296,7 +297,7 @@ function ravDraw() {
       if (RV.open === "exp") { const html = S.lang === "he" ? seg.st || seg.en : seg.en || seg.st, he = html === seg.st; add(el("div", { class: "rv-help", lang: he ? "he" : "en", dir: he ? "rtl" : "ltr" }, clean(html))); }
     } else add(el("b", {}, x.whole));
     if (kid) add(el("p", { class: "rv-said" }, x.said + kid.t));
-    if (kid && kid.both) add(el("details", { class: "rv-note" }, el("summary", {}, x.ears), el("p", { dir: "auto" }, "English: " + (kid.both.en || "–")), el("p", { dir: "auto" }, "עברית: " + (kid.both.he || "–"))));
+    if (kid && kid.both) add(el("details", { class: "rv-note" }, el("summary", {}, x.ears), el("p", { dir: "auto" }, "English: " + (kid.both.en || "–")), el("p", { dir: "auto" }, "עברית: " + (kid.both.he || "–")), el("p", { id: "rv-times" }, "")));
     if (!RV.busy && RV.got[step.key]) {
       const all = ravAll(), to = all[all.findIndex(([i, k]) => i === RV.piece && k === RV.step) + 1], nx = to && RV.pieces[to[0]].steps[to[1]];
       if (nx) add(el("div", { class: "rv-row" }, btn(nx.final ? x.toFinal : nx.k ? x.nextPart : x.next, () => ravMove(1), "rv-main")));
@@ -335,19 +336,47 @@ async function ravPost(data, code) {
   } catch (err) { return { error: "x" }; }
 }
 
+// The answer comes a line at a time while the Rav is still writing it; on(event) gets each.
+async function ravStream(data, code, on) {
+  if (!navigator.onLine) return { error: "offline" };
+  try {
+    const r = await fetch("api/rav", { method: "POST", headers: { "content-type": "application/json", "x-rav-code": encodeURIComponent(code) }, body: JSON.stringify(data) });
+    if (!r.ok) return await r.json();
+    const from = r.body.getReader(), dec = new TextDecoder(); let wire = "", last = null;
+    for (;;) {
+      const { value, done } = await from.read();
+      if (done) break;
+      wire += dec.decode(value, { stream: true });
+      const rows = wire.split("\n"); wire = rows.pop();
+      for (const row of rows) if (row) { last = JSON.parse(row); on(last); }
+    }
+    return last && (last.done || last.error) ? last : { error: "x" };
+  } catch (err) { return { error: "x" }; }
+}
+
 async function ravAsk(words, stuck, heard) {
   words = words.trim().slice(0, 2000);
   if (!words || RV.busy || !RV.info || RV.closed) return;
   const me = RV, id = ++me.askId, step = ravStep(), piece = me.pieces[me.piece], cfg = ravSettings(), talk = me.talk[step.key] ||= [];
-  ravHush();
+  const mine = () => id === me.askId && RV === me, voice = ravVoice(); let parts = "";
+  if (!heard) me.times = {};
   me.busy = true; me.error = ""; ravDraw();
-  const a = await ravPost({
+  const began = performance.now();
+  const a = await ravStream({
     ref: me.ref, from: piece.segs[0] + 1, to: piece.segs.at(-1) + 1, line: step.final ? undefined : step.seg + 1, final: !!step.final, part: step.of > 1 ? step.txt : "",
-    words, heard: heard || undefined, lang: S.lang, level: cfg.level, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
-  }, cfg.code);
-  if (id !== me.askId || RV !== me) return;      // moved to another line meanwhile
+    words, heard: heard ? { en: heard.en, he: heard.he } : undefined, lang: S.lang, level: cfg.level, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
+  }, cfg.code, e => {
+    if (!mine() || !e.part) return;
+    if (!parts) me.times.think = performance.now() - began;
+    parts += (parts ? " " : "") + e.part;
+    const bub = me.el.work.querySelector(".rv-bub p"); if (bub) bub.textContent = parts;      // shown, and said, as it comes
+    me.fig.classList.remove("think");
+    if (ravSettings().voice) voice.say(e.aloud);
+  });
+  if (!mine()) return;                           // moved to another line meanwhile
   me.busy = false;
   if (a.error) {
+    ravHush();
     if (a.error === "code") ravSave({ code: "" });
     me.error = rt().e[a.error] || rt().e.x; if (!stuck) me.draft = words;
     return ravDraw();
@@ -360,7 +389,6 @@ async function ravAsk(words, stuck, heard) {
     store.set("rav-done", Object.fromEntries(Object.entries(all).slice(-30)));
   }
   ravDraw(); ravMark(); ravSee();
-  if (ravSettings().voice) ravSpeak(a.aloud || a.say);
 }
 
 // ---------- ears and voice ----------
@@ -434,8 +462,9 @@ function ravMic(Mic) {
   if (ravSettings().voice === null && ravCanSpeak()) ravSave({ voice: true });     // whoever talks wants to be answered aloud
   const me = RV, m = new Mic(), before = me.draft ? me.draft + " " : ""; let heard = "", both = null, bad = false;
   m.lang = S.lang === "he" ? "he-IL" : "en-US"; m.continuous = true; m.interimResults = true;
-  m.onwork = () => { me.busy = true; ravDraw(); };       // the recording is being turned into words
+  m.onwork = () => { me.times = {}; m.sent = performance.now(); me.busy = true; ravDraw(); };       // the recording is being turned into words
   m.onresult = e => {
+    if (m.sent) me.times.hear = performance.now() - m.sent;
     heard = [...e.results].map(r => r[0].transcript.trim()).join(" ");
     if (e.heard) both = { en: before + e.heard.en, he: before + e.heard.he };      // written down in each language
     me.draft = before + heard;
@@ -464,25 +493,46 @@ function ravHush() {
   ravSaying++;
   if (ravPlaying) { try { ravPlaying.stop(); } catch (err) { /* already over */ } ravPlaying = null; }
   if (window.speechSynthesis) speechSynthesis.cancel();
-  if (RV && RV.fig) RV.fig.classList.remove("talking");
+  ravLips(false);
 }
-const ravLips = on => RV && RV.fig && RV.fig.classList.toggle("talking", on);
-async function ravSpeak(text) {
-  ravHush(); const id = ravSaying, cfg = ravSettings();
-  if (ravOwnVoice() && ravWake()) try {
+let ravMoving = false;
+const ravLips = on => { ravMoving = on; if (RV && RV.fig) RV.fig.classList.toggle("talking", on); };
+// Speaks sentence by sentence: each is fetched at once and played when its turn comes, so he
+// begins with the first while the rest is on its way.
+function ravVoice() {
+  ravHush(); const id = ravSaying, cfg = ravSettings(), me = RV, own = ravOwnVoice() && ravWake(); let turn = Promise.resolve(), waiting = 0;
+  const fetched = async text => {
     const r = await fetch("api/rav/say", { method: "POST", headers: { "content-type": "application/json", "x-rav-code": encodeURIComponent(cfg.code) }, body: JSON.stringify({ text, lang: S.lang, voice: RV.info.voices[S.lang][cfg.who || 0] }) });
     if (!r.ok) throw new Error(r.status);
-    const sound = await ravSound.decodeAudioData(await r.arrayBuffer());
-    if (id !== ravSaying) return;
+    return ravSound.decodeAudioData(await r.arrayBuffer());
+  };
+  const play = sound => new Promise(over => {
     const node = ravPlaying = ravSound.createBufferSource();
-    node.buffer = sound; node.connect(ravSound.destination); node.onended = () => { if (id === ravSaying) ravLips(false); };
-    ravLips(true); node.start(); return;
-  } catch (err) { console.warn("voice", err); if (id !== ravSaying) return; }
-  if (!window.speechSynthesis) return;
-  // the device's own voice: a man's if there is one
+    node.buffer = sound; node.connect(ravSound.destination); node.onended = over; ravLips(true); node.start();
+  });
+  return { say(text) {
+    if (id !== ravSaying || !text) return;
+    const asked = performance.now(), sound = own ? fetched(text) : Promise.reject(new Error("none")); sound.catch(() => {});
+    waiting++;
+    turn = turn.then(async () => {
+      if (id !== ravSaying) return;
+      try { const ready = await sound; if (id !== ravSaying) return; if (me.times.voice == null) { me.times.voice = performance.now() - asked; ravTimes(); } await play(ready); }
+      catch (err) { if (own) console.warn("voice", err); if (id === ravSaying) await ravDevice(text); }
+      if (!--waiting && id === ravSaying) ravLips(false);
+    });
+  } };
+}
+function ravSpeak(text) { const v = ravVoice(); (text.match(/[^.!?]+[.!?]*["״”')]*\s*/g) || [text]).forEach(s => v.say(s.trim())); }
+// the device's own voice: a man's if there is one
+const ravDevice = text => new Promise(over => {
+  if (!window.speechSynthesis) return over();
   const u = new SpeechSynthesisUtterance(text), he = S.lang === "he", mine = speechSynthesis.getVoices().filter(v => v.lang.replace("_", "-").startsWith(he ? "he" : "en"));
   u.lang = he ? "he-IL" : "en-US"; u.rate = .95; u.pitch = .85;
   const v = mine.find(v => /\b(male|asaf|avri|david|mark|guy|daniel|alex|fred|george|ryan|christopher|eric|roger|james)\b/i.test(v.name) && !/female/i.test(v.name)) || mine[0]; if (v) u.voice = v;
-  u.onstart = () => ravLips(true); u.onend = u.onerror = () => ravLips(false);
+  u.onstart = () => ravLips(true); u.onend = u.onerror = over;
   speechSynthesis.speak(u);
+});
+// how long each step of the last answer took, under "what the microphone caught"
+function ravTimes() {
+  const at = document.getElementById("rv-times"), s = n => n == null ? "–" : (n / 1000).toFixed(1); if (at) at.textContent = rt().times(s(RV.times.hear), s(RV.times.think), s(RV.times.voice));
 }
