@@ -535,7 +535,10 @@ function ravVoice() {
     if (!first) { a = x.findIndex(loud); a = a < 0 ? 0 : Math.max(0, a - sound.sampleRate * .03); }
     if (!last) { b = x.findLastIndex(loud); b = b < 0 ? x.length : Math.min(x.length, b + sound.sampleRate * .07); }
     const node = ravPlaying = ravSound.createBufferSource();
-    node.buffer = sound; node.connect(ravSound.destination); node.onended = over; ravLips(true); node.start(0, a / sound.sampleRate, (b - a) / sound.sampleRate);
+    // the two languages may be two men: bring them to one loudness
+    let sum = 0; for (let k = 0; k < x.length; k += 7) sum += x[k] * x[k];
+    const level = ravSound.createGain(); level.gain.value = Math.max(.5, Math.min(2.5, .1 / (Math.sqrt(sum / (x.length / 7)) || .1)));
+    node.buffer = sound; node.connect(level); level.connect(ravSound.destination); node.onended = over; ravLips(true); node.start(0, a / sound.sampleRate, (b - a) / sound.sampleRate);
   });
   const one = (lang, text, first, last) => {
     const asked = performance.now(), sound = own ? fetched(text, lang) : Promise.reject(new Error("none")); sound.catch(() => {});
@@ -549,7 +552,8 @@ function ravVoice() {
   };
   return { say(text) {
     if (id !== ravSaying || !text) return;
-    ravStretches(text).forEach(([lang, t], i, all) => one(lang, t, i === 0, i === all.length - 1));
+    const v = (RV.info && RV.info.voices) || {}, one4all = own && v.en && v.he && v.en[cfg.who || 0] && v.en[cfg.who || 0] === v.he[cfg.who || 0];       // one man for both languages: nothing to cut
+    (one4all ? [["he", text]] : ravStretches(text)).forEach(([lang, t], i, all) => one(lang, t, i === 0, i === all.length - 1));
   } };
 }
 function ravSpeak(text) { const v = ravVoice(); (text.match(/[^.!?]+[.!?]*["״”')]*\s*/g) || [text]).forEach(s => v.say(s.trim())); }
