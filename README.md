@@ -90,8 +90,8 @@ Better ears: the secret `GOOGLE_SPEECH_JSON`, the key file of a Google Cloud ser
 "Cloud Speech Client", makes him hear with Google's Chirp 3 (`worker/google.js`), Hebrew and English together. Otherwise:
 `worker/voice.js` is his ears and voice, on Cloudflare Workers AI: Whisper turns a recording into words (nothing is kept) and
 Aura speaks, in English only. With the secret `GOOGLE_TTS_KEY` (a Google Cloud API key
-restricted to Cloud Text-to-Speech) he speaks with Google's voices: Charon in English, and in Hebrew the older Wavenet men, who read nikud rightly. Or add two secrets, `ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID`;
-only the Rav's words go there, never a child's recording (ElevenLabs forbids children's voices).
+restricted to Cloud Text-to-Speech) he speaks with Google's voices: Charon on the English page, and on the
+Hebrew page the older Wavenet men, who read nikud rightly. On the English page the Gemara's words are shown, with nikud, and not said.
 
 In `wrangler.jsonc`, `RAV_MODEL` is the model (Haiku 5.5, or `claude-sonnet-5-6`) and `RAV_CLOSED` the masechtot he doesn't teach.
 To try it locally, put the two secrets in `.dev.vars` (never committed) and run `npx wrangler dev --env draft`.

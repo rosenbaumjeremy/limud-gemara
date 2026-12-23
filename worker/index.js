@@ -17,7 +17,7 @@ import MASECHTOT from "../site/data/masechtot.json";
 import { RULES, LEVELS } from "./rules.js";
 import { hear, say, voices } from "./voice.js";
 import { account, token } from "./google.js";
-import { reader, hebrewLetters } from "./nikud.js";
+import { reader, hebrewLetters, englishOnly } from "./nikud.js";
 
 const SEFARIA = "https://www.sefaria.org/api/v3/texts/";
 const MAX_LINES = 16;      // the longest piece the page makes is shorter than this
@@ -65,7 +65,7 @@ export default {
 // the two secrets are typed by hand in Cloudflare: anthropic_api_key and Rav_Code are fine too
 function settings(given) {
   const env = { ...given };
-  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE", "GOOGLE_TTS_KEY", "GOOGLE_SPEECH_JSON", "ELEVENLABS_API_KEY", "ELEVENLABS_VOICE_ID"]) {
+  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE", "GOOGLE_TTS_KEY", "GOOGLE_SPEECH_JSON"]) {
     const key = Object.keys(given).find(k => k.toUpperCase() === name);
     env[name] = key ? String(given[key]).trim() : "";
   }
@@ -159,7 +159,7 @@ export function prompt(ask, lines, here) {
       + "THE LINE THE CHILD IS EXPLAINING NOW\n" + full(here)
       + (ask.part ? `\n\nThe line is long, so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:\n${ask.part}` : "");
   return `Level: ${LEVELS[ask.level]}
-Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write the way a warm Israeli teacher really talks: short, natural, correct sentences, no nikud and no English words. Quote the Gemara's words exactly as they are spelled in the line" : `simple English, the way a rebbi talks to English-speaking boys and girls: with the Gemara's own words mixed in. Write every Hebrew or Aramaic word in Hebrew letters, never in English letters: אלו מציאות שלו, not "eilu metziot shelo". Copy it exactly as it is spelled in the line. A voice reads this aloud and changes to Hebrew for those words, so keep a quote together as one phrase, with its meaning in English right after it, and don't scatter single Hebrew words where an English one will do. Only names and the words Gemara, Mishnah and Rashi are written in English`}.
+Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write the way a warm Israeli teacher really talks: short, natural, correct sentences, no nikud and no English words. Quote the Gemara's words exactly as they are spelled in the line" : `simple English, the way a warm rebbi talks to English-speaking boys and girls. A voice reads this aloud, and it reads ONLY the English; the child sees the Hebrew on the screen. So say everything in English, and put the Gemara's own words in round brackets right after the English that means the same: "These finds (אלו מציאות) belong to the one who found them (שלו)." With the brackets taken out, every sentence must still be complete and make sense, and a question must still be clear. Never put a Hebrew or Aramaic word outside brackets, and never write one in English letters: say "a sign (סימן)", not "a siman". Copy the words in brackets exactly as they are spelled in the line, and use brackets for nothing else. Only names, and the words Gemara, Mishnah, Rashi and Rav, are written in English letters`}.
 Daf: ${ask.ref}
 
 ${text}
@@ -217,13 +217,15 @@ async function answer(env, ask, lines, here, amud) {
 
 async function relay(body, ask, nikud, send) {
   let buf = "", wire = "", stop = "", said = 0, told = {};
+  // in English the child sees the Gemara's words, with their nikud, and hears only the English
+  const out = (text, name) => { const t = hebrewLetters(text); return ask.lang === "en" ? { [name]: nikud(t), aloud: englishOnly(t) } : { [name]: t, aloud: nikud(t) }; };
   const step = async end => {
     for (const name of ask.heard ? ["heard", "verdict"] : ["verdict"]) {
       const [v, done] = field(buf, name);
       if (done && !told[name]) { told[name] = v; await send({ [name]: name === "heard" ? v.slice(0, 2000) : v }); }
     }
     const [say, done] = field(buf, "say"), [whole] = sentences(say, done || end);
-    for (; said < whole.length; said++) await send({ part: hebrewLetters(whole[said]), aloud: nikud(hebrewLetters(whole[said])) });
+    for (; said < whole.length; said++) await send(out(whole[said], "part"));
   };
   const dec = new TextDecoder(), from = body.getReader();
   for (;;) {
@@ -245,5 +247,5 @@ async function relay(body, ask, nikud, send) {
   const a = JSON.parse(buf), say = hebrewLetters(String(a.say || "").trim().slice(0, 3000));
   if (!VERDICTS.includes(a.verdict) || !say) return send({ error: "rav" });
   await step(true);
-  await send({ done: true, verdict: a.verdict, heard: ask.heard ? String(a.heard || "").trim().slice(0, 2000) || undefined : undefined, say, aloud: nikud(say) });
+  await send({ done: true, verdict: a.verdict, heard: ask.heard ? String(a.heard || "").trim().slice(0, 2000) || undefined : undefined, ...out(say, "say") });
 }

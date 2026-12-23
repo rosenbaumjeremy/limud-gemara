@@ -14,7 +14,7 @@ const RT = {
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
     hi: "Shalom!", say1: "Read it, then say what it means.", set: "Settings", typeIt: "Type", expS: "Explanation", hintS: "Hint", again2: "Say it again", aiS: "AI, not a real rabbi. It can make mistakes.", v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
     exp: "Show the explanation", hideExp: "Hide the explanation", noCom: w => `There is no ${w} on this line.`, com: { Rashi: "Rashi", Rashbam: "Rashbam" },
-    ph: "Or type here: this line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Hello! I'm Rav Pashut. Come, let's learn אֵלּוּ מְצִיאוֹת, and see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening, in Hebrew and English. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Send", stuck: "Give me a hint", stuckSay: "I'm stuck. Can you help me start?",
+    ph: "Or type here: this line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Hello! I'm Rav Pashut. Come, let's learn together, and see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening, in Hebrew and English. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Send", stuck: "Give me a hint", stuckSay: "I'm stuck. Can you help me start?",
     prev: "Previous", skip: "Next", next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", said: "You said: ", ears: "What the microphone caught", times: (h, t, v) => `Seconds: hearing ${h}, first sentence ${t}, voice ${v}`, again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
     partOf: (a, b) => `Part ${a} of ${b}`, whole: "The whole piece", count: (a, b) => `${a} of ${b} lines explained`, hideDaf: "Hide the daf", showDaf: "Show the daf",
     ai: "The Rav is a computer (AI), not a real rabbi, and it can make mistakes. Ask your rebbi or a parent about anything important. Don't tell it private things.",
@@ -293,7 +293,7 @@ function ravDraw() {
     const words = RV.busy ? x.think : RV.mic ? (RV.mic.on ? x.hearing : x.asking) : rav ? rav.t : step.final ? x.final : x.say1;
     add(el("div", { class: "rv-answer" + (RV.busy || RV.mic || !rav ? " quiet" : rav.v === "got_it" ? " good" : "") },
       !RV.busy && !RV.mic && rav && x.v[rav.v] ? el("b", {}, x.v[rav.v]) : null, el("p", { "aria-live": "polite", dir: S.lang === "he" ? "rtl" : "ltr" }, words),
-      rav && !RV.busy && !RV.mic && canSpeak ? btn(art(SOUND_ART), () => ravSpeak(rav.aloud || rav.t), "rv-hear", { "aria-label": x.again }) : null));
+      rav && !RV.busy && !RV.mic && canSpeak ? btn(art(SOUND_ART), () => ravSpeak(rav.aloud ?? rav.t), "rv-hear", { "aria-label": x.again }) : null));
     if (RV.error) add(el("p", { class: "rv-err", role: "alert" }, RV.error));
 
     const Mic = ravRecorder() || window.SpeechRecognition || window.webkitSpeechRecognition, got = !RV.busy && !RV.mic && RV.got[step.key];
@@ -512,22 +512,12 @@ function ravHush() {
 }
 let ravMoving = false;
 const ravLips = on => { ravMoving = on; const b = document.querySelector(".rv-hear"); if (b) b.classList.toggle("on", on); };       // the loudspeaker beats while he speaks
-// A sentence cut where it changes between Hebrew and English, so that each stretch is read by the
-// same man in its own language: [[lang, text]...]
-function ravStretches(text) {
-  const out = [];
-  for (const bit of text.match(/[\u0590-\u05ff][\u0590-\u05ff\s,.:;!?'"–-]*|[^\u0590-\u05ff]+/g) || []) {
-    const he = /[\u05d0-\u05ea]/.test(bit);
-    if (he || /[a-z0-9]/i.test(bit)) out.push([he ? "he" : "en", bit.trim()]); else if (out.length) out.at(-1)[1] += bit.trimEnd();      // only punctuation: it belongs to what came before
-  }
-  return out;
-}
 // Speaks sentence by sentence: each is fetched at once and played when its turn comes, so he
 // begins with the first while the rest is on its way.
 function ravVoice() {
-  ravHush(); const id = ravSaying, cfg = ravSettings(), me = RV, own = ravOwnVoice() && ravWake(); let turn = Promise.resolve(), waiting = 0;
+  ravHush(); const id = ravSaying, cfg = ravSettings(), me = RV, own = ravOwnVoice() && ravWake(), men = RV.info && (RV.info.voices || {})[S.lang] || []; let turn = Promise.resolve(), waiting = 0;
   const fetched = async (text, lang) => {
-    const r = await fetch("api/rav/say", { method: "POST", headers: { "content-type": "application/json", "x-rav-code": encodeURIComponent(cfg.code) }, body: JSON.stringify({ text, lang, voice: ((RV.info.voices || {})[lang] || [])[cfg.who || 0] }) });
+    const r = await fetch("api/rav/say", { method: "POST", headers: { "content-type": "application/json", "x-rav-code": encodeURIComponent(cfg.code) }, body: JSON.stringify({ text, lang, voice: men[Math.min(cfg.who || 0, men.length - 1)] }) });
     if (!r.ok) throw new Error(r.status);
     return ravSound.decodeAudioData(await r.arrayBuffer());
   };
@@ -554,8 +544,7 @@ function ravVoice() {
   };
   return { say(text) {
     if (id !== ravSaying || !text) return;
-    const v = (RV.info && RV.info.voices) || {}, one4all = own && v.en && v.he && v.en[cfg.who || 0] && v.en[cfg.who || 0] === v.he[cfg.who || 0];       // one man for both languages: nothing to cut
-    (one4all ? [["he", text]] : ravStretches(text)).forEach(([lang, t], i, all) => one(lang, t, i === 0, i === all.length - 1));
+    one(S.lang, text, true, true);       // one language on a page: on the English one the server leaves the Hebrew out of what is said
   } };
 }
 function ravSpeak(text) { const v = ravVoice(); (text.match(/[^.!?]+[.!?]*["״”')]*\s*/g) || [text]).forEach(s => v.say(s.trim())); }

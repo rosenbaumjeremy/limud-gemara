@@ -17,3 +17,9 @@ export function reader(here, lines, amud = []) {
 // Gemara words that the Rav still wrote in English letters go into Hebrew ones, or the English voice would read them.
 const LATIN = { siman: "סימן", simanim: "סימנים", metziah: "מציאה", metzia: "מציאה", metziot: "מציאות", metzios: "מציאות", eilu: "אלו", "ve-eilu": "ואלו", "ve'eilu": "ואלו", "v'eilu": "ואלו", veeilu: "ואלו", shelo: "שלו", chayav: "חייב", patur: "פטור", mutar: "מותר", assur: "אסור", asur: "אסור", lehakhriz: "להכריז", lehachriz: "להכריז", "l'hachriz": "להכריז", hefker: "הפקר", "ye'ush": "ייאוש", yeush: "ייאוש", kushya: "קושיא", teiku: "תיקו", pshat: "פשט", machloket: "מחלוקת", machlokes: "מחלוקת", baraita: "ברייתא", sugya: "סוגיה" };
 export const hebrewLetters = s => s.replace(/[a-z]+(?:['’-][a-z]+)*/gi, w => LATIN[w.toLowerCase().replace(/’/g, "'")] || w);
+
+// What the English voice reads: brackets holding Hebrew are left out. Should the Rav leave a Hebrew
+// word outside them, a known term is said in English and anything else is skipped.
+const MEANS = { "סימן": "sign", "סימנים": "signs", "מציאה": "find", "מציאות": "finds", "חייב": "obligated", "פטור": "exempt", "מותר": "allowed", "אסור": "forbidden", "הפקר": "ownerless", "ייאוש": "giving up hope", "קושיא": "question", "תירוץ": "answer", "גמרא": "Gemara", "משנה": "Mishnah", "רש״י": "Rashi", "תוספות": "Tosafot" };
+export const englishOnly = s => s.replace(/\s*\([^()]*[\u05d0-\u05ea][^()]*\)/g, "").replace(WORD, w => MEANS[bare(w)] || "")
+  .replace(/[\u0590-\u05ff]/g, "").replace(/["״“”]\s*["״“”]/g, "").replace(/\s+([,.:;!?])/g, "$1").replace(/([,:;])(?=[,.:;!?])/g, "").replace(/\s+/g, " ").replace(/^[\s,.:;!?"-]+/, "").trim();
