@@ -1,0 +1,4 @@
+.vc { max-width: 600px; } .vc-text { font-size: 22px; line-height: 1.6; }
+#vc-buttons { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 18px 0; }
+#vc-buttons button { font: inherit; font-size: 22px; font-weight: 700; min-height: 84px; border-radius: 16px; border: 0; background: #2f5aa8; color: #fff; cursor: pointer; }
+#vc-buttons button:focus-visible { outline: 3px solid #a9c4ee; outline-offset: 2px; } #vc-buttons .on { background: #16305c; }
