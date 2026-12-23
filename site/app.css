@@ -16,11 +16,14 @@
   --serif: "Frank Ruehl CLM", "SBL Hebrew", "Taamey Frank CLM", "Times New Roman", serif;
 
   /* what each line of the sugya is doing */
-  --k-mishnah: #b8924a;
-  --k-baraita: #7a4fa0;
-  --k-statement: #16305c;
-  --k-question: #b23a3a;
-  --k-answer: #2e7d4f;
+  --k-mishnah: #b07a00;
+  --k-baraita: #7a2fc0;
+  --k-statement: #1a5fd0;
+  --k-question: #d42a2a;
+  --k-answer: #13863c;
+  --k-proof: #8a35d6;
+  /* the shade behind the words */
+  --f-mishnah: #ffe680; --f-statement: #a9d3ff; --f-question: #ffb3b3; --f-answer: #a5efb0; --f-proof: #dfc1ff;
   --k-plain: #a8a39a;
 }
 @media (prefers-color-scheme: dark) {
@@ -28,8 +31,9 @@
     --bg: #15171c; --card: #1e2128; --ink: #ebe7df; --muted: #a29d94; --line: #343841;
     --accent: #8fb0e8; --accent-soft: #263248; --gold: #d4b06c; --gold-soft: #3a3222;
     --good: #6cc191; --good-soft: #1f3529; --bad: #e88080; --bad-soft: #3d2424;
-    --k-mishnah: #d4b06c; --k-baraita: #b592d6; --k-statement: #8fb0e8; --k-question: #e88080;
-    --k-answer: #6cc191;
+    --k-mishnah: #f0c04a; --k-baraita: #c79bff; --k-statement: #7fb4ff; --k-question: #ff8585;
+    --k-answer: #5fd888; --k-proof: #cf9dff;
+    --f-mishnah: #6e5400; --f-statement: #1d4f94; --f-question: #8c2b2b; --f-answer: #14683a; --f-proof: #62389a;
     --k-plain: #6d6a64;
   }
 }
@@ -171,7 +175,9 @@ html[dir="ltr"] .fs-btn { order: -1; margin-inline-start: 0; margin-inline-end: 
 .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; display: inline-block; background: var(--k); }
 [class*="k-"] { --k: var(--k-plain); }
 .k-mishnah { --k: var(--k-mishnah); } .k-statement { --k: var(--k-statement); }
-.k-question { --k: var(--k-question); } .k-answer { --k: var(--k-answer); }
+.k-question { --k: var(--k-question); } .k-answer { --k: var(--k-answer); } .k-proof { --k: var(--k-proof); }
+.k-mishnah { --f: var(--f-mishnah); } .k-statement { --f: var(--f-statement); } .k-question { --f: var(--f-question); }
+.k-answer { --f: var(--f-answer); } .k-proof { --f: var(--f-proof); }
 .k-plain { --k: var(--k-plain); }
 
 .seg { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 10px; scroll-margin-top: 90px; }
@@ -199,7 +205,7 @@ html[dir="ltr"] .fs-btn { order: -1; margin-inline-start: 0; margin-inline-end: 
 .sheet .close { position: absolute; top: 12px; inset-inline-end: 12px; }
 .word { font-family: var(--serif); font-size: 38px; margin: 6px 0 2px; font-weight: 700; }
 .tag { display: inline-block; font-size: 12px; padding: 2px 10px; border-radius: 99px; background: var(--bg); margin: 0 0 10px; color: var(--muted); }
-.tag.t-q { color: var(--k-question); } .tag.t-o { color: var(--k-question); } .tag.t-a { color: var(--k-answer); } .tag.t-p { color: var(--k-answer); }
+.tag.t-q { color: var(--k-question); } .tag.t-o { color: var(--k-question); } .tag.t-a { color: var(--k-answer); } .tag.t-p { color: var(--k-proof); }
 .meaning { font-size: 21px; margin: 4px 0; font-family: var(--serif); }
 .meaning.en { font-family: inherit; font-size: 17px; color: var(--muted); margin-bottom: 16px; }
 
@@ -318,15 +324,15 @@ details > summary { cursor: pointer; font-weight: 600; }
 .line-opts-label { font-size: 14px; color: var(--muted); }
 
 /* the Gemara's own words marked by what each line is doing (setting: colorText): the background
-   gets a duller shade of the line's color and the letters stay the ink color, so they read well. */
+   gets a bright shade of the line's color (--f) and the letters stay the ink color, so they read well. */
 .colortext .seg .gemara .part, .colortext .daf-page .dseg .part {
-  background: color-mix(in srgb, var(--k) 16%, color-mix(in srgb, var(--card) 95%, var(--muted)));
+  background: var(--f);
   border-radius: 3px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .colortext .seg .gemara .part.k-plain, .colortext .daf-page .dseg .part.k-plain { background: none; }
 .color-key { display: flex; flex-wrap: wrap; gap: 6px 10px; font-size: 13px; margin: 0 0 12px; }
 .color-key > span { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; }
 .color-key > span[class*="k-"] { padding: 1px 9px; border-radius: 4px; color: var(--ink);
-  background: color-mix(in srgb, var(--k) 16%, color-mix(in srgb, var(--card) 95%, var(--muted))); }
+  background: var(--f); }
 .color-key > span[class*="k-"] .dot { display: none; }
 
 /* buttons that jump to a line of the Gemara */
@@ -490,7 +496,7 @@ mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card));
 .vl-line > :only-child { flex-grow: 1; text-align: center; }
 .vl-measure .vl-line > * { flex: none; }
 .vl-page .dseg, .vl-page .cm { cursor: pointer; }
-.colortext .vl-page .vw.dseg { background: color-mix(in srgb, var(--k) 16%, color-mix(in srgb, var(--card) 95%, var(--muted))); }
+.colortext .vl-page .vw.dseg { background: var(--f); }
 .colortext .vl-page .vw.dseg.k-plain { background: none; }
 
 /* צורת הדף from TorahApp's layout (torahView). daf.css draws the page itself, black on white
@@ -504,8 +510,15 @@ mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card));
 .tl-daf .daf-notes .note p { color: #000; }
 .tl-daf.square .daf-frame .c, .tl-daf.square .daf-notes .note p { font-family: TorahAppVilna; }
 /* the paper stays white in dark mode, so the colors stay the light mode's too */
-.tl-daf { --k-mishnah: #b8924a; --k-baraita: #7a4fa0; --k-statement: #16305c; --k-question: #b23a3a; --k-answer: #2e7d4f; --gold: #b8924a; }
-.tl-daf .tk { background: color-mix(in srgb, var(--k) 22%, #fff); border-radius: 2px; }
+.tl-daf { --k-mishnah: #b07a00; --k-baraita: #7a2fc0; --gold: #b8924a;
+  --f-mishnah: #ffe680; --f-statement: #a9d3ff; --f-question: #ffb3b3; --f-answer: #a5efb0; --f-proof: #dfc1ff; }
+.tl-daf .tk { background: var(--f); border-radius: 2px; }
+.tl-daf .qo, .tl-daf .qc { position: relative; }
+.tl-daf .qo::before, .tl-daf .qc::after { content: ""; position: absolute; width: .3em; height: .55em; border: 0 solid; pointer-events: none; }
+.tl-daf .qo::before { right: -.24em; top: .08em; border-top-width: 2.5px; border-right-width: 2.5px; border-top-right-radius: 4px; }
+.tl-daf .qc::after { left: -.13em; bottom: .02em; border-bottom-width: 2.5px; border-left-width: 2.5px; border-bottom-left-radius: 4px; }
+.tl-daf .qo-mishnah::before, .tl-daf .qc-mishnah::after { border-color: var(--k-mishnah); }
+.tl-daf .qo-baraita::before, .tl-daf .qc-baraita::after { border-color: var(--k-baraita); }
 /* the ד"ה of Rashi and Tosafot are bold only, never colored (the user's choice) */
 .tl-daf .c b { font-weight: 700; }
 .tl-daf .lit { background: rgb(255 196 0 / .42); box-shadow: 0 0 0 1px rgb(255 196 0 / .42); border-radius: 2px; }
