@@ -9,14 +9,11 @@ const FULL = { "רש״י": "רַשִׁי", "רשב״ם": "רַשְׁבַּם", "
 // The voice was heard reading a dotted שׁ as שׂ (salo for shelo). Without a dot a ש is read "sh", so that dot
 // is left out for it; the vowels and the dot of a שׂ stay.
 const tidy = w => w.replace(/[\u05bd\u05c1]/g, "");
-// everyday words that the voice reads rightly by itself
-const EASY = new Set(["של", "שלו", "שלה", "שלי", "שלך", "שלהם", "שלנו", "שאין", "שיש", "יש", "אין", "איש", "אישה", "שני", "שתי"]);
-
 export function reader(here, lines, amud = []) {
   const known = new Map(), add = text => { for (const w of text.replace(/\u05be/g, " ").match(WORD) || []) if (w !== bare(w)) { const k = bare(w); known.set(k, known.has(k) && known.get(k) !== w ? null : w); } };
   amud.length ? amud.forEach(add) : lines.forEach(l => add(l.gemara));
   if (here) { const own = new Map(known); known.clear(); add(here.gemara); for (const [k, w] of own) if (!known.has(k)) known.set(k, w); }     // the line itself comes first
-  return say => say.replace(WORD, w => EASY.has(bare(w)) ? w : tidy(known.get(bare(w)) || FULL[bare(w)] || w));
+  return say => say.replace(WORD, w => tidy(known.get(bare(w)) || FULL[bare(w)] || w));
 }
 
 // Gemara words that the Rav still wrote in English letters go into Hebrew ones, or the English voice would read them.
