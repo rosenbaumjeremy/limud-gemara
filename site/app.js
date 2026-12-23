@@ -711,6 +711,7 @@ let shownRef = null;
 async function amudView(ref) {
   if (ref !== shownRef) resetFolds();   // a new amud; switching views keeps what was folded
   shownRef = ref;
+  pageWords = null;
   setView(loadingBox());
   let amud;
   try { amud = await loadAmud(ref); }
@@ -948,6 +949,7 @@ function torahView(amud, ref, { page, chapters }) {
     if (!first.style.width) throw new Error("no style attributes");
     color();
     if (S.structure || S.colorText) brackets();
+    terms();
     link();
     await done;
   }
@@ -968,6 +970,31 @@ function torahView(amud, ref, { page, chapters }) {
       }
     }
   }
+
+  // The daf's key terms (MUSAGIM): their words are underlined, and a tap opens the term's
+  // explanation instead of the line's.
+  let termOf = new Map();        // word element -> its term
+  function terms() {
+    termOf = new Map();
+    const wordsOfLine = n => spots.filter(x => x.seg === amud.segs[n - 1]).sort((x, y) => x.at - y.at);
+    for (const m of MUSAGIM) for (const anchor of m.anchors) {
+      const seg = amud.segs[m.line - 1], hit = seg && anchorRange(seg.txt, anchor);
+      if (!hit) continue;
+      const [a, b] = hit.map(x => letterCount(seg.txt.slice(0, x)));
+      for (const x of wordsOfLine(m.line)) if (x.at > a && x.at < b) {
+        x.w.classList.add("musag-w"); x.w.title = m[S.lang === "he" ? "he" : "en"].term; termOf.set(x.w, m);
+      }
+    }
+    pageWords = (n, term) => {
+      const own = term ? [...termOf].filter(([, m]) => m === term).map(([w]) => w) : [];
+      return own.length ? own : wordsOfLine(n).map(x => x.w);
+    };
+  }
+  // before daf.js's own click, which would open the line
+  box.addEventListener("click", e => {
+    const m = termOf.get(e.target.closest("[data-w]"));
+    if (m) { e.stopPropagation(); musagSheet(m); }
+  }, true);
 
   // Pointing at a comment lights all of it and the Gemara's words it opens with (the whole line
   // when they aren't found); pointing at those words lights the comment, and at other words of
@@ -1116,8 +1143,18 @@ function vilnaView(amud, ref, data) {
   return { el: wrap, draw: () => { scale(); fit(); } };
 }
 
+// On TorahApp's page a line of the Gemara is words here and there in the printed lines, not an
+// element: torahView sets this to a function giving the words of line n (or of a term in it).
+let pageWords = null;
 // Scroll to a line of the Gemara (line view or page view) and flash it.
-function jumpToLine(n) {
+function jumpToLine(n, term) {
+  const words = pageWords ? pageWords(n, term) : [];
+  if (words.length) {
+    words[0].scrollIntoView({ behavior: "smooth", block: "center", inline: "center" });
+    words.forEach(w => w.classList.add("flash-word"));
+    setTimeout(() => words.forEach(w => w.classList.remove("flash-word")), 3500);
+    return;
+  }
   const seg = document.getElementById("s" + (n - 1)) || document.querySelector(`.dseg[data-i="${n - 1}"]`);
   if (!seg) return;
   seg.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -1151,6 +1188,18 @@ function squash(text) {
   return { s: chars.join(""), map };
 }
 
+// [start, end] of an anchor's words in `full`, or null
+function anchorRange(full, anchor) {
+  const { s, map } = squash(full), needle = squash(anchor).s, at = needle ? s.indexOf(needle) : -1;
+  if (at < 0) return null;
+  // the match skips ו and י, so take back any that open or close the phrase's words
+  const skipped = c => isMark(c) || c === "ו" || c === "י";
+  let start = map[at], end = map[at + needle.length - 1] + 1;
+  while (start > 0 && skipped(full[start - 1])) start--;
+  while (end < full.length && skipped(full[end])) end++;
+  return [start, end];
+}
+
 // Wrap each term's anchor words in line i of the Gemara (inside root) in a clickable mark.
 function markMusagim(root, i) {
   const list = MUSAGIM.filter(m => m.line === i + 1);
@@ -1158,16 +1207,10 @@ function markMusagim(root, i) {
   const nodes = [], walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   let full = "";
   while (walker.nextNode()) { nodes.push({ n: walker.currentNode, at: full.length }); full += walker.currentNode.data; }
-  const { s, map } = squash(full), hits = [];
+  const hits = [];
   for (const m of list) for (const a of m.anchors) {
-    const needle = squash(a).s, at = needle ? s.indexOf(needle) : -1;
-    if (at < 0) continue;
-    // the match skips ו and י, so take back any that open or close the phrase's words
-    const vowel = c => c === "ו" || c === "י";
-    let start = map[at], end = map[at + needle.length - 1] + 1;
-    while (start > 0 && (isMark(full[start - 1]) || vowel(full[start - 1]))) start--;
-    while (end < full.length && (isMark(full[end]) || vowel(full[end]))) end++;
-    hits.push([start, end, m]);
+    const hit = anchorRange(full, a);
+    if (hit) hits.push([...hit, m]);
   }
   // last hit first, and within it the last text node first, so earlier offsets stay valid
   hits.sort((x, y) => y[0] - x[0]);
@@ -1298,10 +1341,10 @@ function summaryPanel(ref) {
     const lines = tp => tp.amud.length > 1
       ? [[tp.lines[0], tp.amud[0]], [tp.lines[1], tp.amud[1]]]
       : Array.from({ length: tp.lines[1] - tp.lines[0] + 1 }, (_, k) => [tp.lines[0] + k, tp.amud]);
-    const line = ([n, amud]) => {
+    const line = ([n, amud], term) => {
       const label = `${amud === "a" ? (L === "he" ? "ע״א" : "a") : (L === "he" ? "ע״ב" : "b")} ${n}`;
       return amud === p.amud
-        ? el("button", { type: "button", class: "chip-btn", onclick: () => jumpToLine(n) }, label)
+        ? el("button", { type: "button", class: "chip-btn", onclick: () => jumpToLine(n, term) }, label)
         : el("span", { class: "chip-btn off" }, label);
     };
     const opinion = o => el("li", {},
@@ -1309,7 +1352,7 @@ function summaryPanel(ref) {
       el("a", { class: "small", href: `https://www.sefaria.org/${encodeURIComponent(o.ref.replace(/ /g, "_"))}`, target: "_blank", rel: "noopener" }, t("mfOpen")));
     const topic = (tp, open) => el("details", { class: "sum-topic", open },
       el("summary", {}, tp[L].title),
-      el("div", { class: "sum-lines" }, lines(tp).map(line)),
+      el("div", { class: "sum-lines" }, lines(tp).map(x => line(x))),
       el("p", { class: "sum-gemara" }, el("b", {}, t("sumGemara")), " ", tp[L].gemara),
       tp.rishonim.length ? [el("h4", {}, t("rishonim")), el("ul", {}, tp.rishonim.map(opinion))] : null,
       tp.acharonim.length ? [el("h4", {}, t("acharonim")), el("ul", {}, tp.acharonim.map(opinion))] : null,
@@ -1324,7 +1367,7 @@ function summaryPanel(ref) {
       d.musagim && d.musagim.length ? group("musagim", `${t("musagim")} (${d.musagim.length})`,
         d.musagim.map(m => el("details", { class: "sum-topic" },
           el("summary", {}, m[L].term),
-          el("div", { class: "sum-lines" }, line([m.line, m.amud])),
+          el("div", { class: "sum-lines" }, line([m.line, m.amud], m)),
           musagBody(m)))) : null,
       group("sugyot", `${t("sugyot")} (${d.topics.length})`, [
         here.map(tp => topic(tp, false)),
