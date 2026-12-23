@@ -14,7 +14,7 @@ const RT = {
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
     v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
     exp: "Show the explanation", hideExp: "Hide the explanation", noCom: w => `There is no ${w} on this line.`, com: { Rashi: "Rashi", Rashbam: "Rashbam" },
-    ph: "This line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Shalom! I'm Rav Pashut. Come, let's see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening, in Hebrew and English. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Tell the Rav", stuck: "I'm stuck", stuckSay: "I'm stuck. Can you help me start?",
+    ph: "Or type here: this line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Shalom! I'm Rav Pashut. Come, let's see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening, in Hebrew and English. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Send", stuck: "Give me a hint", stuckSay: "I'm stuck. Can you help me start?",
     prev: "Previous", skip: "Next", next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", said: "You said: ", ears: "What the microphone caught", times: (h, t, v) => `Seconds: hearing ${h}, first sentence ${t}, voice ${v}`, again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
     partOf: (a, b) => `Part ${a} of ${b}`, whole: "The whole piece", count: (a, b) => `${a} of ${b} lines explained`, hideDaf: "Hide the daf", showDaf: "Show the daf",
     ai: "The Rav is a computer (AI), not a real rabbi, and it can make mistakes. Ask your rebbi or a parent about anything important. Don't tell it private things.",
@@ -32,7 +32,7 @@ const RT = {
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
     v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
     exp: "להראות את הביאור", hideExp: "להסתיר את הביאור", noCom: w => `אין ${w} על השורה הזאת.`, com: { Rashi: "רש״י", Rashbam: "רשב״ם" },
-    ph: "בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שָׁלוֹם! אֲנִי הָרַב פָּשׁוּט. בּוֹאוּ נִרְאֶה מָה כָּתוּב בַּגְּמָרָא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב, בעברית ובאנגלית. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לספר לרב", stuck: "נתקעתי", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
+    ph: "או להקליד כאן: בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שָׁלוֹם! אֲנִי הָרַב פָּשׁוּט. בּוֹאוּ נִרְאֶה מָה כָּתוּב בַּגְּמָרָא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב, בעברית ובאנגלית. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לשלוח", stuck: "אפשר רמז?", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
     prev: "הקודמת", skip: "הבאה", next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", said: "אמרתם: ", ears: "מה שהמיקרופון קלט", times: (h, t, v) => `שניות: שמיעה ${h}, משפט ראשון ${t}, קול ${v}`, again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
     partOf: (a, b) => `חלק ${a} מתוך ${b}`, whole: "כל הקטע", count: (a, b) => `הוסברו ${a} מתוך ${b} שורות`, hideDaf: "להסתיר את הדף", showDaf: "להראות את הדף",
     ai: "הרב הוא מחשב (בינה מלאכותית) ולא רב אמיתי, והוא יכול לטעות. בדבר חשוב שואלים את הרב בכיתה או את ההורים. לא מספרים לו דברים פרטיים.",
@@ -59,8 +59,8 @@ const RAV_ART = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 226" c
 <g fill="none" stroke="#4b4452" stroke-width="3"><circle cx="88" cy="97" r="14"/><circle cx="132" cy="97" r="14"/><path d="M102 95q8-5 16 0M74 94l-11-3M146 94l11-3"/></g>
 <g class="brow" stroke="#dcdce4" stroke-width="6" stroke-linecap="round" fill="none"><path d="M78 79q9-6 19-1M123 78q10-5 19 1"/></g>
 <path d="M66 68c-2-40 6-54 24-52 10 1 12 5 20 5s10-4 20-5c18-2 26 12 24 52z" fill="#24222c"/><path d="M130 16c18-2 26 12 24 52h-20c4-18 3-38-4-52z" fill="#15131c"/><path d="M65 56h90v13H65z" fill="#0d0b12"/><ellipse cx="110" cy="70" rx="74" ry="9" fill="#1b1922"/></g></svg>`;
-const SHELF_ART = `<svg xmlns="http://www.w3.org/2000/svg" class="rv-shelf" width="100%" height="100%" aria-hidden="true"><defs><pattern id="rv-books" width="168" height="120" patternUnits="userSpaceOnUse"><rect width="168" height="120" fill="#4a0d20" opacity=".55"/><rect y="108" width="168" height="12" fill="#350716" opacity=".7"/>
-<g opacity=".55"><path fill="#8d2a48" d="M4 22h24v86H4zM86 26h22v82H86z"/><path fill="#5b1a55" d="M30 30h18v78H30z"/><path fill="#234a63" d="M50 16h34v92H50zM140 24h24v84h-24z"/><path fill="#8a5a1f" d="M110 34h28v74h-28z"/><path fill="#ffc72e" opacity=".6" d="M4 36h24v3H4zM4 88h24v3H4zM50 32h34v4H50zM50 44h34v2H50zM86 40h22v3H86zM110 48h28v3h-28zM110 90h28v3h-28zM140 38h24v3h-24zM30 44h18v2H30z"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#rv-books)"/></svg>`;
+const SHELF_ART = `<svg xmlns="http://www.w3.org/2000/svg" class="rv-shelf" width="100%" height="100%" aria-hidden="true"><defs><pattern id="rv-books" width="168" height="120" patternUnits="userSpaceOnUse"><rect width="168" height="120" fill="#0d1f3f" opacity=".6"/><rect y="108" width="168" height="12" fill="#081630" opacity=".7"/>
+<g opacity=".55"><path fill="#2a4a80" d="M4 22h24v86H4zM86 26h22v82H86z"/><path fill="#1d3a6b" d="M30 30h18v78H30z"/><path fill="#3a5f9c" d="M50 16h34v92H50zM140 24h24v84h-24z"/><path fill="#24508a" d="M110 34h28v74h-28z"/><path fill="#b8924a" opacity=".55" d="M4 36h24v3H4zM4 88h24v3H4zM50 32h34v4H50zM50 44h34v2H50zM86 40h22v3H86zM110 48h28v3h-28zM110 90h28v3h-28zM140 38h24v3h-24zM30 44h18v2H30z"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#rv-books)"/></svg>`;
 const MIC_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="24" viewBox="0 0 18 24" fill="currentColor" aria-hidden="true"><rect x="5" width="8" height="14" rx="4"/><path d="M1 10v1a8 8 0 0 0 16 0v-1h-2v1a6 6 0 0 1-12 0v-1zM8 19h2v5H8z"/></svg>`;
 const art = src => document.importNode(new DOMParser().parseFromString(src, "image/svg+xml").documentElement, true);
 
@@ -297,15 +297,16 @@ function ravDraw() {
       if (RV.open === "exp") { const html = S.lang === "he" ? seg.st || seg.en : seg.en || seg.st, he = html === seg.st; add(el("div", { class: "rv-help", lang: he ? "he" : "en", dir: he ? "rtl" : "ltr" }, clean(html))); }
     } else add(el("b", {}, x.whole));
     if (kid) add(el("p", { class: "rv-said" }, x.said + kid.t));
-    if (kid && kid.both) add(el("details", { class: "rv-note" }, el("summary", {}, x.ears), el("p", { dir: "auto" }, "English: " + (kid.both.en || "–")), el("p", { dir: "auto" }, "עברית: " + (kid.both.he || "–")), el("p", { id: "rv-times" }, "")));
+    if (kid && kid.both) add(el("details", { class: "rv-note" }, el("summary", {}, x.ears), el("p", { dir: "auto" }, "English: " + (kid.both.en || "–")), el("p", { dir: "auto" }, "עברית: " + (kid.both.he || "–"))));
+    if (rav && !RV.busy) add(el("p", { class: "rv-note", id: "rv-times" }, ""));
     if (!RV.busy && RV.got[step.key]) {
       const all = ravAll(), to = all[all.findIndex(([i, k]) => i === RV.piece && k === RV.step) + 1], nx = to && RV.pieces[to[0]].steps[to[1]];
       if (nx) add(el("div", { class: "rv-row" }, btn(nx.final ? x.toFinal : nx.k ? x.nextPart : x.next, () => ravMove(1), "rv-main")));
     }
     const field = el("textarea", { id: "rv-box", dir: "auto", placeholder: step.final ? x.phf : x.ph, "aria-label": x.send });
     field.value = RV.draft;
-    const send = btn(x.send, () => ravAsk(RV.draft), "rv-main", { disabled: RV.busy || !ok || !!RV.mic || !RV.draft.trim() });
-    field.addEventListener("input", () => { RV.draft = field.value; send.disabled = RV.busy || !ok || !!RV.mic || !RV.draft.trim(); });
+    const send = btn(x.send, () => ravAsk(RV.draft), "", { hidden: !RV.draft.trim() || !!RV.mic, disabled: RV.busy || !ok });
+    field.addEventListener("input", () => { RV.draft = field.value; send.hidden = !RV.draft.trim() || !!RV.mic; });
     field.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!RV.mic) ravAsk(RV.draft); } });
     const Mic = ravRecorder() || window.SpeechRecognition || window.webkitSpeechRecognition;
     add(field, el("div", { class: "rv-row" },

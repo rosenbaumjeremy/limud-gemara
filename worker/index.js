@@ -16,7 +16,7 @@
 import MASECHTOT from "../site/data/masechtot.json";
 import { RULES, LEVELS } from "./rules.js";
 import { hear, say, voices } from "./voice.js";
-import { reader, plainHebrew } from "./nikud.js";
+import { reader } from "./nikud.js";
 
 const SEFARIA = "https://www.sefaria.org/api/v3/texts/";
 const MAX_LINES = 16;      // the longest piece the page makes is shorter than this
@@ -57,7 +57,7 @@ export default {
     if (!lines.length || (!ask.final && !here)) return fail("bad_request", 400);
     // a part of a long line must really be a part of it
     if (ask.part && !letters(here.gemara).includes(letters(ask.part))) return fail("bad_request", 400);
-    return answer(env, ask, lines, here);
+    return answer(env, ask, lines, here, await amudText(ask));
   },
 };
 
@@ -130,6 +130,8 @@ function texts({ masechet, page }) {
   }
   return shelf.get(u);
 }
+// all the Gemara of the amud, for its nikud
+async function amudText(ask) { const [base] = await texts(ask); return ((base.versions || []).find(v => v.language === "he")?.text || []).map(plain); }
 async function readLines({ masechet, page, from, to }) {
   const who = commentary(masechet.en, page), [base, st, ra] = await texts({ masechet, page });
   const of = (d, lang) => (d?.versions || []).find(v => v.language === lang)?.text || [];
@@ -150,7 +152,7 @@ export function prompt(ask, lines, here) {
       + "THE LINE THE CHILD IS EXPLAINING NOW\n" + full(here)
       + (ask.part ? `\n\nThe line is long, so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:\n${ask.part}` : "");
   return `Level: ${LEVELS[ask.level]}
-Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write \"say\" with full, correct nikud, because a voice reads it, and in full spelling (ktiv male)" : "simple English, keeping common Gemara words, written in English letters"}.
+Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write the way a warm Israeli teacher really talks: short, natural, correct sentences, no nikud and no English words. Quote the Gemara's words exactly as they are spelled in the line" : "simple English, keeping common Gemara words, written in English letters"}.
 Daf: ${ask.ref}
 
 ${text}
@@ -184,29 +186,30 @@ export function sentences(text, end) {
   return [out, rest];
 }
 
-async function answer(env, ask, lines, here) {
+async function answer(env, ask, lines, here, amud) {
   const res = await fetch((env.ANTHROPIC_URL || "https://api.anthropic.com") + "/v1/messages", {
     method: "POST",
     headers: { "content-type": "application/json", "anthropic-version": "2026-10-21", "x-api-key": env.ANTHROPIC_API_KEY },
     body: JSON.stringify({
       model: env.RAV_MODEL || "claude-haiku-5-5", max_tokens: 3000, stream: true, system: RULES,
       messages: [{ role: "user", content: prompt(ask, lines, here) }],
-      // low effort: he still thinks when a child's answer is hard to judge, but seldom, and answers sooner
-      output_config: { effort: env.RAV_EFFORT || "low", format: { type: "json_schema", schema: {
-        type: "object", additionalProperties: false, required: [...(ask.heard ? ["heard"] : []), "verdict", "say"],
-        properties: { ...(ask.heard ? { heard: { type: "string" } } : {}), verdict: { type: "string", enum: VERDICTS }, say: { type: "string" } } } } },
+      // no thinking first, a child is waiting; "check" is where he weighs the answer, in a few words
+      ...(/haiku/.test(env.RAV_MODEL || "haiku") ? { thinking: { type: "disabled" } } : {}),
+      output_config: { effort: "low", format: { type: "json_schema", schema: {
+        type: "object", additionalProperties: false, required: [...(ask.heard ? ["heard"] : []), "check", "verdict", "say"],
+        properties: { ...(ask.heard ? { heard: { type: "string" } } : {}), check: { type: "string" }, verdict: { type: "string", enum: VERDICTS }, say: { type: "string" } } } } },
     }),
   }).catch(() => null);
   if (!res || !res.ok) { console.warn("claude", res && res.status); return fail(res && res.status === 429 ? "busy" : "rav", 502); }
   const { readable, writable } = new TransformStream(), out = writable.getWriter(), enc = new TextEncoder();
   const send = o => out.write(enc.encode(JSON.stringify(o) + "\n"));
   // not awaited: the answer goes out while it is being written
-  relay(res.body, ask, reader(here, lines), send).catch(err => { console.warn("claude", String(err)); return send({ error: "rav" }); }).catch(() => {}).finally(() => out.close().catch(() => {}));
+  relay(res.body, ask, reader(here, lines, amud), send).catch(err => { console.warn("claude", String(err)); return send({ error: "rav" }); }).catch(() => {}).finally(() => out.close().catch(() => {}));
   return new Response(readable, { headers: { "content-type": "application/x-ndjson; charset=utf-8", "cache-control": "no-store, no-transform", "x-content-type-options": "nosniff" } });
 }
 
 async function relay(body, ask, nikud, send) {
-  const he = ask.lang === "he", show = s => he ? plainHebrew(s) : s, read = s => he ? nikud(s) : s;
+  const he = ask.lang === "he", show = s => s, read = s => he ? nikud(s) : s;
   let buf = "", wire = "", stop = "", said = 0, told = {};
   const step = async end => {
     for (const name of ask.heard ? ["heard", "verdict"] : ["verdict"]) {
