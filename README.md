@@ -87,6 +87,8 @@ npx wrangler secret put ANTHROPIC_API_KEY --env draft   # from platform.claude.c
 npx wrangler secret put RAV_CODE --env draft            # the family or class code
 ```
 
+Better ears: the secret `GOOGLE_SPEECH_JSON`, the key file of a Google Cloud service account with only the role
+"Cloud Speech Client", makes him hear with Google's Chirp 3 (`worker/google.js`), Hebrew and English together. Otherwise:
 `worker/voice.js` is his ears and voice, on Cloudflare Workers AI: Whisper turns a recording into words (nothing is kept) and
 Aura speaks, in English only. With the secret `GOOGLE_TTS_KEY` (a Google Cloud API key
 restricted to Cloud Text-to-Speech) he speaks with Google's Chirp 3 HD voices, Charon first, in both languages. Or add two secrets, `ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID`;

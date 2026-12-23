@@ -1,11 +1,12 @@
 // The Rav's ears and voice.
 //
-// Ears: Whisper on Cloudflare. The recording is turned into words and not kept. It never goes to
+// Ears: Google's Chirp 3 when it is set up (google.js), else Whisper on Cloudflare. The recording is turned into words and not kept. It never goes to
 // ElevenLabs, whose rules forbid children's voices; only the Rav's own words are sent there.
 // Voice, the first of these that is set up: Google Cloud (GOOGLE_TTS_KEY: an API key restricted to
 // Cloud Text-to-Speech), the same men in both languages; Aura on Cloudflare (English only). Before both, ElevenLabs in both languages when its two secrets
 // are set: ELEVENLABS_API_KEY and ELEVENLABS_VOICE_ID (a voice that was designed, or a real
 // person's only with his permission).
+import { account, listen as google } from "./google.js";
 const AURA = ["pluto", "zeus", "saturn", "atlas"];       // men's voices, to choose from
 const GOOGLE = ["Charon", "Algieba", "Orus", "Iapetus"];      // en-US-Chirp3-HD-Charon, he-IL-Chirp3-HD-Charon...
 const WORDS = {              // spelling hints only: never the line's meaning, which Whisper could hand back in a silence
@@ -16,12 +17,18 @@ const eleven = env => env.ELEVENLABS_API_KEY && env.ELEVENLABS_VOICE_ID;
 export const voices = env => eleven(env) ? { en: ["rav"], he: ["rav"] } : env.GOOGLE_TTS_KEY ? { en: GOOGLE, he: GOOGLE } : { en: env.AI ? AURA : [], he: [] };
 
 const MAX_AUDIO = 3_000_000;      // about 90 seconds of 16 kHz wav
-export async function hear(req, env, url, { json, fail }) {
-  if (!env.AI) return fail("not_ready", 503);
+// words that are likely to be said: the terms, and the words of the lines being learned
+const TERMS = ["משנה", "גמרא", "רש״י", "תוספות", "הפקר", "סימן", "ייאוש", "מציאה", "חייב", "פטור", "מותר", "אסור", "קושיא", "תירוץ", "היכי דמי", "קא משמע לן", "תא שמע", "hefker", "siman", "ye'ush", "Rabbi Meir", "Rabbi Yehuda"];
+export async function hear(req, env, url, { json, fail }, near = async () => []) {
+  if (!env.AI && !account(env)) return fail("not_ready", 503);
   if (Number(req.headers.get("content-length")) > MAX_AUDIO) return fail("too_long", 413);
   const audio = new Uint8Array(await req.arrayBuffer());
   if (audio.length > MAX_AUDIO) return fail("too_long", 413);
   if (audio.length < 2000 || String.fromCharCode(...audio.slice(0, 4)) !== "RIFF") return fail("bad_request", 400);
+  if (account(env)) try {
+    const text = (await google(env, audio, [...new Set([...TERMS, ...await near().catch(() => [])])].slice(0, 300))).slice(0, 2000);
+    return json({ text, heard: { any: text } });
+  } catch (err) { console.warn("hear", String(err)); if (!env.AI) return fail("hear", 502); }
   let bin = ""; for (let i = 0; i < audio.length; i += 0x8000) bin += String.fromCharCode(...audio.subarray(i, i + 0x8000));
   const lang = url.searchParams.get("lang") === "he" ? "he" : "en";
   try {

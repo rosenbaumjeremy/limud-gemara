@@ -19,7 +19,7 @@ const RT = {
     partOf: (a, b) => `Part ${a} of ${b}`, whole: "The whole piece", count: (a, b) => `${a} of ${b} lines explained`, hideDaf: "Hide the daf", showDaf: "Show the daf",
     ai: "The Rav is a computer (AI), not a real rabbi, and it can make mistakes. Ask your rebbi or a parent about anything important. Don't tell it private things.",
     codeT: "A grown-up starts the Rav", codeP: "Type the family or class code. This device will remember it.", codeL: "Code", codeB: "Start", codeBad: "That code isn't right.",
-    codeN: "For parents: what your child says is sent to Claude (AI) for an answer and isn't saved by this site. If they use the microphone, the recording goes to Cloudflare to be turned into words, and this site doesn't keep it.",
+    codeN: "For parents: what your child says is sent to Claude (AI) for an answer and isn't saved by this site. If they use the microphone, the recording goes to Google or Cloudflare to be turned into words, and this site doesn't keep it.",
     closed: "The Rav doesn't teach this masechet here. Learn it with your rebbi or a parent.", off: "The Rav can't answer right now. You can still use Rashi and the explanation to check yourself.",
     e: { busy: "The Rav needs a short break. Try again in a minute.", offline: "There's no internet, so the Rav can't hear you.", refused: "The Rav can't answer that. Try telling him what the line says.", mic: "The microphone didn't work in this browser. Try Chrome, or type instead.",
       denied: "The microphone is blocked. Click the icon beside the web address, allow the microphone, and reload the page.", nomic: "No microphone was found. Check that one is connected and turned on.",
@@ -37,7 +37,7 @@ const RT = {
     partOf: (a, b) => `חלק ${a} מתוך ${b}`, whole: "כל הקטע", count: (a, b) => `הוסברו ${a} מתוך ${b} שורות`, hideDaf: "להסתיר את הדף", showDaf: "להראות את הדף",
     ai: "הרב הוא מחשב (בינה מלאכותית) ולא רב אמיתי, והוא יכול לטעות. בדבר חשוב שואלים את הרב בכיתה או את ההורים. לא מספרים לו דברים פרטיים.",
     codeT: "מבוגר מפעיל את הרב", codeP: "הקלידו את הקוד של המשפחה או הכיתה. המכשיר הזה יזכור אותו.", codeL: "קוד", codeB: "להתחיל", codeBad: "הקוד לא נכון.",
-    codeN: "להורים: מה שהילדים אומרים נשלח ל-Claude (בינה מלאכותית) כדי לענות, ולא נשמר באתר. כשמשתמשים במיקרופון, ההקלטה נשלחת ל-Cloudflare כדי להפוך למילים, והאתר לא שומר אותה.",
+    codeN: "להורים: מה שהילדים אומרים נשלח ל-Claude (בינה מלאכותית) כדי לענות, ולא נשמר באתר. כשמשתמשים במיקרופון, ההקלטה נשלחת ל-Google או ל-Cloudflare כדי להפוך למילים, והאתר לא שומר אותה.",
     closed: "הרב לא מלמד כאן את המסכת הזאת. לומדים אותה עם הרב בכיתה או עם ההורים.", off: "הרב לא יכול לענות עכשיו. אפשר להיעזר ברש״י ובביאור כדי לבדוק את עצמכם.",
     e: { busy: "הרב צריך הפסקה קצרה. נסו שוב בעוד דקה.", offline: "אין אינטרנט, ולכן הרב לא שומע אתכם.", refused: "הרב לא יכול לענות על זה. נסו לספר לו מה כתוב בשורה.", mic: "המיקרופון לא עבד בדפדפן הזה. נסו ב-Chrome, או הקלידו.",
       denied: "המיקרופון חסום. לחצו על הסמל ליד כתובת האתר, אשרו את המיקרופון וטענו את הדף מחדש.", nomic: "לא נמצא מיקרופון. בדקו שהוא מחובר ופועל.",
@@ -297,7 +297,7 @@ function ravDraw() {
       if (RV.open === "exp") { const html = S.lang === "he" ? seg.st || seg.en : seg.en || seg.st, he = html === seg.st; add(el("div", { class: "rv-help", lang: he ? "he" : "en", dir: he ? "rtl" : "ltr" }, clean(html))); }
     } else add(el("b", {}, x.whole));
     if (kid) add(el("p", { class: "rv-said" }, x.said + kid.t));
-    if (kid && kid.both) add(el("details", { class: "rv-note" }, el("summary", {}, x.ears), el("p", { dir: "auto" }, "English: " + (kid.both.en || "–")), el("p", { dir: "auto" }, "עברית: " + (kid.both.he || "–"))));
+    if (kid && kid.both) add(el("details", { class: "rv-note" }, el("summary", {}, x.ears), kid.both.any != null ? el("p", { dir: "auto" }, kid.both.any || "–") : [el("p", { dir: "auto" }, "English: " + (kid.both.en || "–")), el("p", { dir: "auto" }, "עברית: " + (kid.both.he || "–"))]));
     if (rav && !RV.busy) add(el("p", { class: "rv-note", id: "rv-times" }, ""));
     if (!RV.busy && RV.got[step.key]) {
       const all = ravAll(), to = all[all.findIndex(([i, k]) => i === RV.piece && k === RV.step) + 1], nx = to && RV.pieces[to[0]].steps[to[1]];
@@ -365,7 +365,7 @@ async function ravAsk(words, stuck, heard) {
   const began = performance.now();
   const a = await ravStream({
     ref: me.ref, from: piece.segs[0] + 1, to: piece.segs.at(-1) + 1, line: step.final ? undefined : step.seg + 1, final: !!step.final, part: step.of > 1 ? step.txt : "",
-    words, heard: heard ? { en: heard.en, he: heard.he } : undefined, lang: S.lang, level: cfg.level, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
+    words, heard: heard || undefined, lang: S.lang, level: cfg.level, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
   }, cfg.code, e => {
     if (!mine() || !e.part) return;
     if (!parts) me.times.think = performance.now() - began;
@@ -426,7 +426,7 @@ class RavRecorder {
       if (!this.dead) this.onend();
     };
     rec.start();
-    this.limit = setTimeout(() => { this.finish = true; this.stop(); }, 80000);
+    this.limit = setTimeout(() => { this.finish = true; this.stop(); }, 55000);
     this.onstart();
   }
   stop() { if (this.rec && this.rec.state !== "inactive") { this.rec.stop(); if (this.onwork) this.onwork(); } else if (!this.rec) { this.abort(); if (this.onend) this.onend(); } }
@@ -435,7 +435,7 @@ class RavRecorder {
   async words(blob) {
     const wav = await ravWav(blob);
     if (!wav) return;                         // silence
-    const r = await fetch("api/rav/hear?lang=" + S.lang, { method: "POST", headers: { "content-type": "audio/wav", "x-rav-code": encodeURIComponent(ravSettings().code) }, body: wav });
+    const r = await fetch(`api/rav/hear?lang=${S.lang}&ref=${encodeURIComponent(RV.ref)}&line=${ravStep() && !ravStep().final ? ravStep().seg + 1 : 0}`, { method: "POST", headers: { "content-type": "audio/wav", "x-rav-code": encodeURIComponent(ravSettings().code) }, body: wav });
     const d = await r.json();
     if (d.error) throw new Error(d.error);
     if (!this.dead && d.text) this.onresult({ results: [[{ transcript: d.text }]], heard: d.heard });
@@ -467,7 +467,7 @@ function ravMic(Mic) {
   m.onresult = e => {
     if (m.sent) me.times.hear = performance.now() - m.sent;
     heard = [...e.results].map(r => r[0].transcript.trim()).join(" ");
-    if (e.heard) both = { en: before + e.heard.en, he: before + e.heard.he };      // written down in each language
+    if (e.heard) both = Object.fromEntries(Object.entries(e.heard).map(([k, v]) => [k, before + v]));      // written down in each language
     me.draft = before + heard;
     const box = document.getElementById("rv-box"); if (box) box.value = me.draft;
   };

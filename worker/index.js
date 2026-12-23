@@ -16,6 +16,7 @@
 import MASECHTOT from "../site/data/masechtot.json";
 import { RULES, LEVELS } from "./rules.js";
 import { hear, say, voices } from "./voice.js";
+import { account, token } from "./google.js";
 import { reader } from "./nikud.js";
 
 const SEFARIA = "https://www.sefaria.org/api/v3/texts/";
@@ -31,14 +32,14 @@ export default {
     const what = { "/api/rav": "ask", "/api/rav/hear": "hear", "/api/rav/say": "say" }[url.pathname];
     if (!what) return url.pathname.startsWith("/api/") ? fail("not_found", 404) : env.ASSETS.fetch(req);
     const ready = !!(env.ANTHROPIC_API_KEY && env.RAV_CODE);
-    if (req.method === "GET") return json({ ready, closed: closed(env), hear: !!env.AI, voices: voices(env) });
+    if (req.method === "GET") return json({ ready, closed: closed(env), hear: !!env.AI || !!account(env), ears: account(env) ? "google" : "whisper", voices: voices(env) });
     if (req.method !== "POST") return fail("method", 405);
     if (!ready) return fail("not_ready", 503);
     if (req.headers.get("origin") !== url.origin) return fail("origin", 403);
     const ip = req.headers.get("cf-connecting-ip") || "local";
     if (env.RAV_LIMIT && !(await env.RAV_LIMIT.limit({ key: ip })).success) return fail("busy", 429);
     if (!(await same(typed(req.headers.get("x-rav-code")), env.RAV_CODE))) return fail("code", 401);
-    if (what === "hear") return hear(req, env, url, { json, fail });
+    if (what === "hear") return hear(req, env, url, { json, fail }, () => lineWords(url.searchParams.get("ref"), Number(url.searchParams.get("line"))));
     if (what === "say") return say(req, env, { fail });
 
     let ask;
@@ -49,7 +50,7 @@ export default {
     } catch { return fail("bad_request", 400); }
     if (ask.hello) return json({ ok: true });      // the page checking a code that was just typed
     if (closed(env).includes(ask.masechet.en)) return fail("closed", 403);
-    if (ask.warm) { await texts(ask).catch(() => {}); return json({ ok: true }); }
+    if (ask.warm) { await Promise.allSettled([texts(ask), account(env) && token(env)]); return json({ ok: true }); }
 
     let lines;
     try { lines = await readLines(ask); } catch (err) { console.warn("sefaria", String(err)); return fail("text", 502); }
@@ -64,7 +65,7 @@ export default {
 // the two secrets are typed by hand in Cloudflare: anthropic_api_key and Rav_Code are fine too
 function settings(given) {
   const env = { ...given };
-  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE", "GOOGLE_TTS_KEY", "ELEVENLABS_API_KEY", "ELEVENLABS_VOICE_ID"]) {
+  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE", "GOOGLE_TTS_KEY", "GOOGLE_SPEECH_JSON", "ELEVENLABS_API_KEY", "ELEVENLABS_VOICE_ID"]) {
     const key = Object.keys(given).find(k => k.toUpperCase() === name);
     env[name] = key ? String(given[key]).trim() : "";
   }
@@ -93,7 +94,7 @@ export function check(q) {
     masechet, page: `${m[2]}${m[3]}`, ref: q.ref, from, to, words, final: q.final === true,
     line: q.final === true ? null : int(q.line, from, to), part: q.part ? text(q.part, 1500) : "",
     lang: q.lang === "he" ? "he" : "en", level: int(q.level ?? 0, 0, LEVELS.length - 1),
-    heard: q.heard && typeof q.heard === "object" ? { en: text(q.heard.en ?? "", 2000), he: text(q.heard.he ?? "", 2000) } : null,
+    heard: q.heard && typeof q.heard === "object" ? { any: text(q.heard.any ?? "", 2000), en: text(q.heard.en ?? "", 2000), he: text(q.heard.he ?? "", 2000) } : null,
     tries: int(q.tries ?? 1, 1, 99),
     talk: (Array.isArray(q.talk) ? q.talk : []).slice(-8).map(x => ({ who: x.who === "rav" ? "rav" : "kid", t: text(x.t, 1500) })),
   };
@@ -130,6 +131,12 @@ function texts({ masechet, page }) {
   }
   return shelf.get(u);
 }
+// the words of a line and its neighbours, plain, for the ear
+async function lineWords(ref, line) {
+  const { masechet, page } = check({ ref, warm: true }), all = await amudText({ masechet, page });
+  const said = (Number.isInteger(line) && line > 0 ? all.slice(line - 1, line) : all.slice(0, 12)).join(" ").replace(/[\u0591-\u05bd\u05bf-\u05c7]/g, "").replace(/\u05be/g, " ");
+  return [...new Set(said.match(/[א-ת]{2,}(?:[״"][א-ת])?/g) || [])].slice(0, 150);
+}
 // all the Gemara of the amud, for its nikud
 async function amudText(ask) { const [base] = await texts(ask); return ((base.versions || []).find(v => v.language === "he")?.text || []).map(plain); }
 async function readLines({ masechet, page, from, to }) {
@@ -161,10 +168,10 @@ THE TALK SO FAR ON THIS LINE
 ${ask.talk.map(x => (x.who === "kid" ? "Child: " : "You: ") + x.t).join("\n") || "(none)"}
 
 ATTEMPT NUMBER ${ask.tries}. THE CHILD NOW SAYS
-${ask.heard ? `(spoken aloud, perhaps with Hebrew, Aramaic and English in one sentence. The same recording was written down twice by a machine:)
-Listening for English: ${JSON.stringify(ask.heard.en)}
+${ask.heard ? `(spoken aloud, perhaps with Hebrew, Aramaic and English in one sentence, and written down by a machine:)
+${ask.heard.any ? JSON.stringify(ask.heard.any) + "\nIt may have garbled or misspelled words, or put a word in the wrong language or letters." : `Listening for English: ${JSON.stringify(ask.heard.en)}
 Listening for Hebrew: ${JSON.stringify(ask.heard.he)}
-Each version is good for the parts in its own language, and garbles, translates or skips the rest. First put together in "heard" what the child most likely said, each word in the language it was said in, Hebrew and Aramaic in Hebrew letters. Use the line only to recognize words that sound like it. Never add, complete or correct an idea: if the child left something out or said it wrong, "heard" must show that. Then judge "heard" alone.` : JSON.stringify(ask.words)}`;
+Each version is good for the parts in its own language, and garbles, translates or skips the rest.`} First write in "heard" what the child most likely said, each word in the language it was said in, Hebrew and Aramaic in Hebrew letters. Use the line only to recognize words that sound like it. Never add, complete or correct an idea: if the child left something out or said it wrong, "heard" must show that. Then judge "heard" alone.` : JSON.stringify(ask.words)}`;
 }
 
 const VERDICTS = ["got_it", "almost", "not_yet", "talk"];
