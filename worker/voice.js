@@ -28,10 +28,21 @@ export async function hear(req, env, url, { json, fail }, near = async () => [])
   const audio = new Uint8Array(await req.arrayBuffer());
   if (audio.length > MAX_AUDIO) return fail("too_long", 413);
   if (audio.length < 2000 || String.fromCharCode(...audio.slice(0, 4)) !== "RIFF") return fail("bad_request", 400);
-  if (account(env)) try {
-    const text = (await google(env, audio, [...new Set([...TERMS, ...await near().catch(() => [])])].slice(0, 300))).slice(0, 2000);
-    return json({ text, heard: { any: text } });
-  } catch (err) { console.warn("hear", String(err)); if (!env.AI) return fail("hear", 502); }
+  // Google was found to give no words at all for some Hebrew when it expects both languages. So on the
+  // Hebrew page it also listens for Hebrew alone, and when a try is empty there is another; "how" tells which worked.
+  const how = [];
+  if (account(env)) {
+    const words = [...new Set([...TERMS, ...await near().catch(() => [])])].slice(0, 300);
+    const attempt = async (name, phrases, languages) => {
+      try { const t = (await google(env, audio, phrases, languages)).slice(0, 2000); how.push(`${name} ${t.length}`); return t; }
+      catch (err) { console.warn("hear", name, String(err)); how.push(`${name} ${/\b\d{3}\b/.exec(String(err))?.[0] || "error"}`); return ""; }
+    };
+    const page = url.searchParams.get("lang") === "he";
+    let [any, he] = await Promise.all([attempt("both", words), page ? attempt("hebrew", words, ["iw-IL"]) : ""]);
+    if (!any && !he) [any, he] = await Promise.all([attempt("free", [], ["auto"]), attempt("plain", [], ["iw-IL"])]);
+    if (any || he) return json({ text: page ? he || any : any || he, heard: any && he ? { any, he } : { any: any || he }, how: how.join(", ") });
+    if (!env.AI) return json({ text: "", how: how.join(", ") });
+  }
   let bin = ""; for (let i = 0; i < audio.length; i += 0x8000) bin += String.fromCharCode(...audio.subarray(i, i + 0x8000));
   const lang = url.searchParams.get("lang") === "he" ? "he" : "en";
   try {
@@ -45,7 +56,8 @@ export async function hear(req, env, url, { json, fail }, near = async () => [])
     const [en, he] = await Promise.allSettled([listen("en"), listen("he")]);
     if (en.status === "rejected" && he.status === "rejected") throw en.reason;
     const heard = { en: en.value || "", he: he.value || "" };
-    return json({ text: heard[lang] || heard.en || heard.he, heard });
+    how.push(`whisper ${heard.en.length}/${heard.he.length}`);
+    return json({ text: heard[lang] || heard.en || heard.he, heard, how: how.join(", ") });
   } catch (err) { console.warn("hear", String(err)); return fail("hear", 502); }
 }
 

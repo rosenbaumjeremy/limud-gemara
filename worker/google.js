@@ -24,13 +24,13 @@ export function token(env) {
   got.catch(() => { pass = null; });
   return got;
 }
-export async function listen(env, audio, phrases) {
+export async function listen(env, audio, phrases, languages = ["iw-IL", "en-US"]) {
   const a = account(env), place = env.GOOGLE_SPEECH_PLACE || "eu";
   const res = await fetch(`${env.GOOGLE_SPEECH_URL || `https://${place}-speech.googleapis.com`}/v2/projects/${encodeURIComponent(a.project_id)}/locations/${place}/recognizers/_:recognize`, {
     method: "POST", headers: { authorization: "Bearer " + await token(env), "content-type": "application/json" },
     body: JSON.stringify({ content: b64(audio), config: {
-      autoDecodingConfig: {}, model: "chirp_3", languageCodes: ["iw-IL", "en-US"], features: { enableAutomaticPunctuation: true },
-      adaptation: { phraseSets: [{ inlinePhraseSet: { phrases: phrases.map(value => ({ value })) } }] } } }) });
+      autoDecodingConfig: {}, model: "chirp_3", languageCodes: languages, features: { enableAutomaticPunctuation: true },
+      ...(phrases.length ? { adaptation: { phraseSets: [{ inlinePhraseSet: { phrases: phrases.map(value => ({ value })) } }] } } : {}) } }) });
   if (!res.ok) throw new Error(`google speech ${res.status} ${(await res.text()).slice(0, 300)}`);
   return ((await res.json()).results || []).map(r => r.alternatives && r.alternatives[0] && r.alternatives[0].transcript || "").join(" ").replace(/\s+/g, " ").trim();
 }

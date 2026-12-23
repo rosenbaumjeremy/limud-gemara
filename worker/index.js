@@ -169,7 +169,7 @@ ${ask.talk.map(x => (x.who === "kid" ? "Child: " : "You: ") + x.t).join("\n") ||
 
 ATTEMPT NUMBER ${ask.tries}. THE CHILD NOW SAYS
 ${ask.heard ? `(spoken aloud, perhaps with Hebrew, Aramaic and English in one sentence, and written down by a machine:)
-${ask.heard.any ? JSON.stringify(ask.heard.any) + "\nIt may have garbled or misspelled words, or put a word in the wrong language or letters." : `Listening for English: ${JSON.stringify(ask.heard.en)}
+${ask.heard.any ? JSON.stringify(ask.heard.any) + (ask.heard.he ? "\nThe same recording, listening for Hebrew alone: " + JSON.stringify(ask.heard.he) : "") + "\nIt may have garbled or misspelled words, or put a word in the wrong language or letters." : `Listening for English: ${JSON.stringify(ask.heard.en)}
 Listening for Hebrew: ${JSON.stringify(ask.heard.he)}
 Each version is good for the parts in its own language, and garbles, translates or skips the rest.`} First write in "heard" what the child most likely said, each word in the language it was said in: English words in English, and every Hebrew or Aramaic word in Hebrew letters, even where the machine wrote it in English letters or as an English word that sounds like it ("metziah" is מציאה, "siman" or "seaman" is סימן, "hefker" is הפקר). Don't translate. Use the line only to recognize words that sound like it. Never add, complete or correct an idea: if the child left something out or said it wrong, "heard" must show that. Then judge "heard" alone.` : JSON.stringify(ask.words)}`;
 }

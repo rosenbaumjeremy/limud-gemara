@@ -23,7 +23,7 @@ const RT = {
     closed: "The Rav doesn't teach this masechet here. Learn it with your rebbi or a parent.", off: "The Rav can't answer right now. You can still use Rashi and the explanation to check yourself.",
     e: { busy: "The Rav needs a short break. Try again in a minute.", offline: "There's no internet, so the Rav can't hear you.", refused: "The Rav can't answer that. Try telling him what the line says.", mic: "The microphone didn't work in this browser. Try Chrome, or type instead.",
       denied: "The microphone is blocked. Click the icon beside the web address, allow the microphone, and reload the page.", nomic: "No microphone was found. Check that one is connected and turned on.",
-      quiet: "I didn't hear anything. Check that the right microphone is on, then try again.", net: "This browser can't turn speech into text here. Open the page in Chrome, or type instead.", x: "The Rav didn't catch that. Your words are still here, so try again." },
+      quiet: "I didn't hear anything. Check that the right microphone is on, then try again.", nowords: "I heard you, but couldn't make out the words. Please say it once more.", net: "This browser can't turn speech into text here. Open the page in Chrome, or type instead.", x: "The Rav didn't catch that. Your words are still here, so try again." },
   },
   he: {
     open: "חברותא", back: r => `חזרה ל${r}`, levels: ["שנה ראשונה בגמרא", "כבר כמה שנים", "לומדים חזקים"], level: "רמה",
@@ -41,7 +41,7 @@ const RT = {
     closed: "הרב לא מלמד כאן את המסכת הזאת. לומדים אותה עם הרב בכיתה או עם ההורים.", off: "הרב לא יכול לענות עכשיו. אפשר להיעזר ברש״י ובביאור כדי לבדוק את עצמכם.",
     e: { busy: "הרב צריך הפסקה קצרה. נסו שוב בעוד דקה.", offline: "אין אינטרנט, ולכן הרב לא שומע אתכם.", refused: "הרב לא יכול לענות על זה. נסו לספר לו מה כתוב בשורה.", mic: "המיקרופון לא עבד בדפדפן הזה. נסו ב-Chrome, או הקלידו.",
       denied: "המיקרופון חסום. לחצו על הסמל ליד כתובת האתר, אשרו את המיקרופון וטענו את הדף מחדש.", nomic: "לא נמצא מיקרופון. בדקו שהוא מחובר ופועל.",
-      quiet: "לא שמעתי כלום. בדקו שהמיקרופון הנכון פועל ונסו שוב.", net: "הדפדפן הזה לא יכול להפוך דיבור לטקסט. פתחו את הדף ב-Chrome, או הקלידו.", x: "הרב לא קלט. המילים שלכם עדיין כאן, אפשר לנסות שוב." },
+      quiet: "לא שמעתי כלום. בדקו שהמיקרופון הנכון פועל ונסו שוב.", nowords: "שמעתי אתכם, אבל לא הבנתי את המילים. אמרו שוב, בבקשה.", net: "הדפדפן הזה לא יכול להפוך דיבור לטקסט. פתחו את הדף ב-Chrome, או הקלידו.", x: "הרב לא קלט. המילים שלכם עדיין כאן, אפשר לנסות שוב." },
   },
 };
 const rt = () => RT[S.lang];
@@ -327,6 +327,7 @@ function ravDraw() {
       canSpeak && ok ? btn(cfg.voice ? x.voff : x.von, () => { ravSave({ voice: !cfg.voice }); if (cfg.voice) ravHush(); ravDraw(); }) : null,
       btn(root.classList.contains("nodaf") ? x.showDaf : x.hideDaf, () => { root.classList.toggle("nodaf"); ravDraw(); }, "rv-daftoggle"),
       kid && kid.both ? el("p", { class: "rv-note", dir: "auto" }, x.ears + ": " + (kid.both.any ?? [kid.both.en, kid.both.he].filter(Boolean).join(" / "))) : null,
+      RV.how || RV.loud ? el("p", { class: "rv-note", dir: "ltr" }, `mic ${(RV.loud || 0).toFixed(2)} · ${RV.how || "–"}`) : null,
       el("p", { class: "rv-note", id: "rv-times" }, ""), el("p", { class: "rv-note" }, x.ai));
   }
 }
@@ -445,11 +446,12 @@ class RavRecorder {
   abort() { this.dead = true; if (this.rec && this.rec.state !== "inactive") this.rec.stop(); this.close(); }
   close() { clearTimeout(this.limit); if (this.close2) this.close2(); if (this.stream) this.stream.getTracks().forEach(t => t.stop()); }
   async words(blob) {
-    const wav = await ravWav(blob);
+    RV.how = ""; const wav = await ravWav(blob);
     if (!wav) return;                         // silence
     const r = await fetch(`api/rav/hear?lang=${S.lang}&ref=${encodeURIComponent(RV.ref)}&line=${ravStep() && !ravStep().final ? ravStep().seg + 1 : 0}`, { method: "POST", headers: { "content-type": "audio/wav", "x-rav-code": encodeURIComponent(ravSettings().code) }, body: wav });
     const d = await r.json();
     if (d.error) throw new Error(d.error);
+    RV.how = d.how || "";
     if (!this.dead && d.text) this.onresult({ results: [[{ transcript: d.text }]], heard: d.heard });
   }
 }
@@ -461,8 +463,8 @@ async function ravWav(blob) {
   node.buffer = src; node.connect(off.destination); node.start();
   const x = (await off.startRendering()).getChannelData(0);
   let peak = 0; for (const v of x) peak = Math.max(peak, Math.abs(v));
-  if (peak < .012) return null;
-  const gain = Math.min(8, .9 / peak), out = new DataView(new ArrayBuffer(44 + x.length * 2)), str = (at, s) => [...s].forEach((c, i) => out.setUint8(at + i, c.charCodeAt(0)));
+  RV.loud = peak; if (peak < .006) return null;
+  const gain = Math.min(20, .9 / peak), out = new DataView(new ArrayBuffer(44 + x.length * 2)), str = (at, s) => [...s].forEach((c, i) => out.setUint8(at + i, c.charCodeAt(0)));
   str(0, "RIFF"); out.setUint32(4, 36 + x.length * 2, true); str(8, "WAVEfmt "); out.setUint32(16, 16, true); out.setUint16(20, 1, true); out.setUint16(22, 1, true);
   out.setUint32(24, rate, true); out.setUint32(28, rate * 2, true); out.setUint16(32, 2, true); out.setUint16(34, 16, true); str(36, "data"); out.setUint32(40, x.length * 2, true);
   x.forEach((v, i) => out.setInt16(44 + i * 2, Math.max(-1, Math.min(1, v * gain)) * 32767, true));
@@ -492,7 +494,7 @@ function ravMic(Mic) {
   m.onend = () => {       // also when the browser stops by itself; then the words wait to be sent
     me.mic = null; me.busy = false;
     if (RV !== me) return;
-    if (m.finish && heard.trim() && !bad) ravAsk(me.draft, false, both); else { if (!heard.trim() && !me.error) me.error = rt().e.quiet; ravDraw(); }
+    if (m.finish && heard.trim() && !bad) ravAsk(me.draft, false, both); else { if (!heard.trim() && !me.error) me.error = rt().e[RV.how ? "nowords" : "quiet"]; ravDraw(); }
   };
   me.error = ""; me.mic = m;
   try { const s = m.start(); if (s && s.catch) s.catch(err => { console.warn("mic", err); m.close(); m.onerror({ error: "mic" }); m.onend(); }); } catch (err) { me.mic = null; me.error = rt().e.mic; }
