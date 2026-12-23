@@ -159,7 +159,7 @@ export function prompt(ask, lines, here) {
       + "THE LINE THE CHILD IS EXPLAINING NOW\n" + full(here)
       + (ask.part ? `\n\nThe line is long, so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:\n${ask.part}` : "");
   return `Level: ${LEVELS[ask.level]}
-Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write the way a warm Israeli teacher really talks: short, natural, correct sentences, no nikud and no English words. Quote the Gemara's words exactly as they are spelled in the line" : "simple English, keeping common Gemara words, written in English letters"}.
+Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write the way a warm Israeli teacher really talks: short, natural, correct sentences, no nikud and no English words. Quote the Gemara's words exactly as they are spelled in the line" : `simple English, the way a rebbi talks to English-speaking boys and girls: with the Gemara's own words mixed in. Write every Hebrew or Aramaic word in Hebrew letters, never in English letters: אלו מציאות שלו, not "eilu metziot shelo". Copy it exactly as it is spelled in the line. A voice reads this aloud and changes to Hebrew for those words, so keep a quote together as one phrase, with its meaning in English right after it, and don't scatter single Hebrew words where an English one will do. Only names and the words Gemara, Mishnah and Rashi are written in English`}.
 Daf: ${ask.ref}
 
 ${text}
@@ -216,7 +216,6 @@ async function answer(env, ask, lines, here, amud) {
 }
 
 async function relay(body, ask, nikud, send) {
-  const he = ask.lang === "he", show = s => s, read = s => he ? nikud(s) : s;
   let buf = "", wire = "", stop = "", said = 0, told = {};
   const step = async end => {
     for (const name of ask.heard ? ["heard", "verdict"] : ["verdict"]) {
@@ -224,7 +223,7 @@ async function relay(body, ask, nikud, send) {
       if (done && !told[name]) { told[name] = v; await send({ [name]: name === "heard" ? v.slice(0, 2000) : v }); }
     }
     const [say, done] = field(buf, "say"), [whole] = sentences(say, done || end);
-    for (; said < whole.length; said++) await send({ part: show(whole[said]), aloud: read(whole[said]) });
+    for (; said < whole.length; said++) await send({ part: whole[said], aloud: nikud(whole[said]) });
   };
   const dec = new TextDecoder(), from = body.getReader();
   for (;;) {
@@ -246,5 +245,5 @@ async function relay(body, ask, nikud, send) {
   const a = JSON.parse(buf), say = String(a.say || "").trim().slice(0, 3000);
   if (!VERDICTS.includes(a.verdict) || !say) return send({ error: "rav" });
   await step(true);
-  await send({ done: true, verdict: a.verdict, heard: ask.heard ? String(a.heard || "").trim().slice(0, 2000) || undefined : undefined, say: show(say), aloud: read(say) });
+  await send({ done: true, verdict: a.verdict, heard: ask.heard ? String(a.heard || "").trim().slice(0, 2000) || undefined : undefined, say, aloud: nikud(say) });
 }

@@ -24,8 +24,8 @@
         // masechtot the Rav doesn't teach, by their English names; the site itself still shows them
         "RAV_CLOSED": "Yevamot, Ketubot, Sotah, Niddah"
       },
-      // at most 120 requests a minute (an answer takes about five: hear, answer, and one for each spoken sentence) from one address
-      "ratelimits": [{ "name": "RAV_LIMIT", "namespace_id": "6131", "simple": { "limit": 120, "period": 60 } }]
+      // at most 240 requests a minute (an answer takes about ten: hear, answer, and one for each spoken stretch of Hebrew or English) from one address
+      "ratelimits": [{ "name": "RAV_LIMIT", "namespace_id": "6131", "simple": { "limit": 240, "period": 60 } }]
     }
   }
 }
