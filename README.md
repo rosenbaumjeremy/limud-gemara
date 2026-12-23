@@ -88,7 +88,8 @@ npx wrangler secret put RAV_CODE --env draft            # the family or class co
 ```
 
 `worker/voice.js` is his ears and voice, on Cloudflare Workers AI: Whisper turns a recording into words (nothing is kept) and
-Aura speaks, in English only. For one voice in both languages add two secrets, `ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID`;
+Aura speaks, in English only. With the secret `GOOGLE_TTS_KEY` (a Google Cloud API key
+restricted to Cloud Text-to-Speech) he speaks with Google's Chirp 3 HD voices, Charon first, in both languages. Or add two secrets, `ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID`;
 only the Rav's words go there, never a child's recording (ElevenLabs forbids children's voices).
 
 In `wrangler.jsonc`, `RAV_MODEL` is the model (Haiku 5.5, or `claude-sonnet-5-6`) and `RAV_CLOSED` the masechtot he doesn't teach.

@@ -60,7 +60,7 @@ export default {
 // the two secrets are typed by hand in Cloudflare: anthropic_api_key and Rav_Code are fine too
 function settings(given) {
   const env = { ...given };
-  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE", "ELEVENLABS_API_KEY", "ELEVENLABS_VOICE_ID"]) {
+  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE", "GOOGLE_TTS_KEY", "ELEVENLABS_API_KEY", "ELEVENLABS_VOICE_ID"]) {
     const key = Object.keys(given).find(k => k.toUpperCase() === name);
     env[name] = key ? String(given[key]).trim() : "";
   }
