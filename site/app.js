@@ -382,7 +382,19 @@ function proofs(ps, prev, cues) {
     const goesOn = last === "proof" && !cue && classify(head.replace(/\s+$/, ""), "gemara") === "plain";
     let from = SOURCE.test(head) || goesOn || cue && cue.proof ? 0 : -1;
     if (from < 0) { const m = SOURCE_IN.exec(s); if (m) from = m.index; }
+    // "מאי טעמא? אמר קרא...", "מנלן? אמר רבי יונתן, אמר קרא...": a verse that is itself the reply to
+    // the question is the answer (the user's choice); one that backs up an answer is a proof
+    if (from >= 0 && !goesOn && (last === "question" || cue && !cue.proof) && VERSE.test(s.slice(from).trim().replace(/^(גמ׳|גמ')\s*/, "")) &&
+        (from <= lead || /^\s*ו?(אמר|אמרי|א״ר|אר)\s[^:.?!״]{2,60}[,:]\s*$/.test(s.slice(lead, from)))) {
+      const next = /(?<=[\s—])ו?ל?(תא שמע|ת״ש|תניא נמי הכי|כ?ד(?:תנן|תניא|תנינא))(?![א-ת])/.exec(s.slice(from));
+      from = next ? from + next.index : -1;
+    }
     if (from < 0) { out.push([b, last = "answer"]); continue; }
+    // the same with a dash for the question mark: "מאי טעמיה דרבי נתן — דכתיב..."
+    if (from > 0 && VERSE.test(s.slice(from)) && /^ו?(מאי טעמ|מנלן|מנא לן|מאי קרא)[^.?!]*—\s*$/.test(s.slice(lead, from))) {
+      out.push([b.slice(0, map[from]), "question"], [b.slice(map[from]), last = "answer"]);
+      continue;
+    }
     // a verse is proof to the end of its sentence, or until the argument picks up again
     let to = s.length;
     if (VERSE.test(s.slice(from).trim())) {

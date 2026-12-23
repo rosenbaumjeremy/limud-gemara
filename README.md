@@ -59,7 +59,7 @@ A study companion for the daily daf. It is a static site
   `cuesOf` in `app.js` finds those words in the line (the English does the same at a line's start).
   Where the explanation says nothing, the key words decide (`classify`). A new section ("§" in the
   English, "שנינו במשנה" in the Hebrew) opens as a statement, and an answer that brings a source is a
-  proof (`proofs`). Corner brackets mark a quoted mishnah or baraita (`quoteRanges`, `setQuotes`), in
+  proof (`proofs`), but a verse that is itself the reply to a question is an answer. Corner brackets mark a quoted mishnah or baraita (`quoteRanges`, `setQuotes`), in
   both views. It is a guide, and the page says so.
 - **No Aramaic word list.** It was removed on 2026-10-21 (the user found it no help); don't bring it back.
 - **Continue.** A margin on the right of the home page holds the daf yomi and the last 10 amudim opened (kept in `localStorage`, on that device only).
