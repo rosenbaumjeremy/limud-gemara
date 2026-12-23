@@ -2,6 +2,8 @@
 //
 //   GET  /api/rav   -> { ready, closed }   can the Rav answer here, and which masechtot are closed to him
 //   POST /api/rav   -> { verdict, say }    one answer
+//   POST /api/rav/hear  a recording (wav) -> { text }     the child's words (Whisper, on Cloudflare)
+//   POST /api/rav/say   { text, lang, voice } -> audio    the Rav's voice (voice.js)
 //
 // Everything else is the static site. The page sends only where it is on the daf and what the child
 // said; the Gemara, the explanation and Rashi are read here from Sefaria, so this address can't be
@@ -11,6 +13,7 @@
 // Settings (wrangler.jsonc): RAV_MODEL, RAV_CLOSED.
 import MASECHTOT from "../site/data/masechtot.json";
 import { RULES, LEVELS } from "./rules.js";
+import { hear, say, voices } from "./voice.js";
 
 const SEFARIA = "https://www.sefaria.org/api/v3/texts/";
 const MAX_LINES = 16;      // the longest piece the page makes is shorter than this
@@ -22,15 +25,18 @@ export default {
   async fetch(req, given) {
     const env = settings(given);
     const url = new URL(req.url);
-    if (url.pathname !== "/api/rav") return url.pathname.startsWith("/api/") ? fail("not_found", 404) : env.ASSETS.fetch(req);
+    const what = { "/api/rav": "ask", "/api/rav/hear": "hear", "/api/rav/say": "say" }[url.pathname];
+    if (!what) return url.pathname.startsWith("/api/") ? fail("not_found", 404) : env.ASSETS.fetch(req);
     const ready = !!(env.ANTHROPIC_API_KEY && env.RAV_CODE);
-    if (req.method === "GET") return json({ ready, closed: closed(env) });
+    if (req.method === "GET") return json({ ready, closed: closed(env), hear: !!env.AI, voices: voices(env) });
     if (req.method !== "POST") return fail("method", 405);
     if (!ready) return fail("not_ready", 503);
     if (req.headers.get("origin") !== url.origin) return fail("origin", 403);
     const ip = req.headers.get("cf-connecting-ip") || "local";
     if (env.RAV_LIMIT && !(await env.RAV_LIMIT.limit({ key: ip })).success) return fail("busy", 429);
     if (!(await same(typed(req.headers.get("x-rav-code")), env.RAV_CODE))) return fail("code", 401);
+    if (what === "hear") return hear(req, env, url, { json, fail });
+    if (what === "say") return say(req, env, { fail });
 
     let ask;
     try {
@@ -54,9 +60,9 @@ export default {
 // the two secrets are typed by hand in Cloudflare: anthropic_api_key and Rav_Code are fine too
 function settings(given) {
   const env = { ...given };
-  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE"]) {
+  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE", "ELEVENLABS_API_KEY", "ELEVENLABS_VOICE_ID"]) {
     const key = Object.keys(given).find(k => k.toUpperCase() === name);
-    env[name] = key && String(given[key]).trim();
+    env[name] = key ? String(given[key]).trim() : "";
   }
   return env;
 }

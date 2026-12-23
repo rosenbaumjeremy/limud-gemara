@@ -14,12 +14,12 @@ const RT = {
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
     v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
     exp: "Show the explanation", hideExp: "Hide the explanation", noCom: w => `There is no ${w} on this line.`, com: { Rashi: "Rashi", Rashbam: "Rashbam" },
-    ph: "This line says that…", phf: "The whole piece is about…", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Tell the Rav", stuck: "I'm stuck", stuckSay: "I'm stuck. Can you help me start?",
+    ph: "This line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Shalom! I'm Rav Pashut. Come, let's see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Tell the Rav", stuck: "I'm stuck", stuckSay: "I'm stuck. Can you help me start?",
     next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", nextPiece: "Next piece", pieces: "All the pieces", said: "You said: ", again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
     where: (a, b) => `Line ${a} of ${b}`, partOf: (a, b) => `, part ${a} of ${b}`, whole: "The whole piece", count: (a, b) => `${a} of ${b} explained`, hideDaf: "Hide the daf", showDaf: "Show the daf",
     ai: "The Rav is a computer (AI), not a real rabbi, and it can make mistakes. Ask your rebbi or a parent about anything important. Don't tell it private things.",
     codeT: "A grown-up starts the Rav", codeP: "Type the family or class code. This device will remember it.", codeL: "Code", codeB: "Start", codeBad: "That code isn't right.",
-    codeN: "For parents: what your child says is sent to Claude (AI) for an answer and isn't saved by this site. If they use the microphone, the browser turns speech into text; in Chrome, Google does that.",
+    codeN: "For parents: what your child says is sent to Claude (AI) for an answer and isn't saved by this site. If they use the microphone, the recording goes to Cloudflare to be turned into words, and this site doesn't keep it.",
     closed: "The Rav doesn't teach this masechet here. Learn it with your rebbi or a parent.", off: "The Rav can't answer right now. You can still use Rashi and the explanation to check yourself.",
     e: { busy: "The Rav needs a short break. Try again in a minute.", offline: "There's no internet, so the Rav can't hear you.", refused: "The Rav can't answer that. Try telling him what the line says.", mic: "The microphone didn't work in this browser. Try Chrome, or type instead.",
       denied: "The microphone is blocked. Click the icon beside the web address, allow the microphone, and reload the page.", nomic: "No microphone was found. Check that one is connected and turned on.",
@@ -32,12 +32,12 @@ const RT = {
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
     v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
     exp: "להראות את הביאור", hideExp: "להסתיר את הביאור", noCom: w => `אין ${w} על השורה הזאת.`, com: { Rashi: "רש״י", Rashbam: "רשב״ם" },
-    ph: "בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לספר לרב", stuck: "נתקעתי", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
+    ph: "בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שלום! אני הרב פשוט. בואו נראה מה כתוב בגמרא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לספר לרב", stuck: "נתקעתי", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
     next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", nextPiece: "לקטע הבא", pieces: "כל הקטעים", said: "אמרתם: ", again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
     where: (a, b) => `שורה ${a} מתוך ${b}`, partOf: (a, b) => `, חלק ${a} מתוך ${b}`, whole: "כל הקטע", count: (a, b) => `${a} מתוך ${b} הוסברו`, hideDaf: "להסתיר את הדף", showDaf: "להראות את הדף",
     ai: "הרב הוא מחשב (בינה מלאכותית) ולא רב אמיתי, והוא יכול לטעות. בדבר חשוב שואלים את הרב בכיתה או את ההורים. לא מספרים לו דברים פרטיים.",
     codeT: "מבוגר מפעיל את הרב", codeP: "הקלידו את הקוד של המשפחה או הכיתה. המכשיר הזה יזכור אותו.", codeL: "קוד", codeB: "להתחיל", codeBad: "הקוד לא נכון.",
-    codeN: "להורים: מה שהילדים אומרים נשלח ל-Claude (בינה מלאכותית) כדי לענות, ולא נשמר באתר. כשמשתמשים במיקרופון, הדפדפן הופך דיבור לטקסט; ב-Chrome עושה זאת Google.",
+    codeN: "להורים: מה שהילדים אומרים נשלח ל-Claude (בינה מלאכותית) כדי לענות, ולא נשמר באתר. כשמשתמשים במיקרופון, ההקלטה נשלחת ל-Cloudflare כדי להפוך למילים, והאתר לא שומר אותה.",
     closed: "הרב לא מלמד כאן את המסכת הזאת. לומדים אותה עם הרב בכיתה או עם ההורים.", off: "הרב לא יכול לענות עכשיו. אפשר להיעזר ברש״י ובביאור כדי לבדוק את עצמכם.",
     e: { busy: "הרב צריך הפסקה קצרה. נסו שוב בעוד דקה.", offline: "אין אינטרנט, ולכן הרב לא שומע אתכם.", refused: "הרב לא יכול לענות על זה. נסו לספר לו מה כתוב בשורה.", mic: "המיקרופון לא עבד בדפדפן הזה. נסו ב-Chrome, או הקלידו.",
       denied: "המיקרופון חסום. לחצו על הסמל ליד כתובת האתר, אשרו את המיקרופון וטענו את הדף מחדש.", nomic: "לא נמצא מיקרופון. בדקו שהוא מחובר ופועל.",
@@ -117,7 +117,7 @@ const ravSave = change => store.set("rav", { ...ravSettings(), ...change });
 function ravLeave() {
   if (!RV) return;
   RV.askId++; RV.busy = false; ravStopMic();
-  if (window.speechSynthesis) speechSynthesis.cancel();
+  ravHush();
 }
 function ravStopMic() { if (RV && RV.mic) { const m = RV.mic; RV.mic = null; m.onstart = m.onresult = m.onend = m.onerror = null; try { m.abort(); } catch (err) { /* already stopped */ } } }
 
@@ -152,7 +152,8 @@ async function ravView(ref) {
   const dafBtn = el("button", { type: "button", class: "rv-daftoggle", onclick: () => { root.classList.toggle("nodaf"); dafBtn.textContent = root.classList.contains("nodaf") ? rt().showDaf : rt().hideDaf; } }, rt().hideDaf);
   const root = el("div", { class: "rv" },
     el("div", { class: "rv-bar" }, el("a", { href: "#daf/" + toRoute(ref) }, (S.lang === "he" ? "→ " : "← ") + rt().back(refName(ref))),
-      el("div", { class: "rv-opts" }, dafBtn, pick(rt().levels, cfg.level, rt().level, v => ravSave({ level: v })))),
+      el("div", { class: "rv-opts" }, dafBtn, pick(rt().levels, cfg.level, rt().level, v => ravSave({ level: v })),
+        info && (info.voices || {})[S.lang]?.length > 1 ? pick(info.voices[S.lang].map((_, i) => rt().voiceN(i + 1)), Math.min(cfg.who || 0, info.voices[S.lang].length - 1), rt().voice, v => { ravSave({ who: v }); if (ravSettings().code) ravSpeak(rt().sample); }) : null)),
     el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
   RV.el = { root, daf, work };
   setView(root);
@@ -235,7 +236,7 @@ function ravDraw() {
     : !step ? x.start : step.final ? x.final : step.of > 1 ? x.part : RV.step ? x.next1 : x.first;
   const face = RV.busy ? "think" : RV.mic ? "listen" : rav && rav.v === "got_it" ? "happy" : "";
   const fig = art(RAV_ART); fig.setAttribute("class", "rv-rav " + face); RV.fig = fig;
-  const canSpeak = !!window.speechSynthesis;
+  const canSpeak = ravCanSpeak();
   const stage = el("div", { class: "rv-stage" }, art(SHELF_ART), fig,
     el("div", { class: "rv-bub" + (!RV.busy && rav && rav.v === "got_it" ? " good" : "") }, el("b", {}, name + (!RV.busy && rav && x.v[rav.v] ? " · " + x.v[rav.v] : "")),
       el("p", { "aria-live": "polite" }, words), rav && !RV.busy && !RV.mic && canSpeak ? btn(x.again, () => ravSpeak(rav.t), "rv-link") : null));
@@ -274,11 +275,11 @@ function ravDraw() {
   const send = btn(x.send, () => ravAsk(RV.draft), "rv-main", { disabled: RV.busy || !ok || !!RV.mic || !RV.draft.trim() });
   box.addEventListener("input", () => { RV.draft = box.value; send.disabled = RV.busy || !ok || !!RV.mic || !RV.draft.trim(); });
   box.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!RV.mic) ravAsk(RV.draft); } });
-  const Mic = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const Mic = ravRecorder() || window.SpeechRecognition || window.webkitSpeechRecognition;
   body.append(box, el("div", { class: "rv-row" },
     Mic && ok ? btn([art(MIC_ART), RV.mic ? x.micDone : x.mic], () => ravMic(Mic), "rv-main rv-mic" + (RV.mic ? " on" : ""), { disabled: RV.busy }) : null, send,
     btn(x.stuck, () => ravAsk(x.stuckSay, true), "", { disabled: RV.busy || !ok || !!RV.mic }),
-    canSpeak && ok ? btn(cfg.voice ? x.voff : x.von, () => { ravSave({ voice: !cfg.voice }); if (cfg.voice) speechSynthesis.cancel(); ravDraw(); }, "rv-link") : null));
+    canSpeak && ok ? btn(cfg.voice ? x.voff : x.von, () => { ravSave({ voice: !cfg.voice }); if (cfg.voice) ravHush(); ravDraw(); }, "rv-link") : null));
   if (RV.error) body.append(el("p", { class: "rv-err", role: "alert" }, RV.error));
   body.append(el("p", { class: "rv-note" }, x.ai));
 }
@@ -306,7 +307,7 @@ async function ravAsk(words, stuck) {
   words = words.trim().slice(0, 2000);
   if (!words || RV.busy || !RV.info || RV.closed) return;
   const me = RV, id = ++me.askId, step = ravStep(), piece = me.pieces[me.piece], cfg = ravSettings(), talk = me.talk[step.key] ||= [];
-  if (window.speechSynthesis) speechSynthesis.cancel();
+  ravHush();
   me.busy = true; me.error = ""; ravDraw();
   const a = await ravPost({
     ref: me.ref, from: piece.segs[0] + 1, to: piece.segs.at(-1) + 1, line: step.final ? undefined : step.seg + 1, final: !!step.final, part: step.of > 1 ? step.txt : "",
@@ -330,14 +331,78 @@ async function ravAsk(words, stuck) {
   if (ravSettings().voice) ravSpeak(a.say);
 }
 
-// ---------- voice: the browser's own ----------
+// ---------- ears and voice ----------
+// The recording is turned into words by the server (worker/voice.js), which knows Gemara words; the
+// browser's own listening is only for a site without it. The same goes for the Rav's voice.
+
+let ravSound = null;           // one AudioContext, woken by a tap, so an answer may be played later
+const ravWake = () => { const A = window.AudioContext || window.webkitAudioContext; if (A) { ravSound ||= new A(); if (ravSound.state === "suspended") ravSound.resume().catch(() => {}); } return ravSound; };
+const ravRecorder = () => RV.info && RV.info.hear && window.MediaRecorder && navigator.mediaDevices ? RavRecorder : null;
+
+// Records like SpeechRecognition listens: start, stop, abort; then onresult and onend.
+class RavRecorder {
+  async start() {
+    try {
+      this.stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+    } catch (err) {
+      if (!this.dead) { this.onerror({ error: err.name === "NotAllowedError" ? "not-allowed" : err.name === "NotFoundError" ? "audio-capture" : "mic" }); this.onend(); }
+      return;
+    }
+    if (this.dead) return this.close();
+    const bits = [], rec = this.rec = new MediaRecorder(this.stream), ctx = ravSound, ears = ctx.createAnalyser(), src = ctx.createMediaStreamSource(this.stream), buf = new Float32Array(1024);
+    src.connect(ears); ears.fftSize = 1024;
+    this.meter = setInterval(() => {          // the button swells with the voice, so it is seen that he hears
+      ears.getFloatTimeDomainData(buf);
+      const loud = Math.min(1, Math.sqrt(buf.reduce((a, x) => a + x * x, 0) / buf.length) * 9), b = document.querySelector(".rv-mic");
+      if (b) b.style.setProperty("--loud", loud.toFixed(2));
+    }, 80);
+    this.close2 = () => { clearInterval(this.meter); src.disconnect(); };
+    rec.ondataavailable = e => { if (e.data.size) bits.push(e.data); };
+    rec.onstop = async () => {
+      this.close();
+      if (this.dead) return;
+      try { await this.words(new Blob(bits, { type: rec.mimeType })); } catch (err) { console.warn("hear", err); if (!this.dead) this.onerror({ error: "failed" }); }
+      if (!this.dead) this.onend();
+    };
+    rec.start();
+    this.limit = setTimeout(() => { this.finish = true; this.stop(); }, 80000);
+    this.onstart();
+  }
+  stop() { if (this.rec && this.rec.state !== "inactive") { this.rec.stop(); if (this.onwork) this.onwork(); } else if (!this.rec) { this.abort(); if (this.onend) this.onend(); } }
+  abort() { this.dead = true; if (this.rec && this.rec.state !== "inactive") this.rec.stop(); this.close(); }
+  close() { clearTimeout(this.limit); if (this.close2) this.close2(); if (this.stream) this.stream.getTracks().forEach(t => t.stop()); }
+  async words(blob) {
+    const wav = await ravWav(blob);
+    if (!wav) return;                         // silence
+    const r = await fetch("api/rav/hear?lang=" + S.lang, { method: "POST", headers: { "content-type": "audio/wav", "x-rav-code": encodeURIComponent(ravSettings().code) }, body: wav });
+    const d = await r.json();
+    if (d.error) throw new Error(d.error);
+    if (!this.dead && d.text) this.onresult({ results: [[{ transcript: d.text }]] });
+  }
+}
+// any recording -> 16 kHz mono wav, or null when nobody spoke
+async function ravWav(blob) {
+  const src = await ravSound.decodeAudioData(await blob.arrayBuffer()), rate = 16000;
+  if (src.duration < .3) return null;
+  const off = new OfflineAudioContext(1, Math.ceil(src.duration * rate), rate), node = off.createBufferSource();
+  node.buffer = src; node.connect(off.destination); node.start();
+  const x = (await off.startRendering()).getChannelData(0);
+  let peak = 0; for (const v of x) peak = Math.max(peak, Math.abs(v));
+  if (peak < .012) return null;
+  const gain = Math.min(8, .9 / peak), out = new DataView(new ArrayBuffer(44 + x.length * 2)), str = (at, s) => [...s].forEach((c, i) => out.setUint8(at + i, c.charCodeAt(0)));
+  str(0, "RIFF"); out.setUint32(4, 36 + x.length * 2, true); str(8, "WAVEfmt "); out.setUint32(16, 16, true); out.setUint16(20, 1, true); out.setUint16(22, 1, true);
+  out.setUint32(24, rate, true); out.setUint32(28, rate * 2, true); out.setUint16(32, 2, true); out.setUint16(34, 16, true); str(36, "data"); out.setUint32(40, x.length * 2, true);
+  x.forEach((v, i) => out.setInt16(44 + i * 2, Math.max(-1, Math.min(1, v * gain)) * 32767, true));
+  return out.buffer;
+}
 
 function ravMic(Mic) {
   if (RV.mic) { const m = RV.mic; m.finish = true; m.stop(); return; }
-  if (window.speechSynthesis) speechSynthesis.cancel();
-  if (ravSettings().voice === null && window.speechSynthesis) ravSave({ voice: true });     // whoever talks wants to be answered aloud
+  ravWake(); ravHush();
+  if (ravSettings().voice === null && ravCanSpeak()) ravSave({ voice: true });     // whoever talks wants to be answered aloud
   const me = RV, m = new Mic(), before = me.draft ? me.draft + " " : ""; let heard = "", bad = false;
   m.lang = S.lang === "he" ? "he-IL" : "en-US"; m.continuous = true; m.interimResults = true;
+  m.onwork = () => { me.busy = true; ravDraw(); };       // the recording is being turned into words
   m.onresult = e => {
     heard = [...e.results].map(r => r[0].transcript.trim()).join(" ");
     me.draft = before + heard;
@@ -346,24 +411,45 @@ function ravMic(Mic) {
   m.onstart = () => { m.on = true; if (RV === me && me.mic === m) ravDraw(); };
   m.onerror = e => {
     if (e.error === "aborted") return;
-    const why = { "not-allowed": "denied", "service-not-allowed": "net", "audio-capture": "nomic", network: "net", "no-speech": "quiet" }[e.error] || "mic";
+    const why = { "not-allowed": "denied", "service-not-allowed": "net", "audio-capture": "nomic", network: "net", "no-speech": "quiet", failed: "x" }[e.error] || "mic";
     bad = why !== "quiet"; me.error = rt().e[why];
   };
   m.onend = () => {       // also when the browser stops by itself; then the words wait to be sent
-    me.mic = null;
+    me.mic = null; me.busy = false;
     if (RV !== me) return;
     if (m.finish && heard.trim() && !bad) ravAsk(me.draft); else { if (!heard.trim() && !me.error) me.error = rt().e.quiet; ravDraw(); }
   };
-  me.error = "";
-  try { m.start(); me.mic = m; } catch (err) { me.error = rt().e.mic; }
+  me.error = ""; me.mic = m;
+  try { const s = m.start(); if (s && s.catch) s.catch(err => { console.warn("mic", err); m.close(); m.onerror({ error: "mic" }); m.onend(); }); } catch (err) { me.mic = null; me.error = rt().e.mic; }
   ravDraw();
 }
-function ravSpeak(text) {
+
+const ravOwnVoice = () => !!(RV.info && RV.info.voices && RV.info.voices[S.lang] && RV.info.voices[S.lang].length);
+const ravCanSpeak = () => ravOwnVoice() || !!window.speechSynthesis;
+let ravSaying = 0, ravPlaying = null;
+function ravHush() {
+  ravSaying++;
+  if (ravPlaying) { try { ravPlaying.stop(); } catch (err) { /* already over */ } ravPlaying = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  if (RV && RV.fig) RV.fig.classList.remove("talking");
+}
+const ravLips = on => RV && RV.fig && RV.fig.classList.toggle("talking", on);
+async function ravSpeak(text) {
+  ravHush(); const id = ravSaying, cfg = ravSettings();
+  if (ravOwnVoice() && ravWake()) try {
+    const r = await fetch("api/rav/say", { method: "POST", headers: { "content-type": "application/json", "x-rav-code": encodeURIComponent(cfg.code) }, body: JSON.stringify({ text, lang: S.lang, voice: RV.info.voices[S.lang][cfg.who || 0] }) });
+    if (!r.ok) throw new Error(r.status);
+    const sound = await ravSound.decodeAudioData(await r.arrayBuffer());
+    if (id !== ravSaying) return;
+    const node = ravPlaying = ravSound.createBufferSource();
+    node.buffer = sound; node.connect(ravSound.destination); node.onended = () => { if (id === ravSaying) ravLips(false); };
+    ravLips(true); node.start(); return;
+  } catch (err) { console.warn("voice", err); if (id !== ravSaying) return; }
   if (!window.speechSynthesis) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text), he = /[א-ת]{3}/.test(text) && S.lang === "he";
-  u.lang = he ? "he-IL" : "en-US"; u.rate = .95;
-  const v = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-").startsWith(he ? "he" : "en-US")); if (v) u.voice = v;
-  u.onstart = () => RV.fig.classList.add("talking"); u.onend = u.onerror = () => RV.fig.classList.remove("talking");
+  // the device's own voice: a man's if there is one
+  const u = new SpeechSynthesisUtterance(text), he = S.lang === "he", mine = speechSynthesis.getVoices().filter(v => v.lang.replace("_", "-").startsWith(he ? "he" : "en"));
+  u.lang = he ? "he-IL" : "en-US"; u.rate = .95; u.pitch = .85;
+  const v = mine.find(v => /\b(male|asaf|avri|david|mark|guy|daniel|alex|fred|george|ryan|christopher|eric|roger|james)\b/i.test(v.name) && !/female/i.test(v.name)) || mine[0]; if (v) u.voice = v;
+  u.onstart = () => ravLips(true); u.onend = u.onerror = () => ravLips(false);
   speechSynthesis.speak(u);
 }

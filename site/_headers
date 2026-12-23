@@ -9,7 +9,7 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   X-Frame-Options: DENY
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://daf.torahapp.org/html/daf.js; style-src 'self' https://daf.torahapp.org/html/daf.css; style-src-attr 'unsafe-inline'; font-src 'self' https://daf.torahapp.org; img-src 'self' data: https://manuscripts.sefaria.org https://daf.torahapp.org; connect-src 'self' https://www.sefaria.org https://torahlm.org https://daf.torahapp.org https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://daf.torahapp.org/html/daf.js; style-src 'self' https://daf.torahapp.org/html/daf.css; style-src-attr 'unsafe-inline'; font-src 'self' https://daf.torahapp.org; img-src 'self' data: https://manuscripts.sefaria.org https://daf.torahapp.org; media-src 'self' blob:; connect-src 'self' https://www.sefaria.org https://torahlm.org https://daf.torahapp.org https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
 
 /data/*
   Cache-Control: no-cache

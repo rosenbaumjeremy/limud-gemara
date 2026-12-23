@@ -52,7 +52,7 @@ body.rav-on .poweredby { margin-top: 0; }
 .rv textarea, .rv-code input { width: 100%; border: 2px solid var(--rule); border-radius: 14px; background: var(--card); padding: 12px 14px; font-size: 17px; }
 .rv textarea { min-height: 84px; resize: vertical; }
 .rv .rv-main { background: var(--sun); border-color: var(--sun); color: #2a1018; font-weight: 700; min-height: 52px; padding-inline: 22px; }
-.rv .rv-mic { display: inline-flex; gap: 10px; align-items: center; } .rv .rv-mic.on { background: #c62f1d; border-color: #c62f1d; color: #fff; }
+.rv .rv-mic { display: inline-flex; gap: 10px; align-items: center; } .rv .rv-mic.on { background: #c62f1d; border-color: #c62f1d; color: #fff; box-shadow: 0 0 0 calc(var(--loud, 0) * 14px) rgb(198 47 29 / .35); }
 .rv-said, .rv-note { margin: 0; color: var(--soft); } .rv-note { font-size: 14px; }
 .rv-err { margin: 0; color: var(--bad); font-weight: 500; }
 .rv-code { display: grid; gap: 10px; } .rv-code p { margin: 0; } .rv-code label { font-weight: 600; } .rv-code input { flex: 1; min-height: 52px; }

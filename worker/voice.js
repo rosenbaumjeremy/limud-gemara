@@ -1,0 +1,50 @@
+// The Rav's ears and voice.
+//
+// Ears: Whisper on Cloudflare. The recording is turned into words and not kept. It never goes to
+// ElevenLabs, whose rules forbid children's voices; only the Rav's own words are sent there.
+// Voice: Aura on Cloudflare (English only), or ElevenLabs in both languages when its two secrets
+// are set: ELEVENLABS_API_KEY and ELEVENLABS_VOICE_ID (a voice that was designed, or a real
+// person's only with his permission).
+const AURA = ["pluto", "zeus", "saturn", "atlas"];       // men's voices, to choose from
+const WORDS = {              // spelling hints only: never the line's meaning, which Whisper could hand back in a silence
+  en: "A child explains the Gemara: Mishnah, Gemara, Rashi, Tosafot, Rabbi Meir, Rabbi Yehuda, Rav Pappa, Abaye, Rava, Rabbi Yirmiyah, hefker, siman, ye'ush, metziah, chayav, patur, mutar, assur, kav, amot, korban, temurah, kedusha, baraita, machloket, pasuk, halacha, reshut harabim.",
+  he: "ילד מסביר גמרא: משנה, גמרא, רש״י, תוספות, רבי מאיר, רבי יהודה, רב פפא, אביי, רבא, רבי ירמיה, הפקר, סימן, ייאוש, מציאה, חייב, פטור, מותר, אסור, קב, אמות, קרבן, תמורה, ברייתא, מחלוקת, פסוק, הלכה, רשות הרבים.",
+};
+const eleven = env => env.ELEVENLABS_API_KEY && env.ELEVENLABS_VOICE_ID;
+export const voices = env => eleven(env) ? { en: ["rav"], he: ["rav"] } : { en: env.AI ? AURA : [], he: [] };
+
+const MAX_AUDIO = 3_000_000;      // about 90 seconds of 16 kHz wav
+export async function hear(req, env, url, { json, fail }) {
+  if (!env.AI) return fail("not_ready", 503);
+  if (Number(req.headers.get("content-length")) > MAX_AUDIO) return fail("too_long", 413);
+  const audio = new Uint8Array(await req.arrayBuffer());
+  if (audio.length > MAX_AUDIO) return fail("too_long", 413);
+  if (audio.length < 2000 || String.fromCharCode(...audio.slice(0, 4)) !== "RIFF") return fail("bad_request", 400);
+  let bin = ""; for (let i = 0; i < audio.length; i += 0x8000) bin += String.fromCharCode(...audio.subarray(i, i + 0x8000));
+  const lang = url.searchParams.get("lang") === "he" ? "he" : "en";
+  try {
+    const out = await env.AI.run("@cf/openai/whisper-large-v3-turbo", {
+      audio: btoa(bin), language: lang, vad_filter: true, condition_on_previous_text: false, initial_prompt: WORDS[lang] });
+    const text = String(out && out.text || "").trim();
+    return json({ text: WORDS[lang].includes(text) ? "" : text.slice(0, 2000) });       // it can echo the hints when it heard nothing
+  } catch (err) { console.warn("hear", String(err)); return fail("hear", 502); }
+}
+
+export async function say(req, env, { fail }) {
+  let q; try { q = await req.json(); } catch { return fail("bad_request", 400); }
+  const text = typeof q.text === "string" ? q.text.trim().slice(0, 1500) : "", lang = q.lang === "he" ? "he" : "en";
+  if (!text) return fail("bad_request", 400);
+  const audio = body => new Response(body, { headers: { "content-type": "audio/mpeg", "cache-control": "no-store", "x-content-type-options": "nosniff" } });
+  if (eleven(env)) {
+    const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(env.ELEVENLABS_VOICE_ID)}?output_format=mp3_44100_64`, {
+      method: "POST", headers: { "xi-api-key": env.ELEVENLABS_API_KEY, "content-type": "application/json" },
+      body: JSON.stringify({ text, model_id: env.ELEVENLABS_MODEL || "eleven_v4_turbo", language_code: lang }) }).catch(() => null);
+    if (res && res.ok) return audio(res.body);
+    console.warn("elevenlabs", res && res.status);
+  }
+  if (lang === "en" && env.AI) {
+    try { return audio(await env.AI.run("@cf/deepgram/aura-2-en", { text, speaker: AURA.includes(q.voice) ? q.voice : AURA[0], encoding: "mp3" })); }
+    catch (err) { console.warn("aura", String(err)); }
+  }
+  return fail("voice", 502);
+}

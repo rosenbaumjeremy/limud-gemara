@@ -76,7 +76,7 @@ A study companion for the daily daf. It is a static site
 
 `worker/index.js` answers `/api/rav`; `worker/rules.js` is how he judges and speaks. The page sends only the place on the
 daf and the child's words; the server reads the text, explanation and Rashi (Rashbam from Bava Batra 29a) from Sefaria
-itself. It needs the family code, takes 20 requests a minute from one address, and stores and logs nothing the child says.
+itself. It needs the family code, takes 60 requests a minute from one address, and stores and logs nothing the child says.
 
 It runs as its own Worker, `limud-gemara-draft`, beside the live site. From a computer with Node:
 
@@ -86,6 +86,10 @@ npx wrangler deploy --env draft
 npx wrangler secret put ANTHROPIC_API_KEY --env draft   # from platform.claude.com; set a monthly spend limit there
 npx wrangler secret put RAV_CODE --env draft            # the family or class code
 ```
+
+`worker/voice.js` is his ears and voice, on Cloudflare Workers AI: Whisper turns a recording into words (nothing is kept) and
+Aura speaks, in English only. For one voice in both languages add two secrets, `ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID`;
+only the Rav's words go there, never a child's recording (ElevenLabs forbids children's voices).
 
 In `wrangler.jsonc`, `RAV_MODEL` is the model (Haiku 5.5, or `claude-sonnet-5-6`) and `RAV_CLOSED` the masechtot he doesn't teach.
 To try it locally, put the two secrets in `.dev.vars` (never committed) and run `npx wrangler dev --env draft`.

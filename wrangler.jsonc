@@ -16,14 +16,16 @@
       "name": "limud-gemara-draft",
       "main": "worker/index.js",
       "assets": { "directory": "./site", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+      // hearing the child (Whisper) and the English voice (Aura), both run by Cloudflare
+      "ai": { "binding": "AI" },
       "vars": {
         // claude-haiku-5-5 (cheapest) or claude-sonnet-5-6
         "RAV_MODEL": "claude-haiku-5-5",
         // masechtot the Rav doesn't teach, by their English names; the site itself still shows them
         "RAV_CLOSED": "Yevamot, Ketubot, Sotah, Niddah"
       },
-      // at most 20 answers a minute from one address
-      "ratelimits": [{ "name": "RAV_LIMIT", "namespace_id": "6131", "simple": { "limit": 20, "period": 60 } }]
+      // at most 60 requests a minute (an answer takes up to three: hear, answer, say) from one address
+      "ratelimits": [{ "name": "RAV_LIMIT", "namespace_id": "6131", "simple": { "limit": 60, "period": 60 } }]
     }
   }
 }
