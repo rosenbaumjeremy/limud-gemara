@@ -23,7 +23,7 @@
   --k-answer: #5a780c;
   --k-proof: #a8328f;
   /* the shade behind the words */
-  --f-mishnah: #ffd873; --f-statement: #c0cffa; --f-question: #ffb59c; --f-answer: #d3e68c; --f-proof: #f3bfe2;
+  --f-mishnah: #ffe88a; --f-statement: #cbe0ff; --f-question: #ffcbb8; --f-answer: #e0f4a3; --f-proof: #ffcfef;
   --k-plain: #a8a39a;
 }
 @media (prefers-color-scheme: dark) {
@@ -33,7 +33,7 @@
     --good: #6cc191; --good-soft: #1f3529; --bad: #e88080; --bad-soft: #3d2424;
     --k-mishnah: #f5b94a; --k-baraita: #d29bf0; --k-statement: #a3b8ff; --k-question: #ff9673;
     --k-answer: #bcd860; --k-proof: #f0a0dc;
-    --f-mishnah: #7a5200; --f-statement: #3a4b91; --f-question: #96381d; --f-answer: #55651a; --f-proof: #7d3269;
+    --f-mishnah: #8a5f00; --f-statement: #4058b4; --f-question: #ad4122; --f-answer: #576c10; --f-proof: #963b80;
     --k-plain: #6d6a64;
   }
 }
@@ -511,7 +511,7 @@ mark.musag:hover { background: color-mix(in srgb, var(--gold) 30%, var(--card));
 .tl-daf.square .daf-frame .c, .tl-daf.square .daf-notes .note p { font-family: TorahAppVilna; }
 /* the paper stays white in dark mode, so the colors stay the light mode's too */
 .tl-daf { --k-mishnah: #a86200; --k-baraita: #7b2d9b; --gold: #b8924a;
-  --f-mishnah: #ffd873; --f-statement: #c0cffa; --f-question: #ffb59c; --f-answer: #d3e68c; --f-proof: #f3bfe2; }
+  --f-mishnah: #ffe88a; --f-statement: #cbe0ff; --f-question: #ffcbb8; --f-answer: #e0f4a3; --f-proof: #ffcfef; }
 .tl-daf .tk { background: var(--f); border-radius: 2px; }
 .tl-daf .qo, .tl-daf .qc { position: relative; }
 .tl-daf .qo::before, .tl-daf .qc::after { content: ""; position: absolute; width: .3em; height: .55em; border: 0 solid; pointer-events: none; }
