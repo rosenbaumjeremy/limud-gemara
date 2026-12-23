@@ -42,7 +42,7 @@ export default {
     let ask;
     try {
       const raw = await req.text();
-      if (raw.length > 20000) return fail("too_long", 413);
+      if (raw.length > 40000) return fail("too_long", 413);
       ask = check(JSON.parse(raw));
     } catch { return fail("bad_request", 400); }
     if (ask.hello) return json({ ok: true });      // the page checking a code that was just typed
@@ -89,6 +89,7 @@ export function check(q) {
     masechet, page: `${m[2]}${m[3]}`, ref: q.ref, from, to, words, final: q.final === true,
     line: q.final === true ? null : int(q.line, from, to), part: q.part ? text(q.part, 1500) : "",
     lang: q.lang === "he" ? "he" : "en", level: int(q.level ?? 0, 0, LEVELS.length - 1),
+    heard: q.heard && typeof q.heard === "object" ? { en: text(q.heard.en ?? "", 2000), he: text(q.heard.he ?? "", 2000) } : null,
     tries: int(q.tries ?? 1, 1, 99),
     talk: (Array.isArray(q.talk) ? q.talk : []).slice(-8).map(x => ({ who: x.who === "rav" ? "rav" : "kid", t: text(x.t, 1500) })),
   };
@@ -145,7 +146,10 @@ THE TALK SO FAR ON THIS LINE
 ${ask.talk.map(x => (x.who === "kid" ? "Child: " : "You: ") + x.t).join("\n") || "(none)"}
 
 ATTEMPT NUMBER ${ask.tries}. THE CHILD NOW SAYS
-${JSON.stringify(ask.words)}`;
+${ask.heard ? `(spoken aloud, perhaps with Hebrew, Aramaic and English in one sentence. The same recording was written down twice by a machine:)
+Listening for English: ${JSON.stringify(ask.heard.en)}
+Listening for Hebrew: ${JSON.stringify(ask.heard.he)}
+Each version is good for the parts in its own language, and garbles, translates or skips the rest. First put together in "heard" what the child most likely said, each word in the language it was said in, Hebrew and Aramaic in Hebrew letters. Use the line only to recognize words that sound like it. Never add, complete or correct an idea: if the child left something out or said it wrong, "heard" must show that. Then judge "heard" alone.` : JSON.stringify(ask.words)}`;
 }
 
 const VERDICTS = ["got_it", "almost", "not_yet", "talk"];
@@ -157,8 +161,8 @@ async function answer(env, ask, lines, here) {
       model: env.RAV_MODEL || "claude-haiku-5-5", max_tokens: 2000, system: RULES,
       messages: [{ role: "user", content: prompt(ask, lines, here) }],
       output_config: { format: { type: "json_schema", schema: {
-        type: "object", additionalProperties: false, required: ["verdict", "say", ...(ask.lang === "he" ? ["aloud"] : [])],
-        properties: { verdict: { type: "string", enum: VERDICTS }, say: { type: "string" }, ...(ask.lang === "he" ? { aloud: { type: "string" } } : {}) } } } },
+        type: "object", additionalProperties: false, required: [...(ask.heard ? ["heard"] : []), "verdict", "say", ...(ask.lang === "he" ? ["aloud"] : [])],
+        properties: { ...(ask.heard ? { heard: { type: "string" } } : {}), verdict: { type: "string", enum: VERDICTS }, say: { type: "string" }, ...(ask.lang === "he" ? { aloud: { type: "string" } } : {}) } } } },
     }),
   }).catch(() => null);
   if (!res || !res.ok) { console.warn("claude", res && res.status); return fail(res && res.status === 429 ? "busy" : "rav", 502); }
@@ -168,6 +172,6 @@ async function answer(env, ask, lines, here) {
     const a = JSON.parse(out.content.filter(c => c.type === "text").map(c => c.text).join(""));
     if (!VERDICTS.includes(a.verdict) || !String(a.say || "").trim()) throw 0;
     const text = String(a.say).trim().slice(0, 1500);
-    return json({ verdict: a.verdict, say: text, aloud: ask.lang === "he" ? aloud(text, String(a.aloud || "").trim().slice(0, 3000), here, lines) : text });
+    return json({ verdict: a.verdict, heard: ask.heard ? String(a.heard || "").trim().slice(0, 2000) || undefined : undefined, say: text, aloud: ask.lang === "he" ? aloud(text, String(a.aloud || "").trim().slice(0, 3000), here, lines) : text });
   } catch { return fail("rav", 502); }
 }

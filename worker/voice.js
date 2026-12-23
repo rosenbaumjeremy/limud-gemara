@@ -9,8 +9,8 @@
 const AURA = ["pluto", "zeus", "saturn", "atlas"];       // men's voices, to choose from
 const GOOGLE = ["Charon", "Algieba", "Orus", "Iapetus"];      // en-US-Chirp3-HD-Charon, he-IL-Chirp3-HD-Charon...
 const WORDS = {              // spelling hints only: never the line's meaning, which Whisper could hand back in a silence
-  en: "A child explains the Gemara: Mishnah, Gemara, Rashi, Tosafot, Rabbi Meir, Rabbi Yehuda, Rav Pappa, Abaye, Rava, Rabbi Yirmiyah, hefker, siman, ye'ush, metziah, chayav, patur, mutar, assur, kav, amot, korban, temurah, kedusha, baraita, machloket, pasuk, halacha, reshut harabim.",
-  he: "ילד מסביר גמרא: משנה, גמרא, רש״י, תוספות, רבי מאיר, רבי יהודה, רב פפא, אביי, רבא, רבי ירמיה, הפקר, סימן, ייאוש, מציאה, חייב, פטור, מותר, אסור, קב, אמות, קרבן, תמורה, ברייתא, מחלוקת, פסוק, הלכה, רשות הרבים.",
+  en: "The Mishnah says, the Gemara asks, and Rashi explains: hefker, siman, ye'ush, metziah, chayav, patur, mutar, assur.",
+  he: "המשנה אומרת, הגמרא שואלת ורש״י מסביר: הפקר, סימן, ייאוש, מציאה, חייב, פטור, מותר, אסור.",
 };
 const eleven = env => env.ELEVENLABS_API_KEY && env.ELEVENLABS_VOICE_ID;
 export const voices = env => eleven(env) ? { en: ["rav"], he: ["rav"] } : env.GOOGLE_TTS_KEY ? { en: GOOGLE, he: GOOGLE } : { en: env.AI ? AURA : [], he: [] };
@@ -25,14 +25,17 @@ export async function hear(req, env, url, { json, fail }) {
   let bin = ""; for (let i = 0; i < audio.length; i += 0x8000) bin += String.fromCharCode(...audio.subarray(i, i + 0x8000));
   const lang = url.searchParams.get("lang") === "he" ? "he" : "en";
   try {
-    // The child may speak Hebrew on the English page, or mix the two: Whisper finds the language
-    // itself. When it takes the words for some third language, it is asked again in the page's own.
-    const both = `${WORDS.en} ${WORDS.he}`, listen = extra => env.AI.run("@cf/openai/whisper-large-v3-turbo", {
-      audio: btoa(bin), vad_filter: true, condition_on_previous_text: false, initial_prompt: both, ...extra });
-    let out = await listen({});
-    const found = out && out.transcription_info && out.transcription_info.language, text = o => String(o && o.text || "").trim();
-    if ((found && !/^(en|he|iw|english|hebrew)$/i.test(found)) || /[^\u0000-\u024f\u0590-\u05ff\u2000-\u206f]/.test(text(out))) out = await listen({ language: lang, initial_prompt: WORDS[lang] });
-    return json({ text: both.includes(text(out)) ? "" : text(out).slice(0, 2000) });       // it can echo the hints when it heard nothing
+    // Children mix Hebrew and English in one sentence, and Whisper settles on one language. So it
+    // listens twice, once in each, and the Rav works out from both what was said (heard, in index.js).
+    const audio64 = btoa(bin), listen = async language => {
+      const out = await env.AI.run("@cf/openai/whisper-large-v3-turbo", { audio: audio64, language, vad_filter: true, condition_on_previous_text: false, initial_prompt: WORDS[language] });
+      const text = String(out && out.text || "").trim();
+      return WORDS[language].includes(text) ? "" : text.slice(0, 2000);       // it can echo the hints when it heard nothing
+    };
+    const [en, he] = await Promise.allSettled([listen("en"), listen("he")]);
+    if (en.status === "rejected" && he.status === "rejected") throw en.reason;
+    const heard = { en: en.value || "", he: he.value || "" };
+    return json({ text: heard[lang] || heard.en || heard.he, heard });
   } catch (err) { console.warn("hear", String(err)); return fail("hear", 502); }
 }
 
