@@ -9,14 +9,14 @@ const RAV_NAME = { en: "Rav Pashut", he: "הרב פשוט" };   // who he is: wo
 const RT = {
   en: {
     open: "Say it to the Rav", back: r => `Back to ${r}`, levels: ["First year of Gemara", "A few years in", "Strong learner"], level: "Level",
-    start: "Shalom! Which piece did you learn? Choose one here, or tap a line on the daf.", piece: (n, k) => `Piece ${n} · ${k} ${k === 1 ? "line" : "lines"}`, pieceDone: "All explained",
+   
     first: "Read this line out loud. Then tell me, in your own words, what it says.", next1: "Here's the next line. What does it say, in your own words?", part: "This line is long, so let's take it in parts. What does this part say?",
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
     v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
     exp: "Show the explanation", hideExp: "Hide the explanation", noCom: w => `There is no ${w} on this line.`, com: { Rashi: "Rashi", Rashbam: "Rashbam" },
     ph: "This line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Shalom! I'm Rav Pashut. Come, let's see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Tell the Rav", stuck: "I'm stuck", stuckSay: "I'm stuck. Can you help me start?",
-    next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", nextPiece: "Next piece", pieces: "All the pieces", said: "You said: ", again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
-    where: (a, b) => `Line ${a} of ${b}`, partOf: (a, b) => `, part ${a} of ${b}`, whole: "The whole piece", count: (a, b) => `${a} of ${b} explained`, hideDaf: "Hide the daf", showDaf: "Show the daf",
+    prev: "Previous", skip: "Next", next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", said: "You said: ", again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
+    partOf: (a, b) => `Part ${a} of ${b}`, whole: "The whole piece", count: (a, b) => `${a} of ${b} lines explained`, hideDaf: "Hide the daf", showDaf: "Show the daf",
     ai: "The Rav is a computer (AI), not a real rabbi, and it can make mistakes. Ask your rebbi or a parent about anything important. Don't tell it private things.",
     codeT: "A grown-up starts the Rav", codeP: "Type the family or class code. This device will remember it.", codeL: "Code", codeB: "Start", codeBad: "That code isn't right.",
     codeN: "For parents: what your child says is sent to Claude (AI) for an answer and isn't saved by this site. If they use the microphone, the recording goes to Cloudflare to be turned into words, and this site doesn't keep it.",
@@ -27,14 +27,14 @@ const RT = {
   },
   he: {
     open: "לספר לרב", back: r => `חזרה ל${r}`, levels: ["שנה ראשונה בגמרא", "כבר כמה שנים", "לומדים חזקים"], level: "רמה",
-    start: "שלום! איזה קטע למדתם? בחרו כאן, או לחצו על שורה בדף.", piece: (n, k) => `קטע ${n} · ${k === 1 ? "שורה אחת" : k + " שורות"}`, pieceDone: "הכול הוסבר",
+   
     first: "קראו את השורה בקול, ואז ספרו לי במילים שלכם מה כתוב בה.", next1: "הנה השורה הבאה. מה כתוב בה, במילים שלכם?", part: "השורה הזאת ארוכה, אז נלמד אותה בחלקים. מה כתוב בחלק הזה?",
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
     v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
     exp: "להראות את הביאור", hideExp: "להסתיר את הביאור", noCom: w => `אין ${w} על השורה הזאת.`, com: { Rashi: "רש״י", Rashbam: "רשב״ם" },
     ph: "בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שלום! אני הרב פשוט. בואו נראה מה כתוב בגמרא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לספר לרב", stuck: "נתקעתי", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
-    next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", nextPiece: "לקטע הבא", pieces: "כל הקטעים", said: "אמרתם: ", again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
-    where: (a, b) => `שורה ${a} מתוך ${b}`, partOf: (a, b) => `, חלק ${a} מתוך ${b}`, whole: "כל הקטע", count: (a, b) => `${a} מתוך ${b} הוסברו`, hideDaf: "להסתיר את הדף", showDaf: "להראות את הדף",
+    prev: "הקודמת", skip: "הבאה", next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", said: "אמרתם: ", again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
+    partOf: (a, b) => `חלק ${a} מתוך ${b}`, whole: "כל הקטע", count: (a, b) => `הוסברו ${a} מתוך ${b} שורות`, hideDaf: "להסתיר את הדף", showDaf: "להראות את הדף",
     ai: "הרב הוא מחשב (בינה מלאכותית) ולא רב אמיתי, והוא יכול לטעות. בדבר חשוב שואלים את הרב בכיתה או את ההורים. לא מספרים לו דברים פרטיים.",
     codeT: "מבוגר מפעיל את הרב", codeP: "הקלידו את הקוד של המשפחה או הכיתה. המכשיר הזה יזכור אותו.", codeL: "קוד", codeB: "להתחיל", codeBad: "הקוד לא נכון.",
     codeN: "להורים: מה שהילדים אומרים נשלח ל-Claude (בינה מלאכותית) כדי לענות, ולא נשמר באתר. כשמשתמשים במיקרופון, ההקלטה נשלחת ל-Cloudflare כדי להפוך למילים, והאתר לא שומר אותה.",
@@ -157,7 +157,8 @@ async function ravView(ref) {
     el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
   RV.el = { root, daf, work };
   setView(root);
-  ravDraw();
+  if (RV.piece == null) ravBegin();
+  ravDraw(); ravShowLine();
 
   const opt = { plain: true, pick: seg => ravPick(seg) };
   const show = async page => { daf.replaceChildren(page.el); await page.draw(); RV.page = page; ravMark(true); };
@@ -171,14 +172,26 @@ async function ravView(ref) {
 
 const ravStep = () => RV.piece == null ? null : RV.pieces[RV.piece].steps[RV.step];
 const ravDone = seg => { const all = RV.pieces.flatMap(p => p.steps).filter(s => s.seg === seg); return all.length > 0 && all.every(s => RV.got[s.key]); };
+// every step of the amud in order, as [piece, step]
+const ravAll = () => RV.pieces.flatMap((p, i) => p.steps.map((_, k) => [i, k]));
+function ravBegin() {        // the first line not explained yet
+  const at = ravAll().find(([i, k]) => !RV.got[RV.pieces[i].steps[k].key]) || [0, 0];
+  if (RV.pieces.length) [RV.piece, RV.step] = at;
+}
+function ravMove(by) {
+  const all = ravAll(), to = all[all.findIndex(([i, k]) => i === RV.piece && k === RV.step) + by];
+  if (to) ravGo(...to);
+}
 function ravPick(seg) {
   const i = RV.pieces.findIndex(p => p.segs.includes(seg.i));
-  if (i >= 0) ravGo(i, RV.pieces[i].steps.findIndex(s => s.seg === seg.i));
+  if (i < 0) return;
+  const mine = RV.pieces[i].steps.map((s, k) => [s, k]).filter(([s]) => s.seg === seg.i);       // a long line: the first part still to do
+  ravGo(i, (mine.find(([s]) => !RV.got[s.key]) || mine[0])[1]);
 }
 function ravGo(piece, step) {
   ravLeave();
   Object.assign(RV, { piece, step, draft: "", open: "", error: "" });
-  ravDraw(); ravMark(true); ravPull();
+  ravDraw(); ravShowLine(); ravMark(true); ravPull();
 }
 
 // Color the daf: the line being explained is marked, and an explained line takes the color of what
@@ -205,6 +218,11 @@ function ravMark(scroll) {
 function ravRect(list) {
   const rs = list.map(x => x.getBoundingClientRect()), left = Math.min(...rs.map(r => r.left)), top = Math.min(...rs.map(r => r.top));
   return { left, top, width: Math.max(...rs.map(r => r.right)) - left, height: Math.max(...rs.map(r => r.bottom)) - top };
+}
+// The open line comes to the top of the list.
+function ravShowLine() {
+  const body = RV.el.work.querySelector(".rv-body"), row = body && body.querySelector(".rv-open-line");
+  if (row && body.scrollHeight > body.clientHeight + 2) body.scrollTop += row.getBoundingClientRect().top - body.getBoundingClientRect().top - 10;
 }
 // On a phone the daf stays at the top and the Rav is brought up under it.
 function ravSee() { if (matchMedia("(max-width: 860px)").matches) RV.el.work.scrollIntoView({ block: "start" }); }
@@ -233,55 +251,68 @@ function ravDraw() {
   const talk = step ? RV.talk[step.key] || [] : [], last = talk.at(-1), rav = last && last.who === "rav" ? last : null, kid = talk.findLast(m => m.who === "kid");
   const locked = !!RV.info && !RV.closed && !cfg.code;
   const words = RV.closed ? x.closed : !RV.info ? x.off : locked ? x.codeT + "." : RV.busy ? x.think : RV.mic ? (RV.mic.on ? x.hearing : x.asking) : rav ? rav.t
-    : !step ? x.start : step.final ? x.final : step.of > 1 ? x.part : RV.step ? x.next1 : x.first;
+    : !step || step.final ? x.final : step.of > 1 ? x.part : RV.step ? x.next1 : x.first;
   const face = RV.busy ? "think" : RV.mic ? "listen" : rav && rav.v === "got_it" ? "happy" : "";
   const fig = art(RAV_ART); fig.setAttribute("class", "rv-rav " + face); RV.fig = fig;
   const canSpeak = ravCanSpeak();
   const stage = el("div", { class: "rv-stage" }, art(SHELF_ART), fig,
     el("div", { class: "rv-bub" + (!RV.busy && rav && rav.v === "got_it" ? " good" : "") }, el("b", {}, name + (!RV.busy && rav && x.v[rav.v] ? " · " + x.v[rav.v] : "")),
       el("p", { "aria-live": "polite" }, words), rav && !RV.busy && !RV.mic && canSpeak ? btn(x.again, () => ravSpeak(rav.t), "rv-link") : null));
-  const body = el("div", { class: "rv-body" });
-  RV.el.work.replaceChildren(stage, body);
-
+  const old = RV.el.work.querySelector(".rv-body"), was = old ? old.scrollTop : 0;
+  const list = el("ol", { class: "rv-lines" }), body = el("div", { class: "rv-body" });
+  const bar = el("div", { class: "rv-where" });
+  RV.el.work.replaceChildren(stage, bar, body);
   if (locked) return body.append(ravCodeForm());
-  if (!step) {
-    const counts = RV.pieces.map(p => { const n = p.steps.filter(s => !s.final); return [n.filter(s => RV.got[s.key]).length, n.length]; });
-    return body.append(el("ol", { class: "rv-pieces" }, RV.pieces.map((p, i) => el("li", {}, btn([
-      el("span", { class: "rv-gem", lang: "he", dir: "rtl" }, RV.amud.segs[p.segs[0]].txt.split(/\s+/).slice(0, 8).join(" ") + "…"),
-      el("small", {}, x.piece(i + 1, p.segs.length), counts[i][0] ? " · " + (counts[i][0] === counts[i][1] ? x.pieceDone : x.count(...counts[i])) : "")],
-      () => { const first = p.steps.findIndex(s => !RV.got[s.key]); ravGo(i, Math.max(first, 0)); }, counts[i][0] === counts[i][1] ? "done" : "")))), el("p", { class: "rv-note" }, x.ai));
-  }
 
-  const lines = piece.steps.filter(s => !s.final), seg = step.final ? null : RV.amud.segs[step.seg], ok = !!RV.info && !RV.closed;
-  body.append(el("div", { class: "rv-where" }, el("span", {}, step.final ? x.whole : x.where(piece.segs.indexOf(step.seg) + 1, piece.segs.length) + (step.of > 1 ? x.partOf(step.k + 1, step.of) : "")),
-    btn(x.pieces, () => { ravLeave(); RV.piece = null; ravDraw(); ravMark(); }, "rv-link")));
-  // how far along the piece is: one dot a step
-  body.append(el("div", { class: "rv-dots", role: "img", "aria-label": x.count(lines.filter(s => RV.got[s.key]).length, lines.length) }, piece.steps.map((s, i) => el("i", { class: (RV.got[s.key] ? "on" : "") + (i === RV.step ? " now" : "") }))));
-  if (seg) {
-    body.append(el("p", { class: "rv-line rv-gem", lang: "he", dir: "rtl" }, S.nikud ? step.txt : step.txt.replace(NIKUD, "")));
-    const flip = k => () => { RV.open = RV.open === k ? "" : k; ravDraw(); };
-    body.append(el("div", { class: "rv-row" }, btn(x.com[RV.who], flip("com"), "", { "aria-expanded": String(RV.open === "com") }), btn(RV.open === "exp" ? x.hideExp : x.exp, flip("exp"), "", { "aria-expanded": String(RV.open === "exp") })));
-    if (RV.open === "com") { const c = RV.com[step.seg] || []; body.append(el("div", { class: "rv-help" }, c.length ? c.map(h => el("p", { class: "rv-gem", lang: "he", dir: "rtl" }, plain(h))) : el("p", {}, x.noCom(x.com[RV.who])))); }
-    if (RV.open === "exp") { const html = S.lang === "he" ? seg.st || seg.en : seg.en || seg.st, he = html === seg.st; body.append(el("div", { class: "rv-help", lang: he ? "he" : "en", dir: he ? "rtl" : "ltr" }, clean(html))); }
-  }
-  if (kid) body.append(el("p", { class: "rv-said" }, x.said + kid.t));
-  if (!RV.busy && RV.got[step.key]) {
-    const nx = piece.steps[RV.step + 1];
-    if (nx) body.append(el("div", { class: "rv-row" }, btn(nx.final ? x.toFinal : nx.k ? x.nextPart : x.next, () => ravGo(RV.piece, RV.step + 1), "rv-main")));
-    else if (RV.pieces[RV.piece + 1]) body.append(el("div", { class: "rv-row" }, btn(x.nextPiece, () => ravGo(RV.piece + 1, 0), "rv-main")));
-  }
-  const box = el("textarea", { id: "rv-box", dir: "auto", placeholder: step.final ? x.phf : x.ph, "aria-label": x.send });
-  box.value = RV.draft;
-  const send = btn(x.send, () => ravAsk(RV.draft), "rv-main", { disabled: RV.busy || !ok || !!RV.mic || !RV.draft.trim() });
-  box.addEventListener("input", () => { RV.draft = box.value; send.disabled = RV.busy || !ok || !!RV.mic || !RV.draft.trim(); });
-  box.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!RV.mic) ravAsk(RV.draft); } });
-  const Mic = ravRecorder() || window.SpeechRecognition || window.webkitSpeechRecognition;
-  body.append(box, el("div", { class: "rv-row" },
-    Mic && ok ? btn([art(MIC_ART), RV.mic ? x.micDone : x.mic], () => ravMic(Mic), "rv-main rv-mic" + (RV.mic ? " on" : ""), { disabled: RV.busy }) : null, send,
-    btn(x.stuck, () => ravAsk(x.stuckSay, true), "", { disabled: RV.busy || !ok || !!RV.mic }),
-    canSpeak && ok ? btn(cfg.voice ? x.voff : x.von, () => { ravSave({ voice: !cfg.voice }); if (cfg.voice) ravHush(); ravDraw(); }, "rv-link") : null));
-  if (RV.error) body.append(el("p", { class: "rv-err", role: "alert" }, RV.error));
+  const real = RV.amud.segs.filter(q => !q.hadran), n = real.filter(q => ravDone(q.i)).length;
+  bar.append(el("span", {}, x.count(n, real.length)), el("span", { class: "rv-steps" },
+    btn(x.prev, () => ravMove(-1), "", { disabled: !step || (RV.piece === 0 && RV.step === 0) }), btn(x.skip, () => ravMove(1), "", { disabled: !step || (RV.piece === RV.pieces.length - 1 && RV.step === piece.steps.length - 1) })));
+  body.append(list);
+
+  // every line of the amud; the one being explained is open, the others open on a tap
+  RV.pieces.forEach((p, i) => {
+    for (const q of p.segs) {
+      const seg = RV.amud.segs[q], here = step && step.seg === q, done = ravDone(q);
+      const roles = done ? [...new Set(partsOf(seg).map(([, k]) => k))].filter(k => KINDS[k] && k !== "plain") : [];
+      const tag = roles.length ? el("small", {}, roles.map((k, m) => [m ? " + " : "", el("b", { class: "k-" + k }, KINDS[k][S.lang])])) : null;
+      list.append(here ? el("li", { class: "rv-open-line", "aria-current": "step" }, ravWork(seg)) : el("li", {}, btn([
+        el("span", { class: "rv-gem", lang: "he", dir: "rtl" }, S.nikud ? seg.txt : seg.txt.replace(NIKUD, "")), tag], () => ravPick(seg), done ? "done k-" + (roles[0] || "plain") : "")));
+    }
+    const k = p.steps.length - 1, here = step === p.steps[k];
+    list.append(here ? el("li", { class: "rv-open-line", "aria-current": "step" }, ravWork(null)) : el("li", {}, btn(x.toFinal + (RV.got[p.steps[k].key] ? " ✓" : ""), () => ravGo(i, k), "rv-whole")));
+  });
   body.append(el("p", { class: "rv-note" }, x.ai));
+  body.scrollTop = was;
+
+  // the open line: its text, the help, what was said, and the ways to answer
+  function ravWork(seg) {
+    const box = [], ok = !!RV.info && !RV.closed, add = (...k) => box.push(...k);
+    if (seg) {
+      if (step.of > 1) add(el("div", { class: "rv-part" }, x.partOf(step.k + 1, step.of)));
+      add(el("p", { class: "rv-line rv-gem", lang: "he", dir: "rtl" }, S.nikud ? step.txt : step.txt.replace(NIKUD, "")));
+      const flip = k => () => { RV.open = RV.open === k ? "" : k; ravDraw(); };
+      add(el("div", { class: "rv-row" }, btn(x.com[RV.who], flip("com"), "", { "aria-expanded": String(RV.open === "com") }), btn(RV.open === "exp" ? x.hideExp : x.exp, flip("exp"), "", { "aria-expanded": String(RV.open === "exp") })));
+      if (RV.open === "com") { const c = RV.com[step.seg] || []; add(el("div", { class: "rv-help" }, c.length ? c.map(h => el("p", { class: "rv-gem", lang: "he", dir: "rtl" }, plain(h))) : el("p", {}, x.noCom(x.com[RV.who])))); }
+      if (RV.open === "exp") { const html = S.lang === "he" ? seg.st || seg.en : seg.en || seg.st, he = html === seg.st; add(el("div", { class: "rv-help", lang: he ? "he" : "en", dir: he ? "rtl" : "ltr" }, clean(html))); }
+    } else add(el("b", {}, x.whole));
+    if (kid) add(el("p", { class: "rv-said" }, x.said + kid.t));
+    if (!RV.busy && RV.got[step.key]) {
+      const all = ravAll(), to = all[all.findIndex(([i, k]) => i === RV.piece && k === RV.step) + 1], nx = to && RV.pieces[to[0]].steps[to[1]];
+      if (nx) add(el("div", { class: "rv-row" }, btn(nx.final ? x.toFinal : nx.k ? x.nextPart : x.next, () => ravMove(1), "rv-main")));
+    }
+    const field = el("textarea", { id: "rv-box", dir: "auto", placeholder: step.final ? x.phf : x.ph, "aria-label": x.send });
+    field.value = RV.draft;
+    const send = btn(x.send, () => ravAsk(RV.draft), "rv-main", { disabled: RV.busy || !ok || !!RV.mic || !RV.draft.trim() });
+    field.addEventListener("input", () => { RV.draft = field.value; send.disabled = RV.busy || !ok || !!RV.mic || !RV.draft.trim(); });
+    field.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!RV.mic) ravAsk(RV.draft); } });
+    const Mic = ravRecorder() || window.SpeechRecognition || window.webkitSpeechRecognition;
+    add(field, el("div", { class: "rv-row" },
+      Mic && ok ? btn([art(MIC_ART), RV.mic ? x.micDone : x.mic], () => ravMic(Mic), "rv-main rv-mic" + (RV.mic ? " on" : ""), { disabled: RV.busy }) : null, send,
+      btn(x.stuck, () => ravAsk(x.stuckSay, true), "", { disabled: RV.busy || !ok || !!RV.mic }),
+      canSpeak && ok ? btn(cfg.voice ? x.voff : x.von, () => { ravSave({ voice: !cfg.voice }); if (cfg.voice) ravHush(); ravDraw(); }, "rv-link") : null));
+    if (RV.error) add(el("p", { class: "rv-err", role: "alert" }, RV.error));
+    return box;
+  }
 }
 
 function ravCodeForm() {
