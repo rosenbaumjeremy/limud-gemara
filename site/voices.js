@@ -32,7 +32,7 @@
     } catch (err) { if (mine === turn) note("That didn't play (" + (err.message || err) + ")."); }
   }
   function avri() {
-    const mine = turn, all = window.speechSynthesis ? speechSynthesis.getVoices() : [], v = all.find(v => /avri/i.test(v.name));
+    const mine = turn, all = window.speechSynthesis ? speechSynthesis.getVoices() : [], v = all.find(v => /avri|אברי/i.test(v.name + " " + v.voiceURI));
     if (!v) return note(/Edg\//.test(navigator.userAgent) ? `This Edge doesn't offer Avri (${all.length} voices, Hebrew: ${all.filter(v => /^(he|iw)/i.test(v.lang)).map(v => v.name).join(", ") || "none"}).` : "C plays only in Microsoft Edge on a computer. This is a different browser.");
     const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; note("Loading…");
     u.onstart = () => { if (mine === turn) note("Playing…"); }; u.onend = () => { if (mine === turn) note("Finished."); };
