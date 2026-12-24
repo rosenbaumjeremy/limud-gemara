@@ -131,3 +131,6 @@ body.rav-on .poweredby { margin-top: 0; }
 .rv.nodaf .rv-grid, .focus .rv.nodaf .rv-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
 .rv.nodaf .rv-hello, .focus .rv.nodaf .rv-hello { width: 100%; }
 @media (min-width: 861px) { .rv.nodaf .rv-side { width: min(100%, 820px); margin-inline: auto; } .rv.nodaf .rv-line { font-size: 30px; } .rv.nodaf .rv-answer p { font-size: 19px; } }
+/* nothing behind it moves: a swipe past the end neither drags the page nor reloads it */
+html.focus:has(.rv) { overflow: hidden; overscroll-behavior: none; } .focus body.rav-on { position: fixed; inset: 0; overflow: hidden; overscroll-behavior: none; }
+.focus .rv { padding-top: env(safe-area-inset-top); } .rv-parts, .rv-body, .rv-scroll { -webkit-overflow-scrolling: touch; }

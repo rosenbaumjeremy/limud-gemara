@@ -233,7 +233,10 @@ function ravRect(list) {
 // The site's full screen (setFull in app.js) with the structure in place of the daf: every piece of
 // the amud, and in it each part by what it does, with an answer or a proof set under its question.
 // A tap on a part opens its line with the Rav; the button of a piece has him teach it.
-function ravFull() { if (!isFull() && ravSettings().nodaf) { ravSave({ nodaf: false }); RV.el.root.classList.remove("nodaf"); } setFull(!isFull()); ravDraw(); ravShowLine(); }
+// An iPad leaves the browser's full screen at any swipe down, and a page can't prevent it. There the
+// Rav fills the page only, so that a swipe scrolls.
+const ravPad = () => /iPad/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
+function ravFull() { if (!isFull() && ravSettings().nodaf) { ravSave({ nodaf: false }); RV.el.root.classList.remove("nodaf"); } setFull(!isFull(), ravPad()); ravDraw(); ravShowLine(); }
 for (const ev of ["fullscreenchange", "webkitfullscreenchange"])       // left with Esc
   document.addEventListener(ev, () => setTimeout(() => { if (RV && RV.el && RV.el.root.isConnected) ravDraw(); }));
 function ravMap() {

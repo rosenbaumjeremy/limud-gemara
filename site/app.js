@@ -1430,11 +1430,12 @@ async function scanSheet(ref) {
 // The same button, then pinned to the top left corner, brings everything back.
 const isFull = () => document.documentElement.classList.contains("focus");
 const fsElement = () => document.fullscreenElement || document.webkitFullscreenElement;
-function setFull(on) {
+// `page` leaves the browser's own full screen alone and only fills the page (rav.js on an iPad).
+function setFull(on, page) {
   document.documentElement.classList.toggle("focus", on);
   const root = document.documentElement;
   try {
-    if (on && !fsElement()) {
+    if (on && !page && !fsElement()) {
       const go = root.requestFullscreen || root.webkitRequestFullscreen;
       if (go) { const p = go.call(root); if (p && p.catch) p.catch(() => {}); }
     } else if (!on && fsElement()) {
