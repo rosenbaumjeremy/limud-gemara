@@ -69,7 +69,9 @@ A study companion for the daily daf. It is a static site
 - **Say it to the Rav** (`#rav/<amud>`, draft). For children reviewing: the daf (the same page view) is on one
   side and the Rav on the other. A line is pulled out of the daf, the child explains it aloud or by typing, and the
   Rav (Claude) says what was right and asks about what is missing. An amud is cut into pieces and a long line into
-  parts automatically (`ravPieces`, `ravParts`). The daf beside him keeps the reader's own colors and nikud. The button shows only where the server below is set up, so the live site is unchanged without it.
+  parts automatically (`ravPieces`, `ravParts`). The daf beside him keeps the reader's own colors and nikud.
+  Asked to teach lines (a button, or "תלמד אותי שורות 1 עד 5"), he reads and explains them one after another (`ravTeach`,
+  `TEACH` in `worker/rules.js`), and then it is the child's turn. The button shows only where the server below is set up, so the live site is unchanged without it.
 
 ## The Rav's server (draft)
 

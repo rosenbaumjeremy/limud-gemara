@@ -12,7 +12,7 @@ const RT = {
    
     first: "Read this line out loud. Then tell me, in your own words, what it says.", next1: "Here's the next line. What does it say, in your own words?", part: "This line is long, so let's take it in parts. What does this part say?",
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
-    hi: "Shalom!", say1: "Read it, then say what it means.", set: "Settings", typeIt: "Type", expS: "Explanation", hintS: "Hint", again2: "Say it again", aiS: "AI, not a real rabbi. It can make mistakes.", v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
+    hi: "Shalom!", say1: "Read it, then say what it means.", teach: "Rav, teach me", teachQ: "Which lines should I teach?", teachA: "From line", teachB: "to line", teachGo: "Start", stop: "Pause", goOn: "Keep teaching", ask: "Ask a question", over: "Stop the lesson", turn: "Now it's your turn. Tell me, line by line, what we learned.", lineN: n => `Line ${n}`, set: "Settings", typeIt: "Type", expS: "Explanation", hintS: "Hint", again2: "Say it again", aiS: "AI, not a real rabbi. It can make mistakes.", v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
     exp: "Show the explanation", hideExp: "Hide the explanation", noCom: w => `There is no ${w} on this line.`, com: { Rashi: "Rashi", Rashbam: "Rashbam" },
     ph: "Or type here: this line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Hello! I'm Rav Pashut. Come, let's learn together, and see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening, in Hebrew and English. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Send", stuck: "Give me a hint", stuckSay: "I'm stuck. Can you help me start?",
     prev: "Previous", skip: "Next", next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", said: "You said: ", ears: "What the microphone caught", times: (h, t, v) => `Seconds: hearing ${h}, first sentence ${t}, voice ${v}`, again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
@@ -30,7 +30,7 @@ const RT = {
    
     first: "קראו את השורה בקול, ואז ספרו לי במילים שלכם מה כתוב בה.", next1: "הנה השורה הבאה. מה כתוב בה, במילים שלכם?", part: "השורה הזאת ארוכה, אז נלמד אותה בחלקים. מה כתוב בחלק הזה?",
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
-    hi: "שלום!", say1: "קראו, ואז אמרו מה זה אומר.", set: "הגדרות", typeIt: "להקליד", expS: "ביאור", hintS: "רמז", again2: "להגיד שוב", aiS: "בינה מלאכותית, לא רב אמיתי. יכולה לטעות.", v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
+    hi: "שלום!", say1: "קראו, ואז אמרו מה זה אומר.", teach: "הרב, תלמד אותי", teachQ: "אילו שורות ללמד?", teachA: "משורה", teachB: "עד שורה", teachGo: "להתחיל", stop: "לעצור רגע", goOn: "להמשיך ללמד", ask: "לשאול שאלה", over: "לסיים את השיעור", turn: "עכשיו תורכם. ספרו לי, שורה אחרי שורה, מה למדנו.", lineN: n => `שורה ${n}`, set: "הגדרות", typeIt: "להקליד", expS: "ביאור", hintS: "רמז", again2: "להגיד שוב", aiS: "בינה מלאכותית, לא רב אמיתי. יכולה לטעות.", v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
     exp: "להראות את הביאור", hideExp: "להסתיר את הביאור", noCom: w => `אין ${w} על השורה הזאת.`, com: { Rashi: "רש״י", Rashbam: "רשב״ם" },
     ph: "או להקליד כאן: בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שָׁלוֹם! אֲנִי הָרַב פָּשׁוּט. בּוֹאוּ נִרְאֶה מָה כָּתוּב בַּגְּמָרָא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב, בעברית ובאנגלית. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לשלוח", stuck: "אפשר רמז?", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
     prev: "הקודמת", skip: "הבאה", next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", said: "אמרתם: ", ears: "מה שהמיקרופון קלט", times: (h, t, v) => `שניות: שמיעה ${h}, משפט ראשון ${t}, קול ${v}`, again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
@@ -119,7 +119,7 @@ const ravSave = change => store.set("rav", { ...ravSettings(), ...change });
 
 function ravLeave() {
   if (!RV) return;
-  RV.askId++; RV.busy = false; ravStopMic();
+  RV.askId++; RV.busy = false; RV.teach = null; ravStopMic();
   ravHush();
 }
 function ravStopMic() { if (RV && RV.mic) { const m = RV.mic; RV.mic = null; m.onstart = m.onresult = m.onend = m.onerror = null; try { m.abort(); } catch (err) { /* already stopped */ } } }
@@ -197,7 +197,7 @@ function ravPick(seg) {
 }
 function ravGo(piece, step) {
   ravLeave();
-  Object.assign(RV, { piece, step, draft: "", open: "", error: "" });
+  Object.assign(RV, { piece, step, draft: "", open: "", error: "", turn: false });
   ravDraw(); ravShowLine(); ravMark(true); ravPull();
 }
 
@@ -254,7 +254,9 @@ function ravPull() {
 function ravDraw() {
   const x = rt(), cfg = ravSettings(), step = ravStep(), piece = RV.piece == null ? null : RV.pieces[RV.piece];
   const btn = (label, on, cls = "", props = {}) => el("button", { type: "button", class: cls, onclick: on, ...props }, label);
-  const talk = step ? RV.talk[step.key] || [] : [], last = talk.at(-1), rav = last && last.who === "rav" ? last : null, kid = talk.findLast(m => m.who === "kid");
+  const talk = step ? RV.talk[step.key] || [] : [], last = talk.at(-1), lesson = RV.teach,
+    // what he taught is shown only during the lesson: afterwards the child says it alone
+    rav = last && last.who === "rav" && (last.v !== "taught" || lesson) ? last : null, kid = last && last.v === "taught" ? null : talk.findLast(m => m.who === "kid");
   const ok = !!RV.info && !RV.closed, locked = ok && !cfg.code, canSpeak = ravCanSpeak();
   const old = RV.el.work.querySelector(".rv-body"), was = old ? old.scrollTop : 0;
   const real = RV.amud.segs.filter(q => !q.hadran), n = real.filter(q => ravDone(q.i)).length;
@@ -270,6 +272,7 @@ function ravDraw() {
   RV.el.work.replaceChildren(bar, ...(RV.set ? [settings()] : []), body, el("p", { class: "rv-ai" }, x.aiS));
   if (!ok) body.append(el("p", { class: "rv-err" }, RV.closed ? x.closed : x.off));
   if (locked) return body.append(el("h2", {}, x.codeT), ravCodeForm());
+  if (ok) body.append(ravTeachForm(real));
   body.append(list);
 
   // every line of the amud; the one being explained is open, the others open on a tap
@@ -277,8 +280,8 @@ function ravDraw() {
     for (const q of p.segs) {
       const seg = RV.amud.segs[q], here = step && step.seg === q, done = ravDone(q);
       const role = done ? (partsOf(seg).map(([, k]) => k).find(k => KINDS[k] && k !== "plain") || "plain") : "";
-      list.append(here ? el("li", { class: "rv-open-line", "aria-current": "step" }, open(seg)) : el("li", {}, btn(
-        el("span", { class: "rv-gem", lang: "he", dir: "rtl" }, S.nikud ? seg.txt : seg.txt.replace(NIKUD, "")), () => ravPick(seg), done ? "done k-" + role : "")));
+      list.append(here ? el("li", { class: "rv-open-line", "aria-current": "step" }, open(seg)) : el("li", {}, btn([el("small", { class: "rv-n" }, String(real.indexOf(seg) + 1)),
+        el("span", { class: "rv-gem", lang: "he", dir: "rtl" }, S.nikud ? seg.txt : seg.txt.replace(NIKUD, ""))], () => ravPick(seg), done ? "done k-" + role : "")));
     }
     const k = p.steps.length - 1;
     list.append(step === p.steps[k] ? el("li", { class: "rv-open-line", "aria-current": "step" }, open(null)) : el("li", {}, btn(x.toFinal + (RV.got[p.steps[k].key] ? " ✓" : ""), () => ravGo(i, k), "rv-whole")));
@@ -289,11 +292,16 @@ function ravDraw() {
   function open(seg) {
     const box = [], add = (...k) => box.push(...k), flip = k => () => { RV.open = RV.open === k ? "" : k; ravDraw(); };
     if (seg) {
-      if (step.of > 1) add(el("small", {}, x.partOf(step.k + 1, step.of)));
+      add(el("small", {}, x.lineN(real.indexOf(seg) + 1) + (step.of > 1 ? " · " + x.partOf(step.k + 1, step.of) : "")));
       add(el("p", { class: "rv-line rv-gem", lang: "he", dir: "rtl" }, S.nikud ? step.txt : step.txt.replace(NIKUD, "")));
     }
+    if (lesson && lesson.on) {        // he is teaching: his words, and a way to stop
+      add(el("div", { class: "rv-answer" }, el("p", { "aria-live": ravSettings().voice ? "off" : "polite", dir: RAV_LANG === "he" ? "rtl" : "ltr" }, lesson.text || "…")));
+      add(btn(x.stop, ravPause, "rv-main"));
+      return box;
+    }
     if (kid && !RV.mic) add(el("p", { class: "rv-said" }, x.said + kid.t));
-    const words = RV.busy ? x.think : RV.mic ? (RV.mic.on ? x.hearing : x.asking) : rav ? rav.t : step.final ? x.final : x.say1;
+    const words = RV.busy ? x.think : RV.mic ? (RV.mic.on ? x.hearing : x.asking) : rav ? rav.t : step.final ? x.final : RV.turn ? x.turn : x.say1;
     add(el("div", { class: "rv-answer" + (RV.busy || RV.mic || !rav ? " quiet" : rav.v === "got_it" ? " good" : "") },
       !RV.busy && !RV.mic && rav && x.v[rav.v] ? el("b", {}, x.v[rav.v]) : null, el("p", { "aria-live": "polite", dir: RAV_LANG === "he" ? "rtl" : "ltr" }, words),
       rav && !RV.busy && !RV.mic && canSpeak ? btn(art(SOUND_ART), () => ravSpeak(rav.aloud ?? rav.t), "rv-hear", { "aria-label": x.again }) : null));
@@ -301,6 +309,13 @@ function ravDraw() {
 
     const Mic = ravRecorder() || window.SpeechRecognition || window.webkitSpeechRecognition, got = !RV.busy && !RV.mic && RV.got[step.key];
     const all = ravAll(), to = all[all.findIndex(([i, k]) => i === RV.piece && k === RV.step) + 1], nx = to && RV.pieces[to[0]].steps[to[1]];
+    if (lesson) {
+      const free = !RV.busy && !RV.mic, more = !lesson.wait || lesson.at < lesson.steps.length - 1;
+      if (free && more) add(btn(lesson.wait ? x.next : x.goOn, () => { if (lesson.wait) lesson.at++; ravTeachRun(); }, "rv-main"));
+      if (Mic && ok) add(btn([art(MIC_ART), RV.mic ? x.micDone : x.ask], () => ravMic(Mic), "rv-mic" + (RV.mic ? " on rv-main" : ""), { disabled: RV.busy }));
+      if (free) add(btn(x.over, () => ravTeachEnd(), "rv-link"));
+      return box;
+    }
     if (got && nx) add(btn(nx.final ? x.toFinal : nx.k ? x.nextPart : x.next, () => ravMove(1), "rv-main"));
     if (Mic && ok) add(btn([art(MIC_ART), RV.mic ? x.micDone : got ? x.again2 : x.mic], () => ravMic(Mic), (got && nx ? "" : "rv-main ") + "rv-mic" + (RV.mic ? " on" : ""), { disabled: RV.busy }));
     if (RV.typing || !Mic || RV.draft) {
@@ -375,6 +390,8 @@ async function ravStream(data, code, on) {
 async function ravAsk(words, stuck, heard) {
   words = words.trim().slice(0, 2000);
   if (!words || RV.busy || !RV.info || RV.closed) return;
+  const lines = !stuck && ravRange(words, RV.amud.segs.filter(q => !q.hadran).length);
+  if (lines) { RV.draft = ""; return ravTeach(...lines); }
   const me = RV, id = ++me.askId, step = ravStep(), piece = me.pieces[me.piece], cfg = ravSettings(), talk = me.talk[step.key] ||= [];
   const mine = () => id === me.askId && RV === me, voice = ravVoice(); let parts = "";
   if (!heard) me.times = {};
@@ -382,7 +399,7 @@ async function ravAsk(words, stuck, heard) {
   const began = performance.now();
   const a = await ravStream({
     ref: me.ref, from: piece.segs[0] + 1, to: piece.segs.at(-1) + 1, line: step.final ? undefined : step.seg + 1, final: !!step.final, part: step.of > 1 ? step.txt : "",
-    words, heard: heard || undefined, lang: RAV_LANG, level: cfg.level, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
+    words, heard: heard || undefined, lang: RAV_LANG, level: cfg.level, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk" && m.v !== "taught").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
   }, cfg.code, e => {
     if (!mine() || !e.part) return;
     if (!parts) me.times.think = performance.now() - began;
@@ -406,6 +423,98 @@ async function ravAsk(words, stuck, heard) {
     store.set("rav-done", Object.fromEntries(Object.entries(all).slice(-30)));
   }
   ravDraw(); ravMark(); ravSee();
+}
+
+// ---------- teaching ----------
+// "Rav, teach me lines 1 to 5": he reads each line and explains it, and goes on to the next by
+// himself, till he is stopped or the lines are done. Then it is the child's turn, from the first.
+// RV.teach: { steps: [[piece, step]...], at, on (teaching now), wait (no voice: the child says when to go on), text, jobs }
+
+function ravTeachForm(real) {
+  const x = rt(), n = real.length, pick = RV.pick ||= [1, Math.min(5, n)];
+  if (RV.teach) return "";
+  const btn = (label, on, cls, props = {}) => el("button", { type: "button", class: cls, onclick: on, ...props }, label);
+  const box = el("div", { class: "rv-teach" }, btn(x.teach, () => { RV.picking = !RV.picking; ravDraw(); }, "rv-teachme", { "aria-expanded": String(!!RV.picking), disabled: RV.busy || !!RV.mic }));
+  if (!RV.picking) return box;
+  const choose = (label, k) => el("label", {}, label, el("select", { onchange: e => { pick[k] = +e.target.value; if (pick[0] > pick[1]) pick[1 - k] = pick[k]; ravDraw(); } },
+    real.map((_, i) => el("option", { value: i + 1, selected: i + 1 === pick[k] }, String(i + 1)))));
+  box.append(el("p", {}, x.teachQ), el("div", { class: "rv-row" }, choose(x.teachA, 0), choose(x.teachB, 1), btn(x.teachGo, () => ravTeach(...pick), "rv-main")));
+  return box;
+}
+
+// The same, asked aloud or typed: "תלמד אותי שורות 1 עד 5", "teach me the first three lines".
+const RAV_NUM = [["אחת", "אחד", "ראשונה", "one", "first"], ["שתיים", "שתי", "שניים", "שני", "שנייה", "two", "second"], ["שלוש", "שלושה", "שלישית", "three", "third"], ["ארבע", "ארבעה", "רביעית", "four", "fourth"], ["חמש", "חמישה", "חמישית", "five", "fifth"],
+  ["שש", "שישה", "שישית", "six", "sixth"], ["שבע", "שבעה", "שביעית", "seven", "seventh"], ["שמונה", "שמינית", "eight", "eighth"], ["תשע", "תשעה", "תשיעית", "nine", "ninth"], ["עשר", "עשרה", "עשירית", "ten", "tenth"]];
+function ravRange(words, n) {
+  const s = words.toLowerCase().replace(NIKUD, "");
+  if (!/תלמד|ללמד|למד אות|תסביר|להסביר|teach|explain/.test(s) || !/שור[הות]|קטע|\bline|\bsection/.test(s)) return null;
+  const many = /(?:ה?ראשונות|ה?ראשונים|\bfirst\s+\S+\s+(?:lines|sections))/.test(s), said = many ? s.replace(/\bfirst\b/, "") : s;
+  const nums = (said.match(/\d+|[א-ת]+|[a-z]+/g) || []).map(w => /\d/.test(w) ? +w : RAV_NUM.findIndex(l => l.some(v => w === v || /^[א-ת]/.test(w) && /^[לומבה]/.test(w) && w.slice(1) === v)) + 1).filter(v => v > 0);
+  if (!nums.length) return null;
+  const to = Math.min(n, nums.length > 1 ? Math.max(...nums) : nums[0]);
+  const from = nums.length > 1 ? Math.min(...nums) : many || /עד|\b(?:to|until|till|through)\b/.test(s) ? 1 : nums[0];
+  return from <= n ? [Math.min(from, to), to] : null;
+}
+
+function ravTeach(from, to) {
+  const segs = RV.amud.segs.filter(q => !q.hadran).slice(from - 1, to).map(q => q.i);
+  const steps = ravAll().filter(([i, k]) => segs.includes(RV.pieces[i].steps[k].seg));
+  if (!steps.length) return;
+  ravLeave(); ravWake();
+  if (ravSettings().voice === null && ravCanSpeak()) ravSave({ voice: true });
+  Object.assign(RV, { picking: false, pick: [from, to], typing: false, teach: { steps, at: 0, jobs: {}, text: "", run: 0 } });
+  ravTeachRun();
+}
+// One line's lesson, asked for once: what came so far, and who is listening for the rest
+function ravLesson(t, at) {
+  if (t.jobs[at] || !t.steps[at]) return t.jobs[at];
+  const [i, k] = t.steps[at], piece = RV.pieces[i], step = piece.steps[k], cfg = ravSettings(), job = t.jobs[at] = { events: [], on: null };
+  job.over = ravStream({ teach: true, ref: RV.ref, from: piece.segs[0] + 1, to: piece.segs.at(-1) + 1, line: step.seg + 1, part: step.of > 1 ? step.txt : "", lang: RAV_LANG, level: cfg.level },
+    cfg.code, e => { job.events.push(e); if (job.on) job.on(e); });
+  return job;
+}
+async function ravTeachRun() {
+  const me = RV, t = me.teach, run = ++t.run, mine = () => RV === me && me.teach === t && t.run === run, rest = ms => new Promise(ok => setTimeout(ok, ms));
+  t.on = true; t.wait = false; ravWake();
+  while (t.at < t.steps.length) {
+    const [piece, step] = t.steps[t.at], key = me.pieces[piece].steps[step].key, voice = ravVoice(), aloud = () => ravSettings().voice && ravCanSpeak(), began = performance.now();
+    Object.assign(me, { piece, step, draft: "", open: "", error: "", turn: false }); t.text = "";
+    ravDraw(); ravShowLine(); ravMark(true); if (t.at === 0) ravSee();
+    const job = ravLesson(t, t.at);
+    job.on = e => {
+      if (!mine()) return;
+      if (e.read && aloud()) voice.say(e.read);
+      if (!e.part) return;
+      t.text += (t.text ? " " : "") + e.part;
+      const p = me.el.work.querySelector(".rv-open-line .rv-answer p"); if (p) p.textContent = t.text;
+      if (aloud()) voice.say(e.aloud);
+    };
+    job.events.forEach(job.on);
+    const a = await job.over; job.on = null;
+    if (a.error) delete t.jobs[t.at];
+    if (!mine()) return;
+    if (a.error) {
+      ravHush(); t.on = false; if (a.error === "code") { ravSave({ code: "" }); me.teach = null; }
+      me.error = rt().e[a.error] || rt().e.x; return ravDraw();
+    }
+    const talk = me.talk[key] ||= [], old = talk.at(-1);
+    if (!old || old.t !== a.say) talk.push({ who: "rav", t: a.say, aloud: a.aloud, v: "taught" });
+    ravLesson(t, t.at + 1);                    // the next is made ready while he speaks
+    if (aloud()) {
+      await voice.over();
+      if (mine()) await rest(Math.max(700, a.say.split(" ").length * 150 - (performance.now() - began)));      // never rushes by, even when no sound came
+      if (!mine()) return;
+    }
+    if (!aloud()) { t.on = false; t.wait = true; return ravDraw(); }
+    t.at++;
+  }
+  ravTeachEnd(true);
+}
+function ravPause() { const t = RV.teach; if (!t) return; t.run++; t.on = false; ravHush(); ravDraw(); }
+function ravTeachEnd(done) {
+  const [i, k] = RV.teach.steps[0];
+  ravGo(i, k); RV.turn = true; ravDraw();
+  if (done && ravSettings().voice) ravSpeak(rt().turn);
 }
 
 // ---------- ears and voice ----------
@@ -547,8 +656,8 @@ function ravVoice() {
   };
   return { say(text) {
     if (id !== ravSaying || !text) return;
-    one(RAV_LANG, text, true, true);       // one language on a page: on the English one the server leaves the Hebrew out of what is said
-  } };
+    if (text) one(RAV_LANG, text, true, true);       // one language on a page: on the English one the server leaves the Hebrew out of what is said
+  }, over: () => turn };
 }
 function ravSpeak(text) { const v = ravVoice(); (text.match(/[^.!?]+[.!?]*["״”')]*\s*/g) || [text]).forEach(s => v.say(s.trim())); }
 // the device's own voice: a man's if there is one

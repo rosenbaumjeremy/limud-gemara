@@ -14,7 +14,7 @@
 // Secrets (npx wrangler secret put NAME --env draft): ANTHROPIC_API_KEY, RAV_CODE (the family/class code).
 // Settings (wrangler.jsonc): RAV_MODEL, RAV_CLOSED.
 import MASECHTOT from "../site/data/masechtot.json";
-import { RULES, LEVELS } from "./rules.js";
+import { RULES, TEACH, LEVELS } from "./rules.js";
 import { hear, say, voices } from "./voice.js";
 import { account, token } from "./google.js";
 import { reader, hebrewLetters, englishOnly } from "./nikud.js";
@@ -88,10 +88,10 @@ export function check(q) {
   const int = (v, lo, hi) => { if (!Number.isInteger(v) || v < lo || v > hi) throw new Error("number"); return v; };
   const text = (v, max) => { if (typeof v !== "string") throw new Error("text"); return v.trim().slice(0, max); };
   const from = int(q.from, 1, 200), to = int(q.to, from, from + MAX_LINES - 1);
-  const words = text(q.words, 2000);
-  if (!words) throw new Error("words");
+  const teach = q.teach === true && q.final !== true, words = teach ? "" : text(q.words, 2000);
+  if (!words && !teach) throw new Error("words");
   return {
-    masechet, page: `${m[2]}${m[3]}`, ref: q.ref, from, to, words, final: q.final === true,
+    masechet, page: `${m[2]}${m[3]}`, ref: q.ref, from, to, words, teach, final: q.final === true,
     line: q.final === true ? null : int(q.line, from, to), part: q.part ? text(q.part, 1500) : "",
     lang: q.lang === "he" ? "he" : "en", level: int(q.level ?? 0, 0, LEVELS.length - 1),
     heard: q.heard && typeof q.heard === "object" ? { any: text(q.heard.any ?? "", 2000), en: text(q.heard.en ?? "", 2000), he: text(q.heard.he ?? "", 2000) } : null,
@@ -158,8 +158,14 @@ export function prompt(ask, lines, here) {
     : (before.length ? "EARLIER LINES, for context only\n" + before.map(l => `${l.n}. ${l.gemara}\n${l.en}`).join("\n") + "\n\n" : "")
       + "THE LINE THE CHILD IS EXPLAINING NOW\n" + full(here)
       + (ask.part ? `\n\nThe line is long, so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:\n${ask.part}` : "");
+  const language = ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write the way a warm Israeli teacher really talks: short, natural, correct sentences, no nikud and no English words. Quote the Gemara's words exactly as they are spelled in the line. The child may speak Hebrew, English or both, and each is just as good: judge only the meaning, never ask for Hebrew instead, and always answer in Hebrew, even when the child spoke only English" : `simple English, the way a warm rebbi talks to English-speaking boys and girls. A voice reads this aloud, and it reads ONLY the English; the child sees the Hebrew on the screen. So say everything in English, and put the Gemara's own words in round brackets right after the English that means the same: "These finds (אלו מציאות) belong to the one who found them (שלו)." With the brackets taken out, every sentence must still be complete and make sense, and a question must still be clear. Never put a Hebrew or Aramaic word outside brackets, and never write one in English letters: say "a sign (סימן)", not "a siman". Copy the words in brackets exactly as they are spelled in the line, and use brackets for nothing else. Only names, and the words Gemara, Mishnah, Rashi and Rav, are written in English letters`;
+  if (ask.teach) return `Level: ${LEVELS[ask.level]}
+Speak in ${language}.
+Daf: ${ask.ref}
+
+${text.replace("THE LINE THE CHILD IS EXPLAINING NOW", "THE LINE TO TEACH NOW").replace("so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:", "so teach ONLY THIS PART of it now:")}`;
   return `Level: ${LEVELS[ask.level]}
-Answer in ${ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write the way a warm Israeli teacher really talks: short, natural, correct sentences, no nikud and no English words. Quote the Gemara's words exactly as they are spelled in the line. The child may speak Hebrew, English or both, and each is just as good: judge only the meaning, never ask for Hebrew instead, and always answer in Hebrew, even when the child spoke only English" : `simple English, the way a warm rebbi talks to English-speaking boys and girls. A voice reads this aloud, and it reads ONLY the English; the child sees the Hebrew on the screen. So say everything in English, and put the Gemara's own words in round brackets right after the English that means the same: "These finds (אלו מציאות) belong to the one who found them (שלו)." With the brackets taken out, every sentence must still be complete and make sense, and a question must still be clear. Never put a Hebrew or Aramaic word outside brackets, and never write one in English letters: say "a sign (סימן)", not "a siman". Copy the words in brackets exactly as they are spelled in the line, and use brackets for nothing else. Only names, and the words Gemara, Mishnah, Rashi and Rav, are written in English letters`}.
+Answer in ${language}.
 Daf: ${ask.ref}
 
 ${text}
@@ -198,29 +204,30 @@ async function answer(env, ask, lines, here, amud) {
     method: "POST",
     headers: { "content-type": "application/json", "anthropic-version": "2026-10-21", "x-api-key": env.ANTHROPIC_API_KEY },
     body: JSON.stringify({
-      model: env.RAV_MODEL || "claude-haiku-5-5", max_tokens: 3000, stream: true, system: RULES,
+      model: env.RAV_MODEL || "claude-haiku-5-5", max_tokens: 3000, stream: true, system: ask.teach ? TEACH : RULES,
       messages: [{ role: "user", content: prompt(ask, lines, here) }],
       // no thinking first, a child is waiting; "check" is where he weighs the answer, in a few words
       ...(/haiku/.test(env.RAV_MODEL || "haiku") ? { thinking: { type: "disabled" } } : {}),
       output_config: { effort: "low", format: { type: "json_schema", schema: {
-        type: "object", additionalProperties: false, required: [...(ask.heard ? ["heard"] : []), "check", "verdict", "say"],
-        properties: { ...(ask.heard ? { heard: { type: "string" } } : {}), check: { type: "string" }, verdict: { type: "string", enum: VERDICTS }, say: { type: "string" } } } } },
+        type: "object", additionalProperties: false, required: ask.teach ? ["say"] : [...(ask.heard ? ["heard"] : []), "check", "verdict", "say"],
+        properties: ask.teach ? { say: { type: "string" } } : { ...(ask.heard ? { heard: { type: "string" } } : {}), check: { type: "string" }, verdict: { type: "string", enum: VERDICTS }, say: { type: "string" } } } } },
     }),
   }).catch(() => null);
   if (!res || !res.ok) { console.warn("claude", res && res.status); return fail(res && res.status === 429 ? "busy" : "rav", 502); }
   const { readable, writable } = new TransformStream(), out = writable.getWriter(), enc = new TextEncoder();
   const send = o => out.write(enc.encode(JSON.stringify(o) + "\n"));
   // not awaited: the answer goes out while it is being written
-  relay(res.body, ask, reader(here, lines, amud), send).catch(err => { console.warn("claude", String(err)); return send({ error: "rav" }); }).catch(() => {}).finally(() => out.close().catch(() => {}));
+  relay(res.body, ask, reader(here, lines, amud), send, ask.teach ? ask.part || here.gemara : "").catch(err => { console.warn("claude", String(err)); return send({ error: "rav" }); }).catch(() => {}).finally(() => out.close().catch(() => {}));
   return new Response(readable, { headers: { "content-type": "application/x-ndjson; charset=utf-8", "cache-control": "no-store, no-transform", "x-content-type-options": "nosniff" } });
 }
 
-async function relay(body, ask, nikud, send) {
+async function relay(body, ask, nikud, send, line) {
+  if (line && ask.lang === "he") await send({ read: nikud(line) });       // teaching: the line itself is read first
   let buf = "", wire = "", stop = "", said = 0, told = {};
   // in English the child sees the Gemara's words, with their nikud, and hears only the English
   const out = (text, name) => { const t = hebrewLetters(text); return ask.lang === "en" ? { [name]: nikud(t), aloud: englishOnly(t) } : { [name]: t, aloud: nikud(t) }; };
   const step = async end => {
-    for (const name of ask.heard ? ["heard", "verdict"] : ["verdict"]) {
+    for (const name of ask.teach ? [] : ask.heard ? ["heard", "verdict"] : ["verdict"]) {
       const [v, done] = field(buf, name);
       if (done && !told[name]) { told[name] = v; await send({ [name]: name === "heard" ? v.slice(0, 2000) : v }); }
     }
@@ -245,7 +252,7 @@ async function relay(body, ask, nikud, send) {
   }
   if (stop !== "end_turn") return send({ error: stop === "refusal" ? "refused" : "rav" });
   const a = JSON.parse(buf), say = hebrewLetters(String(a.say || "").trim().slice(0, 3000));
-  if (!VERDICTS.includes(a.verdict) || !say) return send({ error: "rav" });
+  if (!ask.teach && !VERDICTS.includes(a.verdict) || !say) return send({ error: "rav" });
   await step(true);
   await send({ done: true, verdict: a.verdict, heard: ask.heard ? String(a.heard || "").trim().slice(0, 2000) || undefined : undefined, ...out(say, "say") });
 }

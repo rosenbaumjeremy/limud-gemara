@@ -54,9 +54,14 @@ body.rav-on .poweredby { margin-top: 0; }
 .rv-said, .rv-note { margin: 0; color: var(--soft); } .rv-note { font-size: 14px; }
 .rv-err { margin: 0; color: var(--bad); font-weight: 500; }
 .rv-code { display: grid; gap: 10px; } .rv-code p { margin: 0; } .rv-code label { font-weight: 600; } .rv-code input { flex: 1; min-height: 52px; }
+/* "Rav, teach me": one quiet button, and the lines to choose under it */
+.rv-teach { display: grid; gap: 10px; } .rv-teach p { margin: 0; } .rv .rv-teachme { width: 100%; color: var(--blue); border-color: var(--sky); font-weight: 600; }
+.rv-teach label { display: flex; align-items: center; gap: 6px; } .rv-teach select { min-height: 44px; min-width: 64px; border: 2px solid var(--rule); border-radius: 12px; background: var(--card); padding: 6px 8px; } .rv-teach .rv-main { flex: 1; }
+.rv-n { color: var(--soft); font-size: 13px; min-width: 1.4em; flex: none; } .rv-lines .rv-n + .rv-gem { flex: 1; }
+@media (prefers-color-scheme: dark) { .rv .rv-teachme { color: var(--sky); } }
 /* all the lines of the amud, the one being explained open */
 .rv-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
-.rv .rv-lines > li:not(.rv-open-line) > button { width: 100%; display: block; text-align: start; font-weight: 400; padding: 6px 10px; border: 0; background: none; border-radius: 8px; }
+.rv .rv-lines > li:not(.rv-open-line) > button { width: 100%; display: flex; gap: 8px; align-items: baseline; text-align: start; font-weight: 400; padding: 6px 10px; border: 0; background: none; border-radius: 8px; }
 .rv-lines > li:not(.rv-open-line) > button .rv-gem { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; font-size: 18px; line-height: 1.5; }
 .rv-open-line small { color: var(--soft); font-size: 14px; }
 .rv .rv-lines > li:not(.rv-open-line) > button.done { background: var(--f, var(--tint)); border-color: transparent; }
