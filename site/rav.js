@@ -12,7 +12,7 @@ const RT = {
    
     first: "Read this line out loud. Then tell me, in your own words, what it says.", next1: "Here's the next line. What does it say, in your own words?", part: "This line is long, so let's take it in parts. What does this part say?",
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
-    hi: "Shalom!", say1: "Read it, then say what it means.", teach: "Rav, teach me", teachQ: "Which lines should I teach?", teachA: "From line", teachB: "to line", teachGo: "Start", stop: "Pause", goOn: "Keep teaching", ask: "Ask a question", over: "Stop the lesson", turn: "Now it's your turn. Tell me, line by line, what we learned.", lineN: n => `Line ${n}`, set: "Settings", typeIt: "Type", expS: "Explanation", hintS: "Hint", again2: "Say it again", aiS: "AI, not a real rabbi. It can make mistakes.", v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
+    hi: "Shalom!", say1: "Read it, then say what it means.", teach: "Rav, teach me", map: "Structure", full: "Full screen with the structure", small: "Leave full screen", daf: "The daf", part: (n, k, a, b) => `${n}. ${k} · ${a === b ? "line " + a : `lines ${a}–${b}`}`, mishnah: "Mishnah", gemara: "Gemara", teachPart: "Teach me this part", teachQ: "Which lines should I teach?", teachA: "From line", teachB: "to line", teachGo: "Start", stop: "Pause", goOn: "Keep teaching", ask: "Ask a question", over: "Stop the lesson", turn: "Now it's your turn. Tell me, line by line, what we learned.", lineN: n => `Line ${n}`, set: "Settings", typeIt: "Type", expS: "Explanation", hintS: "Hint", again2: "Say it again", aiS: "AI, not a real rabbi. It can make mistakes.", v: { got_it: "Yes!", almost: "Almost there", not_yet: "Let's look again", talk: "" },
     exp: "Show the explanation", hideExp: "Hide the explanation", noCom: w => `There is no ${w} on this line.`, com: { Rashi: "Rashi", Rashbam: "Rashbam" },
     ph: "Or type here: this line says that…", phf: "The whole piece is about…", voice: "The Rav's voice", voiceN: n => `Voice ${n}`, sample: "Hello! I'm Rav Pashut. Come, let's learn together, and see what the Gemara says.", mic: "Talk to the Rav", micDone: "I'm done talking", hearing: "I'm listening, in Hebrew and English. Tell me, then press \"I'm done talking\".", asking: "Allow the microphone if the browser asks…", send: "Send", stuck: "Give me a hint", stuckSay: "I'm stuck. Can you help me start?",
     prev: "Previous", skip: "Next", next: "Next line", nextPart: "Next part", toFinal: "Say the whole piece", said: "You said: ", ears: "What the microphone caught", times: (h, t, v) => `Seconds: hearing ${h}, first sentence ${t}, voice ${v}`, again: "Hear it again", von: "Read answers aloud", voff: "Stop reading aloud",
@@ -30,7 +30,7 @@ const RT = {
    
     first: "קראו את השורה בקול, ואז ספרו לי במילים שלכם מה כתוב בה.", next1: "הנה השורה הבאה. מה כתוב בה, במילים שלכם?", part: "השורה הזאת ארוכה, אז נלמד אותה בחלקים. מה כתוב בחלק הזה?",
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
-    hi: "שלום!", say1: "קראו, ואז אמרו מה זה אומר.", teach: "הרב, תלמד אותי", teachQ: "אילו שורות ללמד?", teachA: "משורה", teachB: "עד שורה", teachGo: "להתחיל", stop: "לעצור רגע", goOn: "להמשיך ללמד", ask: "לשאול שאלה", over: "לסיים את השיעור", turn: "עכשיו תורכם. ספרו לי, שורה אחרי שורה, מה למדנו.", lineN: n => `שורה ${n}`, set: "הגדרות", typeIt: "להקליד", expS: "ביאור", hintS: "רמז", again2: "להגיד שוב", aiS: "בינה מלאכותית, לא רב אמיתי. יכולה לטעות.", v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
+    hi: "שלום!", say1: "קראו, ואז אמרו מה זה אומר.", teach: "הרב, תלמד אותי", map: "מבנה הסוגיא", full: "מסך מלא עם מבנה הסוגיא", small: "לצאת ממסך מלא", daf: "הדף", part: (n, k, a, b) => `${n}. ${k} · ${a === b ? "שורה " + a : `שורות ${a}–${b}`}`, mishnah: "משנה", gemara: "גמרא", teachPart: "הרב, תלמד אותי את הקטע", teachQ: "אילו שורות ללמד?", teachA: "משורה", teachB: "עד שורה", teachGo: "להתחיל", stop: "לעצור רגע", goOn: "להמשיך ללמד", ask: "לשאול שאלה", over: "לסיים את השיעור", turn: "עכשיו תורכם. ספרו לי, שורה אחרי שורה, מה למדנו.", lineN: n => `שורה ${n}`, set: "הגדרות", typeIt: "להקליד", expS: "ביאור", hintS: "רמז", again2: "להגיד שוב", aiS: "בינה מלאכותית, לא רב אמיתי. יכולה לטעות.", v: { got_it: "נכון!", almost: "כמעט", not_yet: "בואו נסתכל שוב", talk: "" },
     exp: "להראות את הביאור", hideExp: "להסתיר את הביאור", noCom: w => `אין ${w} על השורה הזאת.`, com: { Rashi: "רש״י", Rashbam: "רשב״ם" },
     ph: "או להקליד כאן: בשורה הזאת כתוב ש…", phf: "הקטע עוסק ב…", voice: "הקול של הרב", voiceN: n => `קול ${n}`, sample: "שָׁלוֹם! אֲנִי הָרַב פָּשׁוּט. בּוֹאוּ נִרְאֶה מָה כָּתוּב בַּגְּמָרָא.", mic: "לדבר עם הרב", micDone: "סיימתי לדבר", hearing: "אני מקשיב, בעברית ובאנגלית. ספרו לי, ואז לחצו על \"סיימתי לדבר\".", asking: "אשרו את המיקרופון אם הדפדפן שואל…", send: "לשלוח", stuck: "אפשר רמז?", stuckSay: "נתקעתי. אפשר עזרה להתחיל?",
     prev: "הקודמת", skip: "הבאה", next: "לשורה הבאה", nextPart: "לחלק הבא", toFinal: "לספר את כל הקטע", said: "אמרתם: ", ears: "מה שהמיקרופון קלט", times: (h, t, v) => `שניות: שמיעה ${h}, משפט ראשון ${t}, קול ${v}`, again: "לשמוע שוב", von: "להקריא את התשובות", voff: "להפסיק להקריא",
@@ -63,6 +63,7 @@ const RAV_ART = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 226" c
 <g class="brow" stroke="#dcdce4" stroke-width="6" stroke-linecap="round" fill="none"><path d="M78 79q9-6 19-1M123 78q10-5 19 1"/></g>
 <path d="M66 68c-2-40 6-54 24-52 10 1 12 5 20 5s10-4 20-5c18-2 26 12 24 52z" fill="#24222c"/><path d="M130 16c18-2 26 12 24 52h-20c4-18 3-38-4-52z" fill="#15131c"/><path d="M65 56h90v13H65z" fill="#0d0b12"/><ellipse cx="110" cy="70" rx="74" ry="9" fill="#1b1922"/></g></svg>`;
 const SOUND_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg>`;
+const FULL_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>`, SMALL_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>`;
 const GEAR_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.4"/><circle cx="8" cy="17" r="2.4"/></svg>`;
 const MIC_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="24" viewBox="0 0 18 24" fill="currentColor" aria-hidden="true"><rect x="5" width="8" height="14" rx="4"/><path d="M1 10v1a8 8 0 0 0 16 0v-1h-2v1a6 6 0 0 1-12 0v-1zM8 19h2v5H8z"/></svg>`;
 const art = src => document.importNode(new DOMParser().parseFromString(src, "image/svg+xml").documentElement, true);
@@ -152,9 +153,9 @@ async function ravView(ref) {
   if (info && ravSettings().code) ravPost({ ref, warm: true }, ravSettings().code);       // so the first answer is quick
   Object.assign(RV, { times: RV.times || {}, amud, com, who, info, closed: !!info && info.closed.includes(p.m), page: null, busy: false });
 
-  const daf = el("div", { class: "rv-scroll", tabindex: "0", "aria-label": refName(ref) }), work = el("section", { class: "rv-side" });
-  const root = el("div", { class: "rv" + (S.colorText ? " colortext" : ""), lang: RAV_LANG, dir: RAV_LANG === "he" ? "rtl" : "ltr" }, el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
-  RV.el = { root, daf, work };
+  const daf = el("div", { class: "rv-scroll", tabindex: "0", "aria-label": refName(ref) }), work = el("section", { class: "rv-side" }), map = el("section", { class: "rv-map" });
+  const root = el("div", { class: "rv" + (S.colorText ? " colortext" : ""), lang: RAV_LANG, dir: RAV_LANG === "he" ? "rtl" : "ltr" }, el("div", { class: "rv-grid" }, work, map, el("section", { class: "rv-daf" }, daf)));
+  RV.el = { root, daf, work, map };
   setView(root);
   if (RV.piece == null) ravBegin();
   ravDraw(); ravShowLine();
@@ -227,8 +228,39 @@ function ravRect(list) {
   const rs = list.map(x => x.getBoundingClientRect()), left = Math.min(...rs.map(r => r.left)), top = Math.min(...rs.map(r => r.top));
   return { left, top, width: Math.max(...rs.map(r => r.right)) - left, height: Math.max(...rs.map(r => r.bottom)) - top };
 }
+// ---------- the whole screen: the structure of the sugya beside the Rav ----------
+// The site's full screen (setFull in app.js) with the structure in place of the daf: every piece of
+// the amud, and in it each part by what it does, with an answer or a proof set under its question.
+// A tap on a part opens its line with the Rav; the button of a piece has him teach it.
+function ravFull() { setFull(!isFull()); ravDraw(); ravShowLine(); }
+for (const ev of ["fullscreenchange", "webkitfullscreenchange"])       // left with Esc
+  document.addEventListener(ev, () => setTimeout(() => { if (RV && RV.el && RV.el.root.isConnected) ravDraw(); }));
+function ravMap() {
+  const x = rt(), box = RV.el.map, was = (box.querySelector(".rv-parts") || {}).scrollTop || 0, step = ravStep(), real = RV.amud.segs.filter(q => !q.hadran), num = i => real.findIndex(q => q.i === i) + 1;
+  RV.el.root.classList.toggle("rv-paged", RV.beside === "daf");
+  if (!isFull()) return box.replaceChildren();
+  const btn = (label, on, cls, props = {}) => el("button", { type: "button", class: cls, onclick: on, ...props }, label), cfg = ravSettings(), ok = !!RV.info && !RV.closed && cfg.code && cfg.adult;
+  const tab = (id, label) => btn(label, () => { RV.beside = id; ravMap(); ravMark(true); }, (RV.beside || "map") === id ? "on" : "", { "aria-pressed": String((RV.beside || "map") === id) });
+  const parts = el("div", { class: "rv-parts" }, RV.pieces.map((p, i) => {
+    const segs = p.segs.map(q => RV.amud.segs[q]), a = num(p.segs[0]), b = num(p.segs.at(-1));
+    let depth = 0;
+    return el("section", { class: "rv-part" + (RV.piece === i ? " here" : "") },
+      el("header", {}, el("h3", {}, x.part(i + 1, segs[0].kind === "mishnah" ? x.mishnah : x.gemara, a, b)), ok ? btn(x.teachPart, () => ravTeach(a, b), "rv-teachpart", { disabled: RV.busy || !!RV.mic }) : null),
+      el("ol", {}, segs.flatMap(seg => partsOf(seg).filter(([txt]) => letterCount(txt)).map(([txt, k0], j) => {
+        const k = KINDS[k0] ? k0 : "plain"; if (k !== "plain") depth = k === "answer" || k === "proof" ? 1 : 0;
+        const here = step && step.seg === seg.i;
+        return el("li", { class: `k-${k}${depth ? " under" : ""}${here ? " here" : ""}` }, btn([
+          el("span", { class: "rv-kind" }, el("small", {}, j ? "" : String(num(seg.i))), KINDS[k][RAV_LANG], !j && ravDone(seg.i) ? " ✓" : ""),
+          el("span", { class: "rv-gem", lang: "he", dir: "rtl" }, (S.nikud ? txt : txt.replace(NIKUD, "")).trim())], () => ravPick(seg), "", here ? { "aria-current": "step" } : {}));
+      }))));
+  }));
+  box.replaceChildren(el("div", { class: "rv-tabs" }, tab("map", x.map), tab("daf", x.daf)), parts);
+  parts.scrollTop = was;
+}
 // The open line comes to the top of the list.
 function ravShowLine() {
+  const map = RV.el.map.querySelector(".rv-parts"), at = map && map.querySelector("li.here");
+  if (at) { const a = at.getBoundingClientRect(), b = map.getBoundingClientRect(); if (a.top < b.top + 10 || a.bottom > b.bottom - 10) map.scrollTop += a.top - b.top - b.height / 4; }
   const body = RV.el.work.querySelector(".rv-body"), row = body && body.querySelector(".rv-open-line");
   if (row && body.scrollHeight > body.clientHeight + 2) body.scrollTop += row.getBoundingClientRect().top - body.getBoundingClientRect().top - 10;
 }
@@ -269,7 +301,9 @@ function ravDraw() {
     el("span", { dir: "ltr", "aria-label": x.count(n, real.length) }, `${n} / ${real.length}`),
     btn("‹", () => ravMove(-1), "", { "aria-label": x.prev, disabled: !step || (RV.piece === 0 && RV.step === 0) }),
     btn("›", () => ravMove(1), "", { "aria-label": x.skip, disabled: !step || (RV.piece === RV.pieces.length - 1 && RV.step === piece.steps.length - 1) }),
+    btn(art(isFull() ? SMALL_ART : FULL_ART), ravFull, "rv-full", { "aria-label": isFull() ? x.small : x.full, title: isFull() ? x.small : x.full, "aria-pressed": String(isFull()) }),
     btn(art(GEAR_ART), () => { RV.set = !RV.set; ravDraw(); }, "rv-gear", { "aria-label": x.set, "aria-expanded": String(!!RV.set) }));
+  ravMap();
   RV.el.work.replaceChildren(bar, ...(RV.set ? [settings()] : []), body, el("p", { class: "rv-ai" }, x.aiS));
   if (!ok) body.append(el("p", { class: "rv-err" }, RV.closed ? x.closed : x.off));
   if (locked) return body.append(el("h2", {}, x.codeT), ravCodeForm());
@@ -439,6 +473,7 @@ function ravTeachForm(real) {
   if (RV.teach) return "";
   const btn = (label, on, cls, props = {}) => el("button", { type: "button", class: cls, onclick: on, ...props }, label);
   const box = el("div", { class: "rv-teach" }, btn(x.teach, () => { RV.picking = !RV.picking; ravDraw(); }, "rv-teachme", { "aria-expanded": String(!!RV.picking), disabled: RV.busy || !!RV.mic }));
+  if (!isFull()) box.append(btn([art(FULL_ART), x.map], ravFull, "rv-teachme rv-tofull"));
   if (!RV.picking) return box;
   const choose = (label, k) => el("label", {}, label, el("select", { onchange: e => { pick[k] = +e.target.value; if (pick[0] > pick[1]) pick[1 - k] = pick[k]; ravDraw(); } },
     real.map((_, i) => el("option", { value: i + 1, selected: i + 1 === pick[k] }, String(i + 1)))));
