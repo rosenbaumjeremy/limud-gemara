@@ -64,6 +64,7 @@ const RAV_ART = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 226" c
 <path d="M66 68c-2-40 6-54 24-52 10 1 12 5 20 5s10-4 20-5c18-2 26 12 24 52z" fill="#24222c"/><path d="M130 16c18-2 26 12 24 52h-20c4-18 3-38-4-52z" fill="#15131c"/><path d="M65 56h90v13H65z" fill="#0d0b12"/><ellipse cx="110" cy="70" rx="74" ry="9" fill="#1b1922"/></g></svg>`;
 const SOUND_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg>`;
 const FULL_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>`, SMALL_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>`;
+const DAF_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M10 4v16"/></svg>`;
 const GEAR_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.4"/><circle cx="8" cy="17" r="2.4"/></svg>`;
 const MIC_ART = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="24" viewBox="0 0 18 24" fill="currentColor" aria-hidden="true"><rect x="5" width="8" height="14" rx="4"/><path d="M1 10v1a8 8 0 0 0 16 0v-1h-2v1a6 6 0 0 1-12 0v-1zM8 19h2v5H8z"/></svg>`;
 const art = src => document.importNode(new DOMParser().parseFromString(src, "image/svg+xml").documentElement, true);
@@ -154,7 +155,7 @@ async function ravView(ref) {
   Object.assign(RV, { times: RV.times || {}, amud, com, who, info, closed: !!info && info.closed.includes(p.m), page: null, busy: false });
 
   const daf = el("div", { class: "rv-scroll", tabindex: "0", "aria-label": refName(ref) }), work = el("section", { class: "rv-side" }), map = el("section", { class: "rv-map" });
-  const root = el("div", { class: "rv" + (S.colorText ? " colortext" : ""), lang: RAV_LANG, dir: RAV_LANG === "he" ? "rtl" : "ltr" }, el("div", { class: "rv-grid" }, work, map, el("section", { class: "rv-daf" }, daf)));
+  const root = el("div", { class: "rv" + (S.colorText ? " colortext" : "") + (ravSettings().nodaf ? " nodaf" : ""), lang: RAV_LANG, dir: RAV_LANG === "he" ? "rtl" : "ltr" }, el("div", { class: "rv-grid" }, work, map, el("section", { class: "rv-daf" }, daf)));
   RV.el = { root, daf, work, map };
   setView(root);
   if (RV.piece == null) ravBegin();
@@ -232,7 +233,7 @@ function ravRect(list) {
 // The site's full screen (setFull in app.js) with the structure in place of the daf: every piece of
 // the amud, and in it each part by what it does, with an answer or a proof set under its question.
 // A tap on a part opens its line with the Rav; the button of a piece has him teach it.
-function ravFull() { setFull(!isFull()); ravDraw(); ravShowLine(); }
+function ravFull() { if (!isFull() && ravSettings().nodaf) { ravSave({ nodaf: false }); RV.el.root.classList.remove("nodaf"); } setFull(!isFull()); ravDraw(); ravShowLine(); }
 for (const ev of ["fullscreenchange", "webkitfullscreenchange"])       // left with Esc
   document.addEventListener(ev, () => setTimeout(() => { if (RV && RV.el && RV.el.root.isConnected) ravDraw(); }));
 function ravMap() {
@@ -301,6 +302,7 @@ function ravDraw() {
     el("span", { dir: "ltr", "aria-label": x.count(n, real.length) }, `${n} / ${real.length}`),
     btn("‹", () => ravMove(-1), "", { "aria-label": x.prev, disabled: !step || (RV.piece === 0 && RV.step === 0) }),
     btn("›", () => ravMove(1), "", { "aria-label": x.skip, disabled: !step || (RV.piece === RV.pieces.length - 1 && RV.step === piece.steps.length - 1) }),
+    btn(art(DAF_ART), () => { ravSave({ nodaf: !cfg.nodaf }); RV.el.root.classList.toggle("nodaf", !cfg.nodaf); ravDraw(); if (cfg.nodaf) { window.dispatchEvent(new Event("resize")); ravMark(true); } }, "rv-fold", { "aria-label": cfg.nodaf ? x.showDaf : x.hideDaf, title: cfg.nodaf ? x.showDaf : x.hideDaf, "aria-pressed": String(!cfg.nodaf) }),
     btn(art(isFull() ? SMALL_ART : FULL_ART), ravFull, "rv-full", { "aria-label": isFull() ? x.small : x.full, title: isFull() ? x.small : x.full, "aria-pressed": String(isFull()) }),
     btn(art(GEAR_ART), () => { RV.set = !RV.set; ravDraw(); }, "rv-gear", { "aria-label": x.set, "aria-expanded": String(!!RV.set) }));
   ravMap();
@@ -373,12 +375,11 @@ function ravDraw() {
 
   function settings() {
     const pick = (items, v, label, on) => el("label", {}, label, el("select", { onchange: e => on(+e.target.value) }, items.map((t, i) => el("option", { value: i, selected: i === v }, t))));
-    const men = RV.info && (RV.info.voices || {})[RAV_LANG] || [], root = RV.el.root;
+    const men = RV.info && (RV.info.voices || {})[RAV_LANG] || [];
     return el("div", { class: "rv-set" },
       pick(x.levels, cfg.level, x.level, v => ravSave({ level: v })),
       men.length > 1 && !ravAvri() ? pick(men.map((_, i) => x.voiceN(i + 1)), Math.min(cfg.who || 0, men.length - 1), x.voice, v => { ravSave({ who: v }); if (ravSettings().code) ravSpeak(x.sample); }) : null,
       canSpeak && ok ? btn(cfg.voice ? x.voff : x.von, () => { ravSave({ voice: !cfg.voice }); if (cfg.voice) ravHush(); ravDraw(); }) : null,
-      btn(root.classList.contains("nodaf") ? x.showDaf : x.hideDaf, () => { root.classList.toggle("nodaf"); ravDraw(); }, "rv-daftoggle"),
       kid && kid.both ? el("p", { class: "rv-note", dir: "auto" }, x.ears + ": " + (kid.both.any ?? [kid.both.en, kid.both.he].filter(Boolean).join(" / "))) : null,
       RV.how || RV.loud ? el("p", { class: "rv-note", dir: "ltr" }, `mic ${(RV.loud || 0).toFixed(2)} · ${RV.how || "–"}`) : null,
       canSpeak ? el("p", { class: "rv-note", dir: "auto" }, x.voice + ": " + (ravAvri() ? "Avri (Edge)" : RV.voiceIs ? RV.voiceIs : men.length ? men[Math.min(cfg.who || 0, men.length - 1)] : "–")) : null,
