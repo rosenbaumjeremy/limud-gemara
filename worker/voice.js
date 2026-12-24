@@ -36,7 +36,7 @@ export async function hear(req, env, url, { json, fail }, near = async () => [])
     const page = url.searchParams.get("lang") === "he";
     let [any, he] = await Promise.all([attempt("both", words), page ? attempt("hebrew", words, ["iw-IL"]) : ""]);
     if (!any && !he) [any, he] = await Promise.all([attempt("free", [], ["auto"]), attempt("plain", [], ["iw-IL"])]);
-    if (any || he) return json({ text: page ? he || any : any || he, heard: any && he ? { any, he } : { any: any || he }, how: how.join(", ") });
+    if (any || he) return json({ text: page && !/[a-z]{3}/i.test(any) ? he || any : any || he, heard: any && he ? { any, he } : { any: any || he }, how: how.join(", ") });
     if (!env.AI) return json({ text: "", how: how.join(", ") });
   }
   let bin = ""; for (let i = 0; i < audio.length; i += 0x8000) bin += String.fromCharCode(...audio.subarray(i, i + 0x8000));
