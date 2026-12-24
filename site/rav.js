@@ -273,7 +273,7 @@ function ravDraw() {
   RV.el.work.replaceChildren(bar, ...(RV.set ? [settings()] : []), body, el("p", { class: "rv-ai" }, x.aiS));
   if (!ok) body.append(el("p", { class: "rv-err" }, RV.closed ? x.closed : x.off));
   if (locked) return body.append(el("h2", {}, x.codeT), ravCodeForm());
-  if (ok) body.append(ravTeachForm(real));
+  if (ok) body.before(ravTeachForm(real));       // above the lines, so it never scrolls away
   body.append(list);
 
   // every line of the amud; the one being explained is open, the others open on a tap
