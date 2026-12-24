@@ -8,7 +8,7 @@
 const RAV_NAME = { en: "Rav Pashut", he: "הרב פשוט" };   // who he is: worker/rules.js
 const RT = {
   en: {
-    open: "חברותא", back: r => `Back to ${r}`, levels: ["First year of Gemara", "A few years in", "Strong learner"], level: "Level",
+    open: "עשה לך רב", back: r => `Back to ${r}`, levels: ["First year of Gemara", "A few years in", "Strong learner"], level: "Level",
    
     first: "Read this line out loud. Then tell me, in your own words, what it says.", next1: "Here's the next line. What does it say, in your own words?", part: "This line is long, so let's take it in parts. What does this part say?",
     final: "You explained every line. Now, without looking, tell me the whole piece from start to finish.", think: "Hmm, let me think about what you said…",
@@ -26,7 +26,7 @@ const RT = {
       quiet: "I didn't hear anything. Check that the right microphone is on, then try again.", nowords: "I heard you, but couldn't make out the words. Please say it once more.", net: "This browser can't turn speech into text here. Open the page in Chrome, or type instead.", x: "The Rav didn't catch that. Your words are still here, so try again." },
   },
   he: {
-    open: "חברותא", back: r => `חזרה ל${r}`, levels: ["שנה ראשונה בגמרא", "כבר כמה שנים", "לומדים חזקים"], level: "רמה",
+    open: "עשה לך רב", back: r => `חזרה ל${r}`, levels: ["שנה ראשונה בגמרא", "כבר כמה שנים", "לומדים חזקים"], level: "רמה",
    
     first: "קראו את השורה בקול, ואז ספרו לי במילים שלכם מה כתוב בה.", next1: "הנה השורה הבאה. מה כתוב בה, במילים שלכם?", part: "השורה הזאת ארוכה, אז נלמד אותה בחלקים. מה כתוב בחלק הזה?",
     final: "הסברתם את כל השורות. עכשיו, בלי להסתכל, ספרו לי את כל הקטע מההתחלה עד הסוף.", think: "הממ, אני חושב על מה שאמרתם…",
@@ -44,7 +44,7 @@ const RT = {
       quiet: "לא שמעתי כלום. בדקו שהמיקרופון הנכון פועל ונסו שוב.", nowords: "שמעתי אתכם, אבל לא הבנתי את המילים. אמרו שוב, בבקשה.", net: "הדפדפן הזה לא יכול להפוך דיבור לטקסט. פתחו את הדף ב-Chrome, או הקלידו.", x: "הרב לא קלט. המילים שלכם עדיין כאן, אפשר לנסות שוב." },
   },
 };
-// The חברותא is in Hebrew only for now, whichever language the site is in. The English is all still
+// The Rav is in Hebrew only for now, whichever language the site is in. The English is all still
 // here: put S.lang back in place of "he" and it follows the site again.
 const RAV_LANG = "he";
 const rt = () => RT[RAV_LANG];
