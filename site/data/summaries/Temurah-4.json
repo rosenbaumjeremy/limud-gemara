@@ -1,0 +1,993 @@
+{
+ "ref": "Temurah 4",
+ "date": "2026-12-24",
+ "he": {
+  "overview": "הדף עוסק בלאו שניתק לעשה ובשאלה מתי לוקים. בעמוד א׳ מסיימת הגמרא את הדיון באזהרה על מוציא שם שמים לבטלה, ואחר כך את המקדים תרומה לביכורים ואת משנת שתי הכלכלות של טבל, ובמחלוקת רבי אלעזר ורבי יוסי ברבי חנינא. בעמוד ב׳ הגמרא מבררת מדוע מימר לוקה אף שהלאו ניתק לעשה, שואלת מאונס שגירש, מביאה את מחלוקת רבי יהודה ורבי יעקב בנותר, ומסיימת במחלוקת אביי ורבא ב״אי עביד מהני״. הראשונים והאחרונים דנים בלאו הניתק לעשה, בסמיכות הלאוין, ובדין שריפת הנותר.",
+  "title": "סיכום — תמורה ד׳"
+ },
+ "en": {
+  "overview": "This daf deals with a prohibition severed by a positive commandment and the question of when one is lashed. On amud a the Gemara finishes its discussion of the warning against pronouncing the Name in vain, then takes up one who sets terumah before bikkurim and the mishna of the two baskets of tevel, and the dispute between R. Elazar and R. Yosei son of R. Chanina. On amud b the Gemara asks why temurah is lashed although its prohibition is severed by a positive commandment, challenges from the rapist who divorced, brings the dispute of R. Yehuda and R. Yaakov about nothar, and ends with the dispute of Abaye and Rava over 'if he did it, is it effective'. The Rishonim and Acharonim discuss the prohibition severed by a positive commandment, the adjacency of the two prohibitions, and the law of burning nothar.",
+  "title": "Summary — Temurah 4"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "מוציא שם שמים לבטלה"
+   ],
+   "he": {
+    "term": "מוציא שם שמים לבטלה",
+    "explanation": "מי שמזכיר את השם בלא צורך. הגמרא שואלת מנין האזהרה עליו, כי הפסוק ״ליראה את השם״ מדבר על עונש המלקות ויש לברר על מה האזהרה."
+   },
+   "en": {
+    "term": "Pronouncing the Name in vain",
+    "explanation": "One who mentions the Name without need. The Gemara asks where the warning against it is found, since the verse 'to fear the Name' speaks of the punishment of lashes and the warning must be identified."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 4a:1:4",
+    "quote": "שהזהיר הכתוב שלא להוציא ש\"ש לבטלה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "אזהרת עשה"
+   ],
+   "he": {
+    "term": "אזהרת עשה",
+    "explanation": "אזהרה שבלשון מצוה (״את ה׳ אלהיך תירא״) ולא בלשון לאו. לפי רש״י, אין זו ״אזהרה״ לעניין עונש המלקות."
+   },
+   "en": {
+    "term": "Warning by a positive commandment",
+    "explanation": "A warning phrased as a positive commandment ('You shall fear the Lord your God') rather than a prohibition. According to Rashi, it is not a 'warning' for the purpose of the punishment of lashes."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 4a:2:2",
+    "quote": "ולאו שמה אזהרה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "מלאתך ודמעך"
+   ],
+   "he": {
+    "term": "מלאתך ודמעך",
+    "explanation": "פסוק בשמות שמאחר ביכורים (״מלאה״) ותרומה (״דמע״) עובר עליו. מכאן נלמד סדר ההפרשה: ביכורים לפני תרומה."
+   },
+   "en": {
+    "term": "'Your fullness and your tear'",
+    "explanation": "A verse in Exodus whose prohibition applies to delaying bikkurim ('mele'ah') and terumah ('dema'). From it the order of separation is learned: bikkurim before terumah."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 4a:3:1",
+    "quote": "משום דלאלתר שנתמלאה התבואה ונגמרה מלאכתה הוקבעה לביכורים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "כלכלות של טבל"
+   ],
+   "he": {
+    "term": "כלכלות של טבל",
+    "explanation": "סלי פירות שלא הופרשו מהם תרומות ומעשרות. המשנה בודקת אם אמירת ״מעשר של זו בזו״ מתקנת אותם."
+   },
+   "en": {
+    "term": "Baskets of tevel",
+    "explanation": "Baskets of produce from which terumot and tithes have not been separated. The mishna examines whether saying 'the tithe of this in that' makes them fixed."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 4a:5:1",
+    "quote": "מעשר שאני חייב להפריש מכלכלה זו תהא בכלכלה זו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 3,
+   "anchors": [
+    "לאו שניתק לעשה"
+   ],
+   "he": {
+    "term": "לאו שניתק לעשה",
+    "explanation": "לאו שהתורה ניתקה אותו על ידי מצוות עשה, ולכן אין לוקים עליו. רש״י מסביר שהפסוק ״מכל מעשרותיכם תרימו״ ניתק את הלאו של ״לא תאחר״."
+   },
+   "en": {
+    "term": "A prohibition severed by a positive commandment",
+    "explanation": "A prohibition that the Torah severs through a positive commandment, so it carries no lashes. Rashi explains that 'from all your tithes you shall lift up' severs the prohibition of 'do not delay'."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 4b:3:1",
+    "quote": "ונתקיה ללאוי ממלקות והעמידו בחוזר ומפריש"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 10,
+   "anchors": [
+    "לאו שאין בו מעשה"
+   ],
+   "he": {
+    "term": "לאו שאין בו מעשה",
+    "explanation": "לאו שאין בו עשיית מעשה, כמו להותיר נותר, ולכן לדעת רבי יעקב אין לוקין עליו."
+   },
+   "en": {
+    "term": "A prohibition with no act",
+    "explanation": "A prohibition in which no act is done, such as leaving over nothar; for R. Yaakov one is not lashed on it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 4b:10:1",
+    "quote": "דכשהוא מותירו לא קעביד שום מעשה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 13,
+   "anchors": [
+    "בוקר שני"
+   ],
+   "he": {
+    "term": "בוקר שני",
+    "explanation": "מדרשת חזקיה על ״והנותר ממנו עד בקר באש תשרפו״: שריפת הנותר נעשית בבוקר השני, כלומר בט״ז בניסן."
+   },
+   "en": {
+    "term": "The second morning",
+    "explanation": "Chizkiya's reading of 'what is left of it until morning, burn with fire': the burning of nothar is on the second morning, i.e. the sixteenth of Nisan."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 4b:13:1",
+    "quote": "דהיינו עד בקר של ט\"ו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 14,
+   "anchors": [
+    "מהני"
+   ],
+   "he": {
+    "term": "מהני — אי עביד מהני",
+    "explanation": "מחלוקת אביי ורבא: אם דבר שהתורה אסרה לעשותו, ועשה אותו בכל זאת, יש לו תוקף (״מהני״) או לא."
+   },
+   "en": {
+    "term": "'Mahani' — is it effective if done",
+    "explanation": "The dispute of Abaye and Rava: whether something the Torah forbade doing, if done anyway, is valid (mahani) or not."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 4b:14:2",
+    "quote": "דמה שעשה עשוי הואיל ולקי"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    2
+   ],
+   "he": {
+    "title": "מוציא שם שמים לבטלה: מנין האזהרה?",
+    "gemara": "הגמרא דנה בפסוק ״ליראה את השם הנכבד והנורא״ והפלאת המכות: אם הוא מוסב על המוציא שם שמים לבטלה, מנין האזהרה עליו? מי שמקלל חבירו בשם יש לו אזהרה (״לא תקלל חרש״), אבל למוציא שם שמים לבטלה אין. הגמרא מקשה מ״את ה׳ אלהיך תירא ואתו תעבוד״, ומשיבה שזו אזהרת עשה בלבד.",
+    "halakha": "הסמ״ג והר״ן שהובאו כאן מביאים שהאיסור להוציא שם שמים לבטלה נלמד מ״את ה׳ אלהיך תירא״; לדעת הר״ן בשם ר״ת בברכה האיסור מדרבנן."
+   },
+   "en": {
+    "title": "Taking God's Name in vain: where is the warning?",
+    "gemara": "The Gemara asks about the verse 'to fear this glorious and awesome Name' and its punishment of lashes: if it refers to one who pronounces the Name in vain, where is the warning against it? One who curses his fellow by the Name has a warning ('do not curse a deaf person'), but one who pronounces it in vain has none. The Gemara objects from 'You shall fear the Lord your God and serve Him', and answers that this is only a positive commandment.",
+    "halakha": "Semag and Ran, cited here, bring that the prohibition on pronouncing the Name in vain is learned from 'You shall fear the Lord your God'; per Ran citing Rabbeinu Tam, with a blessing it is rabbinic."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4a:1:1",
+     "quote": "ליראה את השם לאשמועינן דלוקה",
+     "he": "רש״י: הפסוק ״ליראה את השם״ בא ללמד שהאדם לוקה.",
+     "en": "Rashi: the verse 'to fear the Name' comes to teach that one receives lashes."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4a:2:2",
+     "quote": "ולאו שמה אזהרה",
+     "he": "רש״י: אזהרת עשה אינה נקראת אזהרה לעניין זה, ולכן הפסוק מתקיים במקלל חבירו בשם ולא במוציא שם שמים לבטלה.",
+     "en": "Rashi: a positive commandment is not called a 'warning' here, so the verse is read as applying to one who curses his fellow by the Name, not one who pronounces it in vain."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 4a:3",
+     "quote": "והיינו אזהרה שלא להוציא שם שמים לבטלה",
+     "he": "רבינו גרשום: ״את ה׳ אלהיך תירא״ הוא האזהרה שלא להוציא שם שמים לבטלה.",
+     "en": "Rabbeinu Gershom: 'You shall fear the Lord your God' is the warning not to pronounce the Name in vain."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4a:1:1",
+     "quote": "יש לנו להעמיד האי קרא דמלקות במקלל חבירו בשם",
+     "he": "תוספות: מאחר שמצאנו אזהרה במקלל, יש להעמיד את פסוק המלקות במקלל חבירו בשם ולא במוציא שם שמים לבטלה, שאין בו אזהרה מפורשת.",
+     "en": "Tosafot: since a warning is found for one who curses, the verse about lashes should be placed on one who curses his fellow by the Name rather than on one who pronounces it in vain, for whom no explicit warning is found."
+    },
+    {
+     "who": {
+      "he": "ר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Rosh Hashanah 9b:17",
+     "quote": "הני מילי בלא ברכה אבל בברכה לא מתסר אלא מדרבנן",
+     "he": "הר״ן (בשם ר״ת): האיסור להוציא שם שמים לבטלה נלמד בתמורה מ״את ה׳ אלהיך תירא״; זה בלא ברכה, אבל בברכה אינו אסור אלא מדרבנן.",
+     "en": "Ran (citing Rabbeinu Tam): the prohibition of pronouncing the Name in vain is learned in Temurah from 'You shall fear the Lord your God'; this is without a blessing, but with a blessing it is forbidden only rabbinically."
+    },
+    {
+     "who": {
+      "he": "סמ״ג",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Negative Commandments 241:2",
+     "quote": "אלא אפי' להזכיר שם אחד מן השמות המיוחדין לבטלה אסור",
+     "he": "הסמ״ג: אסור אפילו להזכיר שם אחד מן השמות המיוחדים לבטלה, בלא שבועה, וילפינן זאת בתמורה מ״את ה׳ אלהיך תירא״.",
+     "en": "Semag: it is forbidden even to mention one of the special Names in vain, without any oath, as derived in Temurah from 'You shall fear the Lord your God'."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מהרש״א",
+      "en": "Maharsha"
+     },
+     "ref": "Chidushei Agadot on Nedarim 7b:1",
+     "quote": "דסמיך אסיפא דקרא ובשמו תשבע",
+     "he": "מהרש״א: בתמורה מפרש את האזהרה מ״את ה׳ אלהיך תירא״, והלימוד הוא מכך שהפסוק סמוך לסופו ״ובשמו תשבע״.",
+     "en": "Maharsha: Temurah explains the warning from 'You shall fear the Lord your God', the point being that it is adjacent to the end of the verse, 'and swear by His Name'."
+    },
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Temurah 4a:1",
+     "quote": "ומ\"ש רש\"י בסוגיין הוא לסלקא דעתין",
+     "he": "הפתח עינים: מה שכתב רש״י בסוגיא הוא לפי ההו״א בלבד, ומפורש בסוגיא שהאזהרה היא מ״את ה׳ אלהיך תירא״.",
+     "en": "Petach Einayim: what Rashi writes here is only according to the initial assumption; the sugya itself makes explicit that the warning is from 'You shall fear the Lord your God'."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh, Kometz Mincha 69:1",
+     "quote": "מוציא ש\"ש לבטלה עובר על עשה דאת",
+     "he": "המנחת חינוך: הובא בש״ס סנהדרין ותמורה שמוציא שם שמים לבטלה עובר על עשה דאת ה׳ אלהיך תירא.",
+     "en": "Minchat Chinukh: Sanhedrin and Temurah bring that one who pronounces the Name in vain violates the positive commandment of 'You shall fear the Lord your God'."
+    },
+    {
+     "who": {
+      "he": "משנה ברורה",
+      "en": "Mishnah Berurah"
+     },
+     "ref": "Mishnah Berurah 215:20",
+     "quote": "דעת כמה ראשונים דעיקר האיסור הוא מדרבנן",
+     "he": "המשנה ברורה: דעת כמה ראשונים שעיקר איסור ברכה שאינה צריכה הוא מדרבנן.",
+     "en": "Mishnah Berurah: several Rishonim hold that the core prohibition of an unnecessary blessing is rabbinic."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    3,
+    4
+   ],
+   "he": {
+    "title": "המקדים תרומה לביכורים: ״מלאתך ודמעך לא תאחר״",
+    "gemara": "בשם רבי יוסי ברבי חנינא נאמר שגם המקדים תרומה לביכורים לוקה, שנאמר ״מלאתך ודמעך לא תאחר״: ״מלאה״ היא ביכורים ו״דמע״ היא תרומה. נאמר שרבי אלעזר ורבי יוסי ברבי חנינא נחלקו בכך, אחד אומר לוקה ואחד אומר אינו לוקה, והגמרא מנסה לברר מי אומר מה.",
+    "halakha": "הרמב״ם: המקדים שני לראשון, מעשר לתרומה או תרומה לביכורים — מה שעשה עשוי, ואין לוקין על לאו זה; וכן בספר החינוך."
+   },
+   "en": {
+    "title": "Setting terumah before bikkurim: 'Do not delay your fullness and your tear'",
+    "gemara": "In the name of R. Yosei son of R. Chanina it is taught that even one who sets terumah before bikkurim receives lashes, as it says 'Do not delay your fullness (mele'ah) and your tear (dema)': mele'ah is bikkurim and dema is terumah. It is stated that R. Elazar and R. Yosei son of R. Chanina disagree on this, one saying he is lashed and one saying he is not, and the Gemara tries to determine who holds which.",
+    "halakha": "Rambam: one who sets the second before the first, tithe before terumah or terumah before bikkurim — what he did stands, and one is not lashed for this prohibition; so too Sefer HaChinukh."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4a:3:1",
+     "quote": "משום דלאלתר שנתמלאה התבואה ונגמרה מלאכתה הוקבעה לביכורים",
+     "he": "רש״י: ביכורים נקראים ״מלאה״ מפני שמיד כשהתבואה נתמלאה ונגמרה מלאכתה היא נקבעת לביכורים.",
+     "en": "Rashi: bikkurim are called 'mele'ah' because as soon as the grain is full and its work finished, it is set for bikkurim."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4a:3:2",
+     "quote": "איבעי ליה לאיתויי מלאה דהיינו ביכורים וכי מאחר לוקה",
+     "he": "רש״י: תרומה נקראת ״דמע״ מפני שהיא מדמעת; לפי הפסוק היה עליו להביא תחילה את ה״מלאה״ שהיא ביכורים, וכשמאחר — לוקה.",
+     "en": "Rashi: terumah is called 'dema' because it renders mixtures forbidden (madma'at); the verse says he should first bring the mele'ah, i.e. bikkurim, and when he delays it he is lashed."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4a:3:1",
+     "quote": "דלכך קרי לתרומה דמע לפי שנוהגת בלח",
+     "he": "תוספות: אין נראה פירוש רש״י, שהרי אינו אלא מדרבנן; ורבי משה מפונטויזא פירש שתרומה נקראת דמע לפי שנוהגת בלח, וביכורים אינם אלא ביבש.",
+     "en": "Tosafot: Rashi's explanation does not seem right, since that is only rabbinic; R. Moshe of Pontoise explained that terumah is called 'dema' because it applies to liquids, whereas bikkurim apply only to solids."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 3:23",
+     "quote": "אַף עַל פִּי שֶׁעָבַר עַל לֹא תַּעֲשֶׂה מַה שֶּׁעָשָׂה עָשׂוּי",
+     "he": "הרמב״ם: המקדים שני לראשון או תרומה לביכורים עבר על לא תעשה, אך מה שעשה עשוי, ואין לוקין על לאו זה.",
+     "en": "Rambam: one who sets the second before the first, or terumah before bikkurim, transgresses a negative commandment, yet what he did stands, and he is not lashed for this prohibition."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 3:23",
+     "quote": "וְאֵין לוֹקִין עַל לָאו זֶה",
+     "he": "הרמב״ם מביא את הלאו ״מלאתך ודמעך לא תאחר״ שאין לוקין עליו.",
+     "en": "Rambam brings 'Do not delay your fullness and your tear' as the prohibition for which one is not lashed."
+    },
+    {
+     "who": {
+      "he": "ספר החינוך",
+      "en": "Sefer HaChinukh"
+     },
+     "ref": "Sefer HaChinukh 72:4",
+     "quote": "אֲבָל אֵין לוֹקִין עָלָיו",
+     "he": "ספר החינוך: המקדים דברים אלה זה לזה דינו כעובר על מצות מלך, אבל אין לוקין עליו, כמבואר בתמורה.",
+     "en": "Sefer HaChinukh: one who sets these before one another is treated like one who violates a king's command, but he is not lashed, as explained in Temurah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 4a:4",
+     "quote": "וקאמר רחמנא לא תאחר",
+     "he": "הרש״ש מתקן בדברי רש״י: ״וקאמר רחמנא לא תאחר״.",
+     "en": "Rashash emends Rashi's wording at this point: 'and the Merciful One says: do not delay'."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 4a:6",
+     "quote": "לפי מאי דמסקי דכל המאה של הראשונה מתוקנים",
+     "he": "הרש״ש על התוספות בדוגמה של מאה תאנים: לפי מה שמסיקים שכל המאה של הראשונה מתוקנים, היה צריך לומר כאן אחד עשר וחלק תשיעי.",
+     "en": "Rashash, on Tosafot's example of a hundred figs: according to their conclusion that the whole hundred of the first basket is tithed, it should say here eleven and one ninth."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    9
+   ],
+   "he": {
+    "title": "שתי כלכלות של טבל: ״מעשר של זו בזו״ — מי לוקה?",
+    "gemara": "הגמרא מנסה להוכיח שרבי אלעזר הוא האומר לוקה, ממשנה בדמאי: מי שהיו לפניו שתי כלכלות של טבל ואמר ״מעשר של זו בזו״ — הראשונה מעושרת; ״של זו בזו ושל זו בזו״ — הראשונה מעושרת והשנייה לא; ״מעשרותיהם מעשר כלכלה בחברתה״ — קרא את השם. ורבי אלעזר אמר שלוקה מפני שהקדים מעשר שני שבה למעשר ראשון שבחברתה. נשארת קושיה על רבי יוסי ברבי חנינא האומר שאינו לוקה."
+   },
+   "en": {
+    "title": "Two baskets of tevel: 'the tithe of this in that' — who is lashed?",
+    "gemara": "The Gemara tries to prove that R. Elazar is the one who says he is lashed, from a mishna: one with two baskets of tevel who says 'the tithe of this one is in that one' — the first is tithed; 'of this in that and of that in this' — the first is tithed and the second is not; 'their tithes, the tithe of each basket in the other' — he has called the Name. R. Elazar said he is lashed because he set the second tithe of one before the first tithe of its fellow. A difficulty remains on R. Yosei son of R. Chanina, who says he is not lashed."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4a:5:1",
+     "quote": "ואין תורמין מן הפטור",
+     "he": "רש״י: בשתי כלכלות — הראשונה מעושרת, אך השנייה אינה מעושרת, כי כשאמר ״של זו בזו״ נפטרה השנייה, ואין תורמין מן הפטור על החייב.",
+     "en": "Rashi: with two baskets the first is tithed but the second is not, since when he said 'of this in that' the second was exempted, and one may not separate from the exempt for the obligated."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4a:7:1",
+     "quote": "דכי היכי דמוזהר שלא לעכב מלאה לדימוע הכי נמי מוזהר שלא לעכב מעשר ראשון למעשר שני",
+     "he": "רש״י: כשם שמוזהר שלא לעכב ביכורים מתרומה, כך מוזהר שלא לעכב מעשר ראשון מפני מעשר שני, ולכן רבי אלעזר אומר שלוקה.",
+     "en": "Rashi: just as one is warned not to delay mele'ah before dema, so he is warned not to delay the first tithe before the second tithe, which is why R. Elazar says he is lashed."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4a:5:1",
+     "quote": "ובדמאי מיירי מדלא קמפריש תרומה",
+     "he": "תוספות: המשנה עוסקת בדמאי, מכיוון שלא הפריש תרומה, והיא שנויה במסכת דמאי.",
+     "en": "Tosafot: the mishna deals with demai, since he has not separated terumah; it is taught in tractate Demai."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4a:6:1",
+     "quote": "נמצא מעשר מן הפטור על החיוב ואינו כלום",
+     "he": "תוספות: כשאמר ״של זו בזו״ הראשונה כבר מתוקנת, ולכן כשאמר אחר כך ״ושל זו בזו״ — נמצא מעשר מן הפטור על החיוב ואינו כלום.",
+     "en": "Tosafot: when he said 'of this in that' the first became fixed, so when he then said 'and of that in this', it is a tithe from the exempt on the obligated and nothing."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4a:7:1",
+     "quote": "וגרסינן בירושלמי על הראשונה בעשה ועל השניה בלאו",
+     "he": "תוספות: גירסת הירושלמי — על הראשונה עובר בעשה ועל השנייה בלאו; ויש מי שגורס להפך, ומפרשים את שתי הגרסאות.",
+     "en": "Tosafot: the Yerushalmi reads that on the first he violates a positive commandment and on the second a negative one; some read the reverse, and they explain both versions."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4a:7:2",
+     "quote": "כל שישנו בכלל דימוע לא תאחר",
+     "he": "תוספות: מ״ודמעך לא תאחר״ למדים שכל דבר שנכלל בדימוע לא יאחר, ולכן גם מעשר ראשון לתרומה ומעשר שני למעשר ראשון.",
+     "en": "Tosafot: from 'and your dema do not delay' they learn that everything included in dema may not be delayed, hence also first tithe before terumah and second tithe before first tithe."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Tithes 7:11",
+     "quote": "שֶׁהֲרֵי קָבַע מַעַשְׂרוֹתֶיהָ בַּשְּׁנִיָּה",
+     "he": "הרמב״ם: באומר ״מעשרות זו בזו וזו בזו״ הראשונה מעושרת, שהרי קבע מעשרותיה בשנייה, והשנייה אינה מעושרת.",
+     "en": "Rambam: one who says 'the tithes of this in that and that in this' — the first is tithed, since he fixed its tithes in the second, and the second is not tithed."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 4a:7",
+     "quote": "תמוה דא\"כ איך אמר ר\"א עלה דלוקה",
+     "he": "הרש״ש מקשה על התוספות שהמשנה בדמאי: אם כך, איך אמר רבי אלעזר עליה שלוקה — והרי שנינו בדמאי שאם הקדים מעשר שני לראשון אין בכך כלום.",
+     "en": "Rashash challenges Tosafot's reading that the mishna deals with demai: if so, how could R. Elazar say on it that he is lashed, when Demai teaches that setting second tithe before first is of no consequence."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 4a:8",
+     "quote": "אע\"פ שהקדים מע\"ש שלה קודם למע\"ר דחברתה אין בכך כלום",
+     "he": "הרש״ש: על הראשונה — אם קבע מעשרותיה בתוכה, ואף שהקדים מעשר שני שלה קודם למעשר ראשון של חברתה אין בכך כלום.",
+     "en": "Rashash: regarding the first — if he fixed its tithes within itself, then even though he set its second tithe before its fellow's first tithe, that is of no consequence."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    1,
+    3
+   ],
+   "he": {
+    "title": "אפטורא קאי, ו״לאו שניתק לעשה״ — מימר ומקדים תרומה",
+    "gemara": "הגמרא מתרצת שרבי יוסי ברבי חנינא עוסק ב״פטורא״: ״לאו שאין בו מעשה אין לוקין עליו״. מקשה: מה שונה מימר, שלוקה משום שבדיבורו עושה מעשה? גם המקדים תרומה לביכורים עושה מעשה בדיבורו! משיב רבי אבין: שאני התם, שהוא לאו שניתק לעשה, שנאמר ״מכל מעשרותיכם תרימו״."
+   },
+   "en": {
+    "title": "'Standing on exemption', and a prohibition severed by a positive commandment",
+    "gemara": "The Gemara explains that R. Yosei son of R. Chanina speaks of an exemption: a prohibition with no act is not lashed. It asks: why is temurah (substituting) different, where he is lashed because by his speech he does an act? One who sets terumah before bikkurim also does an act by speech! R. Avin answers: there it is different, because it is a prohibition severed by a positive commandment, as it says 'from all your tithes you shall lift up'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4b:1:1",
+     "quote": "אף המקדים לקרות שם לתרומה קודם לביכורים הוי לא תעשה שאין בו מעשה ואינו לוקה",
+     "he": "רש״י: רבי יוסי ברבי חנינא אומר שגם המקדים לקרוא שם לתרומה קודם לביכורים הוא לאו שאין בו מעשה ואינו לוקה — ולכן אין סתירה.",
+     "en": "Rashi: R. Yosei son of R. Chanina says that even one who calls the name of terumah before bikkurim has a prohibition with no act and is not lashed — so there is no contradiction."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4b:3:1",
+     "quote": "ונתקיה ללאוי ממלקות והעמידו בחוזר ומפריש",
+     "he": "רש״י: ״מכל מעשרותיכם תרימו״ ניתק את הלאו מן המלקות, ובסוגיא שלקמן העמידוהו בחוזר ומפריש.",
+     "en": "Rashi: 'from all your tithes you shall lift up' severs the prohibition from lashes, and the later sugya establishes it where he goes back and separates."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 4b:1",
+     "quote": "לומר שאין לוקין עליו אם הקדים",
+     "he": "רבינו גרשום: ״מכל מעשרותיכם תרימו״ ניתק את הלאו לעשה, לומר שאין לוקין עליו אם הקדים.",
+     "en": "Rabbeinu Gershom: 'from all your tithes you shall lift up' severed it into a positive commandment, to say one is not lashed if he set it earlier."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4b:4:1",
+     "quote": "ואור\"י דפשיט ליה לאביי בשילוח הקן ונותר ואונס",
+     "he": "תוספות: לפי ר״י פשוט היה לאביי בשילוח הקן, נותר ואונס — שהעשה סמוך ללאו — שאינו לוקה; תמה רק על לאו המעשר, שאינו סמוך ל״מכל מעשרותיכם תרימו״.",
+     "en": "Tosafot: R. Yitzchak holds it was obvious to Abaye regarding shiluach hakan, nothar and the rapist, where the positive commandment is adjacent to the prohibition, that one is not lashed; he was surprised only about the tithe prohibition, which is not adjacent to 'from all your tithes you shall lift up'."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Sefer HaMitzvot, Positive Commandments 87:1",
+     "quote": "לא אתי עשה ועקר תרי לאוי",
+     "he": "הרמב״ם בספר המצוות: בתמורה נאמר שהוא לוקה אף שהלאו ניתק לעשה, כי ״לא אתי עשה ועקר תרי לאוי״.",
+     "en": "Rambam in Sefer HaMitzvot: Temurah says he is lashed even though the prohibition is severed by a positive commandment, since 'one positive commandment does not come and uproot two prohibitions'."
+    },
+    {
+     "who": {
+      "he": "ספר החינוך",
+      "en": "Sefer HaChinukh"
+     },
+     "ref": "Sefer HaChinukh 351:2",
+     "quote": "לְפִי שֶׁאֵין לָאו דִּתְמוּרָה שָׁוֶה לַעֲשֵׂה שֶׁבָּהּ",
+     "he": "ספר החינוך: טעם נוסף שמימר לוקה — שאין לאו דתמורה שווה לעשה שבה, שהציבור והשותפים אינם עושים תמורה.",
+     "en": "Sefer HaChinukh: a second reason that temurah is lashed — the prohibition of temurah is not equal to its positive commandment, since a congregation or partners do not effect temurah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 4b:1",
+     "quote": "גם מלאתך ודמעך ל\"ת הוי לאו השוה בכל",
+     "he": "הרש״ש: גם הלאו ״מלאתך ודמעך לא תאחר״ הוא לאו השווה בכל, וכוונת רש״י כמו שכתב הרמב״ם בהלכות תמורה שהלאו של תמורה כולל הכול.",
+     "en": "Rashash: the prohibition 'do not delay your fullness and your tear' is also a prohibition that applies equally to all, and Rashi means as Rambam writes at the start of Hilchot Temurah, that the prohibition of temurah covers everything."
+    },
+    {
+     "who": {
+      "he": "חידושי הלכות (מהרש״א)",
+      "en": "Maharsha (Chidushei Halachot)"
+     },
+     "ref": "Chidushei Halachot on Chullin 2a:2",
+     "quote": "אהנך תרי לאוי לא לקי אלא חדא זימנא",
+     "he": "מהרש״א: על פי הנאמר בתמורה, על שני הלאוין של מימר (״לא יחליפנו ולא ימיר״) אינו לוקה אלא פעם אחת, כי אילו היה לאו אחד בלבד — לא היה לוקה כלל.",
+     "en": "Maharsha: following what Temurah says, for the two prohibitions of temurah ('do not exchange it and do not substitute') he is lashed only once, since were there only one prohibition he would not be lashed at all."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    4,
+    8
+   ],
+   "he": {
+    "title": "קושיית אביי: ״וכל לאו שניתק לעשה לא לקי?״ — מימר ואונס",
+    "gemara": "אביי מקשה לרב דימי: והרי מימר הוא לאו שניתק לעשה, ולוקה! עונה: מימר הוא שני לאוין ועשה אחד, ולא אתי חד עשה ועקר תרי לאוי. אביי מקשה שוב מאונס שגירש: לאו אחד ועשה אחד, ואם ישראל הוא מחזיר ואינו לוקה, ואם כהן לוקה ואינו מחזיר. עונה: כהנים טעמא אחרינא הוא, שרבתה בהם התורה קדושה יתירה.",
+    "halakha": "הרמב״ם: האונס שגירש — כופין אותו להחזיר ואינו לוקה."
+   },
+   "en": {
+    "title": "Abaye's challenge: 'Is no prohibition severed by a positive commandment lashed?' — temurah and the rapist",
+    "gemara": "Abaye challenges Rav Dimi: but temurah is a prohibition severed by a positive commandment, and he is lashed! Answer: temurah has two prohibitions and one positive commandment, and one positive commandment does not come and uproot two prohibitions. Abaye objects from the rapist who divorced: one prohibition and one positive commandment; an Israelite takes her back and is not lashed, while a kohen is lashed and does not take her back. Answer: kohanim are a different reason, since the Torah added extra holiness for them.",
+    "halakha": "Rambam: a rapist who divorced is compelled to take her back and is not lashed."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4b:6:1",
+     "quote": "לא יחליפנו ולא ימיר ואהכי סופג את הארבעים",
+     "he": "רש״י: שני הלאוין הם ״לא יחליפנו ולא ימיר״, ולכן סופג את הארבעים.",
+     "en": "Rashi: the two prohibitions are 'he shall not exchange it and he shall not substitute it', and therefore he receives the forty lashes."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4b:7:3",
+     "quote": "ואפשר ליה לקיומי תרווייהו עשה ולא תעשה דאפשר בחזרה",
+     "he": "רש״י: ישראל מחזיר, כי אפשר לקיים גם את העשה וגם את הלאו על ידי החזרה; כהן שאינו נושא גרושתו ודאי לוקה.",
+     "en": "Rashi: an Israelite takes her back, since he can fulfil both the positive and negative commandments through taking her back; a kohen, who may not marry a divorcee, is certainly lashed."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4b:7:1",
+     "quote": "אלמא דהיכא דניתק מקצתו לא ניתק כולו",
+     "he": "תוספות: מהאונס, שהלאו ניתק לגבי ישראל ולא ניתק לגבי כהן, מוכח שכשניתק רק מקצתו לא ניתק כולו.",
+     "en": "Tosafot: from the rapist, where the prohibition is severed for an Israelite but not for a kohen, it is evident that where only part of it is severed, the whole is not severed."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4b:8:1",
+     "quote": "ור\"י פירש כיון שאסר הכתוב גרושה לגבייהו אינו ניתק הלאו לעשה",
+     "he": "תוספות: ר״י פירש שמפני שהכתוב אסר גרושה על כהנים, הלאו אינו ניתק לעשה אצלם; ודחה את פירוש רש״י.",
+     "en": "Tosafot: R. Yitzchak explained that since the verse forbids a divorcee to kohanim, the prohibition is not severed by the positive commandment for them; he set aside Rashi's explanation."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4b:4:1",
+     "quote": "הרי שילוח הקן דמשנה שלימה היא במסכת חולין",
+     "he": "תוספות הקשו: ״והרי שילוח הקן דמשנה שלימה היא במסכת חולין״ — שאינו לוקה משום שהוא לאו הניתק לעשה.",
+     "en": "Tosafot ask: 'and behold shiluach hakan is a full mishna in Chullin' — that he is not lashed because it is a prohibition severed by a positive commandment."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Virgin Maiden 1:7",
+     "quote": "לְפִיכָךְ הָאוֹנֵס שֶׁעָבַר וְגֵרֵשׁ כּוֹפִין אוֹתוֹ לְהַחֲזִיר וְאֵינוֹ לוֹקֶה",
+     "he": "הרמב״ם: האונס שעבר וגירש — כופין אותו להחזיר ואינו לוקה.",
+     "en": "Rambam: a rapist who transgressed and divorced is compelled to take her back and is not lashed."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Makkot 15a:1:1",
+     "quote": "תרי לאוין סמוכין להדדי לא יחליפנו ולא ימיר אותו",
+     "he": "תוספות במכות: במימר הלאוין סמוכים זה לזה — ״לא יחליפנו ולא ימיר אותו״ — ולכן לא ניתקו בעשה אחד.",
+     "en": "Tosafot in Makkot: in temurah the two prohibitions are adjacent to each other — 'he shall not exchange it and he shall not substitute it' — which is why one positive commandment does not sever them."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Virgin Maiden 1:7:1",
+     "quote": "דלכך מימר לוקה משום דהלאו כייל יותר מה עשה גבי ציבור ושותפים",
+     "he": "הצפנת פענח: לפי הרמב״ם בהלכות תמורה, מימר לוקה מפני שהלאו כולל יותר מן העשה, בציבור ובשותפים.",
+     "en": "Tzafnat Pa'neach: per Rambam in Hilchot Temurah, temurah is lashed because the prohibition covers more than the positive commandment, regarding a congregation and partners."
+    },
+    {
+     "who": {
+      "he": "רבי עקיבא איגר",
+      "en": "Rabbi Akiva Eiger"
+     },
+     "ref": "Chiddushei Rabbi Akiva Eiger on Bava Metzia 61a:4",
+     "quote": "לא אתי חד עשה ועקר ב' לאוין",
+     "he": "רע״א: מדברי הגמרא בתמורה, ״לא אתי חד עשה ועקר ב׳ לאוין״, מסביר את שאלת התוספות על העברה בשני לאוין.",
+     "en": "Rabbi Akiva Eiger: from what Temurah says, 'one positive commandment does not uproot two prohibitions', he explains a question of Tosafot on transgressing two prohibitions."
+    },
+    {
+     "who": {
+      "he": "קובץ על היד החזקה",
+      "en": "Kovetz Al Yad HaChazakah"
+     },
+     "ref": "Kovetz Al Yad HaChazakah on Mishneh Torah, Virgin Maiden 3:4:1",
+     "quote": "עי' תמורה דף ד' ע\"ב בהא דאמר כהנים טעמא אחרינא הוא",
+     "he": "הקובץ על היד החזקה: בדין כהן שגירש אונס, שלוקה — עיין בתמורה בדברי הגמרא ״כהנים טעמא אחרינא הוא״.",
+     "en": "Kovetz Al Yad HaChazakah: on the law that a kohen who divorced a rape victim is lashed — see Temurah's statement that 'kohanim are a different reason'."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    9,
+    13
+   ],
+   "he": {
+    "title": "נותר: ״בא הכתוב ליתן עשה אחר לא תעשה״ — רבי יהודה ורבי יעקב",
+    "gemara": "תנאי: לדעת רבי יהודה ״לא ישאירו ממנו עד בקר״ — בא הכתוב ליתן עשה (״והנותר ממנו עד בקר באש תשרפו״) אחר לא תעשה, לומר שאין לוקין. רבי יעקב אומר: לא מן השם, אלא שהוא לאו שאין בו מעשה. ולרבי יעקב ״והנותר״ בא ללמד, כמשנה בפסחים, ששורפים בט״ז ואין שורפין בשבת וביום טוב, כדברי חזקיה: ״בוקר שני לשריפתו״.",
+    "halakha": "הרמב״ם: אין שריפת טמא, נותר ופיגול דוחה את יום טוב."
+   },
+   "en": {
+    "title": "Nothar: 'the verse gave a positive commandment after a prohibition' — R. Yehuda and R. Yaakov",
+    "gemara": "A tannaitic dispute: for R. Yehuda, 'do not leave over from it until morning' — the verse places a positive commandment ('what is left of it until morning, burn with fire') after a prohibition, to say one is not lashed. R. Yaakov says: not for that reason, but because it is a prohibition with no act, and one is not lashed for such. For R. Yaakov, 'what is left' teaches, as in the mishna in Pesachim, that burning is on the sixteenth, since burning does not override Shabbat or Yom Tov, as Chizkiya says: 'the second morning for its burning'.",
+    "halakha": "Rambam: the burning of impure, left-over and pigul sacrifices does not override Yom Tov."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4b:9:1",
+     "quote": "והנותר ממנו אחר לא תעשה והוי לאו שניתק לעשה",
+     "he": "רש״י: ״והנותר ממנו״ בא אחרי הלא תעשה, והוא לאו שניתק לעשה.",
+     "en": "Rashi: 'and what is left of it' comes after the prohibition, so it is a prohibition severed by a positive commandment."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4b:10:1",
+     "quote": "דכשהוא מותירו לא קעביד שום מעשה",
+     "he": "רש״י: לאו שאין בו מעשה — כשהוא מותיר, אינו עושה שום מעשה.",
+     "en": "Rashi: a prohibition with no act — when he leaves it over he does no act."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4b:13:1",
+     "quote": "דהיינו עד בקר של ט\"ו",
+     "he": "רש״י: הפסוק אומר שלא יותירו ממנו עד בוקר, דהיינו עד בוקר של ט״ו, ואם נותר — באש ישרפו ביום ט״ז, שהוא חולו של מועד.",
+     "en": "Rashi: the verse says not to leave it until morning, i.e. the morning of the fifteenth, and if it is left over, burn it on the sixteenth, which is Chol HaMoed."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 4b:11",
+     "quote": "לפי שאין שרפה דוחה לא את השבת ולא את היו\"ט",
+     "he": "רבינו גרשום: העצמות והגידים ישרפו בט״ז, מפני שאין שריפה דוחה לא את השבת ולא את יום טוב.",
+     "en": "Rabbeinu Gershom: the bones and sinews are burned on the sixteenth because burning does not override Shabbat or Yom Tov."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4b:9:1",
+     "quote": "לא קאי אהאי סוגיא דלאו הניתק לעשה אלא אפלוגתא דלאו שאין בו מעשה",
+     "he": "תוספות: ״כתנאי״ אינו קשור לסוגיא של לאו הניתק לעשה, אלא למחלוקת בלאו שאין בו מעשה.",
+     "en": "Tosafot: 'like a tannaitic dispute' does not refer to the sugya of a prohibition severed by a positive commandment, but to the dispute about a prohibition with no act."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4b:11:1",
+     "quote": "ואם תאמר הא איצטריך להורות לנו דין שריפה",
+     "he": "תוספות מקשים על רבי יעקב: ״הא איצטריך להורות לנו דין שריפה״, ומתרצים שמן הסמיכות לאו נשאלה השאלה למה נכתב סמוך ללאו.",
+     "en": "Tosafot ask on R. Yaakov: 'it was needed to teach us the law of burning', and answer that the question arises from the proximity — why it was written next to the prohibition."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrifices Rendered Unfit 19:5",
+     "quote": "וְאֵין שְׂרֵפַת טָמֵא וְנוֹתָר וּפִגּוּל דּוֹחָה אֶת יוֹם טוֹב",
+     "he": "הרמב״ם: שריפת טמא, נותר ופיגול אינה דוחה יום טוב, ומכל שכן שבת.",
+     "en": "Rambam: the burning of impure, left-over and pigul offerings does not override Yom Tov, all the more so Shabbat."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Paschal Offering 10:11",
+     "quote": "צָרִיךְ אָדָם לְהִשְׁתַּדֵּל שֶׁלֹּא יַשְׁאִיר מִבְּשַׂר הַפֶּסַח עַד בֹּקֶר",
+     "he": "הרמב״ם: על האדם להשתדל שלא להשאיר מבשר הפסח עד בוקר, שנאמר ״לא תותירו ממנו עד בקר״.",
+     "en": "Rambam: a person must make an effort not to leave over any of the paschal meat until morning, as it says 'do not leave any of it until morning'."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kesef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sacrifices Rendered Unfit 19:5:5",
+     "quote": "משנה פרק כיצד צולין (פסחים דף פ\"ג)",
+     "he": "הכסף משנה: דין זה שאין שריפת נותר דוחה יום טוב הוא משנה בפרק כיצד צולין, והוא בגמרא דתמורה.",
+     "en": "Kesef Mishneh: this law that burning left-overs does not override Yom Tov is a mishna in Pesachim (chapter 'Keitzad Tzolin'), and appears in the Gemara of Temurah."
+    },
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Makkot 16a:1",
+     "quote": "דטעמא דר' יהודה בנותר מילתא אחריתא היא דאפי' בהתראת ודאי אינו לוקה",
+     "he": "הפני יהושע: טעם רבי יהודה בנותר הוא דבר אחר — שאפילו בהתראת ודאי אינו לוקה.",
+     "en": "Penei Yehoshua: R. Yehuda's reason regarding nothar is something else — that even with a definite warning he is not lashed."
+    },
+    {
+     "who": {
+      "he": "ערוך לנר",
+      "en": "Arukh LaNer"
+     },
+     "ref": "Arukh LaNer on Sanhedrin 86b:5",
+     "quote": "והרי ר\"י בפירוש אית ליה דלאו שאין בו מעשה אין לוקין עליו",
+     "he": "הערוך לנר: רבי יהודה בפירוש סבור שלאו שאין בו מעשה אין לוקין עליו, כפי שמוכח במכות.",
+     "en": "Arukh LaNer: R. Yehuda explicitly holds that one is not lashed for a prohibition with no act, as is evident in Makkot."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    14,
+    14
+   ],
+   "he": {
+    "title": "אביי ורבא: ״כל מילתא דאמר רחמנא לא תעביד, אי עביד — מהני?״",
+    "gemara": "אביי: כל דבר שאמרה תורה ״לא תעשה״, אם עשה — מועיל, שאם לא מועיל, מדוע לוקה? רבא אומר: לא מועיל מידי, והלוקה — מפני שעבר על דברי הרחמן.",
+    "halakha": "הרמב״ם בהלכות תרומות: המקדים תרומה לביכורים — מה שעשה עשוי."
+   },
+   "en": {
+    "title": "Abaye and Rava: 'Whatever the Merciful One said not to do — if he did it, is it effective?'",
+    "gemara": "Abaye: anything the Torah says not to do, if he did it, it is effective, for if it were not, why is he lashed? Rava says: it is not effective at all, and he is lashed because he transgressed the word of the Merciful One.",
+    "halakha": "Rambam in Hilchot Terumot: one who sets terumah before bikkurim — what he did stands."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 4b:14:2",
+     "quote": "מהני - דמה שעשה עשוי הואיל ולקי",
+     "he": "רש״י: ״מהני״ — מה שעשה עשוי, הואיל ולוקה.",
+     "en": "Rashi: 'effective' — what he did stands, since he is lashed."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 4b:13",
+     "quote": "אע\"פ שעבר מה שעשה עשוי דאי לא מהני לא עשה כלום אמאי לקי",
+     "he": "רבינו גרשום: ״אי עביד מהני״ — אף שעבר מה שעשה עשוי, שאם לא מועיל לא עשה כלום, ומדוע לוקה?",
+     "en": "Rabbeinu Gershom: 'if he did it, it is effective' — even though he transgressed, what he did stands, for if it were ineffective he did nothing, so why is he lashed?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 4b:14:1",
+     "quote": "קשה אם כן שוחט פסח על החמץ לפסול",
+     "he": "תוספות על רבא: קשה — אם כן שוחט פסח על החמץ יהיה פסול, ומתרצים שבירושלמי יש פסוק להכשיר.",
+     "en": "Tosafot on Rava: it is difficult — then one who slaughters the pesach over chametz should be invalid, and they answer that in the Yerushalmi there is a verse to validate it."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bekhorot 34a:11:1",
+     "quote": "מכל מקום הכא שרי האי בכור מדאורייתא",
+     "he": "תוספות בבכורות: אפילו לרבא האומר בתמורה ״לא מהני״, כאן מותר הבכור מדאורייתא, והאיסור קנס.",
+     "en": "Tosafot in Bekhorot: even according to Rava who says in Temurah 'it is not effective', here the firstborn is permitted by Torah law, and the prohibition is a penalty."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Gittin 12a:2:1",
+     "quote": "א\"כ קנה העני וי\"ל דהכא בתר לא תלקט כתיב לעני ולגר תעזוב אותם משמע דלא קני",
+     "he": "תוספות בגיטין: לדעה ש״אי עביד מהני״ — קנה העני; ומתרצים שהכתוב ״לעני ולגר תעזוב אותם״ משמע שלא קנה.",
+     "en": "Tosafot in Gittin: according to the view that 'if he did it, it is effective', the poor person would acquire; they answer that the verse 'for the poor and the stranger you shall leave them' implies he does not acquire."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Kiddushin 67b:4",
+     "quote": "והתם נמי פרכינן והרי אלמנה לכהן גדול דאמר רחמנא לא תעביד ותפסי בה קדושי",
+     "he": "הרשב״א: גם בקידושין שואלים על דברי רבא ״והרי אלמנה לכהן גדול שאמר רחמנא לא תעביד ותפסי בה קדושי״ — ומשיבים ששם גילה הכתוב ״לא יקח״.",
+     "en": "Rashba: in Kiddushin too they ask on Rava's rule, 'and what of a widow for the high priest, where the Merciful One said not to do and yet kiddushin takes effect' — and answer that there the verse revealed 'he shall not take'."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 3:23",
+     "quote": "מַפְרִישׁ בִּכּוּרִים תְּחִלָּה לַכּל",
+     "he": "הרמב״ם: כשמפרישים — מפריש בכורים תחילה לכל, ואחר כך תרומה גדולה, מעשר ראשון, מעשר שני או עני.",
+     "en": "Rambam: when separating, one separates bikkurim first of all, then terumah gedolah, then first tithe, then second tithe or poor tithe."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רבי עקיבא איגר",
+      "en": "Rabbi Akiva Eiger"
+     },
+     "ref": "Chiddushei Rabbi Akiva Eiger on Bava Metzia 61a:4",
+     "quote": "ע\"פ מה דאמרי' בפ\"ק דתמורה לא אתי חד עשה ועקר ב' לאוין",
+     "he": "רע״א מביא את הכלל מתמורה, שעשה אחד אינו עוקר שני לאוין, ליישב שאלה במהרש״א על תוספות.",
+     "en": "Rabbi Akiva Eiger brings the rule from Temurah that one positive commandment does not uproot two prohibitions, to resolve a question of the Maharsha on Tosafot."
+    },
+    {
+     "who": {
+      "he": "שורשי הים",
+      "en": "Shorshei HaYam"
+     },
+     "ref": "Shorshei HaYam on Mishneh Torah, Leavened and Unleavened Bread 1:3:1",
+     "quote": "ולכאורה יש ליישב דסמך הרב ז\"ל ארפ\"ק דתמורה",
+     "he": "שורשי הים: מיישב את שיטת הרמב״ם בחמץ על פי תמורה, שבה לוקים על לאו הניתק לעשה כשיש שני לאוין.",
+     "en": "Shorshei HaYam: resolves Rambam's position on chametz on the basis of Temurah, where one is lashed on a prohibition severed by a positive commandment when there are two prohibitions."
+    }
+   ]
+  }
+ ]
+}
