@@ -57,6 +57,8 @@ export async function hear(req, env, url, { json, fail }, near = async () => [])
   } catch (err) { console.warn("hear", String(err)); return fail("hear", 502); }
 }
 
+// slower, with a breath at the punctuation, the way a line is read to a child
+const soft = text => `<speak>${text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/([,;])(?=\s)/g, '$1<break time="220ms"/>').replace(/([.:?!]|\s[–—-])(?=\s)/g, '$1<break time="420ms"/>')}</speak>`;
 export async function say(req, env, { fail }) {
   let q; try { q = await req.json(); } catch { return fail("bad_request", 400); }
   const text = typeof q.text === "string" ? q.text.trim().slice(0, 3000) : "", lang = q.lang === "he" ? "he" : "en";
@@ -66,7 +68,7 @@ export async function say(req, env, { fail }) {
     const name = lang === "he" ? "he-IL-" + (GOOGLE.he.includes(q.voice) ? q.voice : GOOGLE.he[0]) : "en-US-Chirp3-HD-Charon", code = name.slice(0, 5);
     const res = await fetch((env.GOOGLE_URL || "https://texttospeech.googleapis.com") + "/v1/text:synthesize", {
       method: "POST", headers: { "x-goog-api-key": env.GOOGLE_TTS_KEY, "content-type": "application/json" },
-      body: JSON.stringify({ input: { text }, voice: { languageCode: code, name }, audioConfig: { audioEncoding: "MP3" } }) }).catch(() => null);
+      body: JSON.stringify({ input: q.soft === true && lang === "he" ? { ssml: soft(text) } : { text }, voice: { languageCode: code, name }, audioConfig: { audioEncoding: "MP3", ...(q.soft === true && lang === "he" ? { speakingRate: .9, pitch: -1.5 } : {}) } }) }).catch(() => null);
     const out = res && res.ok ? await res.json().catch(() => null) : null;
     if (out && out.audioContent) return audio(Uint8Array.from(atob(out.audioContent), c => c.charCodeAt(0)));
     console.warn("google", res && res.status, res && !res.ok ? (await res.text()).slice(0, 300) : "");
