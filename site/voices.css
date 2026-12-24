@@ -1,6 +1,0 @@
-.vc { max-width: 600px; } .vc-text { font-size: 22px; line-height: 1.7; }
-#vc-buttons { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 18px 0; }
-#vc-buttons button { font: inherit; font-weight: 600; min-height: 84px; border-radius: 16px; border: 0; background: #2f5aa8; color: #fff; cursor: pointer; }
-#vc-buttons button b { display: block; font-size: 26px; }
-#vc-buttons button:focus-visible { outline: 3px solid #a9c4ee; outline-offset: 2px; } #vc-buttons .on { background: #16305c; }
-#vc-say { font-weight: 600; min-height: 1.5em; } #vc-form input, #vc-form button { font: inherit; min-height: 44px; padding: 6px 12px; border-radius: 10px; border: 2px solid #2f5aa8; }

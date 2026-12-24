@@ -128,6 +128,7 @@ async function ravView(ref) {
   const here = location.hash, moved = () => location.hash !== here;
   const again = !!(RV && RV.el && RV.el.root.isConnected && RV.ref === ref);       // only drawn again, as when the language is changed
   setView(loadingBox());
+  if (window.speechSynthesis) speechSynthesis.getVoices();       // the list is empty until it is first asked for
   const info = await ravStatus();
   let amud;
   try { amud = await loadAmud(ref); } catch (err) {
@@ -341,7 +342,7 @@ function ravDraw() {
     const men = RV.info && (RV.info.voices || {})[RAV_LANG] || [], root = RV.el.root;
     return el("div", { class: "rv-set" },
       pick(x.levels, cfg.level, x.level, v => ravSave({ level: v })),
-      men.length > 1 ? pick(men.map((_, i) => x.voiceN(i + 1)), Math.min(cfg.who || 0, men.length - 1), x.voice, v => { ravSave({ who: v }); if (ravSettings().code) ravSpeak(x.sample); }) : null,
+      men.length > 1 && !ravAvri() ? pick(men.map((_, i) => x.voiceN(i + 1)), Math.min(cfg.who || 0, men.length - 1), x.voice, v => { ravSave({ who: v }); if (ravSettings().code) ravSpeak(x.sample); }) : null,
       canSpeak && ok ? btn(cfg.voice ? x.voff : x.von, () => { ravSave({ voice: !cfg.voice }); if (cfg.voice) ravHush(); ravDraw(); }) : null,
       btn(root.classList.contains("nodaf") ? x.showDaf : x.hideDaf, () => { root.classList.toggle("nodaf"); ravDraw(); }, "rv-daftoggle"),
       kid && kid.both ? el("p", { class: "rv-note", dir: "auto" }, x.ears + ": " + (kid.both.any ?? [kid.both.en, kid.both.he].filter(Boolean).join(" / "))) : null,
@@ -614,6 +615,8 @@ function ravMic(Mic) {
 }
 
 const ravOwnVoice = () => !!(RV.info && RV.info.voices && RV.info.voices[RAV_LANG] && RV.info.voices[RAV_LANG].length);
+// Edge has Microsoft's Avri built in (it lists him as אברי): the best of the Hebrew voices, and free
+const ravAvri = () => RAV_LANG === "he" && window.speechSynthesis && speechSynthesis.getVoices().find(v => /avri|אברי/i.test(v.name + " " + v.voiceURI)) || null;
 const ravCanSpeak = () => ravOwnVoice() || !!window.speechSynthesis;
 let ravSaying = 0, ravPlaying = null;
 function ravHush() {
@@ -645,10 +648,14 @@ function ravVoice() {
     node.buffer = sound; node.connect(level); level.connect(ravSound.destination); node.onended = over; ravLips(true); node.start(0, a / sound.sampleRate, (b - a) / sound.sampleRate);
   });
   const one = (lang, text, first, last) => {
-    const asked = performance.now(), sound = own ? fetched(text, lang) : Promise.reject(new Error("none")); sound.catch(() => {});
+    const asked = performance.now(), avri = ravAvri(), get = () => own ? fetched(text, lang) : Promise.reject(new Error("none"));
+    let sound = avri ? null : get(); if (sound) sound.catch(() => {});
     waiting++;
     turn = turn.then(async () => {
       if (id !== ravSaying) return;
+      if (avri && await ravDevice(text, lang, avri)) { if (!--waiting && id === ravSaying) ravLips(false); return; }
+      if (id !== ravSaying) return;
+      sound ||= get();
       try { const ready = await sound; if (id !== ravSaying) return; if (me.times.voice == null) { me.times.voice = performance.now() - asked; ravTimes(); } await play(ready, first, last); }
       catch (err) { if (own) console.warn("voice", err); if (id === ravSaying) await ravDevice(text, lang); }
       if (!--waiting && id === ravSaying) ravLips(false);
@@ -661,12 +668,14 @@ function ravVoice() {
 }
 function ravSpeak(text) { const v = ravVoice(); (text.match(/[^.!?]+[.!?]*["״”')]*\s*/g) || [text]).forEach(s => v.say(s.trim())); }
 // the device's own voice: a man's if there is one
-const ravDevice = (text, lang) => new Promise(over => {
-  if (!window.speechSynthesis) return over();
+// Answers whether it was heard.
+const ravDevice = (text, lang, avri) => new Promise(done => {
+  if (!window.speechSynthesis) return done(false);
+  const late = setTimeout(() => { speechSynthesis.cancel(); done(false); }, 7000), over = ok => { clearTimeout(late); done(ok); };       // a voice that never starts
   const u = new SpeechSynthesisUtterance(text), he = lang === "he", mine = speechSynthesis.getVoices().filter(v => v.lang.replace("_", "-").startsWith(he ? "he" : "en"));
-  u.lang = he ? "he-IL" : "en-US"; u.rate = .95; u.pitch = .85;
-  const v = mine.find(v => /\b(male|asaf|avri|david|mark|guy|daniel|alex|fred|george|ryan|christopher|eric|roger|james)\b/i.test(v.name) && !/female/i.test(v.name)) || mine[0]; if (v) u.voice = v;
-  u.onstart = () => ravLips(true); u.onend = u.onerror = over;
+  u.lang = he ? "he-IL" : "en-US"; u.rate = avri ? 1.1 : .95; u.pitch = avri ? 1 : .85;
+  const v = avri || mine.find(v => /\b(male|asaf|avri|david|mark|guy|daniel|alex|fred|george|ryan|christopher|eric|roger|james)\b/i.test(v.name) && !/female/i.test(v.name)) || mine[0]; if (v) u.voice = v;
+  u.onstart = () => { clearTimeout(late); ravLips(true); }; u.onend = () => over(true); u.onerror = () => over(false);
   speechSynthesis.speak(u);
 });
 // how long each step of the last answer took, under "what the microphone caught"

@@ -93,7 +93,9 @@ Better ears: the secret `GOOGLE_SPEECH_JSON`, the key file of a Google Cloud ser
 `worker/voice.js` is his ears and voice, on Cloudflare Workers AI: Whisper turns a recording into words (nothing is kept) and
 Aura speaks, in English only. With the secret `GOOGLE_TTS_KEY` (a Google Cloud API key
 restricted to Cloud Text-to-Speech) he speaks with Google's voices: Charon on the English page, and on the
-Hebrew page the older Wavenet men, who read nikud rightly. On the English page the Gemara's words are shown, with nikud, and not said.
+Hebrew page the older Wavenet men, who read nikud rightly. With `AZURE_SPEECH_KEY`
+(a Speech resource, free plan F0, West Europe; another region goes in `AZURE_SPEECH_REGION`) Hebrew is read by Microsoft's Avri; in Edge
+he is built into the browser and needs no key. On the English page the Gemara's words are shown, with nikud, and not said.
 For now the Rav is in Hebrew only, whichever language the site is in (`RAV_LANG` in `site/rav.js`).
 
 In `wrangler.jsonc`, `RAV_MODEL` is the model (Haiku 5.5, or `claude-sonnet-5-6`) and `RAV_CLOSED` the masechtot he doesn't teach.

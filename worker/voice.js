@@ -2,7 +2,8 @@
 //
 // Ears: Google's Chirp 3 when it is set up (google.js), else Whisper on Cloudflare. The recording is turned into words and not kept.
 // Voice: Google Cloud (GOOGLE_TTS_KEY: an API key restricted to Cloud Text-to-Speech), one man on
-// each page: Charon reads English, and an older Hebrew man reads Hebrew. No man offered so far read
+// each page: Charon reads English. Hebrew is read by Microsoft's Avri (AZURE_SPEECH_KEY), who sounds like a
+// person and follows the nikud, or without him by an older Google man. Edge has Avri built in (rav.js). No man offered so far read
 // both well in one sentence, so on the English page the Gemara's words are seen and not said
 // (englishOnly in nikud.js). Without Google: Aura on Cloudflare (English only).
 import { account, listen as google } from "./google.js";
@@ -13,7 +14,7 @@ const WORDS = {              // spelling hints only: never the line's meaning, w
   en: "The Mishnah says, the Gemara asks, and Rashi explains: hefker, siman, ye'ush, metziah, chayav, patur, mutar, assur.",
   he: "המשנה אומרת, הגמרא שואלת ורש״י מסביר: הפקר, סימן, ייאוש, מציאה, חייב, פטור, מותר, אסור.",
 };
-export const voices = env => env.GOOGLE_TTS_KEY ? GOOGLE : { en: env.AI ? AURA : [], he: [] };
+export const voices = env => env.AZURE_SPEECH_KEY ? { en: env.GOOGLE_TTS_KEY ? GOOGLE.en : env.AI ? AURA : [], he: ["Avri"] } : env.GOOGLE_TTS_KEY ? GOOGLE : { en: env.AI ? AURA : [], he: [] };
 
 const MAX_AUDIO = 3_000_000;      // about 90 seconds of 16 kHz wav
 // words that are likely to be said: the terms, and the words of the lines being learned
@@ -57,18 +58,33 @@ export async function hear(req, env, url, { json, fail }, near = async () => [])
   } catch (err) { console.warn("hear", String(err)); return fail("hear", 502); }
 }
 
-// slower, with a breath at the punctuation, the way a line is read to a child
-const soft = text => `<speak>${text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/([,;])(?=\s)/g, '$1<break time="220ms"/>').replace(/([.:?!]|\s[–—-])(?=\s)/g, '$1<break time="420ms"/>')}</speak>`;
+// Microsoft's Avri, a little faster than he comes. The free plan allows 20 requests a minute, so a
+// refused one is tried once more after a moment, and then Google's man reads it.
+const xml = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+async function avri(env, text) {
+  const region = String(env.AZURE_SPEECH_REGION || "westeurope").toLowerCase().replace(/[^a-z0-9]/g, "");
+  for (let go = 0; go < 2; go++) {
+    const res = await fetch((env.AZURE_URL || `https://${region}.tts.speech.microsoft.com`) + "/cognitiveservices/v1", {
+      method: "POST", headers: { "ocp-apim-subscription-key": env.AZURE_SPEECH_KEY, "content-type": "application/ssml+xml", "x-microsoft-outputformat": "audio-24khz-96kbitrate-mono-mp3", "user-agent": "limud-gemara" },
+      body: `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="he-IL"><voice name="he-IL-AvriNeural"><prosody rate="+10%">${xml(text)}</prosody></voice></speak>` }).catch(() => null);
+    if (res && res.ok) return res.body;
+    console.warn("azure", res && res.status);
+    if (!res || res.status !== 429 || go) return null;
+    await new Promise(ok => setTimeout(ok, 1500));
+  }
+}
+
 export async function say(req, env, { fail }) {
   let q; try { q = await req.json(); } catch { return fail("bad_request", 400); }
   const text = typeof q.text === "string" ? q.text.trim().slice(0, 3000) : "", lang = q.lang === "he" ? "he" : "en";
   if (!text) return fail("bad_request", 400);
   const audio = body => new Response(body, { headers: { "content-type": "audio/mpeg", "cache-control": "no-store", "x-content-type-options": "nosniff" } });
+  if (lang === "he" && env.AZURE_SPEECH_KEY) { const sound = await avri(env, text); if (sound) return audio(sound); }
   if (env.GOOGLE_TTS_KEY) {
     const name = lang === "he" ? "he-IL-" + (GOOGLE.he.includes(q.voice) ? q.voice : GOOGLE.he[0]) : "en-US-Chirp3-HD-Charon", code = name.slice(0, 5);
     const res = await fetch((env.GOOGLE_URL || "https://texttospeech.googleapis.com") + "/v1/text:synthesize", {
       method: "POST", headers: { "x-goog-api-key": env.GOOGLE_TTS_KEY, "content-type": "application/json" },
-      body: JSON.stringify({ input: q.soft === true && lang === "he" ? { ssml: soft(text) } : { text }, voice: { languageCode: code, name }, audioConfig: { audioEncoding: "MP3", ...(q.soft === true && lang === "he" ? { speakingRate: .9, pitch: -1.5 } : {}) } }) }).catch(() => null);
+      body: JSON.stringify({ input: { text }, voice: { languageCode: code, name }, audioConfig: { audioEncoding: "MP3" } }) }).catch(() => null);
     const out = res && res.ok ? await res.json().catch(() => null) : null;
     if (out && out.audioContent) return audio(Uint8Array.from(atob(out.audioContent), c => c.charCodeAt(0)));
     console.warn("google", res && res.status, res && !res.ok ? (await res.text()).slice(0, 300) : "");
