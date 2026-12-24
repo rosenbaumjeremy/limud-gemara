@@ -76,7 +76,7 @@ async function avri(env, text) {
 
 // Rami, from Gemini's voice library, told how to speak. Google allows Gemini only in apps for adults,
 // so nothing here may be opened to anyone under 18.
-const GEMINI = "https://generativelanguage.googleapis.com/v1beta", STYLE = "Speak in Israeli Hebrew, like a warm, patient rabbi teaching a student one line of Gemara. Calm and natural, slightly melodic, never theatrical. Read the Aramaic exactly according to its nikud.";
+const GEMINI = "https://generativelanguage.googleapis.com/v1beta", STYLE = "Speak in Israeli Hebrew, like a warm, patient rabbi teaching a student one line of Gemara. Calm and natural, slightly melodic, never theatrical. Speak a little faster than usual, at a lively, flowing pace with short pauses, but never rushed. Read the Aramaic exactly according to its nikud.";
 const base = env => env.GEMINI_URL || GEMINI, b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 let known = null;
 export async function rami(env) {          // the voice's id, looked up once by its name

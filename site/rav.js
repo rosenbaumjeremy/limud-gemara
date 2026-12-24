@@ -421,7 +421,7 @@ async function ravAsk(words, stuck, heard) {
   }
   talk.push({ who: "kid", t: a.heard || words, both: heard }, { who: "rav", t: a.say, aloud: a.aloud, v: a.verdict });
   if (!stuck && me.draft.trim() === words) me.draft = "";      // keep what was typed meanwhile
-  if (a.verdict === "got_it") {
+  if (a.verdict === "got_it" || a.verdict === "almost") {       // when it was almost there he said the rest himself, so they may go on
     me.got[step.key] = 1;
     const all = store.get("rav-done", {}); delete all[me.ref]; all[me.ref] = me.got;     // the newest last; keep 30 amudim
     store.set("rav-done", Object.fromEntries(Object.entries(all).slice(-30)));
@@ -503,7 +503,13 @@ async function ravTeachRun() {
     }
     const talk = me.talk[key] ||= [], old = talk.at(-1);
     if (!old || old.t !== a.say) talk.push({ who: "rav", t: a.say, aloud: a.aloud, v: "taught" });
-    ravLesson(t, t.at + 1);                    // the next is made ready while he speaks
+    // the next is made ready while he speaks: its words, and then the sound of them
+    const next = ravLesson(t, t.at + 1);
+    if (next && aloud()) next.over.then(n => {
+      if (!mine() || n.error) return;
+      const say = next.events.filter(e => e.part).map(e => e.aloud).filter(Boolean), read = next.events.find(e => e.read), rest = read ? say : say.slice(1);
+      ravReady(read ? read.read : say[0], RAV_LANG); ravReady(rest.join(" ").trim(), RAV_LANG);
+    });
     if (aloud()) {
       await voice.over();
       if (mine()) await rest(Math.max(700, a.say.split(" ").length * 150 - (performance.now() - began)));      // never rushes by, even when no sound came
@@ -654,7 +660,7 @@ function ravPourOut(s) {
     ravPlaying = { stop() { stopped = true; s.wake = () => {}; s.stop(); nodes.forEach(n => { n.onended = null; n.stop(); }); over(); } };
     const more = () => {
       const have = s.pcm.slice(i).reduce((n, x) => n + x.length, 0);
-      if (stopped || !have || (!s.done && have < 24000 * (at > ravSound.currentTime ? .1 : .4))) return end();      // a little in hand, so it doesn't stutter
+      if (stopped || !have || (!s.done && have < 24000 * (at > ravSound.currentTime ? .1 : .25))) return end();      // a little in hand, so it doesn't stutter
       const buf = ravSound.createBuffer(1, have, 24000), to = buf.getChannelData(0); let k = 0;
       for (; i < s.pcm.length; i++) { to.set(s.pcm[i], k); k += s.pcm[i].length; }
       const n = ravSound.createBufferSource(); n.buffer = buf; n.connect(ravSound.destination); nodes.add(n);
@@ -664,16 +670,26 @@ function ravPourOut(s) {
     s.wake = more; more();
   });
 }
+// one sound from the server; the next line's are asked for ahead (ravAhead), so a lesson flows on
+async function ravFetch(text, lang) {
+  const cfg = ravSettings(), me = RV, men = me.info && (me.info.voices || {})[lang] || [];
+  const r = await fetch("api/rav/say", { method: "POST", headers: { "content-type": "application/json", "x-rav-adult": ravSettings().adult ? "1" : "0", "x-rav-code": encodeURIComponent(cfg.code) }, body: JSON.stringify({ text, lang, voice: men[Math.min(cfg.who || 0, men.length - 1)] }) });
+  if (!r.ok) throw new Error(r.status);
+  me.voiceIs = (r.headers.get("x-rav-voice") || "") + (r.headers.get("x-rav-why") ? ` (${r.headers.get("x-rav-why")})` : "");
+  return /l16/.test(r.headers.get("content-type")) ? ravPour(r) : ravSound.decodeAudioData(await r.arrayBuffer());
+}
+const ravAhead = new Map();
+function ravReady(text, lang) {
+  if (!text || ravAvri() || !ravOwnVoice()) return;
+  const k = lang + (ravSettings().who || 0) + text; if (ravAhead.has(k)) return;
+  if (ravAhead.size > 3) ravAhead.delete(ravAhead.keys().next().value);
+  const p = ravFetch(text, lang); p.catch(() => ravAhead.delete(k)); ravAhead.set(k, p);
+}
 // Speaks what it is given, each piece fetched at once and played when its turn comes, so he
 // begins with the first while the rest is on its way.
 function ravVoice() {
   ravHush(); const id = ravSaying, cfg = ravSettings(), me = RV, own = ravOwnVoice() && ravWake(), men = RV.info && (RV.info.voices || {})[RAV_LANG] || []; let turn = Promise.resolve(), waiting = 0;
-  const fetched = async (text, lang) => {
-    const r = await fetch("api/rav/say", { method: "POST", headers: { "content-type": "application/json", "x-rav-adult": ravSettings().adult ? "1" : "0", "x-rav-code": encodeURIComponent(cfg.code) }, body: JSON.stringify({ text, lang, voice: men[Math.min(cfg.who || 0, men.length - 1)] }) });
-    if (!r.ok) throw new Error(r.status);
-    me.voiceIs = (r.headers.get("x-rav-voice") || "") + (r.headers.get("x-rav-why") ? ` (${r.headers.get("x-rav-why")})` : "");
-    return /l16/.test(r.headers.get("content-type")) ? ravPour(r) : ravSound.decodeAudioData(await r.arrayBuffer());
-  };
+  const fetched = (text, lang) => { const k = lang + (cfg.who || 0) + text, ready = ravAhead.get(k); ravAhead.delete(k); return ready || ravFetch(text, lang); };
   // inside a sentence the silence around a stretch is cut, so that the change of language isn't heard as a stop
   const play = (sound, first, last) => new Promise(over => {
     const x = sound.getChannelData(0), loud = v => Math.abs(v) > .008; let a = 0, b = x.length;
