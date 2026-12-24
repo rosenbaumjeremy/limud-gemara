@@ -66,18 +66,18 @@ A study companion for the daily daf. It is a static site
 - **Continue.** A margin on the right of the home page holds the daf yomi and the last 10 amudim opened (kept in `localStorage`, on that device only).
 - **Offline.** `sw.js` saves the site, every amud opened, and the next two days' dafim.
 
-- **Say it to the Rav** (`#rav/<amud>`, draft). For children reviewing: the daf (the same page view) is on one
-  side and the Rav on the other. A line is pulled out of the daf, the child explains it aloud or by typing, and the
+- **Say it to the Rav** (`#rav/<amud>`, draft). For adults only (18 and over), reviewing: the daf (the same page view) is on one
+  side and the Rav on the other. A line is pulled out of the daf, the learner explains it aloud or by typing, and the
   Rav (Claude) says what was right and asks about what is missing. An amud is cut into pieces and a long line into
   parts automatically (`ravPieces`, `ravParts`). The daf beside him keeps the reader's own colors and nikud.
   Asked to teach lines (a button, or "תלמד אותי שורות 1 עד 5"), he reads and explains them one after another (`ravTeach`,
-  `TEACH` in `worker/rules.js`), and then it is the child's turn. The button shows only where the server below is set up, so the live site is unchanged without it.
+  `TEACH` in `worker/rules.js`), and then it is the learner's turn. The button shows only where the server below is set up, so the live site is unchanged without it.
 
 ## The Rav's server (draft)
 
 `worker/index.js` answers `/api/rav`; `worker/rules.js` is how he judges and speaks. The page sends only the place on the
-daf and the child's words; the server reads the text, explanation and Rashi (Rashbam from Bava Batra 29a) from Sefaria
-itself. It needs the family code, takes 240 requests a minute from one address, and stores and logs nothing the child says.
+daf and the learner's words; the server reads the text, explanation and Rashi (Rashbam from Bava Batra 29a) from Sefaria
+itself. It needs a code, takes 240 requests a minute from one address, and stores and logs nothing the learner says.
 
 It runs as its own Worker, `limud-gemara-draft`, beside the live site. From a computer with Node:
 
@@ -85,7 +85,7 @@ It runs as its own Worker, `limud-gemara-draft`, beside the live site. From a co
 git clone -b rav-draft https://github.com/rosenbaumjeremy/limud-gemara && cd limud-gemara
 npx wrangler deploy --env draft
 npx wrangler secret put ANTHROPIC_API_KEY --env draft   # from platform.claude.com; set a monthly spend limit there
-npx wrangler secret put RAV_CODE --env draft            # the family or class code
+npx wrangler secret put RAV_CODE --env draft            # the code, given only to adults
 ```
 
 Better ears: the secret `GOOGLE_SPEECH_JSON`, the key file of a Google Cloud service account with only the role
@@ -93,7 +93,8 @@ Better ears: the secret `GOOGLE_SPEECH_JSON`, the key file of a Google Cloud ser
 `worker/voice.js` is his ears and voice, on Cloudflare Workers AI: Whisper turns a recording into words (nothing is kept) and
 Aura speaks, in English only. With the secret `GOOGLE_TTS_KEY` (a Google Cloud API key
 restricted to Cloud Text-to-Speech) he speaks with Google's voices: Charon on the English page, and on the
-Hebrew page the older Wavenet men, who read nikud rightly. With `AZURE_SPEECH_KEY`
+Hebrew page the older Wavenet men, who read nikud rightly. With `GEMINI_API_KEY` Hebrew is read by Rami, from Gemini's voice library (`STYLE` in `worker/voice.js` tells him how; another voice's id goes in
+`GEMINI_VOICE`). Google's terms bar Gemini from any app that people under 18 are likely to use, so the page asks for the age and the server refuses without it. With `AZURE_SPEECH_KEY`
 (a Speech resource, free plan F0, West Europe; another region goes in `AZURE_SPEECH_REGION`) Hebrew is read by Microsoft's Avri; in Edge
 he is built into the browser and needs no key. On the English page the Gemara's words are shown, with nikud, and not said.
 For now the Rav is in Hebrew only, whichever language the site is in (`RAV_LANG` in `site/rav.js`).
@@ -101,8 +102,7 @@ For now the Rav is in Hebrew only, whichever language the site is in (`RAV_LANG`
 In `wrangler.jsonc`, `RAV_MODEL` is the model (Haiku 5.5, or `claude-sonnet-5-6`) and `RAV_CLOSED` the masechtot he doesn't teach.
 To try it locally, put the two secrets in `.dev.vars` (never committed) and run `npx wrangler dev --env draft`.
 
-Before opening it beyond the family: Anthropic's guidelines for organizations serving minors (saying it is an AI, privacy law,
-moderation, monitoring), and the non-commercial license of the Davidson/Steinsaltz text and of TorahApp's page.
+It must stay for adults: the terms of Gemini (his voice) forbid it for anyone under 18. Before opening it widely, see also the non-commercial license of the Davidson/Steinsaltz text and of TorahApp's page.
 
 ## Files
 

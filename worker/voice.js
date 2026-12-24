@@ -1,7 +1,7 @@
 // The Rav's ears and voice.
 //
 // Ears: Google's Chirp 3 when it is set up (google.js), else Whisper on Cloudflare. The recording is turned into words and not kept.
-// Voice: Google Cloud (GOOGLE_TTS_KEY: an API key restricted to Cloud Text-to-Speech), one man on
+// Voice: Hebrew is read by Rami, from Gemini (GEMINI_API_KEY; adults only). Without him: Google Cloud (GOOGLE_TTS_KEY: an API key restricted to Cloud Text-to-Speech), one man on
 // each page: Charon reads English. Hebrew is read by Microsoft's Avri (AZURE_SPEECH_KEY), who sounds like a
 // person and follows the nikud, or without him by an older Google man. Edge has Avri built in (rav.js). No man offered so far read
 // both well in one sentence, so on the English page the Gemara's words are seen and not said
@@ -14,7 +14,7 @@ const WORDS = {              // spelling hints only: never the line's meaning, w
   en: "The Mishnah says, the Gemara asks, and Rashi explains: hefker, siman, ye'ush, metziah, chayav, patur, mutar, assur.",
   he: "המשנה אומרת, הגמרא שואלת ורש״י מסביר: הפקר, סימן, ייאוש, מציאה, חייב, פטור, מותר, אסור.",
 };
-export const voices = env => env.AZURE_SPEECH_KEY ? { en: env.GOOGLE_TTS_KEY ? GOOGLE.en : env.AI ? AURA : [], he: ["Avri"] } : env.GOOGLE_TTS_KEY ? GOOGLE : { en: env.AI ? AURA : [], he: [] };
+export const voices = env => env.GEMINI_API_KEY ? { en: env.GOOGLE_TTS_KEY ? GOOGLE.en : env.AI ? AURA : [], he: ["Rami"] } : env.AZURE_SPEECH_KEY ? { en: env.GOOGLE_TTS_KEY ? GOOGLE.en : env.AI ? AURA : [], he: ["Avri"] } : env.GOOGLE_TTS_KEY ? GOOGLE : { en: env.AI ? AURA : [], he: [] };
 
 const MAX_AUDIO = 3_000_000;      // about 90 seconds of 16 kHz wav
 // words that are likely to be said: the terms, and the words of the lines being learned
@@ -43,7 +43,7 @@ export async function hear(req, env, url, { json, fail }, near = async () => [])
   let bin = ""; for (let i = 0; i < audio.length; i += 0x8000) bin += String.fromCharCode(...audio.subarray(i, i + 0x8000));
   const lang = url.searchParams.get("lang") === "he" ? "he" : "en";
   try {
-    // Children mix Hebrew and English in one sentence, and Whisper settles on one language. So it
+    // People mix Hebrew and English in one sentence, and Whisper settles on one language. So it
     // listens twice, once in each, and the Rav works out from both what was said (heard, in index.js).
     const audio64 = btoa(bin), listen = async language => {
       const out = await env.AI.run("@cf/openai/whisper-large-v3-turbo", { audio: audio64, language, vad_filter: true, condition_on_previous_text: false, initial_prompt: WORDS[language] });
@@ -74,12 +74,66 @@ async function avri(env, text) {
   }
 }
 
+// Rami, from Gemini's voice library, told how to speak. Google allows Gemini only in apps for adults,
+// so nothing here may be opened to anyone under 18.
+const GEMINI = "https://generativelanguage.googleapis.com/v1beta", STYLE = "Speak in Israeli Hebrew, like a warm, patient rabbi teaching a student one line of Gemara. Calm and natural, slightly melodic, never theatrical. Read the Aramaic exactly according to its nikud.";
+const base = env => env.GEMINI_URL || GEMINI, b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+let known = null;
+export async function rami(env) {          // the voice's id, looked up once by its name
+  if (!env.GEMINI_API_KEY) return "";
+  if (env.GEMINI_VOICE) return env.GEMINI_VOICE;
+  if (known) return known;
+  const res = await fetch(`${base(env)}/voices?search=Rami&page_size=100`, { headers: { "x-goog-api-key": env.GEMINI_API_KEY } });
+  if (!res.ok) throw new Error(`voices ${res.status}`);
+  const all = ((await res.json()).voices || []).filter(v => /^rami\b/i.test(v.display_name || v.id || "")), he = v => /^(he|iw)/i.test([v.language_code].flat().join());
+  const v = all.find(he) || all[0];
+  if (!v) throw new Error("no Rami");
+  return known = v.id;
+}
+// The sound comes while it is being made: 24 kHz, 16 bit, one channel
+async function gemini(env, text) {
+  const voice = await rami(env), ask = stream => fetch(`${base(env)}/interactions`, {
+    method: "POST", headers: { "x-goog-api-key": env.GEMINI_API_KEY, "content-type": "application/json" },
+    body: JSON.stringify({ model: "gemini-3.8-flash-tts", store: false, ...(stream ? { stream: true } : {}),
+      input: [{ type: "user_input", content: [{ type: "text", text, annotations: [{ type: "speech_metadata", style: STYLE }] }] }],
+      response_format: { type: "audio", mime_type: "audio/l16", sample_rate: 24000 }, generation_config: { speech_config: [{ voice }] } }) });
+  const res = await ask(true);
+  if (!res.ok) throw new Error(`gemini ${res.status} ${(await res.text()).replace(/\s+/g, " ").slice(0, 200)}`);
+  const from = res.body.getReader(), dec = new TextDecoder(); let wire = "", over = false;
+  const next = async () => {              // the next pieces of sound, or null at the end
+    for (;;) {
+      const rows = wire.split("\n"); wire = over ? "" : rows.pop();
+      const got = [];
+      for (const row of rows) if (row.startsWith("data:") && row.length > 8) try { const d = JSON.parse(row.slice(5)); if (d.delta && d.delta.type === "audio" && d.delta.data) got.push(b64(d.delta.data)); } catch { /* "[DONE]" */ }
+      if (got.length) return got;
+      if (over) return null;
+      const { value, done } = await from.read(); over = done; wire += done ? dec.decode() : dec.decode(value, { stream: true });
+    }
+  };
+  let first = await next();
+  if (!first) {                           // nothing in the stream: ask for it whole
+    const whole = await ask(false); if (!whole.ok) throw new Error(`gemini ${whole.status}`);
+    const sound = ((await whole.json()).steps || []).flatMap(x => x.content || []).filter(c => c.type === "audio" && c.data).at(-1);
+    if (!sound) throw new Error("gemini silent");
+    let raw = b64(sound.data); if (String.fromCharCode(...raw.slice(0, 4)) === "RIFF") raw = raw.slice(44);
+    return new Response(raw).body;
+  }
+  return new ReadableStream({
+    async pull(c) { try { const got = first || await next(); first = null; if (got) got.forEach(x => c.enqueue(x)); else c.close(); } catch (err) { c.error(err); } },
+    cancel() { from.cancel().catch(() => {}); } });
+}
+
 export async function say(req, env, { fail }) {
   let q; try { q = await req.json(); } catch { return fail("bad_request", 400); }
   const text = typeof q.text === "string" ? q.text.trim().slice(0, 3000) : "", lang = q.lang === "he" ? "he" : "en";
   if (!text) return fail("bad_request", 400);
-  const audio = body => new Response(body, { headers: { "content-type": "audio/mpeg", "cache-control": "no-store", "x-content-type-options": "nosniff" } });
-  if (lang === "he" && env.AZURE_SPEECH_KEY) { const sound = await avri(env, text); if (sound) return audio(sound); }
+  let who = lang === "he" ? "Google" : "Charon", why = "";
+  const audio = (body, type = "audio/mpeg") => new Response(body, { headers: { "content-type": type, "x-rav-voice": who, ...(why ? { "x-rav-why": why } : {}), "cache-control": "no-store", "x-content-type-options": "nosniff" } });
+  if (lang === "he" && env.GEMINI_API_KEY) {
+    try { const sound = await gemini(env, text); who = "Rami"; return audio(sound, "audio/l16;rate=24000"); }
+    catch (err) { console.warn("rami", String(err)); why = String(err.message || err).replace(/[^ -~]/g, "").slice(0, 160); }
+  }
+  if (lang === "he" && env.AZURE_SPEECH_KEY) { const sound = await avri(env, text); if (sound) { who = "Avri"; return audio(sound); } }
   if (env.GOOGLE_TTS_KEY) {
     const name = lang === "he" ? "he-IL-" + (GOOGLE.he.includes(q.voice) ? q.voice : GOOGLE.he[0]) : "en-US-Chirp3-HD-Charon", code = name.slice(0, 5);
     const res = await fetch((env.GOOGLE_URL || "https://texttospeech.googleapis.com") + "/v1/text:synthesize", {

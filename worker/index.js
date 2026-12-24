@@ -1,21 +1,21 @@
-// The Rav: a child explains a line of Gemara and Claude answers as a rebbi.
+// The Rav: a learner explains a line of Gemara and Claude answers as a rebbi.
 //
 //   GET  /api/rav   -> { ready, closed }   can the Rav answer here, and which masechtot are closed to him
 //   POST /api/rav   -> one answer, as it is written: a JSON object a line,
 //                      { heard }, { verdict }, { part, aloud } a sentence at a time, then { done, heard, verdict, say, aloud } or { error }
 //   POST /api/rav   { ref, warm: true }    fetches an amud's text ahead, so that the first answer needn't wait for it
-//   POST /api/rav/hear  a recording (wav) -> { text }     the child's words (Whisper, on Cloudflare)
+//   POST /api/rav/hear  a recording (wav) -> { text }     the learner's words (Whisper, on Cloudflare)
 //   POST /api/rav/say   { text, lang, voice } -> audio    the Rav's voice (voice.js)
 //
-// Everything else is the static site. The page sends only where it is on the daf and what the child
+// Everything else is the static site. The page sends only where it is on the daf and what the learner
 // said; the Gemara, the explanation and Rashi are read here from Sefaria, so this address can't be
-// used to ask Claude about anything else. Nothing the child says is stored or logged.
+// used to ask Claude about anything else. Nothing the learner says is stored or logged.
 //
-// Secrets (npx wrangler secret put NAME --env draft): ANTHROPIC_API_KEY, RAV_CODE (the family/class code).
+// Secrets (npx wrangler secret put NAME --env draft): ANTHROPIC_API_KEY, RAV_CODE (the code, given only to adults).
 // Settings (wrangler.jsonc): RAV_MODEL, RAV_CLOSED.
 import MASECHTOT from "../site/data/masechtot.json";
 import { RULES, TEACH, LEVELS } from "./rules.js";
-import { hear, say, voices } from "./voice.js";
+import { hear, say, voices, rami } from "./voice.js";
 import { account, token } from "./google.js";
 import { reader, hebrewLetters, englishOnly } from "./nikud.js";
 
@@ -39,6 +39,8 @@ export default {
     const ip = req.headers.get("cf-connecting-ip") || "local";
     if (env.RAV_LIMIT && !(await env.RAV_LIMIT.limit({ key: ip })).success) return fail("busy", 429);
     if (!(await same(typed(req.headers.get("x-rav-code")), env.RAV_CODE))) return fail("code", 401);
+    // for adults only (the page asks), which the terms of the voice (Gemini) require
+    if (req.headers.get("x-rav-adult") !== "1") return fail("adult", 403);
     if (what === "hear") return hear(req, env, url, { json, fail }, () => lineWords(url.searchParams.get("ref"), Number(url.searchParams.get("line"))));
     if (what === "say") return say(req, env, { fail });
 
@@ -50,7 +52,7 @@ export default {
     } catch { return fail("bad_request", 400); }
     if (ask.hello) return json({ ok: true });      // the page checking a code that was just typed
     if (closed(env).includes(ask.masechet.en)) return fail("closed", 403);
-    if (ask.warm) { await Promise.allSettled([texts(ask), account(env) && token(env)]); return json({ ok: true }); }
+    if (ask.warm) { await Promise.allSettled([texts(ask), account(env) && token(env), rami(env)]); return json({ ok: true }); }
 
     let lines;
     try { lines = await readLines(ask); } catch (err) { console.warn("sefaria", String(err)); return fail("text", 502); }
@@ -65,7 +67,7 @@ export default {
 // the two secrets are typed by hand in Cloudflare: anthropic_api_key and Rav_Code are fine too
 function settings(given) {
   const env = { ...given };
-  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE", "GOOGLE_TTS_KEY", "GOOGLE_SPEECH_JSON", "AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION"]) {
+  for (const name of ["ANTHROPIC_API_KEY", "RAV_CODE", "GOOGLE_TTS_KEY", "GOOGLE_SPEECH_JSON", "AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION", "GEMINI_API_KEY", "GEMINI_VOICE"]) {
     const key = Object.keys(given).find(k => k.toUpperCase() === name);
     env[name] = key ? String(given[key]).trim() : "";
   }
@@ -154,16 +156,16 @@ export function prompt(ask, lines, here) {
   const full = l => `Line ${l.n}\nGemara: ${l.gemara}\nExplanation (English): ${l.en || "(none)"}\nExplanation (Hebrew, Steinsaltz): ${l.he || "(none)"}${l.com ? `\n${l.who}: ${l.com}` : ""}`;
   const before = here ? lines.filter(l => l.n < here.n).slice(-5) : [];
   const text = ask.final
-    ? "THE WHOLE PIECE. The child is now saying all of it over. Judge the flow: what is said, what is asked, what is answered. Small details may be missing.\n\n" + lines.map(full).join("\n\n")
+    ? "THE WHOLE PIECE. The learner is now saying all of it over. Judge the flow: what is said, what is asked, what is answered. Small details may be missing.\n\n" + lines.map(full).join("\n\n")
     : (before.length ? "EARLIER LINES, for context only\n" + before.map(l => `${l.n}. ${l.gemara}\n${l.en}`).join("\n") + "\n\n" : "")
-      + "THE LINE THE CHILD IS EXPLAINING NOW\n" + full(here)
-      + (ask.part ? `\n\nThe line is long, so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:\n${ask.part}` : "");
-  const language = ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a boy or a girl. Write the way a warm Israeli teacher really talks: short, natural, correct sentences, no nikud and no English words. Quote the Gemara's words exactly as they are spelled in the line. The child may speak Hebrew, English or both, and each is just as good: judge only the meaning, never ask for Hebrew instead, and always answer in Hebrew, even when the child spoke only English" : `simple English, the way a warm rebbi talks to English-speaking boys and girls. A voice reads this aloud, and it reads ONLY the English; the child sees the Hebrew on the screen. So say everything in English, and put the Gemara's own words in round brackets right after the English that means the same: "These finds (אלו מציאות) belong to the one who found them (שלו)." With the brackets taken out, every sentence must still be complete and make sense, and a question must still be clear. Never put a Hebrew or Aramaic word outside brackets, and never write one in English letters: say "a sign (סימן)", not "a siman". Copy the words in brackets exactly as they are spelled in the line, and use brackets for nothing else. Only names, and the words Gemara, Mishnah, Rashi and Rav, are written in English letters`;
+      + "THE LINE THE LEARNER IS EXPLAINING NOW\n" + full(here)
+      + (ask.part ? `\n\nThe line is long, so the learner was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:\n${ask.part}` : "");
+  const language = ask.lang === "he" ? "simple modern Hebrew, speaking in the plural (אתם) so it fits a man or a woman. Write the way a warm Israeli teacher really talks: short, natural, correct sentences, no nikud and no English words. Quote the Gemara's words exactly as they are spelled in the line. The learner may speak Hebrew, English or both, and each is just as good: judge only the meaning, never ask for Hebrew instead, and always answer in Hebrew, even when the learner spoke only English" : `simple English, the way a warm rebbi talks to English-speaking adults. A voice reads this aloud, and it reads ONLY the English; the learner sees the Hebrew on the screen. So say everything in English, and put the Gemara's own words in round brackets right after the English that means the same: "These finds (אלו מציאות) belong to the one who found them (שלו)." With the brackets taken out, every sentence must still be complete and make sense, and a question must still be clear. Never put a Hebrew or Aramaic word outside brackets, and never write one in English letters: say "a sign (סימן)", not "a siman". Copy the words in brackets exactly as they are spelled in the line, and use brackets for nothing else. Only names, and the words Gemara, Mishnah, Rashi and Rav, are written in English letters`;
   if (ask.teach) return `Level: ${LEVELS[ask.level]}
 Speak in ${language}.
 Daf: ${ask.ref}
 
-${text.replace("THE LINE THE CHILD IS EXPLAINING NOW", "THE LINE TO TEACH NOW").replace("so the child was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:", "so teach ONLY THIS PART of it now:")}`;
+${text.replace("THE LINE THE LEARNER IS EXPLAINING NOW", "THE LINE TO TEACH NOW").replace("so the learner was shown ONLY THIS PART of it. Judge this part alone, and don't ask about the rest:", "so teach ONLY THIS PART of it now:")}`;
   return `Level: ${LEVELS[ask.level]}
 Answer in ${language}.
 Daf: ${ask.ref}
@@ -171,13 +173,13 @@ Daf: ${ask.ref}
 ${text}
 
 THE TALK SO FAR ON THIS LINE
-${ask.talk.map(x => (x.who === "kid" ? "Child: " : "You: ") + x.t).join("\n") || "(none)"}
+${ask.talk.map(x => (x.who === "kid" ? "Learner: " : "You: ") + x.t).join("\n") || "(none)"}
 
-ATTEMPT NUMBER ${ask.tries}. THE CHILD NOW SAYS
+ATTEMPT NUMBER ${ask.tries}. THE LEARNER NOW SAYS
 ${ask.heard ? `(spoken aloud, perhaps with Hebrew, Aramaic and English in one sentence, and written down by a machine:)
-${ask.heard.any ? JSON.stringify(ask.heard.any) + (ask.heard.he ? "\nThe same recording, listening for Hebrew alone: " + JSON.stringify(ask.heard.he) + "\n(Where the child spoke English, the version for Hebrew alone is noise: go by the first one there.)" : "") + "\nIt may have garbled or misspelled words, or put a word in the wrong language or letters." : `Listening for English: ${JSON.stringify(ask.heard.en)}
+${ask.heard.any ? JSON.stringify(ask.heard.any) + (ask.heard.he ? "\nThe same recording, listening for Hebrew alone: " + JSON.stringify(ask.heard.he) + "\n(Where the learner spoke English, the version for Hebrew alone is noise: go by the first one there.)" : "") + "\nIt may have garbled or misspelled words, or put a word in the wrong language or letters." : `Listening for English: ${JSON.stringify(ask.heard.en)}
 Listening for Hebrew: ${JSON.stringify(ask.heard.he)}
-Each version is good for the parts in its own language, and garbles, translates or skips the rest.`} First write in "heard" what the child most likely said, each word in the language it was said in: English words in English, and every Hebrew or Aramaic word in Hebrew letters, even where the machine wrote it in English letters or as an English word that sounds like it ("metziah" is מציאה, "siman" or "seaman" is סימן, "hefker" is הפקר). Don't translate. Use the line only to recognize words that sound like it. Never add, complete or correct an idea: if the child left something out or said it wrong, "heard" must show that. Then judge "heard" alone.` : JSON.stringify(ask.words)}`;
+Each version is good for the parts in its own language, and garbles, translates or skips the rest.`} First write in "heard" what the learner most likely said, each word in the language it was said in: English words in English, and every Hebrew or Aramaic word in Hebrew letters, even where the machine wrote it in English letters or as an English word that sounds like it ("metziah" is מציאה, "siman" or "seaman" is סימן, "hefker" is הפקר). Don't translate. Use the line only to recognize words that sound like it. Never add, complete or correct an idea: if the learner left something out or said it wrong, "heard" must show that. Then judge "heard" alone.` : JSON.stringify(ask.words)}`;
 }
 
 const VERDICTS = ["got_it", "almost", "not_yet", "talk"];
@@ -206,7 +208,7 @@ async function answer(env, ask, lines, here, amud) {
     body: JSON.stringify({
       model: env.RAV_MODEL || "claude-haiku-5-5", max_tokens: 3000, stream: true, system: ask.teach ? TEACH : RULES,
       messages: [{ role: "user", content: prompt(ask, lines, here) }],
-      // no thinking first, a child is waiting; "check" is where he weighs the answer, in a few words
+      // no thinking first, a learner is waiting; "check" is where he weighs the answer, in a few words
       ...(/haiku/.test(env.RAV_MODEL || "haiku") ? { thinking: { type: "disabled" } } : {}),
       output_config: { effort: "low", format: { type: "json_schema", schema: {
         type: "object", additionalProperties: false, required: ask.teach ? ["say"] : [...(ask.heard ? ["heard"] : []), "check", "verdict", "say"],
@@ -224,7 +226,7 @@ async function answer(env, ask, lines, here, amud) {
 async function relay(body, ask, nikud, send, line) {
   if (line && ask.lang === "he") await send({ read: nikud(line) });       // teaching: the line itself is read first
   let buf = "", wire = "", stop = "", said = 0, told = {};
-  // in English the child sees the Gemara's words, with their nikud, and hears only the English
+  // in English the learner sees the Gemara's words, with their nikud, and hears only the English
   const out = (text, name) => { const t = hebrewLetters(text); return ask.lang === "en" ? { [name]: nikud(t), aloud: englishOnly(t) } : { [name]: t, aloud: nikud(t) }; };
   const step = async end => {
     for (const name of ask.teach ? [] : ask.heard ? ["heard", "verdict"] : ["verdict"]) {
