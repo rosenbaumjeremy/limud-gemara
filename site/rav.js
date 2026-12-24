@@ -347,6 +347,7 @@ function ravDraw() {
       btn(root.classList.contains("nodaf") ? x.showDaf : x.hideDaf, () => { root.classList.toggle("nodaf"); ravDraw(); }, "rv-daftoggle"),
       kid && kid.both ? el("p", { class: "rv-note", dir: "auto" }, x.ears + ": " + (kid.both.any ?? [kid.both.en, kid.both.he].filter(Boolean).join(" / "))) : null,
       RV.how || RV.loud ? el("p", { class: "rv-note", dir: "ltr" }, `mic ${(RV.loud || 0).toFixed(2)} · ${RV.how || "–"}`) : null,
+      canSpeak ? el("p", { class: "rv-note", dir: "auto" }, x.voice + ": " + (ravAvri() ? "Avri (Edge)" : men.length ? men[Math.min(cfg.who || 0, men.length - 1)] : "–")) : null,
       el("p", { class: "rv-note", id: "rv-times" }, ""), el("p", { class: "rv-note" }, x.ai));
   }
 }
@@ -409,6 +410,7 @@ async function ravAsk(words, stuck, heard) {
     if (ravSettings().voice) voice.say(e.aloud);
   });
   if (!mine()) return;                           // moved to another line meanwhile
+  if (!a.error) voice.flush();
   me.busy = false;
   if (a.error) {
     ravHush();
@@ -627,7 +629,7 @@ function ravHush() {
 }
 let ravMoving = false;
 const ravLips = on => { ravMoving = on; const b = document.querySelector(".rv-hear"); if (b) b.classList.toggle("on", on); };       // the loudspeaker beats while he speaks
-// Speaks sentence by sentence: each is fetched at once and played when its turn comes, so he
+// Speaks what it is given, each piece fetched at once and played when its turn comes, so he
 // begins with the first while the rest is on its way.
 function ravVoice() {
   ravHush(); const id = ravSaying, cfg = ravSettings(), me = RV, own = ravOwnVoice() && ravWake(), men = RV.info && (RV.info.voices || {})[RAV_LANG] || []; let turn = Promise.resolve(), waiting = 0;
@@ -661,12 +663,15 @@ function ravVoice() {
       if (!--waiting && id === ravSaying) ravLips(false);
     });
   };
-  return { say(text) {
-    if (id !== ravSaying || !text) return;
-    if (text) one(RAV_LANG, text, true, true);       // one language on a page: on the English one the server leaves the Hebrew out of what is said
-  }, over: () => turn };
+  // The first thing is said at once and all the rest in one breath, when it is whole: read a sentence
+  // at a time, a voice starts over after each one and sounds like a machine.
+  let begun = false, rest = "";
+  const flush = () => { const t = rest.trim(); rest = ""; if (t && id === ravSaying) one(RAV_LANG, t, true, true); };
+  return {
+    say(text) { if (id !== ravSaying || !text) return; if (begun) rest += " " + text; else { begun = true; one(RAV_LANG, text, true, true); } },
+    flush, over() { flush(); return turn; } };
 }
-function ravSpeak(text) { const v = ravVoice(); (text.match(/[^.!?]+[.!?]*["״”')]*\s*/g) || [text]).forEach(s => v.say(s.trim())); }
+function ravSpeak(text) { ravVoice().say(text); }
 // the device's own voice: a man's if there is one
 // Answers whether it was heard.
 const ravDevice = (text, lang, avri) => new Promise(done => {
