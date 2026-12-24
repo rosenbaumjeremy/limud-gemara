@@ -92,6 +92,7 @@ Better ears: the secret `GOOGLE_SPEECH_JSON`, the key file of a Google Cloud ser
 Aura speaks, in English only. With the secret `GOOGLE_TTS_KEY` (a Google Cloud API key
 restricted to Cloud Text-to-Speech) he speaks with Google's voices: Charon on the English page, and on the
 Hebrew page the older Wavenet men, who read nikud rightly. On the English page the Gemara's words are shown, with nikud, and not said.
+For now the חברותא is in Hebrew only, whichever language the site is in (`RAV_LANG` in `site/rav.js`).
 
 In `wrangler.jsonc`, `RAV_MODEL` is the model (Haiku 5.5, or `claude-sonnet-5-6`) and `RAV_CLOSED` the masechtot he doesn't teach.
 To try it locally, put the two secrets in `.dev.vars` (never committed) and run `npx wrangler dev --env draft`.

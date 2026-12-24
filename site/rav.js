@@ -44,7 +44,10 @@ const RT = {
       quiet: "לא שמעתי כלום. בדקו שהמיקרופון הנכון פועל ונסו שוב.", nowords: "שמעתי אתכם, אבל לא הבנתי את המילים. אמרו שוב, בבקשה.", net: "הדפדפן הזה לא יכול להפוך דיבור לטקסט. פתחו את הדף ב-Chrome, או הקלידו.", x: "הרב לא קלט. המילים שלכם עדיין כאן, אפשר לנסות שוב." },
   },
 };
-const rt = () => RT[S.lang];
+// The חברותא is in Hebrew only for now, whichever language the site is in. The English is all still
+// here: put S.lang back in place of "he" and it follows the site again.
+const RAV_LANG = "he";
+const rt = () => RT[RAV_LANG];
 
 const RAV_ART = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 226" class="rv-rav" aria-hidden="true">
 <path d="M8 226c2-46 34-62 66-66h72c34 4 64 20 66 66z" fill="#22202b"/><path d="M146 160c34 4 64 20 66 66h-44z" fill="#15131c"/><path d="M84 158h52l-26 62z" fill="#f4f4f8"/>
@@ -149,7 +152,7 @@ async function ravView(ref) {
   Object.assign(RV, { times: RV.times || {}, amud, com, who, info, closed: !!info && info.closed.includes(p.m), page: null, busy: false });
 
   const daf = el("div", { class: "rv-scroll", tabindex: "0", "aria-label": refName(ref) }), work = el("section", { class: "rv-side" });
-  const root = el("div", { class: "rv" + (S.colorText ? " colortext" : "") }, el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
+  const root = el("div", { class: "rv" + (S.colorText ? " colortext" : ""), lang: RAV_LANG, dir: RAV_LANG === "he" ? "rtl" : "ltr" }, el("div", { class: "rv-grid" }, work, el("section", { class: "rv-daf" }, daf)));
   RV.el = { root, daf, work };
   setView(root);
   if (RV.piece == null) ravBegin();
@@ -169,7 +172,7 @@ async function ravView(ref) {
 // He says hello over the side panel for two seconds, and goes.
 function ravHello() {
   const fig = art(RAV_ART); fig.setAttribute("class", "rv-rav happy");
-  const box = el("div", { class: "rv-hello", onclick: () => box.remove() }, fig, el("b", {}, rt().hi), el("span", {}, RAV_NAME[S.lang]));
+  const box = el("div", { class: "rv-hello", onclick: () => box.remove() }, fig, el("b", {}, rt().hi), el("span", {}, RAV_NAME[RAV_LANG]));
   RV.el.root.querySelector(".rv-grid").append(box);
   setTimeout(() => box.classList.add("bye"), 2000); setTimeout(() => box.remove(), 2400);
 }
@@ -260,9 +263,9 @@ function ravDraw() {
   // one slim bar: back to the daf, how far, previous and next, settings
   const bar = el("div", { class: "rv-top" },
     el("a", { href: "#daf/" + toRoute(RV.ref), "aria-label": x.back(refName(RV.ref)) }, "✕"),
-    el("span", { "aria-label": x.count(n, real.length) }, `${n} / ${real.length}`),
-    btn(S.lang === "he" ? "›" : "‹", () => ravMove(-1), "", { "aria-label": x.prev, disabled: !step || (RV.piece === 0 && RV.step === 0) }),
-    btn(S.lang === "he" ? "‹" : "›", () => ravMove(1), "", { "aria-label": x.skip, disabled: !step || (RV.piece === RV.pieces.length - 1 && RV.step === piece.steps.length - 1) }),
+    el("span", { dir: "ltr", "aria-label": x.count(n, real.length) }, `${n} / ${real.length}`),
+    btn("‹", () => ravMove(-1), "", { "aria-label": x.prev, disabled: !step || (RV.piece === 0 && RV.step === 0) }),
+    btn("›", () => ravMove(1), "", { "aria-label": x.skip, disabled: !step || (RV.piece === RV.pieces.length - 1 && RV.step === piece.steps.length - 1) }),
     btn(art(GEAR_ART), () => { RV.set = !RV.set; ravDraw(); }, "rv-gear", { "aria-label": x.set, "aria-expanded": String(!!RV.set) }));
   RV.el.work.replaceChildren(bar, ...(RV.set ? [settings()] : []), body, el("p", { class: "rv-ai" }, x.aiS));
   if (!ok) body.append(el("p", { class: "rv-err" }, RV.closed ? x.closed : x.off));
@@ -292,7 +295,7 @@ function ravDraw() {
     if (kid && !RV.mic) add(el("p", { class: "rv-said" }, x.said + kid.t));
     const words = RV.busy ? x.think : RV.mic ? (RV.mic.on ? x.hearing : x.asking) : rav ? rav.t : step.final ? x.final : x.say1;
     add(el("div", { class: "rv-answer" + (RV.busy || RV.mic || !rav ? " quiet" : rav.v === "got_it" ? " good" : "") },
-      !RV.busy && !RV.mic && rav && x.v[rav.v] ? el("b", {}, x.v[rav.v]) : null, el("p", { "aria-live": "polite", dir: S.lang === "he" ? "rtl" : "ltr" }, words),
+      !RV.busy && !RV.mic && rav && x.v[rav.v] ? el("b", {}, x.v[rav.v]) : null, el("p", { "aria-live": "polite", dir: RAV_LANG === "he" ? "rtl" : "ltr" }, words),
       rav && !RV.busy && !RV.mic && canSpeak ? btn(art(SOUND_ART), () => ravSpeak(rav.aloud ?? rav.t), "rv-hear", { "aria-label": x.again }) : null));
     if (RV.error) add(el("p", { class: "rv-err", role: "alert" }, RV.error));
 
@@ -314,13 +317,13 @@ function ravDraw() {
       link(x.hintS, () => ravAsk(x.stuckSay, true), null, RV.busy || !ok || RV.mic),
       Mic ? link(x.typeIt, () => { RV.typing = !RV.typing; ravDraw(); if (RV.typing) document.getElementById("rv-box").focus(); }, !!RV.typing) : null));
     if (seg && RV.open === "com") { const c = RV.com[step.seg] || []; add(el("div", { class: "rv-help" }, c.length ? c.map(h => el("p", { class: "rv-gem", lang: "he", dir: "rtl" }, plain(h))) : el("p", {}, x.noCom(x.com[RV.who])))); }
-    if (seg && RV.open === "exp") { const html = S.lang === "he" ? seg.st || seg.en : seg.en || seg.st, he = html === seg.st; add(el("div", { class: "rv-help", lang: he ? "he" : "en", dir: he ? "rtl" : "ltr" }, clean(html))); }
+    if (seg && RV.open === "exp") { const html = RAV_LANG === "he" ? seg.st || seg.en : seg.en || seg.st, he = html === seg.st; add(el("div", { class: "rv-help", lang: he ? "he" : "en", dir: he ? "rtl" : "ltr" }, clean(html))); }
     return box;
   }
 
   function settings() {
     const pick = (items, v, label, on) => el("label", {}, label, el("select", { onchange: e => on(+e.target.value) }, items.map((t, i) => el("option", { value: i, selected: i === v }, t))));
-    const men = RV.info && (RV.info.voices || {})[S.lang] || [], root = RV.el.root;
+    const men = RV.info && (RV.info.voices || {})[RAV_LANG] || [], root = RV.el.root;
     return el("div", { class: "rv-set" },
       pick(x.levels, cfg.level, x.level, v => ravSave({ level: v })),
       men.length > 1 ? pick(men.map((_, i) => x.voiceN(i + 1)), Math.min(cfg.who || 0, men.length - 1), x.voice, v => { ravSave({ who: v }); if (ravSettings().code) ravSpeak(x.sample); }) : null,
@@ -379,7 +382,7 @@ async function ravAsk(words, stuck, heard) {
   const began = performance.now();
   const a = await ravStream({
     ref: me.ref, from: piece.segs[0] + 1, to: piece.segs.at(-1) + 1, line: step.final ? undefined : step.seg + 1, final: !!step.final, part: step.of > 1 ? step.txt : "",
-    words, heard: heard || undefined, lang: S.lang, level: cfg.level, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
+    words, heard: heard || undefined, lang: RAV_LANG, level: cfg.level, tries: 1 + talk.filter(m => m.who === "rav" && m.v !== "talk").length, talk: talk.slice(-8).map(({ who, t }) => ({ who, t })),
   }, cfg.code, e => {
     if (!mine() || !e.part) return;
     if (!parts) me.times.think = performance.now() - began;
@@ -448,7 +451,7 @@ class RavRecorder {
   async words(blob) {
     RV.how = ""; const wav = await ravWav(blob);
     if (!wav) return;                         // silence
-    const r = await fetch(`api/rav/hear?lang=${S.lang}&ref=${encodeURIComponent(RV.ref)}&line=${ravStep() && !ravStep().final ? ravStep().seg + 1 : 0}`, { method: "POST", headers: { "content-type": "audio/wav", "x-rav-code": encodeURIComponent(ravSettings().code) }, body: wav });
+    const r = await fetch(`api/rav/hear?lang=${RAV_LANG}&ref=${encodeURIComponent(RV.ref)}&line=${ravStep() && !ravStep().final ? ravStep().seg + 1 : 0}`, { method: "POST", headers: { "content-type": "audio/wav", "x-rav-code": encodeURIComponent(ravSettings().code) }, body: wav });
     const d = await r.json();
     if (d.error) throw new Error(d.error);
     RV.how = d.how || "";
@@ -476,7 +479,7 @@ function ravMic(Mic) {
   ravWake(); ravHush();
   if (ravSettings().voice === null && ravCanSpeak()) ravSave({ voice: true });     // whoever talks wants to be answered aloud
   const me = RV, m = new Mic(), before = me.draft ? me.draft + " " : ""; let heard = "", both = null, bad = false;
-  m.lang = S.lang === "he" ? "he-IL" : "en-US"; m.continuous = true; m.interimResults = true;
+  m.lang = RAV_LANG === "he" ? "he-IL" : "en-US"; m.continuous = true; m.interimResults = true;
   m.onwork = () => { me.times = {}; m.sent = performance.now(); me.busy = true; ravDraw(); };       // the recording is being turned into words
   m.onresult = e => {
     if (m.sent) me.times.hear = performance.now() - m.sent;
@@ -501,7 +504,7 @@ function ravMic(Mic) {
   ravDraw();
 }
 
-const ravOwnVoice = () => !!(RV.info && RV.info.voices && RV.info.voices[S.lang] && RV.info.voices[S.lang].length);
+const ravOwnVoice = () => !!(RV.info && RV.info.voices && RV.info.voices[RAV_LANG] && RV.info.voices[RAV_LANG].length);
 const ravCanSpeak = () => ravOwnVoice() || !!window.speechSynthesis;
 let ravSaying = 0, ravPlaying = null;
 function ravHush() {
@@ -515,7 +518,7 @@ const ravLips = on => { ravMoving = on; const b = document.querySelector(".rv-he
 // Speaks sentence by sentence: each is fetched at once and played when its turn comes, so he
 // begins with the first while the rest is on its way.
 function ravVoice() {
-  ravHush(); const id = ravSaying, cfg = ravSettings(), me = RV, own = ravOwnVoice() && ravWake(), men = RV.info && (RV.info.voices || {})[S.lang] || []; let turn = Promise.resolve(), waiting = 0;
+  ravHush(); const id = ravSaying, cfg = ravSettings(), me = RV, own = ravOwnVoice() && ravWake(), men = RV.info && (RV.info.voices || {})[RAV_LANG] || []; let turn = Promise.resolve(), waiting = 0;
   const fetched = async (text, lang) => {
     const r = await fetch("api/rav/say", { method: "POST", headers: { "content-type": "application/json", "x-rav-code": encodeURIComponent(cfg.code) }, body: JSON.stringify({ text, lang, voice: men[Math.min(cfg.who || 0, men.length - 1)] }) });
     if (!r.ok) throw new Error(r.status);
@@ -544,7 +547,7 @@ function ravVoice() {
   };
   return { say(text) {
     if (id !== ravSaying || !text) return;
-    one(S.lang, text, true, true);       // one language on a page: on the English one the server leaves the Hebrew out of what is said
+    one(RAV_LANG, text, true, true);       // one language on a page: on the English one the server leaves the Hebrew out of what is said
   } };
 }
 function ravSpeak(text) { const v = ravVoice(); (text.match(/[^.!?]+[.!?]*["״”')]*\s*/g) || [text]).forEach(s => v.say(s.trim())); }
