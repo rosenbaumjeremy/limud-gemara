@@ -1,0 +1,1064 @@
+{
+ "ref": "Temurah 5",
+ "date": "2026-12-25",
+ "he": {
+  "overview": "הדף ממשיך את מחלוקת אביי ורבא ״אי עביד מהני״: האם פעולה שנעשתה בניגוד ללאו מועילה בדיעבד. בעמוד א בודקים את הדין באונס שגירש, בתורם מן הרעה על היפה ובתרומה ממין על שאינו מינו, ובחרמי כהנים. בעמוד ב עוברים לתמורה ולבכור ולמעשר, לתרומה שהוקדמה לביכורים, לאלמנה לכהן גדול ולמקדיש בעלי מומין. הראשונים והאחרונים דנים מה בא כל פסוק ללמד לכל אחד מהאמוראים, ובמה פוסקים הרמב״ם והשולחן ערוך.",
+  "title": "סיכום — תמורה ה׳"
+ },
+ "en": {
+  "overview": "The daf continues the dispute of Abaye and Rava over 'ee avid mahani': whether an act done against a prohibition takes effect after the fact. On amud a the Gemara tests this on a rapist who divorced, on terumah taken from poor produce for good produce, on terumah from one kind for another, and on priestly devoted property. On amud b it goes on to substitution, the firstborn and the tithe, terumah set before first-fruits, a widow marrying the High Priest, and one who sanctifies blemished animals. The Rishonim and Acharonim discuss what each verse teaches according to each Amora, and how Rambam and the Shulchan Arukh rule.",
+  "title": "Summary — Temurah 5"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "שניתק לעשה"
+   ],
+   "he": {
+    "term": "לאו שניתק לעשה",
+    "explanation": "לאו שיש עמו עשה שמתקן את העבירה; אין לוקין עליו אם קיים את העשה. כך באונס: אם גירש וחזר וקיים, אינו לוקה."
+   },
+   "en": {
+    "term": "A prohibition cured by a positive commandment",
+    "explanation": "A prohibition with a positive commandment that remedies the violation; one is not flogged if he fulfils the positive command. So for the rapist: if he divorced and then takes her back, he is not flogged."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Virgin Maiden 1:7",
+    "quote": "מצות לא תעשה שנתקה לעשה שאין לוקין עליה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 8,
+   "anchors": [
+    "אלמא מהני"
+   ],
+   "he": {
+    "term": "אי עביד מהני",
+    "explanation": "מחלוקת אביי ורבא: האם פעולה שנעשתה בניגוד ללאו מועילה בדיעבד. אביי סובר שכן, רבא סובר שלא, והסוגיה עוברת על כל המקרים לבחון את דבריהם."
+   },
+   "en": {
+    "term": "'If he did it, it takes effect' (bediavad)",
+    "explanation": "The dispute of Abaye and Rava: whether an act done against a prohibition nevertheless takes effect after the fact. Abaye says yes, Rava says no, and the passage runs through cases to test both views."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 5a:1:1",
+    "quote": "תינח לאביי דאמר דהיכא דמהני לילקי"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 8,
+   "anchors": [
+    "גירועין לא"
+   ],
+   "he": {
+    "term": "לאו הבא מכלל עשה",
+    "explanation": "איסור שנלמד מן העשה, כמו שהעשה לתרום מן היפה מלמד שאסור מן הרע, ואין זה לאו גמור."
+   },
+   "en": {
+    "term": "Lav ha-ba mi-klal aseh (prohibition derived from a positive command)",
+    "explanation": "A prohibition that is derived from a positive commandment: the command to separate the best implies not separating the inferior, and it is not a full prohibition."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 5a:8:2",
+    "quote": "אלא לאו הבא מכלל עשה הוא"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "ממין על שאינו מינו"
+   ],
+   "he": {
+    "term": "ממין על שאינו מינו",
+    "explanation": "תרומה שהופרשה מסוג אחד על פירות מסוג אחר, כגון מיצהר על תירוש. אינה תרומה."
+   },
+   "en": {
+    "term": "Min al she-eino mino (from one kind on behalf of another)",
+    "explanation": "Terumah separated from one kind of produce on behalf of a different kind, such as oil for wine. It is not valid terumah."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Heave Offerings 5:2",
+    "quote": "אין תורמין ממין על שאינו מינו שנאמר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 16,
+   "anchors": [
+    "חרמי כהנים"
+   ],
+   "he": {
+    "term": "חרמי כהנים",
+    "explanation": "חרמי ישראל הניתנים לכהנים. אין להם פדיון, ונותנים אותם לכהן כתרומה."
+   },
+   "en": {
+    "term": "Cherem kohanim (priestly devoted property)",
+    "explanation": "Devoted property of Israelites given to kohanim. It has no redemption and is given to a kohen like terumah."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 5a:16:1",
+    "quote": "חרמי ישראל הניתנים לכהנים"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 10,
+   "anchors": [
+    "שאין מבטלין זה את זה"
+   ],
+   "he": {
+    "term": "עולין אין מבטלין זה את זה",
+    "explanation": "דם של קרבנות עולה שנתערב אינו בטל ברוב, ולכן הכל קרב; הדוגמה בגמרא היא דם הפר והשעיר."
+   },
+   "en": {
+    "term": "Olin ein mevatlin zeh et zeh (burnt offerings do not nullify each other)",
+    "explanation": "The blood of burnt offerings that gets mixed together is not nullified by the majority, so all is offered; the Gemara's example is the blood of the bull and the goat."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 5b:9:1",
+    "quote": "דאין עולין מבטלין זה את זה ומינה ילפינן לשאר עולין"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 6,
+   "anchors": [
+    "אמר קרא הם"
+   ],
+   "he": {
+    "term": "בהווייתן יהו",
+    "explanation": "קדושה שאינה יוצאת לחולין על ידי פדיון; כך נלמד מ״הם״ בבכור."
+   },
+   "en": {
+    "term": "Be-havayatan yehu (they remain as they are)",
+    "explanation": "A sanctity that does not leave for ordinary status through redemption; learned from 'hem' regarding the firstborn."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 5b:6:1",
+    "quote": "שלא יצא מקדושתו ע\"י פדיון"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    6
+   ],
+   "he": {
+    "title": "אונס שגירש: ״כל ימיו״ ו״אי עביד מהני״",
+    "gemara": "מקשים על רבא (שסובר שבלאו אי עבד לא מהני, וכן לוקה על שעבר על אמירת התורה) מברייתא: אונס שגירש, אם ישראל הוא מחזיר ואינו לוקה. מתרצים שהפסוק ״כל ימיו״ מלמד שהוא ״בעמוד והחזר״. לאביי, שאלמלא הפסוק היה סבור שאם רצה אינו מחזיר, הפסוק בא ללמד שיש חובה להחזיר. ולרבא הפסוק בא להפוך את הלאו ללאו שניתק לעשה, שאין לוקין עליו.",
+    "halakha": "הרמב״ם (נערה בתולה א:ז): האונס שעבר וגירש כופין אותו להחזיר ואינו לוקה."
+   },
+   "en": {
+    "title": "The rapist who divorced: 'all his days' and 'if he did it, does it take effect?'",
+    "gemara": "The Gemara raises a challenge to Rava from the baraita: a rapist who divorced his victim, if he is an Israelite, must take her back and is not flogged. The answer is that the verse 'all his days' teaches that he stands under the duty to remarry her. For Abaye, without the verse one might think he could choose whether to remarry; the verse teaches that he is obligated. For Rava the verse makes this a prohibition that is cured by a positive commandment, for which one is not flogged.",
+    "halakha": "Rambam (Virgin Maiden 1:7): a rapist who divorced is compelled to take her back and is not flogged."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:1:1",
+     "quote": "להכי קתני הכא דאינו לוקה דהא לא מהני מאי דעבד שיכול להחזירה",
+     "he": "לאביי, שסובר ״אי עביד מהני״, נשנה כאן שאינו לוקה משום שמעשהו לא הועיל, שהרי יכול להחזירה; ולרבא קשה, כי לדידו אף שלא מהני לוקה משום שעבר על אמירת הקב״ה.",
+     "en": "For Abaye, who holds that what was done takes effect, the baraita says he is not flogged because what he did achieved nothing, since he can take her back; the question is on Rava, who says he is flogged even though it did not take effect."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:2:1",
+     "quote": "דכל ימיו בעמוד והחזיר קאי והילכך לא עבר אמימרא דרחמנא",
+     "he": "״כל ימיו״ מלמד שהוא עומד ומחזיר, ולכן לא עבר על אמירת הקב״ה.",
+     "en": "'All his days' means he stands and must take her back, so he has not transgressed the Divine command."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:6:1",
+     "quote": "אי לא כתיב כל ימיו הוה אמינא לילקי משום דעבר אמימרא דרחמנא",
+     "he": "רבא: אלמלא ״כל ימיו״ היינו אומרים שילקה בגלל שעבר על אמירת הקב״ה, ואחר כך יחזיר.",
+     "en": "Rava: without 'all his days' I would have said he is flogged for violating the Divine command, and then takes her back."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:3:3",
+     "quote": "ולימד לך הכתוב דחובה בידו להחזירה",
+     "he": "לאביי, ״כל ימיו״ בא ללמד שיש חובה בידו להחזירה.",
+     "en": "On Abaye's view, 'all his days' teaches that he is obligated to take her back."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 5a:1:1",
+     "quote": "וא\"ת כיון דלא מהני גירושין ליחייב הבא עליה משום אשת איש אפי' קודם חזרה",
+     "he": "תוספות מקשים: אם הגירושין לא הועילו לפי אביי, למה שלא יתחייב הבא עליה משום אשת איש עוד לפני שהחזירה?",
+     "en": "Tosafot ask: if the divorce did not take effect, why would one who has relations with her not be liable as for a married woman even before he takes her back?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 5a:2:1",
+     "quote": "והוי ניתוק גמור ואין זה לאו שקדמו עשה",
+     "he": "לדברי רבא ״כל ימיו״ מלמד שזה ניתוק גמור, ואינו לאו שקדמו עשה.",
+     "en": "On Rava's view the verse makes it a full cure of the prohibition, and not a case of a prohibition preceded by a positive commandment."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5a:1",
+     "quote": "כיון דלא מהני כדאמרן אם ישראל הוא מחזיר ואינו לוקה דחייב להחזיר",
+     "he": "לאביי: מאחר שהגירושין לא הועילו, הוא חייב להחזיר ואינו לוקה; וקשה למה נצרך ״כל ימיו״.",
+     "en": "For Abaye: since the divorce did not take effect, he must take her back and is not flogged; so why is 'all his days' needed?"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Virgin Maiden 1:7",
+     "quote": "לפיכך האונס שעבר וגרש כופין אותו להחזיר ואינו לוקה",
+     "he": "הרמב״ם פוסק: האונס שגירש כופין אותו להחזיר ואינו לוקה.",
+     "en": "Rambam: a rapist who divorced his victim is compelled to take her back and is not flogged."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Even HaEzer 119:17",
+     "quote": "כל ימיו בעמוד והחזיר קאי אבל במקום אחר לא כפינן לו להחזירה",
+     "he": "ערוך השולחן מבאר: באונס כתבה התורה שהוא חייב להחזיר, אבל בשאר מקומות אין כופין אותו להחזיר.",
+     "en": "Arukh HaShulchan explains: only for the rapist does the Torah obligate taking her back; elsewhere one is not compelled to remarry."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Even HaEzer 119:17",
+     "quote": "אלא מצד הסברא הוא שלא יהא חוטא נשכר",
+     "he": "ערוך השולחן: הכפייה להחזיר בשאר מקומות אינה מדין אלא מצד הסברא שלא יהא חוטא נשכר.",
+     "en": "Arukh HaShulchan: compelling him to remarry elsewhere is not strict law but follows reasoning that a sinner should not profit."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    7,
+    10
+   ],
+   "he": {
+    "title": "תורם מן הרעה על היפה: ״ולא תשאו עליו חטא״",
+    "gemara": "הקושיא על רבא: התורה אמרה ״מכל חלבו״ ובכל זאת שנינו שאם תרם מן הרעה על היפה תרומתו תרומה, וכך הוא מוכיח שאי עביד מהני. רבא משיב שזה כרבי אילעא, שלומד מ״ולא תשאו עליו חטא״ שתרומתו תרומה. ולאביי הפסוק בא ללמד שהוא נקרא ״חוטא״ ולא רק עובר על מצווה מן המובחר.",
+    "halakha": "הרמב״ם (תרומות ה:ג): אם תרם מן הרע על היפה תרומתו תרומה."
+   },
+   "en": {
+    "title": "Separating terumah from the poor on the good: 'and you shall not bear sin for it'",
+    "gemara": "The challenge to Rava: the Torah says 'from all its best', yet we learned that if one separated terumah from the poor produce on behalf of the good, the terumah is valid, which shows that what was done takes effect. Rava answers that this follows Rabbi Ila'a, who learns from 'you shall not bear sin for it' that the terumah stands. For Abaye the verse teaches that he is called a 'sinner' and not merely one who skipped the choicest way of fulfilling a mitzvah.",
+    "halakha": "Rambam (Heave Offerings 5:3): if one separated from the poor on behalf of the good, the terumah is valid."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:8:2",
+     "quote": "ולאו משום דהוי לאו ממש אלא לאו הבא מכלל עשה הוא",
+     "he": "רש״י: האיסור לתרום מן הרע על היפה אינו לאו ממש אלא לאו הבא מכלל עשה.",
+     "en": "Rashi: the prohibition against separating from the poor on the good is not a true prohibition but one derived from a positive commandment."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:10:1",
+     "quote": "למאי הלכתא איצטריך למכתב ולא תשאו עליו חטא דמשמע דמהני",
+     "he": "לאביי, שסובר ״אי עביד מהני״, צריך לבאר למה נכתב ״ולא תשאו עליו חטא״ שמשמעו שהתרומה מועילה.",
+     "en": "For Abaye, who holds the act takes effect, one must explain why 'you shall not bear sin' was written, since it implies the terumah is effective."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:10:3",
+     "quote": "דליכא אלא איסורא בעלמא",
+     "he": "אלמלא הפסוק היינו סבורים שאינו נקרא חוטא אלא שיש רק איסור בעלמא.",
+     "en": "Without the verse, one might think there is only a simple prohibition and that he is not called a sinner."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 5a:9:1",
+     "quote": "בלאו הכי נמי ידעינן דיש בו נשיאות חטא מדכתיב מכל חלבו דמשמע חלבו אין גירועין לא",
+     "he": "תוספות מביאים מרבינו שמשון משנ״ץ: גם בלי הפסוק נדע שיש בכך נשיאות חטא, מ״מכל חלבו״ שמשמעו חלבו כן וגירועין לא.",
+     "en": "Tosafot cite Rabbeinu Shimshon of Sens: even without that verse we would know there is 'bearing of sin', from 'from all its best', which implies its best yes, inferior produce no."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5a:7",
+     "quote": "שאם לא תרימו חלבו אלא גירועין היינו חטא",
+     "he": "רבינו גרשום: אם לא תרימו את חלבו אלא גירועין, זה חטא; ואם אינו קדוש, למה נושאים חטא?",
+     "en": "Rabbeinu Gershom: if one separates only inferior produce rather than the best, that is a sin; if it were not sanctified, why bear sin?"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 5:3",
+     "quote": "תורם מן היפה על הרע אבל לא מן הרע על היפה ואם תרם תרומתו תרומה",
+     "he": "הרמב״ם: תורם מן היפה על הרע אבל לא מן הרע על היפה, ואם תרם תרומתו תרומה.",
+     "en": "Rambam: one may separate from the good on behalf of the poor but not the reverse, yet if one did, the terumah is valid."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ערוך השולחן העתיד",
+      "en": "Arukh HaShulchan HeAtid"
+     },
+     "ref": "Arukh HaShulchan HeAtid, Laws of Zeraim 66:4",
+     "quote": "אפילו לרבא שם דלא מהני כאן גילתה תורה דמהני",
+     "he": "ערוך השולחן העתיד: אפילו לרבא, שבשאר מקומות אי עביד לא מהני, כאן גילתה תורה שמהני.",
+     "en": "Arukh HaShulchan HeAtid: even for Rava, who elsewhere holds the act does not take effect, here the Torah revealed that it does."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    11,
+    15
+   ],
+   "he": {
+    "title": "תורם ממין על שאינו מינו: ״ראשיתם״",
+    "gemara": "קושיה לאביי: אין תורמין ממין על שאינו מינו, ואם תרם אין תרומתו תרומה, ולכאורה אי עביד לא מהני. אביי משיב שהכתוב שנה ״ראשיתם״, ״ראשית לזה וראשית לזה״. ולרבא הפסוק נצרך כדי שלא נאמר שתירוש ויצהר אינם תורמים זה מזה, ותירוש ודגן, שנכתב בהם חלב אחד, כן.",
+    "halakha": "השולחן ערוך (יו״ד שלא:נג): אין תורמין ממין על שאינו מינו ואם תרם אין תרומתו תרומה."
+   },
+   "en": {
+    "title": "Terumah from one kind on behalf of another: 'their first'",
+    "gemara": "The challenge to Abaye: one may not separate terumah from one kind on behalf of another, and if one did, the terumah is invalid, which seems to show that the act does not take effect. Abaye answers that the verse repeats 'their first', meaning a first for this and a first for that. For Rava the verse is needed lest we think that wine and oil may be separated for each other, while wine and grain, for which a single 'best' is written, may be.",
+    "halakha": "Shulchan Arukh (YD 331:53): one does not separate terumah from one kind on behalf of another, and if one did it is not terumah."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:11:1",
+     "quote": "לאשמועינן דיתן חלב לזה שיפריש בפני עצמו מן המובחר של זה",
+     "he": "רש״י: ״חלב״ נכתב פעמיים כדי ללמד שיפריש בפני עצמו מן המובחר של כל מין.",
+     "en": "Rashi: 'best' is written twice to teach that he separates from the best of each kind on its own."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:12:1",
+     "quote": "דשנה עליו הכתוב לעכב דלא יתרום ממין על שאינו מינו",
+     "he": "רש״י: הכתוב שנה ״ראשיתם״ כדי לעכב, שלא יתרום ממין על שאינו מינו.",
+     "en": "Rashi: the verse repeated the word to make it indispensable, so that one may not separate from one kind on behalf of another."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:15:1",
+     "quote": "דכולהו מיני דגנים מזה על זה כגון חטה על שעורה",
+     "he": "רש״י: כל מיני הדגנים נחשבים אחד, וחיטה על שעורה מועילה.",
+     "en": "Rashi: all the grains are treated as one, so wheat may be separated for barley."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 5a:12:1",
+     "quote": "דהך דרשא דהתם מראשית אתיא והך דהכא מראשיתם",
+     "he": "תוספות מיישבים סתירה למסכת בכורות: הדרשה שם באה מ״ראשית״, ואילו כאן היא מ״ראשיתם״.",
+     "en": "Tosafot reconcile this with Bekhorot: the teaching there comes from 'reishit', while the one here comes from 'reishitam'."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 5a:13:1",
+     "quote": "וצ\"ל דהך סוגיא דהכא אתיא כמאן דאמר דראשית איצטריך שפיר לדגן ודגן",
+     "he": "תוספות: צריך לומר שסוגיה זו כדעה ש״ראשית״ נצרך היטב לדגן על דגן.",
+     "en": "Tosafot: we must say this passage follows the view that 'reishit' is properly needed for grain on grain."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5a:6",
+     "quote": "ולרבא דאמר דלא מהני האי ראשיתם מאי עביד ליה",
+     "he": "רבינו גרשום: לרבא, שסובר שלא מהני, מה תפקיד ״ראשיתם״?",
+     "en": "Rabbeinu Gershom: for Rava, who holds it does not take effect, what is 'reishitam' for?"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 5:2",
+     "quote": "אין תורמין ממין על שאינו מינו שנאמר",
+     "he": "הרמב״ם: אין תורמין ממין על שאינו מינו, ואם תרם אין תרומתו תרומה.",
+     "en": "Rambam: one may not separate from one kind on behalf of another, and if one did, the terumah is not terumah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 331:53",
+     "quote": "אין תורמין ממין על שאינו מינו ואם תרם אין תרומתו תרומה",
+     "he": "השולחן ערוך פוסק כך: אין תורמין ממין על שאינו מינו, ואם תרם אין תרומתו תרומה.",
+     "en": "Shulchan Arukh rules this way: no terumah from one kind on behalf of another, and if one did, it is not terumah."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    16,
+    1
+   ],
+   "he": {
+    "title": "חרמי כהנים ו״הוא״ למעט בכור",
+    "gemara": "קושיה לאביי: חרמי כהנים ״לא ימכר ולא יגאל״, ובכל זאת שנינו שאין להם פדיון ונותנים אותם לכהן. אביי משיב ש״קדש קדשים הוא״, ״בהווייתו יהא״. לרבא ה״הוא״ בא למעט בכור, שנמכר, ובמעשר נאמר ״לא יגאל״ ואינו נמכר.",
+    "halakha": "הרמב״ם (בכורות ו:ה): מעשר בהמה אסור למכרו כשהוא תמים."
+   },
+   "en": {
+    "title": "Priestly devoted property and 'hu' to exclude the firstborn",
+    "gemara": "The challenge to Abaye: for priestly devoted property the verse says 'it shall not be sold or redeemed', and yet we learned that it has no redemption and is given to the kohen. Abaye answers that 'it is most holy' means it must remain as it is. For Rava the word 'hu' excludes the firstborn, which may be sold, while the animal tithe, of which 'it shall not be redeemed' is said, may not be sold.",
+    "halakha": "Rambam (Firstlings 6:5): the animal tithe may not be sold while unblemished."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:16:1",
+     "quote": "חרמי ישראל הניתנים לכהנים",
+     "he": "רש״י מגדיר: חרמי כהנים הם חרמי ישראל הניתנים לכהנים.",
+     "en": "Rashi defines: priestly devoted property is Israelites' devoted property given to the kohanim."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:16:2",
+     "quote": "דאם פדאן לא עשה ולא כלום",
+     "he": "רש״י: אם פדאן לא עשה כלום, כמו ששנינו שאין להם פדיון.",
+     "en": "Rashi: if he redeemed them he accomplished nothing, as the mishnah says they have no redemption."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5a:17:1",
+     "quote": "שאינו יוצא לחולין על ידי פדיון",
+     "he": "״בהווייתו״ פירושו שאינו יוצא לחולין על ידי פדיון.",
+     "en": "'As it is' means it does not become ordinary through redemption."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5a:9",
+     "quote": "שיש מחרים לשום כהנים אין להם פדיון כלל",
+     "he": "רבינו גרשום: מי שמחרים לשם כהנים, אין להם פדיון כלל.",
+     "en": "Rabbeinu Gershom: what one devotes for kohanim has no redemption at all."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:1:3",
+     "quote": "להכי כתיב הוא דחרמין למעוטי בכור דיכול למוכרו",
+     "he": "רש״י: ״הוא״ שנכתב בחרמים בא למעט בכור, שיכול למוכרו.",
+     "en": "Rashi: the 'hu' written by devoted property excludes the firstborn, which one may sell."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:2",
+     "quote": "דיליף מלא יגאל דחרמים מה להלן מכירה עמו",
+     "he": "רבינו גרשום: למדים מ״לא יגאל״ של חרמים: כשם שבחרמים המכירה כלולה, כך במעשר.",
+     "en": "Rabbeinu Gershom: we learn from the 'not redeemed' of devoted property: as there sale is included, so too for the tithe."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 5b:1:1",
+     "quote": "ואומר הר\"ם דלפי המסקנא ניחא דמפקי' בבכור דאי עביד לא מהני",
+     "he": "תוספות מביאים מהר״ם: לפי המסקנה נוציא את הבכור מכך שאי עביד לא מהני.",
+     "en": "Tosafot cite the Rabbeinu Meir: according to the conclusion the firstborn is excluded because there an act does not take effect."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Firstlings 6:5",
+     "quote": "מעשר בהמה אסור למכרו כשהוא תמים",
+     "he": "הרמב״ם: מעשר בהמה אסור למכרו כשהוא תמים.",
+     "en": "Rambam: it is forbidden to sell the animal tithe while it is unblemished."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Sefer HaMitzvot, Negative Commandments 109:1",
+     "quote": "הזהירנו ממכור מעשר בהמה על איזה פנים שיהיה",
+     "he": "הרמב״ם בספר המצוות: הוזהרנו ממכור מעשר בהמה על כל פנים.",
+     "en": "Rambam in Sefer HaMitzvot: we were warned not to sell the animal tithe in any manner."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 5b:4",
+     "quote": "זה אסור אפילו בשאר פהמו\"ק שיש להם פדיון",
+     "he": "הרש״ש על רש״י: מה שכתב ״גיזה ועבודה״ אסור גם בשאר קדשים שיש להם פדיון.",
+     "en": "Rashash on Rashi: what Rashi cited, shearing and work, is forbidden even in other sacrificial animals that can be redeemed."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 5b:6",
+     "quote": "לקמן איתא דלמדין מהדדי בגז\"ש דעברה עברה",
+     "he": "הרש״ש: לקמן למדים אחד מהשני בגזרה שווה ״עברה עברה״.",
+     "en": "Rashash: later we learn one from the other by the analogy 'passing, passing'."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    2,
+    11
+   ],
+   "he": {
+    "title": "תמורה, בכור ו״הם״: עולין שאין מבטלין",
+    "gemara": "קושיה לרבא מתמורה: ״לא יחליפנו״ ואם המיר סופג ארבעים, והתמורה קדושה. רבא משיב: ״והיה הוא ותמורתו יהיה קדש״. קושיה לאביי מבכור שאין לו פדיון, ו״הם״ בא ללמד ״בהווייתן יהו״. ולרבא ״הם״ מלמד ש״הן קריבין ואין תמורתן קריבין״, וכן שדמם של בכור ומעשר שנתערב בעולין אינו מבטלם, דבר שאביי לומד מדם הפר והשעיר.",
+    "halakha": "הרמב״ם (תמורה ג:א): תמורת הבכור והמעשר אינם קרבים לעולם."
+   },
+   "en": {
+    "title": "Substitution, the firstborn and 'hem': offerings that do not nullify one another",
+    "gemara": "The challenge to Rava from substitution: 'he shall not exchange it', yet if he did exchange, he is flogged and the substitute is holy. Rava answers with 'it and its substitute shall be holy'. The challenge to Abaye from the firstborn, which cannot be redeemed; 'hem' teaches that they stay as they are. For Rava 'hem' teaches that they are offered but their substitutes are not, and that the blood of a firstborn or tithe mixed with other burnt offerings does not nullify them, a point Abaye derives from the blood of the bull and goat.",
+    "halakha": "Rambam (Substitution 3:1): the substitutes of a firstborn and a tithe are never offered."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:4:1",
+     "quote": "דיוצאה מקדושתה ונכנסת התמורה במקומה",
+     "he": "רש״י: לולא הפסוק היינו אומרים שהמוקדשת יוצאת מקדושתה והתמורה נכנסת במקומה.",
+     "en": "Rashi: without the verse we would say the original leaves its sanctity and the substitute takes its place."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:5:3",
+     "quote": "אבל בכור בעל מום אינו תופס פדיונו בקדושה",
+     "he": "רש״י: בכור בעל מום אינו תופס פדיונו בקדושה.",
+     "en": "Rashi: a blemished firstborn does not make its redemption-money holy."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:6:1",
+     "quote": "שלא יצא מקדושתו ע\"י פדיון",
+     "he": "״בהווייתן יהא״ — שלא יצא מקדושתו על ידי פדיון.",
+     "en": "'As they are' means it does not leave its sanctity through redemption."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:9:1",
+     "quote": "דאין עולין מבטלין זה את זה ומינה ילפינן לשאר עולין",
+     "he": "רש״י: שאין העולין מבטלין זה את זה, ומכאן לומדים לשאר עולין.",
+     "en": "Rashi: burnt offerings do not nullify one another, and from this we learn for other burnt offerings."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:10:1",
+     "quote": "הדבר ידוע שדם הפר מרובה מדם השעיר ואפי' הכי מיקרי דם השעיר",
+     "he": "רש״י: דם הפר מרובה מדם השעיר, ואף על פי כן נקרא דם השעיר ומועילה זריקתו.",
+     "en": "Rashi: the bull's blood exceeds the goat's, yet it is still called the goat's blood and its sprinkling is effective."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:11:1",
+     "quote": "אין מערבין דם פר ושעיר לקרנות מזבח הפנימי אלא נותן זה בעצמו וזה בעצמו",
+     "he": "רש״י: לרבא, ר׳ יונתן סובר שאין מערבין דם פר ושעיר אלא נותן זה בעצמו וזה בעצמו.",
+     "en": "Rashi: Rabbi Yonatan holds that the bull's and goat's blood are not mixed but given separately."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:4",
+     "quote": "פסולי המוקדשין נמכרין באטלז משום רווחא דהקדש",
+     "he": "רבינו גרשום: פסולי המוקדשין נמכרים באיטליז משום רווחא של הקדש, חוץ מבכור ומעשר.",
+     "en": "Rabbeinu Gershom: disqualified sacrifices are sold at the butcher for the profit of the Temple treasury, except the firstborn and tithe."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:7",
+     "quote": "ההוא קדש הם להכי הוא דאתא הם קריבין ואין תמורתן קריבה",
+     "he": "רבינו גרשום: לרבא הפסוק בא ללמד שהם קריבים ואין תמורתם קריבה.",
+     "en": "Rabbeinu Gershom: for Rava the verse comes to teach that they are offered and their substitutes are not."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:8",
+     "quote": "שאין עולין מבטלין זה את זה",
+     "he": "רבינו גרשום: אם נתערב דמם בכל העולין, אין עולין מבטלין זה את זה.",
+     "en": "Rabbeinu Gershom: if their blood is mixed with all the burnt offerings, burnt offerings do not nullify each other."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 3:1",
+     "quote": "תמורת הבכור והמעשר אינם קרבין לעולם",
+     "he": "הרמב״ם: תמורת בכור ומעשר אינם קרבים לעולם.",
+     "en": "Rambam: the substitute for a firstborn or tithe is never offered."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrifices Rendered Unfit 2:11",
+     "quote": "אם נתערבו הנתנין מתנה אחת בנתנין מתנה אחת יתן הכל מתנה אחת",
+     "he": "הרמב״ם: אם נתערבו דמים הניתנים מתנה אחת, יתן הכל מתנה אחת.",
+     "en": "Rambam: if bloods given in one application are mixed, he gives them all in one application."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "גליון הש״ס",
+      "en": "Gilyon HaShas"
+     },
+     "ref": "Gilyon HaShas on Temurah 5b:1",
+     "quote": "זבחים דף פא ע\"ב תוס' ד\"ה ואין תמורתו",
+     "he": "גליון הש״ס מפנה לזבחים פא ע״ב, תוספות ד״ה ואין תמורתו.",
+     "en": "Gilyon HaShas refers to Zevachim 81b, Tosafot 'ein temuratu'."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    12,
+    18
+   ],
+   "he": {
+    "title": "מעשר, והקדים תרומה לביכורים: ״מכל מעשרותיכם תרימו״",
+    "gemara": "קושיה לאביי ממעשר שאין לו פדיון: משיב שלומד ״עברה עברה״ מבכור. קושיה לרבא: המקדים תרומה לביכורים עבר על ״מלאתך ודמעך לא תאחר״, ובכל זאת מה שעשה עשוי. רבא משיב ״מכל מעשרותיכם תרימו תרומה״. לאביי הפסוק נצרך כדברי רב פפא: אפילו הקדימו בכרי יפטר, ומשיב שמרבים את הכרי ומוציאים את השיבולין.",
+    "halakha": "הרמב״ם (תרומות ג:כג): המקדים תרומה לביכורים אף על פי שעבר על לא תעשה מה שעשה עשוי, ואין לוקין עליו."
+   },
+   "en": {
+    "title": "Tithe, and terumah before first-fruits: 'from all your tithes you shall raise'",
+    "gemara": "The challenge to Abaye from the tithe, which cannot be redeemed: he answers that it is learned from the firstborn by the analogy 'passing, passing'. The challenge to Rava: one who set terumah before first-fruits violated 'do not delay your fullness and your juice', yet what he did stands. Rava answers with 'from all your tithes you shall raise terumah'. For Abaye the verse is needed because of Rav Pappa's question: even if the Levite took the tithe from the heap, he would be exempt; the reply includes the heap and excludes the ears.",
+    "halakha": "Rambam (Heave Offerings 3:23): one who sets terumah before first-fruits, though he transgressed, what he did stands, and he is not flogged."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:16:1",
+     "quote": "מעשר ראשון שהקדימו לוי לכהן בשבלים קודם שהופרשה תרומה גדולה מן העמרים",
+     "he": "רש״י מסביר: מעשר ראשון שהקדימו לוי לכהן בשיבולים, לפני שהופרשה תרומה גדולה.",
+     "en": "Rashi explains: a Levite who took the first tithe before the kohen's terumah gedolah was separated, while still in ears."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:17:1",
+     "quote": "ללוים קאמר רחמנא",
+     "he": "רש״י: ״מכל מעשרותיכם״ נאמר ללוים.",
+     "en": "Rashi: 'from all your tithes' is said to the Levites."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:18:1",
+     "quote": "כרי אידגן ואיקבע ליה לתרומה גדולה",
+     "he": "רש״י: הכרי נעשה דגן ונקבע לתרומה גדולה.",
+     "en": "Rashi: the heap has become grain and is fixed for terumah gedolah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:12",
+     "quote": "משום דהאי אידגן הכרי ונתחייב בתרומה גדולה",
+     "he": "רבינו גרשום: משום שהכרי נעשה דגן ונתחייב בתרומה גדולה.",
+     "en": "Rabbeinu Gershom: because the heap has become grain and is obligated in terumah gedolah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:11",
+     "quote": "מעשר מן המעשר אמרתי לך ולא תרומה גדולה ותרומת מעשר",
+     "he": "רבינו גרשום מביא את הפסוק: ״מעשר מן המעשר״ אמרתי לך, ולא תרומה גדולה ותרומת מעשר.",
+     "en": "Rabbeinu Gershom quotes: 'a tithe of the tithe' I told you, not terumah gedolah and terumat ma'aser."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 3:23",
+     "quote": "אף על פי שעבר על לא תעשה מה שעשה עשוי",
+     "he": "הרמב״ם: המקדים שני לראשון או תרומה לביכורים, אף על פי שעבר על לא תעשה מה שעשה עשוי.",
+     "en": "Rambam: one who sets the second before the first, or terumah before first-fruits, though he transgressed a prohibition, what he did stands."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 3:23",
+     "quote": "ואין לוקין על לאו זה",
+     "he": "הרמב״ם: ואין לוקים על לאו זה.",
+     "en": "Rambam: and one is not flogged for this prohibition."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 3:13",
+     "quote": "מאחר שנעשה דגן נתחייב בתרומה",
+     "he": "הרמב״ם: מאחר שנעשה דגן נתחייב בתרומה, שנאמר ״ראשית דגנך״.",
+     "en": "Rambam: once it became grain it is obligated in terumah, as it says 'the first of your grain'."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "b",
+   "lines": [
+    19,
+    21
+   ],
+   "he": {
+    "title": "אלמנה לכהן גדול: ״לא יחלל זרעו״",
+    "gemara": "קושיה לאביי ולרבא: אלמנה לכהן גדול הוא לאו, ושנינו שהולד הולך אחר הפגום, ולכאורה מהני. משיב רבא: ״לא יחלל זרעו״ — חללים הוא עושה ואינו עושה ממזרים, ולכן תופסים קידושין. ולאביי, היה אפשר לכתוב ״לא יחל״, ו״לא יחלל״ מלמד: אחד לו ואחד לה.",
+    "halakha": "השולחן ערוך (אה״ע ח:ד): כל הנישאת באיסור הולד הולך אחר הפגום שבשניהם."
+   },
+   "en": {
+    "title": "A widow to the High Priest: 'he shall not profane his seed'",
+    "gemara": "The challenge: marrying a widow is forbidden to the High Priest, yet the mishnah says the child follows the blemished parent, which seems to show the marriage takes effect. The answer: 'he shall not profane his seed' means he makes 'challalim' and not mamzerim, so the betrothal does take hold. For Abaye the Torah could have written 'lo yachel'; 'lo yechalel' teaches both he and she are profaned.",
+    "halakha": "Shulchan Arukh (EH 8:4): for any forbidden marriage the child follows the blemished parent."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:19:2",
+     "quote": "אלמא מהני מדקתני יש קדושין דאי לא מהני לא תפסי קדושין",
+     "he": "רש״י: ״יש קדושין״ מוכיח שמהני, שאם לא מהני לא היו קדושין תופסים.",
+     "en": "Rashi: 'there is betrothal' shows it takes effect, for if it did not, betrothal would not take hold."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:20:1",
+     "quote": "דמשמע חללים הוא עושה ואינו עושה ממזרין אלמא תפסי קדושין",
+     "he": "רש״י: הכתוב משמע שהוא עושה חללים ולא ממזרים, ומכאן שהקדושין תופסים.",
+     "en": "Rashi: the verse implies he makes challalim and not mamzerim, so betrothal takes hold."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:21:2",
+     "quote": "אחד לו לולד ואחד לה שהיא עצמה מתחללת ונעשית זונה",
+     "he": "רש״י: ״אחד לו לולד ואחד לה״ — שהיא עצמה מתחללת.",
+     "en": "Rashi: one for the child and one for her, for she herself is profaned."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:13",
+     "quote": "מדקאמר אחר הפגום אלמא דאי עבד מהני",
+     "he": "רבינו גרשום: מכך שאמר ״אחר הפגום״ מוכח שאי עבד מהני.",
+     "en": "Rabbeinu Gershom: since it says 'follows the blemished one', it follows that a done act takes effect."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:14",
+     "quote": "ב' חילולין עושה א' לזרעו דפסול לכהונה וא' לאלמנה דפסולה לכהן הדיוט",
+     "he": "רבינו גרשום: לאביי, ״לא יחלל״ מלמד שני חילולים: אחד לזרעו ואחד לאלמנה.",
+     "en": "Rabbeinu Gershom: for Abaye 'lo yechalel' teaches two profanations: one for his seed and one for the widow."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 5b:20:1",
+     "quote": "דמשמע חילולין הוא עושה ואינו עושה ממזרות וכיון דאינו עושה ממזרות תפסי בה קדושין",
+     "he": "תוספות: ״חילולין הוא עושה ואינו עושה ממזרות״, וכיון שאינו עושה ממזרות תפסי בה קדושין.",
+     "en": "Tosafot: he makes profanations and not mamzerut, and since he does not make mamzerut, betrothal takes hold."
+    },
+    {
+     "who": {
+      "he": "טור",
+      "en": "Tur"
+     },
+     "ref": "Tur, Even HaEzer 8",
+     "quote": "אבל כל הניסת באיסור הולד הולך אחר הפגום",
+     "he": "הטור: כל הנישאת באיסור, הולד הולך אחר הפגום.",
+     "en": "Tur: whoever marries in a forbidden union, the child follows the blemished parent."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Even HaEzer 18:2",
+     "quote": "וכיון שאין הולד ממזר ממילא דתפסי בה קדושין",
+     "he": "ערוך השולחן: מאחר שאין הולד ממזר, ממילא תופסים קידושין.",
+     "en": "Arukh HaShulchan: since the child is not a mamzer, betrothal takes hold as a consequence."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Even HaEzer 18:2",
+     "quote": "ולכן לא אמרינן בחייבי לאוין שלא יועיל הקדושין משום כל מילתא דאמר רחמנא לא תעבד אי עביד לא מהני",
+     "he": "ערוך השולחן: לכן בחייבי לאוין לא אומרים שהקדושין לא מועילים משום ״אי עביד לא מהני״.",
+     "en": "Arukh HaShulchan: therefore for those liable to prohibitions we do not say betrothal fails because 'if done it does not take effect'."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 8:4",
+     "quote": "כל הנישאת באיסור הולד הולך אחר הפגום שבשניהם",
+     "he": "השולחן ערוך: כל הנישאת באיסור, הולד הולך אחר הפגום שבשניהם.",
+     "en": "Shulchan Arukh: for any forbidden marriage, the child follows the blemished one of the two."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    22,
+    25
+   ],
+   "he": {
+    "title": "המקדיש בעלי מומין למזבח: ״ולנדר לא ירצה״",
+    "gemara": "קושיה לרבא: ״כל אשר בו מום לא תקריבו״, ושנינו שהמקדיש בעלי מומין למזבח, אף על פי שהוא בלא תעשה, מה שעשה עשוי. רבא משיב: ״ולנדר לא ירצה״ — רצוי הוא שלא מרצה, אבל קדושה קדשו. ולאביי, אלמלא הפסוק היה אומר שהוא כעובר מצוה וכשר.",
+    "halakha": "הרמב״ם (איסורי מזבח א:י): המקדיש בעלת מום למזבח אף על פי שלוקה הרי זו נתקדשה ותפדה בערך הכהן."
+   },
+   "en": {
+    "title": "One who sanctifies blemished animals for the altar: 'and for a vow it is not accepted'",
+    "gemara": "The challenge to Rava: 'whatever has a blemish you shall not offer', yet we learned that one who sanctifies blemished animals for the altar, though it is a prohibition, what he did stands. Rava answers: 'and for a vow it shall not be accepted' means it does not gain acceptance, but it is sanctified. For Abaye, without the verse I would have said it is like a violation of a mitzvah and yet fit.",
+    "halakha": "Rambam (Things Forbidden on the Altar 1:10): one who sanctifies a blemished animal for the altar, though flogged, it is sanctified and redeemed at the kohen's valuation."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:22:2",
+     "quote": "מה שעשה עשוי וקדשי לדמיהן",
+     "he": "רש״י: ״מה שעשה עשוי״ — וקדשי לדמיהן.",
+     "en": "Rashi: 'what he did stands' means they are sanctified for their value."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 5b:24:1",
+     "quote": "אפי' להקריב קמ\"ל",
+     "he": "רש״י: אפילו להקריב — הפסוק בא ללמדנו.",
+     "en": "Rashi: the verse teaches that it would even be fit to offer."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:15",
+     "quote": "האי לא תקריבו היינו לא תקדישו",
+     "he": "רבינו גרשום: ״לא תקריבו״ הוא ״לא תקדישו״, כמו שאמר לקמן.",
+     "en": "Rabbeinu Gershom: 'do not offer' means 'do not sanctify', as is said later."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 5b:16",
+     "quote": "אבל אקדושי קדשי לדמיהן למזבח",
+     "he": "רבינו גרשום: קדושים לדמיהן למזבח.",
+     "en": "Rabbeinu Gershom: they are sanctified for their value, for the altar."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Things Forbidden on the Altar 1:10",
+     "quote": "המקדיש בעלת מום למזבח אף על פי שלוקה הרי זו נתקדשה ותפדה בערך הכהן",
+     "he": "הרמב״ם: המקדיש בעלת מום למזבח, אף על פי שלוקה הרי זו נתקדשה ותפדה בערך הכהן.",
+     "en": "Rambam: one who sanctifies a blemished animal for the altar, though he is flogged, it is sanctified and redeemed at the kohen's valuation."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "גליון הש״ס",
+      "en": "Gilyon HaShas"
+     },
+     "ref": "Gilyon HaShas on Temurah 5b:2",
+     "quote": "זבחים דף קיד ע\"ב תוס' ד\"ה הותר",
+     "he": "גליון הש״ס מפנה לזבחים קיד ע״ב, תוספות ד״ה הותר.",
+     "en": "Gilyon HaShas refers to Zevachim 114b, Tosafot 'huttar'."
+    }
+   ]
+  }
+ ]
+}
