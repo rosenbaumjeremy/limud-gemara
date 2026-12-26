@@ -1,0 +1,1294 @@
+{
+ "ref": "Temurah 6",
+ "date": "2026-12-26",
+ "he": {
+  "overview": "הדף ממשיך את מחלוקת אביי ורבא בדין ״כל דבר שאמרה תורה לא תעשה — אם עשה, הועיל או לא״. בעמוד א׳ הגמרא מקשה על רבא ועל אביי ממקרים של הקדש תמימים לבדק הבית, שינוי בגזילה, משכון ופאה, ומסיימת בשאלה במה נחלקו בסופו של דבר. בעמוד ב׳ היא מסיקה שנחלקו בשינוי קונה, ועוברת לברייתא על חמשת השמות שבהם עובר המקדיש בעל מום, ולדרשת ״ואל פתח אהל מועד״ ו״לה׳״ בשעיר המשתלח. הראשונים והאחרונים דנים במקור כל דין, בתירוצי התוספות ובפסק ההלכה ברמב״ם ובשולחן ערוך.",
+  "title": "סיכום — תמורה ו׳"
+ },
+ "en": {
+  "overview": "The daf continues the dispute of Abaye and Rava over whether, when the Torah prohibits something and one does it anyway, the act takes effect. On amud a the Gemara tests both views against consecrating unblemished animals to Bedek HaBayit, a changed stolen item, a pledge and pe'ah, and ends by asking what Abaye and Rava finally dispute. On amud b it concludes that they dispute shinui koneh, and then turns to a baraita on the five prohibitions a person transgresses when consecrating a blemished animal for the altar, and to the expositions of 'and to the entrance of the Tent of Meeting' and 'la-Hashem' regarding the sa'ir hamishtale'ach. The Rishonim and Acharonim discuss the source of each law, Tosafot's resolutions, and the ruling in Rambam and the Shulchan Arukh.",
+  "title": "Summary — Temurah 6"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "קדשי בדק הבית"
+   ],
+   "he": {
+    "term": "קדשי בדק הבית",
+    "explanation": "קדשים שהוקדשו לצורכי תיקון בית המקדש; בהמה כזו אינה קרבה אלא נמכרת לצורך הבית. הגמרא עוסקת בהקדש תמימים לבדק הבית, שהוא איסור אך חל."
+   },
+   "en": {
+    "term": "Kodshei Bedek HaBayit",
+    "explanation": "Property consecrated for the Temple's upkeep; such an animal is not offered but sold for the Temple's needs. The Gemara deals with consecrating unblemished animals to Bedek HaBayit, which is prohibited yet takes effect."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 6a:1:1",
+    "quote": "אותו אתה מתפיס לבדק הבית ואי אתה מתפיס תמימין לבדק"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 9,
+   "anchors": [
+    "מירחו"
+   ],
+   "he": {
+    "term": "מירוח",
+    "explanation": "גמר מלאכת הגורן בכרי; מרגע זה חל חיוב מעשר. עד אז מפרישים פאה מן הקמה, העומרים או הכרי, ואחריו — מעשר ואחר כך פאה."
+   },
+   "en": {
+    "term": "Meiruach (smoothing the pile)",
+    "explanation": "The completion of work on the grain pile; from then on the obligation of ma'aser applies. Until then pe'ah is separated from the standing crop, sheaves or pile, and afterwards he tithes and then gives pe'ah."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 6a:8",
+    "quote": "ששיוה פני הכרי ונגמר מלאכתו למעשר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "תעזוב יתירא"
+   ],
+   "he": {
+    "term": "תעזוב יתירא",
+    "explanation": "ריבוי בפסוק המלמד שיש חיוב או דין שלא היה נלמד אחרת, כאן שפאה חלה גם על שינוי או על הפקר. אביי ורבא נחלקים לשם מה בא."
+   },
+   "en": {
+    "term": "Ta'azov yetera (the superfluous 'ta'azov')",
+    "explanation": "A superfluity in the verse that teaches an obligation or law not otherwise learned; here that pe'ah applies even after a change or on hefker. Abaye and Rava differ on what it comes for."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 6a:11:1",
+    "quote": "מקרא דתעזוב יתירא דאע\"ג דאישתני בידו לא קנייה:"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 15,
+   "anchors": [
+    "ברבית קצוצה"
+   ],
+   "he": {
+    "term": "רבית קצוצה",
+    "explanation": "רבית שנקבעה בתנאי בשעת ההלוואה והיא אסורה מן התורה. נחלקו אם יוצאת בדיינים, כלומר מוחזרת ללווה בבית דין."
+   },
+   "en": {
+    "term": "Ribbit ketzutza (fixed interest)",
+    "explanation": "Interest fixed by stipulation at the time of the loan, forbidden by the Torah. The dispute is whether it is recovered by the courts, i.e., returned to the borrower by the court."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Creditor and Debtor 4:3",
+    "quote": "אִם הָיְתָה רִבִּית קְצוּצָה שֶׁהִיא אֲסוּרָה מִן הַתּוֹרָה הֲרֵי זוֹ יוֹצְאָה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 1,
+   "anchors": [
+    "אבק רבית"
+   ],
+   "he": {
+    "term": "אבק רבית",
+    "explanation": "רבית מדבריהם, שאינה קצוצה בשעת ההלוואה, למשל תוספת במכירה. אין מוציאים אותה בדיינים."
+   },
+   "en": {
+    "term": "Avak ribbit (dust of interest)",
+    "explanation": "Rabbinic interest not fixed at the time of the loan, e.g. a supplement in a sale. It is not recovered by the courts."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 6b:1:1",
+    "quote": "הבא ע\"י מכר כגון המוכר שדהו ואמר אם מעכשיו אתה נותן לי הרי היא לך באלף"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 6,
+   "anchors": [
+    "בשינוי קונה"
+   ],
+   "he": {
+    "term": "שינוי קונה",
+    "explanation": "הכלל שגזלן ששינה את הגזילה קונה אותה ומשלם את דמיה. אביי סובר שגם כשעבר על איסור הדבר מועיל, ורבא שאינו מועיל אלא היכן שהפסוק מלמד."
+   },
+   "en": {
+    "term": "Shinui koneh (a change acquires)",
+    "explanation": "The principle that a robber who changes the stolen item acquires it and pays its value. Abaye holds that even when one transgressed, the act works, while Rava holds it works only where a verse teaches it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 6b:6:1",
+    "quote": "דאביי סבר שינוי ששינה ועבר על דעת המקום קונה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 10,
+   "anchors": [
+    "חמשה שמות"
+   ],
+   "he": {
+    "term": "חמשה שמות",
+    "explanation": "הלאווים שבהם עובר המקדיש בעל מום למזבח: הקרבה, הקדשה, שחיטה, זריקה והקטרה. כל אחד נלמד מפסוק."
+   },
+   "en": {
+    "term": "Chamishah shemot (five names)",
+    "explanation": "The prohibitions the one who consecrates a blemished animal for the altar transgresses: offering, consecrating, slaughtering, throwing the blood and burning. Each is learned from a verse."
+   },
+   "source": {
+    "who": {
+     "he": "כתב יד רש״י",
+     "en": "Ktav Yad Rashi"
+    },
+    "ref": "Ktav Yad Rashi on Menachot 85b:8:2",
+    "quote": "דקיי\"ל בפ\"ק דתמורה המקדיש בעלי מומין למזבח עובר בחמשה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 14,
+   "anchors": [
+    "שעיר המשתלח"
+   ],
+   "he": {
+    "term": "שעיר המשתלח",
+    "explanation": "השעיר של יום הכיפורים שנשלח לעזאזל; הוגרל מול שעיר ה׳. הגמרא דנה אם הוא צריך להיות תם, ו״לה׳״ מרבה אותו."
+   },
+   "en": {
+    "term": "Sa'ir hamishtale'ach (the scapegoat)",
+    "explanation": "The Yom Kippur goat sent to Azazel, chosen by lot against the goat for God. The Gemara discusses whether it must be unblemished, and 'la-Hashem' includes it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 6b:14:1",
+    "quote": "שהמקדישו בעל מום לוקה משום לא"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    2
+   ],
+   "he": {
+    "title": "תמימים לבדק הבית: ״נדבה תעשה אותו״ וקושיית ״תיובתא דרבא״",
+    "gemara": "הגמרא מקשה על רבא (שאמר שדבר שהתורה אסרה, אם עשאו לא הועיל): הרי המקדיש תמימים לבדק הבית עובר בלאו, ובכל זאת ״מה שעשה עשוי״. רבא משיב: מאותו מקום שבו נתרבו בעלי מומין למזבח, נתרבו גם תמימים לבדק הבית.",
+    "halakha": "הרמב״ם (ערכין וחרמין ה:ה): המקדיש בהמה טהורה תמימה לבדק הבית, אף על פי שעבר על עשה, מה שעשה עשוי וחלה עליה קדושה ונפדית כשהיא תמימה."
+   },
+   "en": {
+    "title": "Unblemished animals for Bedek HaBayit: 'a freewill offering you shall make it' and the challenge to Rava",
+    "gemara": "The Gemara challenges Rava, who holds that when the Torah forbids something and one does it anyway, it has no effect: one who consecrates unblemished animals to the Temple repair fund transgresses, yet 'what he did is done.' Rava answers that from the very place from which blemished animals were included for the altar, unblemished ones were included for Bedek HaBayit.",
+    "halakha": "Rambam (Appraisals and Devoted Property 5:5): one who consecrates an unblemished pure animal to Bedek HaBayit, although he transgressed a positive commandment, what he did is done; it takes on sanctity and is redeemed while unblemished."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:1:1",
+     "quote": "אותו אתה מתפיס לבדק הבית ואי אתה מתפיס תמימין לבדק",
+     "he": "רש״י: מהפסוק ״נדבה תעשה אותו״ לומדים שאותו (בעל מום) מתפיסים לבדק הבית, ואין מתפיסים תמימים.",
+     "en": "Rashi: from 'you shall make it a freewill offering' we learn that one may consecrate that one (the blemished) to Bedek HaBayit, but not unblemished animals."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:2:2",
+     "quote": "דמשמע רצויי לא מרצו הא מקדש קדשי",
+     "he": "רש״י: ״לא ירצה״ משמע שאינו מתרצה לקרבן אך מקדש קדשי; ותמימים לבדק הבית הוקשו לבעלי מומין למזבח, ולכן גם בהם ״מה שעשה עשוי״.",
+     "en": "Rashi: 'will not be accepted' implies they are not accepted for offering yet do take hold of sanctity; unblemished animals for Bedek HaBayit are likened to blemished ones for the altar, so here too 'what he did is done.'"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:1",
+     "quote": "אתה מקדיש לבדק הבית",
+     "he": "רבינו גרשום מפרש ״שרוע וקלוט״ כבעלי מומים, אותם מקדיש לבדק הבית ולא תמימים.",
+     "en": "Rabbeinu Gershom explains 'sharua v'kalut' as blemished animals, which one consecrates to Bedek HaBayit and not unblemished ones."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:2",
+     "quote": "ואיתקש תמימין לבדק הבית לבעלי מומין למזבח מה בעלי מומין למזבח אמרינן",
+     "he": "רבינו גרשום: הוקשו תמימים לבדק הבית לבעלי מומים למזבח — כשם שבאלה ״מה שעשה עשוי״ אף בעבר על הלאו, כך בתמימים לבדק הבית.",
+     "en": "Rabbeinu Gershom: unblemished animals for Bedek HaBayit are likened to blemished animals for the altar; as for the latter 'what he did is done' even though a prohibition was transgressed, so for the former."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 5:5",
+     "quote": "אַף עַל פִּי שֶׁעָבַר עַל עֲשֵׂה מַה שֶּׁעָשָׂה עָשׂוּי וְחָלָה קְדֻשָּׁה עָלֶיהָ וְנִפְדֵית כְּשֶׁהִיא",
+     "he": "הרמב״ם פוסק שהמקדיש תמימה לבדק הבית — מה שעשה עשוי, ונפדית כשהיא תמימה.",
+     "en": "Rambam rules that one who consecrates an unblemished animal to Bedek HaBayit, what he did is done, and it is redeemed while unblemished."
+    },
+    {
+     "who": {
+      "he": "ספר מצוות גדול",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Positive Commandments 131:3",
+     "quote": "אותו אתה עושה נדבה לבדק הבית ואי אתה עושה תמימים נדבה לבדק הבית",
+     "he": "הסמ״ג: ״אותו״ — אותו אתה עושה נדבה לבדק הבית ואי אתה עושה תמימים נדבה לבדק הבית, ולאו הבא מכלל עשה עשה.",
+     "en": "Semag: 'it' — you make that one a freewill offering for Bedek HaBayit, but not unblemished animals; a prohibition derived from a positive commandment is a positive commandment."
+    },
+    {
+     "who": {
+      "he": "זוהר הרקיע",
+      "en": "Zohar HaRakia"
+     },
+     "ref": "Zohar HaRakia, Negative Commandments 39:3",
+     "quote": "והוא המתפיס תמימים לבדק הבית שיש בו לאו",
+     "he": "בעל זוהר הרקיע מזכיר אזהרה נוספת שלא מנאוה הראשונים: המתפיס תמימים לבדק הבית, שיש בו לאו.",
+     "en": "The author of Zohar HaRakia notes another warning that earlier authorities did not count: one who consecrates unblemished animals to Bedek HaBayit, in which there is a prohibition."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 5:6:1",
+     "quote": "סובר רבינו דההוא לא תעשה דמפיק מלאמר דהיינו לא אמור",
+     "he": "הלחם משנה: לדעת הרמב״ם הלאו שנלמד מ״לאמר״ הוא אסמכתא, ולכן כשהקשתה הגמרא לא הזכירה לא תעשה.",
+     "en": "Lechem Mishneh: Rambam holds that the prohibition derived from 'lemor' is an asmachta, which is why the Gemara's challenge does not mention a prohibition."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 5:5:1",
+     "quote": "אם זה הוי מה\"ת או לא",
+     "he": "הצפנת פענח דן אם החובה להקריב תמימים אלו למזבח היא מן התורה או לא, ומביא את דברי התוספות, רש״י והרמב״ם.",
+     "en": "Tzafnat Pa'neach asks whether the requirement to offer such animals on the altar is from the Torah or not, bringing Tosafot, Rashi and Rambam."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 6a:1",
+     "quote": "אבל י\"ל דכוון הש\"ס למ\"ז דפ\"ד דשקלים לדברי ר\"א ע\"ש",
+     "he": "הרש״ש: בתחילה נראה שיש להגיה בגמרא, אך אפשר לומר שהש״ס מכוון למשנה בפרק ד׳ של שקלים לדברי רבי אליעזר.",
+     "en": "Rashash: at first it seems the Gemara's text should be emended, but one can say the Gemara refers to the mishnah in Shekalim ch. 4, according to Rabbi Eliezer."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    3,
+    5
+   ],
+   "he": {
+    "title": "גזלן ששינה: ״אשר גזל״ ושינוי קונה",
+    "gemara": "הגמרא מקשה על רבא ממשנה: הגוזל עצים ועשאן כלים, צמר ועשאו בגדים — משלם כשעת הגזילה, ומשמע ששינוי קונה אף שנאמר ״לא תגזול״. רבא משיב שהפסוק ״אשר גזל״ מלמד ״כמה שגזל״. ולאביי, ״אשר גזל״ נדרש לכך שעל גזילו שלו מוסיף חומש ועל גזילו של אביו אינו מוסיף.",
+    "halakha": "השולחן ערוך (חו״מ שס:ה): נשתנית הגזילה, אף על פי שלא נתייאשו הבעלים, אין צריך להחזיר אלא דמיה כמו שהיתה שווה בשעת הגזילה, והוא שלא יהא שינוי החוזר לברייתו."
+   },
+   "en": {
+    "title": "A robber who changed the stolen item: 'asher gazal' and shinui koneh",
+    "gemara": "The Gemara challenges Rava from a mishnah: one who steals wood and makes it into utensils, or wool and makes it into garments, pays the value at the time of the theft, implying that a change acquires the item even though 'you shall not steal' is stated. Rava answers that the verse 'asher gazal' teaches 'as he stole.' According to Abaye, 'asher gazal' is needed to teach that for his own theft he adds a fifth, but for his father's theft he does not.",
+    "halakha": "Shulchan Arukh (Choshen Mishpat 360:5): if the stolen item changed, even though the owners have not given up hope, he need only return its value as it was at the time of the theft, provided the change is not one that reverts to its original form."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:3:1",
+     "quote": "אבל הכלים והבגדים קנה בשינוי אלמא מהני:",
+     "he": "רש״י: עצים וצמר בעלמא, אך הכלים והבגדים קנה בשינוי — אלמא מהני.",
+     "en": "Rashi: mere wood and wool, but the utensils and garments he acquired by the change — so a change works."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:4:1",
+     "quote": "אשר גזל כעין שגזל",
+     "he": "רש״י: ״אשר גזל״ — כעין שגזל יחזיר.",
+     "en": "Rashi: 'asher gazal' — he must return it as he stole it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:5:1",
+     "quote": "דעל גזילו מוסיף חומש אם נשבע לשקר והודה:",
+     "he": "רש״י: לאביי ״אשר גזל״ נאמר בשבועה לשקר, ומלמד שעל גזילו מוסיף חומש אם נשבע לשקר והודה.",
+     "en": "Rashi: for Abaye 'asher gazal' is written regarding a false oath, and teaches that for his own theft he adds a fifth if he swore falsely and then admitted."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6a:3:1",
+     "quote": "דשינוי קנה אלמא מהני ותיובתא",
+     "he": "תוספות: הגוזל עצים ועשאן כלים — שינוי קנה, אלמא מהני, וזו תיובתא דרבא.",
+     "en": "Tosafot: a change acquired the item, so it works, and this is a refutation of Rava."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:3",
+     "quote": "מדאינו משלם כמעכשו אלא כשעת הגזילה אלמא",
+     "he": "רבינו גרשום: מכך שאינו משלם כמו שהן עכשיו אלא כשעת הגזילה, אלמא מהני.",
+     "en": "Rabbeinu Gershom: since he pays not as the items are now but as at the time of the theft, it follows that a change works."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:4",
+     "quote": "דעל גזילו מוסיף חומש ולא על מה שגזל אביו:",
+     "he": "רבינו גרשום: לשם כך בא ״אשר גזל״ — שעל גזילו מוסיף חומש ולא על מה שגזל אביו.",
+     "en": "Rabbeinu Gershom: that is why 'asher gazal' comes — he adds a fifth for his own theft and not for what his father stole."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Robbery and Lost Property 2:1",
+     "quote": "קְנָאָהּ בְּשִׁנּוּי וּמְשַׁלֵּם דָּמֶיהָ כִּשְׁעַת הַגְּזֵלָה:",
+     "he": "הרמב״ם: אם נשתנתה הגזילה ביד הגזלן, קנאה בשינוי ומשלם דמיה כשעת הגזילה.",
+     "en": "Rambam: if the stolen item changed in the robber's hands, he acquires it by the change and pays its value as at the time of the theft."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 360:5",
+     "quote": "נשתנית הגזילה אע\"פ שלא נתייאשו הבעלים אין צריך להחזיר אלא דמיה כמו שהיתה שוה",
+     "he": "השולחן ערוך: נשתנית הגזילה — אין צריך להחזיר אלא דמיה כשעת הגזילה.",
+     "en": "Shulchan Arukh: if the stolen item changed, he need only return its value as at the time of the theft."
+    },
+    {
+     "who": {
+      "he": "חידושי הרי״ם",
+      "en": "Chiddushei HaRim"
+     },
+     "ref": "Chiddushei HaRim on Bava Kamma 66a:1",
+     "quote": "ובתמורה מבואר דלאביי בלא\"ה קני. ולמה.",
+     "he": "החידושי הרי״ם: בתמורה מבואר שלאביי קונה בשינוי אף בלא הפסוק.",
+     "en": "Chiddushei HaRim: in Temurah it is explained that for Abaye the robber acquires by a change even without the verse."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 38:1:2",
+     "quote": "ומבואר שם בתמורה דאף לרבא קנה ה\"נ. ודבריו אינם מובנים דשם גזירת הכתוב דדריש אשר גזל כעי'",
+     "he": "המנחת חינוך מביא תירוץ המגיד משנה שקונה בשינוי כגזילה, ומקשה שבתמורה זו גזירת הכתוב ״אשר גזל כעין שגזל״.",
+     "en": "Minchat Chinukh brings the Maggid Mishneh's answer that it is acquired as a robbery is by a change, and objects that in Temurah this is a decree of the verse 'asher gazal ke'ein shegazal.'"
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    6,
+    8
+   ],
+   "he": {
+    "title": "משכון: ״מחזיר את הכר בלילה ואת המחרישה ביום״",
+    "gemara": "הגמרא מקשה על רבא ממשכון: התורה אסרה ״לא תבא אל ביתו לעבוט עבוטו״, ובכל זאת המשנה אומרת שמחזיר את הכר בלילה ואת המחרישה ביום. רבא משיב שהפסוק ״השב תשיב״ מלמד זאת. ולאביי, לולא ״השב תשיב״ הייתי אומר שעשה איסור, ואם רוצה יחזיר ואם רוצה לא יחזיר.",
+    "halakha": "הרמב״ם (מלווה ולווה ג:ה) והשולחן ערוך (חו״מ צז:טז): מחזיר לו את הכר בלילה כדי לישן עליו ואת המחרישה ביום כדי לעשות מלאכתו."
+   },
+   "en": {
+    "title": "A pledge: 'he returns the pillow at night and the plow by day'",
+    "gemara": "The Gemara challenges Rava from the law of a pledge: the Torah forbids 'do not enter his house to take his pledge,' yet the mishnah says he returns the pillow at night and the plow by day. Rava answers that 'hashev tashiv' teaches this. According to Abaye, without 'hashev tashiv' I would have said he did something forbidden, and if he wishes he returns it and if he wishes he does not.",
+    "halakha": "Rambam (Creditor and Debtor 3:5) and Shulchan Arukh (Choshen Mishpat 97:16): he returns the pillow at night so that he may sleep on it, and the plow by day so that he may do his work."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:6:1",
+     "quote": "אלמא מהני וקני למשכון יום דהיינו מחרישה קני בלילה",
+     "he": "רש״י: מהמשנה ״אלמא מהני״ — הוא קנה את המשכון, המחרישה בלילה והכר ביום.",
+     "en": "Rashi: from the mishnah, 'so it works' — he has acquired the pledge, the plow at night and the pillow by day."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:7:1",
+     "quote": "מריבויא דקרא נפקא לן דמחזיר כמה פעמים",
+     "he": "רש״י: מריבוי הפסוק ״השב תשיבנו״ למדנו שמחזיר כמה פעמים, ואינו מצוי אלא כך — מחזיר כלי יום ביום וכלי לילה בלילה.",
+     "en": "Rashi: from the amplification of the verse 'hashev tashivenu' we learn that he returns it several times, which occurs only so — the day's utensil by day and the night's by night."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:7:2",
+     "quote": "אלא חד לכסות יום שיחזירנו ביום וחד לכסות לילה שחייב להחזירו",
+     "he": "רש״י: אביי אומר שהפסוקים לא באו ללמד ״מהני״, אלא אחד לכסות יום ואחד לכסות לילה.",
+     "en": "Rashi: Abaye says the verses do not come to teach 'it works' but one is for day garments and one for night garments."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6a:6:1",
+     "quote": "מנלן דהא מתניתין במשכנו שלא ברשות איירי דלמא … אלמא אשלא ברשות",
+     "he": "התוספות שואלים מנין שהמשנה עוסקת במשכנו שלא ברשות, ומשיבים מפרק המקבל שהמשנה עוסקת בכך.",
+     "en": "Tosafot ask how we know the mishnah deals with one who took the pledge without permission, and answer from the chapter in Bava Metzia that it does."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6a:7:1",
+     "quote": "ה\"א דלא מהני תפיסתו והיה צריך להחזיר מכל וכל",
+     "he": "התוספות מבארים לרבא: לולא ״השב תשיב״ הייתי אומר שלא מהני תפיסתו והיה צריך להחזיר מכל וכל.",
+     "en": "Tosafot explain for Rava: without 'hashev tashiv' I would have said his taking does not work and he would have to return it entirely."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:5",
+     "quote": "ש\"מ דאי עביד מהני וקנייה למשכון דלא",
+     "he": "רבינו גרשום: מכך שאינו מחזיר כר ביום אלא בלילה, למדנו שאם עשה — מהני וקנה את המשכון.",
+     "en": "Rabbeinu Gershom: since he returns the pillow only at night, we learn that if he did it, it works and he acquired the pledge."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:7",
+     "quote": "ואביי קסבר לא אתו אלא חד לכסות יום וחד לכסות",
+     "he": "רבינו גרשום: לאביי שני הפסוקים באו האחד לכסות יום והאחד לכסות לילה, ללמד ששניהם חייב להחזיר.",
+     "en": "Rabbeinu Gershom: for Abaye the two verses come one for day garments and one for night garments, to teach that he must return both."
+    },
+    {
+     "who": {
+      "he": "נימוקי יוסף",
+      "en": "Nimukei Yosef"
+     },
+     "ref": "Nimukei Yosef on Bava Metzia 69a:4",
+     "quote": "אם עבר ומשכנו בביתו והכי משמע בתמורה",
+     "he": "הנימוקי יוסף: ״אם משכנו״ — אם עבר ומשכנו בביתו, וכך משמע בתמורה.",
+     "en": "Nimukei Yosef: 'if he took the pledge' — if he transgressed and took it in his house, and so it implies in Temurah."
+    },
+    {
+     "who": {
+      "he": "המאור הגדול",
+      "en": "HaMaor HaGadol"
+     },
+     "ref": "HaMaor HaGadol on Bava Metzia 69a:1",
+     "quote": "והיכא דעבר ונכנס לביתו ומשכנו חייב להחזיר כדאמרינן בתמורה",
+     "he": "המאור הגדול: כשעבר ונכנס לביתו ומשכנו חייב להחזיר, כדאמרינן בתמורה.",
+     "en": "HaMaor HaGadol: where he transgressed, entered the house and took the pledge, he must return it, as stated in Temurah."
+    },
+    {
+     "who": {
+      "he": "מלחמת ה׳",
+      "en": "Milchemet Hashem"
+     },
+     "ref": "Milchemet Hashem on Bava Metzia 69a:1",
+     "quote": "דבמתני' כשנכנסו לביתו עסקינן",
+     "he": "המלחמות: המשנה עוסקת כשנכנס לביתו.",
+     "en": "Milchemet Hashem: the mishnah deals with a case where they entered his house."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 3:5",
+     "quote": "מַחְזִיר לוֹ אֶת הַכַּר בַּלַּיְלָה כְּדֵי לִישֹׁן עָלָיו וְאֶת הַמַּחְרֵשָׁה בַּיּוֹם כְּדֵי לַעֲשׂוֹת",
+     "he": "הרמב״ם: מחזיר לו את הכר בלילה כדי לישן עליו ואת המחרישה ביום כדי לעשות מלאכתו.",
+     "en": "Rambam: he returns the pillow at night so he may sleep on it and the plow by day so he may do his work."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Choshen Mishpat 97:16",
+     "quote": "מחזיר לו את הכר בלילה כדי לישן עליו ואת המחרישה ביום כדי",
+     "he": "השולחן ערוך פוסק כן: מחזיר לו את הכר בלילה כדי לישן עליו ואת המחרישה ביום.",
+     "en": "Shulchan Arukh rules likewise: he returns the pillow at night to sleep on and the plow by day."
+    },
+    {
+     "who": {
+      "he": "ב״ח",
+      "en": "Bach"
+     },
+     "ref": "Bach, Choshen Mishpat 97:13:1",
+     "quote": "כיון דעביד מהכי דקני ליה למשכון אלא שחייב להחזיר בשעת המלאכה",
+     "he": "הב״ח: כיון שעשה ועבר, קנה את המשכון, אלא שחייב להחזיר בשעת המלאכה, שנאמר ״השב תשיב״.",
+     "en": "Bach: since he did it, he acquired the pledge, except that he must return it at work-time, as it says 'hashev tashiv.'"
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Deuteronomy 24:13:2",
+     "quote": "שאני הכא דאמר רחמנא השב תשיב ורבתה התורה דמחזיר כמה",
+     "he": "התורה תמימה: שאני כאן, שאמרה התורה ״השב תשיב״ ורבתה שמחזיר כמה פעמים.",
+     "en": "Torah Temimah: here is different, since the Torah said 'hashev tashiv' and amplified that he returns several times."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Choshen Mishpat 97:5",
+     "quote": "אע\"ג דפשטא דקרא מיירי במשכנו ברשות … דקאי גם אמשכנו שלא ברשות",
+     "he": "ערוך השולחן: אף שפשט הפסוק עוסק במשכנו ברשות, דרשו חז״ל שהוא עוסק גם במשכנו שלא ברשות.",
+     "en": "Arukh HaShulchan: although the plain sense of the verse deals with taking a pledge with permission, the Sages expounded that it also covers taking it without permission."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    9,
+    13
+   ],
+   "he": {
+    "title": "פאה: ״תעזוב״ יתירא והמפקיר כרמו",
+    "gemara": "הגמרא מקשה על אביי (שאמר שאם עשה — הועיל) מהברייתא על פאה: לא הפריש מהקמה מפריש מהעומרים, ומהכרי עד שלא מירחו, ולרבי ישמעאל אף מהעיסה. אביי משיב שנאמר ״תעזוב״ יתירא. ורבא אומר: יש עזיבה כזו במפקיר כרמו, שהשכים ובצרו חייב בפרט ועוללות, שכחה ופאה, ופטור מן המעשר.",
+    "halakha": "הרמב״ם (מתנות עניים א:ב): אפילו טחן הקמה ולשה ואפאה פת, הרי זה נותן ממנו פאה לעניים."
+   },
+   "en": {
+    "title": "Pe'ah: the extra 'ta'azov' and one who declares his vineyard ownerless",
+    "gemara": "The Gemara challenges Abaye (who holds that if one did it, it works) from the baraita on pe'ah: if he did not separate it from the standing crop, he separates from the sheaves, and from the pile before it is smoothed, and according to Rabbi Yishmael even from the dough. Abaye answers that 'ta'azov' is written superfluously. Rava says there is another such 'leaving': one who declares his vineyard ownerless, rises early and harvests it is obligated in peret and olelot, shikhcha and pe'ah, and exempt from ma'aser.",
+    "halakha": "Rambam (Gifts to the Poor 1:2): even if he ground the standing grain, kneaded and baked it into bread, he still gives pe'ah from it to the poor."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:11:1",
+     "quote": "מקרא דתעזוב יתירא דאע\"ג דאישתני בידו לא קנייה:",
+     "he": "רש״י: ״תעזוב״ נכתב פעמיים, ללמד שאף על פי שהשתנה בידו לא קנאו.",
+     "en": "Rashi: 'ta'azov' is written twice, to teach that even though it changed in his hands he did not acquire it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:13:1",
+     "quote": "הפקר כי האי חייב דנפקא לן מתעזוב",
+     "he": "רש״י: אף שהפקר פטור מכל אלו, הפקר כזה חייב, שנלמד מ״תעזוב״ יתירא.",
+     "en": "Rashi: although ownerless property is exempt from all these, this kind of hefker is obligated, learned from the extra 'ta'azov.'"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:13:2",
+     "quote": "דבמעשר לא כתיב תעזוב יתירא",
+     "he": "רש״י: פטור מן המעשר, שבמעשר לא נכתב ״תעזוב״ יתירא.",
+     "en": "Rashi: he is exempt from ma'aser because the extra 'ta'azov' is not written regarding ma'aser."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6a:11:1",
+     "quote": "וא\"ת הכא משמע דלאביי איצטריך תעזוב יתירא ולרבא לא",
+     "he": "התוספות מקשים: כאן משמע שלאביי צריך ״תעזוב״ יתירא ולרבא לא, ובבבא קמא נראה להפך — ומיישבים.",
+     "en": "Tosafot ask: here it seems Abaye needs the extra 'ta'azov' and Rava does not, while in Bava Kamma it appears the reverse — and resolve it."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6a:13:1",
+     "quote": "ואור\"י דהחיוב תלוי היכא דזכה בגוף השדה אבל היכא דלא זכה רק בפירות פטור",
+     "he": "התוספות בשם ר״י: החיוב תלוי אם זכה בגוף השדה; אם זכה רק בפירות פטור מכולם.",
+     "en": "Tosafot in the name of the Ri: the obligation depends on having acquired the body of the field; if he acquired only the fruits he is exempt from all."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:11",
+     "quote": "דהוה יכול למימר לעני ולגר עזב מאי תעזב ריבה מ\"מ:",
+     "he": "רבינו גרשום: יכול היה לכתוב ״עזב״, ו״תעזב״ ריבה מכל מקום.",
+     "en": "Rabbeinu Gershom: it could have said 'azov,' and 'ta'azov' amplifies in every case."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:12",
+     "quote": "דכל הני כתיב בהו תעזוב דריבה",
+     "he": "רבינו גרשום: בכל אלה נכתב ״תעזוב״ שריבה אפילו הפקר.",
+     "en": "Rabbeinu Gershom: in all of these 'ta'azov' is written, which includes even hefker."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:8",
+     "quote": "ששיוה פני הכרי ונגמר מלאכתו למעשר",
+     "he": "רבינו גרשום: ״מירחו״ — ששיוה פני הכרי ונגמרה מלאכתו למעשר, אסור באכילה עד שיעשר, ולכן מעשר ואחר כך נותן פאה.",
+     "en": "Rabbeinu Gershom: 'meircho' — he smoothed the pile's surface and its work was completed for ma'aser, forbidden to eat until tithed, so he tithes and then gives pe'ah."
+    },
+    {
+     "who": {
+      "he": "תוספות הרא״ש",
+      "en": "Tosafot HaRosh"
+     },
+     "ref": "Tosafot HaRosh on Niddah 51a:4",
+     "quote": "דאף לרבא תעזוב יתירא אתא נמי למפקיר",
+     "he": "תוספות הרא״ש: אף לרבא ״תעזוב״ יתירא בא גם למפקיר כרמו.",
+     "en": "Tosafot HaRosh: even for Rava the extra 'ta'azov' comes also for one who declares his vineyard ownerless."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Gifts to the Poor 1:2",
+     "quote": "וַאֲפִלּוּ טָחַן הַקָּמָה וְלָשׁוֹ וַאֲפָאוֹ פַּת הֲרֵי זֶה נוֹתֵן מִמֶּנּוּ פֵּאָה",
+     "he": "הרמב״ם: אפילו טחן הקמה ולשה ואפאה פת, נותן ממנו פאה לעניים.",
+     "en": "Rambam: even if he ground the grain, kneaded and baked it into bread, he gives pe'ah from it to the poor."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Gifts to the Poor 1:2:2",
+     "quote": "ופסק רבינו כמותו משום דבעי התם ר' יונתן",
+     "he": "הכסף משנה: הרמב״ם פסק כרבי ישמעאל, מפני שרבי יונתן שאל לפי דעתו, ואביי רצה להעמיד כמותו ורבא דחה.",
+     "en": "Kessef Mishneh: Rambam ruled like Rabbi Yishmael, since Rabbi Yonatan asked according to his view, and Abaye wished to establish it so and Rava rejected that."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 19:10:10",
+     "quote": "אך שאני הכא דיש רבוי מתעזוב יתירא.",
+     "he": "התורה תמימה: אף שבעלמא שינוי קונה, כאן יש ריבוי מ״תעזוב״ יתירא.",
+     "en": "Torah Temimah: although generally a change acquires, here there is an amplification from the extra 'ta'azov.'"
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 216:14:1",
+     "quote": "הר\"מ פסק כר\"י דאפילו אפאה צריך ליתן מן העיסה",
+     "he": "המנחת חינוך: הרמב״ם פסק כרבי ישמעאל שאפילו אפאה צריך ליתן מן העיסה.",
+     "en": "Minchat Chinukh: Rambam ruled like Rabbi Yishmael that even if he baked it he must give from the dough."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    14,
+    9
+   ],
+   "he": {
+    "title": "במה נחלקו אביי ורבא: רבית קצוצה או שינוי קונה",
+    "gemara": "רב אחא בריה דרבא שואל את רב אשי: לאחר כל התירוצים, במה נחלקו אביי ורבא? מציעים: ברבית קצוצה, שהיא כמחלוקת רבי אלעזר ורבי יוחנן אם יוצאת בדיינים; ודוחים — שם נחלקו בפסוקים. ולבסוף: נחלקו ב״שינוי קונה״. ובלשון אחרת, ברבית קצוצה ממש; גם לשם כך מסיקים שנחלקו בשינוי קונה.",
+    "halakha": "הרמב״ם (מלווה ולווה ד:ג) והשולחן ערוך (יו״ד קסא:ה): רבית קצוצה, שהיא מן התורה, יוצאת בדיינים."
+   },
+   "en": {
+    "title": "What do Abaye and Rava dispute: ribbit ketzutza or shinui koneh",
+    "gemara": "Rav Acha son of Rava asks Rav Ashi: now that all these answers were given, what do Abaye and Rava dispute? It is proposed: ribbit ketzutza, like the dispute of Rabbi Elazar and Rabbi Yochanan whether it is recovered by the courts; this is rejected, since they dispute there over verses. Finally: they dispute whether a change acquires (shinui koneh). In another version it concerns ribbit ketzutza itself, and there too the conclusion is that they dispute shinui koneh.",
+    "halakha": "Rambam (Creditor and Debtor 4:3) and Shulchan Arukh (Yoreh De'ah 161:5): ribbit ketzutza, which is from the Torah, is recovered by the courts."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6a:14:1",
+     "quote": "דאיכא דמהני ואיכא דלא מהני ובכולהו מודו אביי ורבא במאי",
+     "he": "רש״י: אחרי שתירצנו שיש דברים שמהני ויש שלא מהני, ובכולם מודים אביי ורבא — במה נחלקו?",
+     "en": "Rashi: after we explained that in some cases it works and in others not, and in all of them Abaye and Rava agree — what do they dispute?"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:1:1",
+     "quote": "וברבית קצוצה קמיפלגי אביי דאמר מהני כרבי יוחנן ורבא כר'",
+     "he": "רש״י: ברבית קצוצה נחלקו — אביי כרבי יוחנן ורבא כרבי אלעזר.",
+     "en": "Rashi: they dispute about ribbit ketzutza — Abaye like Rabbi Yochanan and Rava like Rabbi Elazar."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:6:1",
+     "quote": "דאביי סבר שינוי ששינה ועבר על דעת המקום קונה",
+     "he": "רש״י: אביי סובר שינוי ששינה ועבר על דעת המקום קונה, ורבא אינו קונה אלא היכא שכתובים פסוקים.",
+     "en": "Rashi: Abaye holds that a change by which one transgressed God's will acquires, whereas Rava holds it acquires only where verses are written."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6a:14:1",
+     "quote": "וא\"ת נימא דפליגי בהכי כגון אדם שנשבע שלא לגרש את אשתו ואחר כך עבר",
+     "he": "התוספות מקשים: נאמר שנחלקו בנשבע שלא לגרש את אשתו ועבר וגירשה.",
+     "en": "Tosafot ask: let us say they dispute about one who swore not to divorce his wife and then transgressed and divorced her."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6a:14:1",
+     "quote": "וקשיא לרבינו ברוך אמאי לא קאמר דפליגי",
+     "he": "התוספות: ורבינו ברוך מקשה מדוע לא אמרו שנחלקו בפדיון בכור, מעשר או חרמים.",
+     "en": "Tosafot: Rabbeinu Baruch asks why they did not say that they dispute about redeeming a firstborn, ma'aser or devoted property."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6a:14",
+     "quote": "לאביי דאמר אי עבד מהני לא מהדר",
+     "he": "רבינו גרשום: ברבית קצוצה — לאביי שאומר אי עבד מהני, לא מהדר.",
+     "en": "Rabbeinu Gershom: regarding ribbit ketzutza — for Abaye, who says that if he did it, it works, it is not returned."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:1",
+     "quote": "לרבא דאמר לעולם לא מהני מהדר",
+     "he": "רבינו גרשום: לרבא שאמר שלעולם לא מהני — מחזיר.",
+     "en": "Rabbeinu Gershom: for Rava, who says that it never works — he returns it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:3",
+     "quote": "אלא אביי ורבא קא מפלגי בשנוי",
+     "he": "רבינו גרשום: אביי ורבא נחלקים בשינוי קונה, שעבר על ציווי ה׳ — לאביי קונה, לרבא לא.",
+     "en": "Rabbeinu Gershom: Abaye and Rava dispute shinui koneh, where one deviated from God's command — for Abaye it acquires, for Rava it does not."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 4:3",
+     "quote": "אִם הָיְתָה רִבִּית קְצוּצָה שֶׁהִיא אֲסוּרָה מִן הַתּוֹרָה הֲרֵי זוֹ יוֹצְאָה",
+     "he": "הרמב״ם: אם הייתה רבית קצוצה שאסורה מן התורה, יוצאת בדיינים.",
+     "en": "Rambam: if it was ribbit ketzutza, which is forbidden by the Torah, it is recovered by the courts."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Creditor and Debtor 4:6",
+     "quote": "אֲבָל אֲבַק רִבִּית שֶׁהוּא מִדִּבְרֵיהֶם אֵינוֹ גּוֹבֶה מִן הַלּוֶֹה לַמַּלְוֶה וְאֵין מַחֲזִירִין אוֹתוֹ מִן",
+     "he": "הרמב״ם: אבק רבית שהוא מדבריהם אינו נגבה מן הלווה, ואין מחזירין אותו מן המלווה ללווה.",
+     "en": "Rambam: avak ribbit, which is rabbinic, is not collected from the borrower and is not returned from the lender to the borrower."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 161:5",
+     "quote": "רבית דאורייתא שהוא בדרך הלואה בדבר קצוב יוצאה",
+     "he": "השולחן ערוך: רבית דאורייתא בדרך הלוואה בדבר קצוב יוצאה בדיינים.",
+     "en": "Shulchan Arukh: Torah-level ribbit in the manner of a loan of a fixed sum is recovered by the courts."
+    },
+    {
+     "who": {
+      "he": "ביאור הגר״א",
+      "en": "Beur HaGra"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 9:2",
+     "quote": "ושם ו' ע\"ב בריבית קצוצה",
+     "he": "הגר״א מפנה לתמורה ו׳ ע״ב בריבית קצוצה שיוצאת בדיינים.",
+     "en": "The Gra refers to Temurah 6b regarding ribbit ketzutza that is recovered by the courts."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    10,
+    14
+   ],
+   "he": {
+    "title": "המקדיש בעל מום עובר משום חמישה שמות",
+    "gemara": "ברייתא: ״כל אשר בו מום לא תקריבו״ — לא תקדישו; ולשחיטה נאמר ״לא תשחטו״ בפסוק אחר. מכאן אמרו שהמקדיש בעלי מומין למזבח עובר משום חמישה שמות: בל תקריבו, בל תקדישו, בל תשחטו, בל תזרקו, בל תקטירו כולו, בל תקטירו מקצתו; ולרבי יוסי ברבי יהודה אף קבלת הדם. הגמרא מבררת את מקור כל אחד, ו״לה׳״ מרבה שעיר המשתלח.",
+    "halakha": "הרמב״ם (איסורי מזבח א:ד): המקטיר אימורי בעלי מומין לוקה; ״נמצאת למד שאם הקדיש בעל מום ושחטו וזרק דמו והקטיר אימוריו לוקה ארבע מלקיות״."
+   },
+   "en": {
+    "title": "One who consecrates a blemished animal for the altar violates five prohibitions",
+    "gemara": "A baraita: 'any that has a blemish you shall not offer' means 'do not consecrate'; slaughtering is covered by 'do not slaughter' in another verse. From here they said: one who consecrates blemished animals for the altar transgresses on account of five names: do not offer, do not consecrate, do not slaughter, do not throw the blood, do not burn all of it, do not burn part of it; and according to Rabbi Yose son of Rabbi Yehuda, also receiving the blood. The Gemara traces the source of each, and 'la-Hashem' includes the sa'ir hamishtale'ach.",
+    "halakha": "Rambam (Things Forbidden on the Altar 1:4): one who burns the fats of blemished animals on the altar receives lashes; 'you find that if he consecrated a blemished animal, slaughtered it, threw its blood and burned its fats, he receives four sets of lashes.'"
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:10:1",
+     "quote": "ולקמן מפרש לה והקטרה נמי וזריקת דמו לקמן",
+     "he": "רש״י: ״בל תשחטו״ — שלא ישחטו בעל מום למזבח; ולקמן מפרש גם הקטרה וזריקת דם.",
+     "en": "Rashi: 'do not slaughter' — not to slaughter a blemished animal for the altar; below the Gemara explains burning and throwing the blood too."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:14:1",
+     "quote": "שהמקדישו בעל מום לוקה משום לא",
+     "he": "רש״י: ״לרבות שעיר המשתלח״ — שהמקדישו בעל מום לוקה משום ״לא תקדישו״.",
+     "en": "Rashi: 'to include the sa'ir hamishtale'ach' — one who consecrates it blemished receives lashes for 'do not consecrate.'"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:5",
+     "quote": "וכתב כל לרבות בעל מום עובר:",
+     "he": "רבינו גרשום: ״כל״ בא לרבות בעל מום עובר.",
+     "en": "Rabbeinu Gershom: 'kol' comes to include a temporarily blemished animal."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:8",
+     "quote": "בין אם מקטירו כולו בין אם מקטירו מקצתו עובר משום בל",
+     "he": "רבינו גרשום: בין אם מקטירו כולו ובין מקצתו עובר משום ״בל תקטירו״.",
+     "en": "Rabbeinu Gershom: whether he burns all of it or part of it, he transgresses 'do not burn.'"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:9",
+     "quote": "דהאי כל אשר בו מום לא תקריבו היינו לא",
+     "he": "רבינו גרשום: ״כל אשר בו מום לא תקריבו״ היינו ״לא תקדישו״.",
+     "en": "Rabbeinu Gershom: 'any that has a blemish you shall not offer' means 'do not consecrate.'"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Leviticus 22:22:6",
+     "quote": "שָׁלוֹשׁ פְּעָמִים, לְהַזְהִיר עַל הַקְדָּשָׁתָן וְעַל שְׁחִיטָתָן וְעַל זְרִיקַת דָּמָן",
+     "he": "רש״י בפרשת אמור (ויקרא כב:כב) על ״לא תקריבו״: שלוש פעמים, להזהיר על הקדשתן ועל שחיטתן ועל זריקת דמן.",
+     "en": "Rashi on Leviticus 22:22, on 'do not offer': three times, to warn about their consecration, their slaughter and the throwing of their blood."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Things Forbidden on the Altar 1:4",
+     "quote": "נִמְצֵאתָ לָמֵד שֶׁאִם הִקְדִּישׁ בַּעַל מוּם וּשְׁחָטוֹ וְזָרַק דָּמוֹ וְהִקְטִיר אֵימוּרָיו לוֹקֶה אַרְבַּע מַלְקִיּוֹת:",
+     "he": "הרמב״ם: אם הקדיש בעל מום ושחטו וזרק דמו והקטיר אימוריו, לוקה ארבע מלקיות.",
+     "en": "Rambam: if he consecrated a blemished animal, slaughtered it, threw its blood and burned its fats, he receives four sets of lashes."
+    },
+    {
+     "who": {
+      "he": "ספר יראים",
+      "en": "Sefer Yereim"
+     },
+     "ref": "Sefer Yereim 341:1",
+     "quote": "צוה הקב\"ה באמור אל הכהנים שלא להקריב ושלא לשחוט ואף לא להקדיש בעלי מומין",
+     "he": "ספר יראים: ציווה הקב״ה שלא להקריב ושלא לשחוט ואף לא להקדיש בעלי מומין למזבח.",
+     "en": "Sefer Yereim: the Holy One commanded not to offer, not to slaughter and not even to consecrate blemished animals for the altar."
+    },
+    {
+     "who": {
+      "he": "ספר מצוות גדול",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Negative Commandments 313:1",
+     "quote": "להקדיש בעל מום למזבח ושלא לשוחטו ושלא לזרוק דמו ושלא להקטיר",
+     "he": "הסמ״ג מונה: שלא להקדיש בעל מום למזבח, ושלא לשוחטו, ושלא לזרוק דמו, ושלא להקטיר חלבו.",
+     "en": "Semag counts: not to consecrate a blemished animal for the altar, not to slaughter it, not to throw its blood, and not to burn its fat."
+    },
+    {
+     "who": {
+      "he": "כתב יד רש״י",
+      "en": "Ktav Yad Rashi"
+     },
+     "ref": "Ktav Yad Rashi on Menachot 85b:8:2",
+     "quote": "דקיי\"ל בפ\"ק דתמורה המקדיש בעלי מומין למזבח עובר בחמשה",
+     "he": "כתב יד רש״י: קיימא לן בפרק קמא דתמורה שהמקדיש בעלי מומין למזבח עובר בחמשה לאוין.",
+     "en": "Ktav Yad Rashi: we hold in the first chapter of Temurah that one who consecrates blemished animals for the altar transgresses five prohibitions."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Things Forbidden on the Altar 1:2:1",
+     "quote": "מפי השמועה למדו שזו אזהרה למקדיש בעלי מומין.",
+     "he": "הכסף משנה: מפי השמועה למדו שזו אזהרה למקדיש בעלי מומין, בפרק קמא דתמורה.",
+     "en": "Kessef Mishneh: from tradition they learned that this is a warning to one who consecrates blemished animals, in the first chapter of Temurah."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Emor 108:1",
+     "quote": "ובפסוק כ\"ב הזהיר על השחיטה ועל ההקטרה כולו ומקצתו ובפסוק כ\"ד הזהיר על … ולדעת ר' יוסי בר' יהודה הזהיר גם על",
+     "he": "המלבי״ם: בפסוק כ״ב הזהיר על השחיטה והקטרה, בפסוק כ״ד על הזריקה, ולרבי יוסי ברבי יהודה גם על הקבלה.",
+     "en": "Malbim: verse 22 warns about slaughter and burning, verse 24 about throwing the blood, and according to Rabbi Yose son of Rabbi Yehuda also about receiving."
+    },
+    {
+     "who": {
+      "he": "הכתב והקבלה",
+      "en": "HaKtav VeHaKabalah"
+     },
+     "ref": "HaKtav VeHaKabalah, Leviticus 10:19:1",
+     "quote": "אשר בו מום לא תקריבו היינו",
+     "he": "הכתב והקבלה: ״אשר בו מום לא תקריבו״ היינו ״לא תקדישו״ כבתמורה ו׳.",
+     "en": "HaKtav VeHaKabalah: 'in which there is a blemish you shall not offer' means 'do not consecrate,' as in Temurah 6."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    15,
+    18
+   ],
+   "he": {
+    "title": "קדשי בדק הבית ושחוטי חוץ: ״ואל פתח אהל מועד״ ו״לה׳״",
+    "gemara": "ברייתא: ״קרבן״ אפשר שכולל גם קדשי בדק הבית שנקראו קרבן; לכן נאמר ״ואל פתח אהל מועד״ — מה שראוי לפתח אהל מועד חייבים עליו משום שוחטי חוץ. ״לה׳״ מוציא את מה שאינו מיוחד לה׳. הגמרא מקשה על ״לה׳״ לרבות שעיר המשתלח, ורבא מבאר: שם ״לה׳״ להוציא; כאן ״אשה״ להוציא ו״לה׳״ לרבות."
+   },
+   "en": {
+    "title": "Bedek HaBayit and slaughtering outside: 'and to the entrance of the Tent of Meeting' and 'la-Hashem'",
+    "gemara": "A baraita: 'korban' might include Bedek HaBayit, which is also called 'korban'; therefore it says 'and to the entrance of the Tent of Meeting' — one is liable for slaughtering outside only for what is fit for the entrance. 'La-Hashem' excludes what is not designated for God. The Gemara questions how 'la-Hashem' includes the sa'ir hamishtale'ach, and Rava explains: there 'la-Hashem' excludes; here 'ishe' excludes and 'la-Hashem' includes."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:15:2",
+     "quote": "אי קרבן קא דרשת שומע אני אפילו השוחט בדק הבית בחוץ יהא חייב כרת",
+     "he": "רש״י: אם דרשת ״קרבן״, שומע אני שאפילו השוחט קדשי בדק הבית בחוץ יהא חייב כרת, שהרי נקראו קרבן.",
+     "en": "Rashi: if you expound 'korban,' I would hear that even one who slaughters Bedek HaBayit outside is liable to karet, since they were called korban."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:16:1",
+     "quote": "כגון קדשי בדק הבית שאינם ראויין לבא לפתח אהל מועד שהרי בעלי",
+     "he": "רש״י: ״שאינו ראוי לפתח אהל מועד״ — כגון קדשי בדק הבית, שהם בעלי מומין.",
+     "en": "Rashi: 'what is not fit for the entrance of the Tent of Meeting' — such as Bedek HaBayit, which are blemished."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:18:1",
+     "quote": "מרבה כל התמימין הקדושין להתחייב עליהן בחוץ לה' תו למה לי ודאי להוציא הוא:",
+     "he": "רש״י: שם ״אל פתח אהל מועד״ מרבה כל התמימין הקדושין, ו״לה׳״ אחר כך להוציא.",
+     "en": "Rashi: there 'to the entrance of the Tent of Meeting' includes all consecrated unblemished animals, and 'la-Hashem' then comes to exclude."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:18:2",
+     "quote": "הא מיעטיה מואשה אלא ודאי לרבות",
+     "he": "רש״י: כאן שעיר כבר נתמעט מ״ואשה״, ולכן ״לה׳״ בא לרבות.",
+     "en": "Rashi: here the goat was already excluded by 'ishe,' so 'la-Hashem' must come to include."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:12",
+     "quote": "אף קדשי בדק הבית שנקראו קרבן אם שחטו בחוץ יהא",
+     "he": "רבינו גרשום: שומע אני אף קדשי בדק הבית שנקראו קרבן, אם שחטו בחוץ יהא חייב.",
+     "en": "Rabbeinu Gershom: I would hear that even Bedek HaBayit, which are called korban, if slaughtered outside, would be liable."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:13",
+     "quote": "אוציא את אלו קדשי בדק הבית דהיינו נמי בעלי",
+     "he": "רבינו גרשום: אוציא קדשי בדק הבית, שהם בעלי מומין, ולא פרת חטאת ושעיר המשתלח שהם תמימים.",
+     "en": "Rabbeinu Gershom: I exclude Bedek HaBayit, which are blemished, but not the red heifer and the sa'ir hamishtale'ach, which are unblemished."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:11",
+     "quote": "אין הגורל קובע אלא בראוי לשם כלומר דאפילו",
+     "he": "רבינו גרשום: אין הגורל קובע אלא בראוי לשם, ולכן גם שעיר המשתלח צריך להיות תם.",
+     "en": "Rabbeinu Gershom: the lot determines only for what is fit for God, so the sa'ir hamishtale'ach too must be unblemished."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6b:17:1",
+     "quote": "דל\"ג פרת חטאת שהרי בפ' בתרא",
+     "he": "התוספות מביאים שרש״י ביומא גורס שלא גורסים ״פרת חטאת״ בברייתא.",
+     "en": "Tosafot cite Rashi in Yoma that 'parat chatat' is not in the text of the baraita."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6b:17:1",
+     "quote": "אבל קודם הגרלה אפשר דחייב השוחט בחוץ כי ההיא",
+     "he": "התוספות: לפי מסקנת זבחים אפשר שקודם הגרלה חייב השוחט בחוץ, כמו ביומא.",
+     "en": "Tosafot: according to the conclusion in Zevachim it is possible that before the lot the one who slaughters outside is liable, as in Yoma."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Things Forbidden on the Altar 1:4:1",
+     "quote": "ודקדק רבינו לכתוב לשם קרבן משום דאמרינן בגמרא שומע אני אף קדשי",
+     "he": "הכסף משנה: הרמב״ם דקדק לכתוב ״לשם קרבן״ משום ״שומע אני אף קדשי בדק הבית״, ואין חייבים עליהם משום שחוטי חוץ.",
+     "en": "Kessef Mishneh: Rambam was careful to write 'for the sake of a korban' because of 'I would hear even Bedek HaBayit,' and one is not liable for them as slaughter outside."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    19,
+    23
+   ],
+   "he": {
+    "title": "שעיר המשתלח בעל מום: חנן המצרי, רבי שמעון ורבא",
+    "gemara": "הגמרא שואלת: אילולי ״לה׳״ הייתי אומר ששעיר המשתלח בעל מום שפיר דמי, שהרי אין הגורל קובע אלא בדבר הראוי. רב יוסף: זו חנן המצרי (אפילו דם בכוס מביא חבירו ומזווג לו). דוחים: שמא מביא ומגריל. אלא רב יוסף: זו רבי שמעון (מת אחד מהם מביא חבירו בלא הגרלה). רבא: לא נצרכה אלא כשהומם בו ביום וחיללו על חבירו."
+   },
+   "en": {
+    "title": "A blemished sa'ir hamishtale'ach: Chanan HaMitzri, Rabbi Shimon and Rava",
+    "gemara": "The Gemara asks: without 'la-Hashem' I would have said a blemished sa'ir hamishtale'ach is fine, since the lot determines only for something fit. Rav Yosef: this is Chanan HaMitzri (even if the blood is in a cup, he brings a partner and pairs it). This is rejected: perhaps he brings and casts lots. Rather Rav Yosef: this is Rabbi Shimon (if one died, he brings the other without a lot). Rava: it is needed only where it became blemished that day and he redeemed it onto its partner."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:19:2",
+     "quote": "קובע אלא בדבר הראוי לשם",
+     "he": "רש״י: אין הגורל של שם קובע אלא בדבר הראוי לשם, ולכן בעל כרחך שניהם צריכים להיות תמימים.",
+     "en": "Rashi: the lot of 'for God' determines only for something fit for God, so necessarily both must be unblemished."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 6b:23:1",
+     "quote": "לאחר הגרלה וחיללו על חבירו והוא בעל מום נמי",
+     "he": "רש״י: כגון שהומם לאחר הגרלה וחיללו על חבירו, והוא בעל מום נמי.",
+     "en": "Rashi: for example, it became blemished after the lot and he redeemed it onto its partner, which is also blemished."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 6b:23:1",
+     "quote": "וקמ\"ל דהאי שחיללו לקי משום דהקדישו בעל",
+     "he": "התוספות: מחדשים שהמחלל לוקה משום שהקדישו בעל מום.",
+     "en": "Tosafot: it teaches that the one who redeemed it receives lashes because he consecrated it blemished."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:16",
+     "quote": "חנן המצרי היא דאמר אפילו דם בכוס",
+     "he": "רבינו גרשום: ״לה׳״ מרבה את חנן המצרי, שאמר אפילו דם בכוס מביא חבירו ומזווג לו.",
+     "en": "Rabbeinu Gershom: 'la-Hashem' includes Chanan HaMitzri, who said even if the blood is in a cup, he brings his partner and pairs it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:20",
+     "quote": "דלא הוי דחוי דנשחט כל זמן שלא",
+     "he": "רבינו גרשום: לחנן, כל זמן שלא נזרק הדם אין דיחוי, ויש תקנה אף שמת חבירו.",
+     "en": "Rabbeinu Gershom: for Chanan, as long as the blood was not thrown there is no dechuy, and there is a remedy even if the partner died."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:21",
+     "quote": "ר' שמעון היא דאמר יביא חבירו שלא",
+     "he": "רבינו גרשום: ״לה׳״ מרבה את רבי שמעון, האומר שמביא חבירו שלא בהגרלה.",
+     "en": "Rabbeinu Gershom: 'la-Hashem' includes Rabbi Shimon, who says he brings his partner without a lot."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:22",
+     "quote": "וכיון דבעי הגרלה לא מייתי בעל מום",
+     "he": "רבינו גרשום: וכיון שצריך הגרלה, לא מביא בעל מום.",
+     "en": "Rabbeinu Gershom: since a lot is required, he does not bring a blemished animal."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:15",
+     "quote": "שהומם שעיר המשתלח מאחר שהוגרל וחללו על שעיר אחר בעל",
+     "he": "רבינו גרשום: לרבא, נצרכה כשהומם השעיר המשתלח לאחר שהוגרל וחיללו על שעיר אחר בעל מום.",
+     "en": "Rabbeinu Gershom: for Rava, it is needed where the sa'ir hamishtale'ach became blemished after the lot and he redeemed it onto another blemished goat."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 6b:23",
+     "quote": "אלא להכי אתא לרבות לשעיר המשתלח למחוסר זמן",
+     "he": "רבינו גרשום מביא גרסה ״רבינא״: ״לה׳״ בא לרבות שעיר המשתלח למחוסר זמן.",
+     "en": "Rabbeinu Gershom gives the reading 'Ravina': 'la-Hashem' comes to include a sa'ir hamishtale'ach that is under age."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 6b:2",
+     "quote": "לכן נראה לגרוס גם כאן רבינא:",
+     "he": "הרש״ש: תירוץ כזה אמר רבינא ביומא על מחוסר זמן, ולכן נראה לגרוס גם כאן ״רבינא״.",
+     "en": "Rashash: Ravina said such an answer in Yoma regarding an under-age animal, so it seems we should read 'Ravina' here too."
+    }
+   ]
+  }
+ ]
+}
