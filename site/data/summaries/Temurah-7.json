@@ -1,0 +1,1217 @@
+{
+ "ref": "Temurah 7",
+ "date": "2026-12-27",
+ "he": {
+  "overview": "דף ז׳ בתמורה עוסק בעיקר באיסורי הקרבת בעלי מומים: בעמוד א׳ בגזירות ״לא תקריבו״ — קבלת הדם לרבי יוסי ברבי יהודה, ובני נח ובמת יחיד — ובמחלוקת ריש לקיש ורבי יוחנן אם בעל מום מעיקרו הוא ״דיקלא בעלמא״ ומה טעם החיוב (בזיון), עד לרבא שהמקדיש לדמי נסכים לוקה. בעמוד ב׳ מובאת ברייתא על קדשי מזבח וקדשי בדק הבית (״אותו״, ״לאמר״ — לאו אמור), מחלוקת אביי ורבא על לאו שבכללות, ומשנה על כהנים הממירים בבכור והסוגיה של מכירת בכור תם חי בזמן הבית ובזמן הזה. הראשונים והאחרונים דנים בעיקר בשיטות ״ללישנא קמא ובתרא״, בעקבות הרמב״ם בלאוין של בעלי מומין, ובזיון קדשים.",
+  "title": "סיכום — תמורה ז׳"
+ },
+ "en": {
+  "overview": "Temurah 7 deals mainly with the prohibitions of offering blemished animals: on side a, the 'lo takrivu' derivations — collection of the blood according to Rabbi Yosei son of Rabbi Yehuda, Noahides and the private altar — and the dispute of Reish Lakish and Rabbi Yochanan whether an animal blemished from the outset is 'a mere palm tree' and what the reason for liability is (disgrace), up to Rava's ruling that one who consecrates for libation money is flogged. Side b brings a baraita on altar and Temple-repair sanctity ('oto', 'lemor' as 'lav emor'), the dispute of Abaye and Rava about a prohibition within a general category, a mishna on priests who substitute for a firstborn, and the sugya on selling an unblemished firstborn alive in Temple times and in the present. The Rishonim and Acharonim focus on the two versions of the sugya, Rambam's enumeration of the prohibitions for blemished animals, and the disgrace of sacred things.",
+  "title": "Summary — Temurah 7"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "קַבָּלַת הַדָּם"
+   ],
+   "he": {
+    "term": "קבלת הדם",
+    "explanation": "קבלת דם הקרבן בכלי היא עבודה ראשונה אחרי השחיטה. לרבי יוסי ברבי יהודה גם הקבלה בבעל מום היא איסור לוקה, ולרבנן רק הזריקה."
+   },
+   "en": {
+    "term": "Kabbalat hadam (collecting the blood)",
+    "explanation": "Collecting the sacrificial blood in a vessel is the first service after slaughter. Rabbi Yosei son of Rabbi Yehuda holds that collecting blood of a blemished animal is itself a punishable prohibition; the Rabbis hold only sprinkling is."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Sefer HaMitzvot, Negative Commandments 93:1",
+    "quote": "שזה הלאו יהיה מקבלת הדם"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "אוֹרְחֵיהּ דִּקְרָא"
+   ],
+   "he": {
+    "term": "אורחיה דקרא",
+    "explanation": "ביטוי שמשמעו שהכתוב כותב כך מדרך הדיבור, ואין בו דרשה. כאן: ״על המזבח״ נאמר מדרך הכתוב ולא ללמד זריקה."
+   },
+   "en": {
+    "term": "Orchei d'kra (the verse's manner of speaking)",
+    "explanation": "An expression meaning the verse says something simply as its manner of speech, with no derivation. Here: 'upon the altar' is said by the verse's manner and not to teach sprinkling."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 7a:1",
+    "quote": "אורחיה דקרא דמשתעי הכי ע\"ג המזבח ולאו לדרשא אתי"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "מְחוּסַּר אֵבָרִים"
+   ],
+   "he": {
+    "term": "בני נח ומחוסר אברים",
+    "explanation": "בני נח נצטוו שלא להקריב בהמה שחסר בה אבר, אך לא על שאר מומים. מכאן הסברא שמא נקבל מהם בעל מום במזבח שלנו."
+   },
+   "en": {
+    "term": "Bnei Noach and 'missing limbs'",
+    "explanation": "Noahides were commanded not to offer an animal missing a limb, but not about other blemishes. Hence the thought that we might accept from them blemished animals on our altar."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 7a:5:1",
+    "quote": "בני נח נצטוו מלהקריב מחוסרי אברים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "לְבָמַת יָחִיד"
+   ],
+   "he": {
+    "term": "במת יחיד",
+    "explanation": "מזבח פרטי שהיה מותר להקריב עליו בזמן היתר הבמות. הגמרא אומרת ש״לא תקריבו״ של מעוך בא ללמד שגם עליו אסור להקריב בעל מום."
+   },
+   "en": {
+    "term": "Bamat yachid (private altar)",
+    "explanation": "A private altar on which offering was permitted when private altars were allowed. The Gemara says the 'lo takrivu' of the crushed animal teaches that even there a blemished animal may not be offered."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 7a:6",
+    "quote": "דאסור להקריב בה בעל מום"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 10,
+   "anchors": [
+    "דִּיקְלָא בְּעָלְמָא"
+   ],
+   "he": {
+    "term": "דיקלא בעלמא",
+    "explanation": "ביטוי לדבר חסר ערך כקרבן. ריש לקיש אומר שמי שמקדיש בעל מום מעיקרו הוא כמי שהקדיש דקל, שאין בו בזיון ולכן אין חיוב."
+   },
+   "en": {
+    "term": "Diklah b'alma (merely a palm tree)",
+    "explanation": "An expression for something with no significance as an offering. Reish Lakish says one who consecrates an animal blemished from the outset is like one who consecrated a palm tree, which is no disgrace and so not liable."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 7a:10:1",
+    "quote": "אבל בעל מום מעיקרא ממעי אמו דיקלא בעלמא הוא"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 15,
+   "anchors": [
+    "בַּזְיָא מִילְּתָא"
+   ],
+   "he": {
+    "term": "בזיא מילתא (בזיון קדשים)",
+    "explanation": "הסברה שהמקדיש בעל מום חייב כי הוא פוגע בכבוד הקדש כשהניח תמימים. בדעת רבי יוחנן, זה טעם הלאו, ולכן גם לדמי נסכים לוקה."
+   },
+   "en": {
+    "term": "Bazya milta (disgrace of sacred things)",
+    "explanation": "The reasoning that one who consecrates a blemished animal is liable because he shames the sacred by passing over unblemished ones. In Rabbi Yochanan's view this is the reason for the prohibition, so even for libation money he is flogged."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 7a:15:2",
+    "quote": "וכיון דאיכא במינו ראוי איכא בזיון"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 4,
+   "anchors": [
+    "עוֹבֵר בַּעֲשֵׂה"
+   ],
+   "he": {
+    "term": "לאו הבא מכלל עשה",
+    "explanation": "איסור שנלמד מדיוק של מצוות עשה. הגמרא קובעת שדינו כעשה, ולכן המקדיש תמימים לבדק הבית עובר בעשה."
+   },
+   "en": {
+    "term": "Lav haba mikelal aseh (prohibition implied from a positive command)",
+    "explanation": "A prohibition learned by inference from a positive command. The Gemara establishes that it is treated as a positive command, so one who consecrates unblemished animals for Temple repair transgresses a positive command."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 7b:4:4",
+    "quote": "דהיינו לאו הבא מכלל עשה ועשה הוא"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 7,
+   "anchors": [
+    "לָאו שֶׁבִּכְלָלוֹת"
+   ],
+   "he": {
+    "term": "לאו שבכללות",
+    "explanation": "לאו אחד שכולל כמה איסורים. אביי אומר שאין לוקין עליו בנפרד על כל איסור; הכא ״בל תקטירו כולו ומקצתו״ יוצאות מלאו אחד."
+   },
+   "en": {
+    "term": "Lav shebikhlalot (a prohibition within a general category)",
+    "explanation": "A single prohibition that contains several offenses. Abaye says one is not flogged separately for each; here 'do not burn all of it or part of it' come from one prohibition."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 7b:7:2",
+    "quote": "דהקטרת כולו ומקצתו מחד לאו נפקי"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    2,
+    9
+   ],
+   "he": {
+    "title": "קבלת הדם ו״לא תקריבו״: רבי יוסי ברבי יהודה והרבנן",
+    "gemara": "רבי יוסי ברבי יהודה מוסיף שהמקבל דם של בעל מום לוקה גם על הקבלה, ולומד זאת מ״ומעוך וכתות… לא תקריבו״. לתנא קמא מקשה הגמרא למה נאמר ״לא תקריבו״, והתשובה שזריקה נלמדת מ״על המזבח״ שהוא ״אורחיה דקרא״, ו״לא תקריבו״ בא לגופו. בלישנא אחרינא רבי יוסי ברבי יהודה לומד קבלה מ״לא תקריבו״ וזריקה מ״על המזבח״, ולרבנן ״לא תקריבו״ של מעוך בא לבמת יחיד, ו״מיד בן נכר לא תקריבו״ בא ללמד שאין מקבלים מבני נח בעל מום גם אם הם עצמם מצווים רק על מחוסר אבר.",
+    "halakha": "הרמב״ם (איסורי המזבח א׳:ד׳): ״וְכֵן הַזּוֹרֵק דַּם בַּעֲלֵי מוּמִין עַל הַמִּזְבֵּחַ לוֹקֶה״."
+   },
+   "en": {
+    "title": "Collecting the blood and 'lo takrivu': Rabbi Yosei son of Rabbi Yehuda and the Rabbis",
+    "gemara": "Rabbi Yosei son of Rabbi Yehuda adds that one who collects the blood of a blemished animal is also liable, learning it from 'crushed, crushed, torn or cut… you shall not offer'. Against the first tanna the Gemara asks why 'lo takrivu' is written; the answer is that sprinkling is learned from 'upon the altar', which is just the way the verse speaks, so 'lo takrivu' is free for its own teaching. In the second version Rabbi Yosei learns collection from 'lo takrivu' and sprinkling from 'upon the altar'; for the Rabbis the 'lo takrivu' of the crushed animal teaches a private altar, and 'from the hand of a foreigner you shall not offer' teaches that we do not accept a blemished animal from Noahides, even though they are commanded only about a missing limb.",
+    "halakha": "Rambam (Things Forbidden on the Altar 1:4): one who sprinkles the blood of blemished animals on the altar is flogged."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7a:1",
+     "quote": "אורחיה דקרא דמשתעי הכי ע\"ג המזבח ולאו לדרשא אתי",
+     "he": "״על המזבח״ הוא סגנון הכתוב ואינו בא לדרשה, ולכן ״לא תקריבו״ בא לזריקת דמים.",
+     "en": "'Upon the altar' is simply the verse's way of speaking and not for a derivation, so 'lo takrivu' comes for the sprinkling of blood."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7a:3",
+     "quote": "לא נצטוו בני נח אלא על מחוסרי אברים",
+     "he": "מסביר מדוע היה אפשר לחשוב לקבל מבני נח בעל מום: הם לא נצטוו אלא על מחוסרי אברים.",
+     "en": "He explains why one might have thought to accept blemished animals from Noahides: they were commanded only about animals missing limbs."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7a:5:1",
+     "quote": "בני נח נצטוו מלהקריב מחוסרי אברים",
+     "he": "בני נח נצטוו שלא להקריב מחוסרי אברים, ובמום אחר לא נצטוו; ״מכל אלה״ בא ללמד שלא מקבלים מהם בעל מום.",
+     "en": "Noahides were commanded not to offer animals missing limbs, but not about other blemishes; 'from all these' teaches that we do not accept a blemished animal from them."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 7a:4:1",
+     "quote": "איצטריך בן נכר להאי דרשא דהכא לא שנא במזבח דידהו ולא שנא במזבח דידן",
+     "he": "מקשים: אם ״בן נכר״ בא להאי דרשא, למה צריך ״איש איש״ לרבות בני נח? ומביאים תירוץ רבינו שמשון בר אברהם.",
+     "en": "They ask: if 'ben nekhar' is needed for this teaching, why is 'ish ish' needed to include Noahides? They bring the answer of Rabbeinu Shimshon son of Avraham."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Sefer HaMitzvot, Negative Commandments 93:1",
+     "quote": "שזה הלאו יהיה מקבלת הדם",
+     "he": "הרמב״ם בספר המצוות: ״לא תקריבו לה׳״ הוא אזהרה על קבלת הדם, ומביא את הסוגיה בתמורה שהגמרא ממנה לומדת זריקה מ״על המזבח״.",
+     "en": "Rambam in Sefer HaMitzvot: 'lo takrivu laHashem' is a warning about collecting the blood; he brings the sugya in Temurah about learning sprinkling from 'upon the altar'."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Things Forbidden on the Altar 1:4",
+     "quote": "וְכֵן הַזּוֹרֵק דַּם בַּעֲלֵי מוּמִין עַל הַמִּזְבֵּחַ לוֹקֶה",
+     "he": "הרמב״ם פוסק שהזורק דם בעלי מומין על המזבח לוקה, ולומד זאת ״מפי השמועה״ מ״לא תקריבו״.",
+     "en": "Rambam rules that one who sprinkles the blood of blemished animals on the altar is flogged, learning it by tradition from 'lo takrivu'."
+    },
+    {
+     "who": {
+      "he": "מזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 22:22:5",
+     "quote": "דדריש מלא תקריבו השלישי להזהיר על קבלת דמן",
+     "he": "המזרחי מסביר ש״לא תקריבו״ השלישי בפרשה אינו כרבי יוסי ברבי יהודה שדורש אותו על קבלת הדם.",
+     "en": "The Mizrachi explains that the third 'lo takrivu' in the passage is not according to Rabbi Yosei son of Rabbi Yehuda, who expounds it for collecting the blood."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Emor 116:1",
+     "quote": "ששתי הלשונות תלוים בפלוגתת אביי ורבא",
+     "he": "המלבי״ם: שני הלשונות בגמרא תלויים במחלוקת אביי ורבא על לאו שבכללות.",
+     "en": "The Malbim: the two versions in the Gemara depend on the dispute of Abaye and Rava about a prohibition within a general category."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 288:1:1",
+     "quote": "דליכא מחלוקת בזה דאף ר\"י ברבי יהודה סובר",
+     "he": "המנחת חינוך: מהסוגיה מבואר שאין מחלוקת בעיקר הדבר, שגם רבי יוסי ברבי יהודה סובר שזריקה נלמדת מ״לא תקריבו״ על פי לישנא בתרא.",
+     "en": "Minchat Chinukh: the sugya shows there is no dispute on this point, since according to the later version Rabbi Yosei son of Rabbi Yehuda too holds that sprinkling comes from 'lo takrivu'."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 289:2:1",
+     "quote": "דרבנן נמי ילפי זריקה מעל המזבח ולא תקריבו אצטריך להו לבמת יחיד",
+     "he": "מציין שבלישנא בתרא גם הרבנן לומדים זריקה מ״על המזבח״ ו״לא תקריבו״ נצרך להם לבמת יחיד.",
+     "en": "He notes that in the later version the Rabbis too learn sprinkling from 'upon the altar', and 'lo takrivu' is needed by them for a private altar."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 22:22:8",
+     "quote": "אורחא דקרא לכתוב על המזבח",
+     "he": "התורה תמימה: מסוגיית תמורה אין לדייק מ״על המזבח״, כי דרך הכתוב לכתוב כך.",
+     "en": "Torah Temimah: from the sugya in Temurah one cannot infer from 'upon the altar', since it is the verse's way to write so."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 7a:1",
+     "quote": "מפקינן לבמת יחיד",
+     "he": "הרש״ש מעיר על ״ל״ת דמעוך… מפקינן לבמת יחיד״ ומפנה לדבריו בסוף זבחים.",
+     "en": "The Rashash comments on 'the prohibition of the crushed animal… we derive for a private altar' and refers to what he wrote at the end of Zevachim."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on Sefer HaMitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Negative Commandments 211:3",
+     "quote": "הדבר תמוה היכי תיסק אדעתין להתיר בע\"מ לבני נח במזבח דידן",
+     "he": "המחבר תמה: איך עלה על הדעת להתיר בעל מום לבני נח במזבח שלנו רק משום שבבמת יחיד שלהם לא נצטוו אלא על מחוסר אבר.",
+     "en": "The author is puzzled: how could one think to permit a blemished animal from Noahides on our altar just because on their private altar they were commanded only about a missing limb?"
+    },
+    {
+     "who": {
+      "he": "שו״ת מהרי״ט",
+      "en": "Teshuvot Maharit"
+     },
+     "ref": "Teshuvot Maharit, II, Choshen Mishpat 125:1",
+     "quote": "דסד\"א הואיל ובני נח אינן מצווין אלא על מחוסר אבר בבמה דילהון",
+     "he": "המהרי״ט מזכיר שבפרק קמא דתמורה מפורשת הסברא שמא נקבל מבני נח הואיל והם אינם מצווים אלא על מחוסר אבר.",
+     "en": "The Maharit recalls that the first chapter of Temurah states the thought that we might accept from Noahides since they are commanded only about a missing limb."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    10,
+    15
+   ],
+   "he": {
+    "title": "בעל מום מעיקרו: ״דיקלא בעלמא״ — ריש לקיש ורבי יוחנן",
+    "gemara": "ריש לקיש מקשה שאולי הברייתא (חמשה שמות) מדברת רק בתם שנעשה בעל מום, כי בעל מום מעיקרא הוא ״דיקלא בעלמא״. רבי חייא בר יוסף משיב ש״שרוע וקלוט״ כתובים בפרשה והם מומים מעיקרא, וריש לקיש מציע שמא מדובר בתמורה. רבי יוחנן מביא את דברי רבי ינאי ש״נמנו וגמרו״ על חמשה שמות, ומוסיף שדקל אינו ״זילא מילתא״ כי הוא מין עצים, ואילו בעל מום מעיקרא יש בו ביזיון כיון שהניח תמימים והקדיש בעלי מומין; ובלישנא אחרינא, דקל ״ליכא במינו״ ובעל מום ״איכא במינו״.",
+    "halakha": "הרמב״ם (תמורה א׳:י״ד): הממיר ״הֲרֵי זוֹ תְּמוּרָה וְלוֹקֶה כְּמִנְיַן הַבְּהֵמוֹת שֶׁהֵמִיר״."
+   },
+   "en": {
+    "title": "A blemished animal from the outset: 'a mere palm tree' — Reish Lakish and Rabbi Yochanan",
+    "gemara": "Reish Lakish objects that the baraita (five prohibitions) may speak only of an unblemished animal that became blemished, since one blemished from the outset is 'merely a palm tree'. Rabbi Chiyya bar Yosef answers that 'sharua and kalut' are written in the passage and are blemishes from birth, and Reish Lakish suggests the case is a substitute. Rabbi Yochanan cites Rabbi Yannai that they 'counted and concluded' about five names, and adds that a palm tree is no disgrace, being a kind of wood, while a blemished animal is a disgrace because one left unblemished animals and consecrated blemished ones; in the other version, a palm tree has no counterpart fit for the altar, while a blemished animal does.",
+    "halakha": "Rambam (Substitution 1:14): the one who substitutes 'is flogged according to the number of animals he substituted'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7a:9",
+     "quote": "ליהוי כאילו הקדיש דיקלא בעלמא למזבח",
+     "he": "רבינו גרשום: ריש לקיש טוען שמי שהקדיש בעל מום מעיקרא הוא כמי שהקדיש דקל למזבח, ושואל מדוע הברייתא כוללת גם אותו.",
+     "en": "Rabbeinu Gershom: Reish Lakish argues that one who consecrates an animal blemished from the outset is like one who consecrated a palm tree for the altar, and asks why the baraita seems to include him."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7a:12",
+     "quote": "וכיון דקדושה חלה עליה על בעל מום קבוע אינו יוצא לחולין ליגזז וליעבד",
+     "he": "מסביר שבתמורה חלה קדושה גם על בעל מום קבוע, ולכן אינו יוצא לחולין.",
+     "en": "He explains that for a substitute sanctity falls even on a permanent blemish, so it does not go out to ordinary status."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7a:13",
+     "quote": "לא הוי ביזוי דדקל ליכא במינו מובחר ממנו",
+     "he": "הקדשת דקל אינה ביזוי כי אין במינו מובחר ממנו.",
+     "en": "Consecrating a palm tree is not a disgrace, because there is no better one of its kind."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7a:10:1",
+     "quote": "אבל בעל מום מעיקרא ממעי אמו דיקלא בעלמא הוא",
+     "he": "רש״י: בעל מום ממעי אמו הוא כדקל, ויש לומר שלא עלה על דעתו שראוי להקרבה אלא רק לדמיו, ולכן לא לוקה.",
+     "en": "Rashi: an animal blemished from its mother's womb is like a palm tree, and one can say he did not think it fit to offer but only for its value, so he is not flogged."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7a:12:1",
+     "quote": "לפי שהתמורה חלה על בעל מום קבוע",
+     "he": "רש״י: ״שמא לא שנינו״ — החיוב הוא בתמורה, כי התמורה חלה על בעל מום קבוע.",
+     "en": "Rashi: 'perhaps we learned' liability only for a substitute, because a substitute takes effect on a permanent blemish."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7a:15:2",
+     "quote": "וכיון דאיכא במינו ראוי איכא בזיון",
+     "he": "רש״י: בעל מום יש במינו ראוי למזבח, ולכן יש בזיון.",
+     "en": "Rashi: a blemished animal has a counterpart fit for the altar, so there is disgrace."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 7a:10:1",
+     "quote": "וקשה להר\"ר מר היכי מצינו למימר דלא אסיק אדעתיה לאקרובי",
+     "he": "התוספות מקשים על פירוש רש״י, שהרי התרו בו שלא יקריב בעל מום ולכן ודאי עלה על דעתו, ומפרשים שריש לקיש מדבר על הקטרה וזריקה.",
+     "en": "Tosafot challenge Rashi's explanation, since he was warned not to offer a blemished animal and so it must have occurred to him; they explain that Reish Lakish speaks of burning and sprinkling."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:14",
+     "quote": "הֲרֵי זוֹ תְּמוּרָה וְלוֹקֶה כְּמִנְיַן הַבְּהֵמוֹת שֶׁהֵמִיר",
+     "he": "הרמב״ם: הממיר תמים בבעל מום (או להפך) נעשית תמורה והוא לוקה כמנין הבהמות.",
+     "en": "Rambam: one who substitutes an unblemished animal with a blemished one (or the reverse) creates a substitute and is flogged by the number of animals."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 7a:3",
+     "quote": "סיגנון הסוגיא מוכח כפירושו דקאי אהקדיש",
+     "he": "הרש״ש: סגנון הסוגיה מוכיח כפירוש רש״י שמדובר בהקדש, ולא כפי התוספות על הקטרה וזריקה.",
+     "en": "Rashash: the wording of the sugya proves Rashi's explanation that it concerns consecration, not Tosafot's burning and sprinkling."
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 285:3:2",
+     "quote": "אין לוקין ג\"כ מחמת הלאו דמקדיש בע\"מ",
+     "he": "המנחת חינוך: הממיר בהמת קדש בבעל מום לוקה על התמורה, אך אינו לוקה גם משום מקדיש בעל מום, כפי שמבואר בסוגיה.",
+     "en": "Minchat Chinukh: one who substitutes with a blemished animal is flogged for the substitution but not also for consecrating a blemished animal, as the sugya shows."
+    },
+    {
+     "who": {
+      "he": "העמק שאלה",
+      "en": "Haamek Sheilah"
+     },
+     "ref": "Haamek Sheilah on Sheiltot d'Rav Achai Gaon 105:9:1",
+     "quote": "אפילו לדמיה בזיה מילתא כדאי' בתמורה",
+     "he": "בעל העמק שאלה: בעל מום בזוי אפילו להקדישו לדמיו, כמבואר בתמורה.",
+     "en": "Haamek Sheilah: a blemished animal is disgraceful even to consecrate for its value, as stated in Temurah."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on Sefer HaMitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Negative Commandments 174:46",
+     "quote": "דמהאי טעמא הוא דאסרה תורה בע\"מ לגבוה",
+     "he": "מביא מתמורה שבגלל הבזיון אסרה התורה בעל מום לגבוה.",
+     "en": "He cites Temurah that the Torah forbade a blemished animal for the Most High on account of the disgrace."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on Sefer HaMitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Positive Commandments 20:24",
+     "quote": "ולר\"י טעמא משום דבזיא מילתא לגבוה",
+     "he": "מבאר שלרבי יוחנן טעם האיסור הוא בזיון.",
+     "en": "He explains that for Rabbi Yochanan the reason for the prohibition is the disgrace to the Most High."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    16,
+    3
+   ],
+   "he": {
+    "title": "הקדשה לדמי נסכים והברייתא ״נדבה… ולנדר לא ירצה״",
+    "gemara": "רבא: אם טעם החיוב הוא בזיון, גם המקדיש בעל מום לדמי נסכים לוקה. מביאים ברייתא: ״נדבה תעשה אותו״ — קדשי בדק הבית, ״ולנדר לא ירצה״ — קדשי מזבח; רבי אומר ״לא ירצה״ בהרצאת גופו. הגמרא שואלת מה ההבדל בין רבי לתנא קמא ומציעה שהם נחלקים אם המקדיש לדמי נסכים לוקה: תנא קמא לוקה, ורבי רק בהרצאת גופו.",
+    "halakha": "הרמב״ם (איסורי המזבח א׳:ב׳): ״וְלוֹקֶה שֶׁבִּזְיוֹן קָדָשִׁים הוּא״."
+   },
+   "en": {
+    "title": "Consecrating for 'money for libations' and the baraita 'a gift… but for a vow it shall not be accepted'",
+    "gemara": "Rava: if the reason for liability is disgrace, even one who consecrates a blemished animal for the price of libations is flogged. A baraita is brought: 'you may make it a gift' refers to Temple-repair property, and 'for a vow it shall not be accepted' refers to altar sanctity; Rebbi says 'not accepted' speaks of the offering of the body itself. The Gemara asks how Rebbi differs from the first tanna and suggests that they disagree whether one who consecrates for libation money is flogged: the first tanna says yes, Rebbi only for the offering of the body.",
+    "halakha": "Rambam (Things Forbidden on the Altar 1:2): he is flogged 'since it is a disgrace to sacred things'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7a:16:1",
+     "quote": "ועוד דהא לדמי אקדשיה אפי' הכי לקי",
+     "he": "רש״י: לדמי נסכים הבזיון קטן יותר, אך הוא לוקה גם כשהקדישו רק לדמיו.",
+     "en": "Rashi: for libation money the disgrace is smaller, yet he is flogged even though he consecrated it only for its value."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 7a:16:1",
+     "quote": "וה\"ה מקדיש לדמי עולה",
+     "he": "התוספות: הוא הדין המקדיש לדמי עולה, ומקשים מסוגיות אחרות שבהן יש להניח שגם שם לוקה.",
+     "en": "Tosafot: the same applies to one who consecrates for the price of an olah, and they raise other sugyot in which one must say he is flogged as well."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Things Forbidden on the Altar 1:2",
+     "quote": "לוֹקֶה שֶׁבִּזְיוֹן קָדָשִׁים הוּא",
+     "he": "הרמב״ם: המקדיש בעל מום למזבח לוקה, ואפילו הקדישו לדמי נסכים, כי בזיון קדשים הוא.",
+     "en": "Rambam: one who consecrates a blemished animal for the altar is flogged, even if for libation money, because it is a disgrace to sacred things."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Leviticus 22:23:5",
+     "quote": "זֶה הֶקְדֵּשׁ הַמִּזְבֵּחַ",
+     "he": "רש״י על התורה: ״לא ירצה״ — הקדש המזבח, שהוא בא לרצות.",
+     "en": "Rashi on the Torah: 'it shall not be accepted' refers to altar sanctity, which comes to be accepted."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:1:1",
+     "quote": "לבעל מום לדמי קדשי בדק הבית דלמזבח לא אפשר לאקרוביה",
+     "he": "רש״י: ״נדבה תעשה אותו״ — לבעל מום לדמי קדשי בדק הבית, כי למזבח אי אפשר להקריבו.",
+     "en": "Rashi: 'you may make it a gift' means a blemished animal for the value of Temple-repair property, since it cannot be offered on the altar."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:2:5",
+     "quote": "והיינו נמי קדשי מזבח כתנא קמא",
+     "he": "רש״י: דברי רבי ״בהרצאת גופו״ מדברים גם הם בקדשי מזבח, כתנא קמא.",
+     "en": "Rashi: Rebbi's 'offering of the body' also speaks of altar sanctity, like the first tanna."
+    },
+    {
+     "who": {
+      "he": "בכור שור",
+      "en": "Bekhor Shor"
+     },
+     "ref": "Bekhor Shor, Leviticus 22:23:1",
+     "quote": "ויש מפר' דהכי קאמר, נדבה אם תעשו אותו, בתמיה",
+     "he": "הבכור שור מביא פירוש שהכתוב אומר בתמיהה ״נדבה תעשו אותו?״ — ״ולנדר לא ירצה״.",
+     "en": "Bekhor Shor brings an explanation that the verse asks in astonishment, 'will you make it a gift?', and 'for a vow it shall not be accepted'."
+    },
+    {
+     "who": {
+      "he": "מזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 22:23:4",
+     "quote": "זהו דבר תימא היכי פרש\"י ז\"ל נדבה לבדק הבית ולנדר למזבח",
+     "he": "המזרחי תמה על פירוש רש״י שנדבה לבדק הבית ונדר למזבח.",
+     "en": "The Mizrachi finds it surprising how Rashi explained gift as Temple-repair and vow as the altar."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 22:23:4",
+     "quote": "דבעלי מומין מותר לנדב לצרכי בדק הבית",
+     "he": "התורה תמימה: בעלי מומין מותר לנדב לצרכי בדק הבית, וכל קדשי מזבח שייך בהם ״רצוי״.",
+     "en": "Torah Temimah: blemished animals may be donated for the needs of Temple repair, and all altar sanctity involves 'acceptance'."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Emor 118:1",
+     "quote": "אין לבאר שהכתוב מבדיל בקדשי מזבח בין הרי עלי ובין הרי זו",
+     "he": "המלבי״ם: אין לפרש שהכתוב מחלק בקדשי מזבח בין ״הרי עלי״ ל״הרי זו״.",
+     "en": "The Malbim: one should not explain that the verse distinguishes among altar offerings between 'I take upon myself' and 'this is'."
+    },
+    {
+     "who": {
+      "he": "הכתב והקבלה",
+      "en": "HaKtav VeHaKabalah"
+     },
+     "ref": "HaKtav VeHaKabalah, Leviticus 22:23:1",
+     "quote": "פירשו רישיה דקרא בנדבה לבדק הבית",
+     "he": "הכתב והקבלה: חכמים פירשו את תחילת הפסוק כנדבה לבדק הבית.",
+     "en": "HaKtav VeHaKabalah: the Sages explained the beginning of the verse as a gift for Temple repair."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    4,
+    6
+   ],
+   "he": {
+    "title": "״אותו״: המקדיש תמימים לבדק הבית — עשה, ולרבי יהודה גם לאו",
+    "gemara": "״אותו״ ממעט: אותו תעשה נדבה לבדק הבית ואי אתה עושה תמים נדבה; מכאן שהמקדיש תמימים לבדק הבית עובר בעשה, ולאו הבא מכלל עשה עשה. רבי יהודה לומד גם לאו מ״וידבר ה׳ אל משה לאמר״ — ״לא״ נאמר בדברים; בית רבי אומרים ״לאו אמור״.",
+    "halakha": "הרמב״ם (ערכין וחרמין ה׳:ו׳): ״וְלָאו הַבָּא מִכְּלַל עֲשֵׂה כַּעֲשֵׂה הוּא״."
+   },
+   "en": {
+    "title": "'Oto': consecrating unblemished animals for Temple repair — a positive command, and for Rabbi Yehuda a prohibition too",
+    "gemara": "The word 'oto' excludes: you make it, the blemished one, a gift for Temple repair, but you may not make an unblemished animal a gift; hence one who consecrates unblemished animals for Temple repair transgresses a positive commandment, and a prohibition implied from a positive command is a positive command. Rabbi Yehuda learns a prohibition as well from 'and the Lord spoke to Moshe, saying [lemor]': the 'lo' is said in the words; the school of Rebbi say 'lav emor'.",
+    "halakha": "Rambam (Appraisals and Devoted Property 5:6): 'a prohibition implied from a positive command is like a positive command'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7b:1",
+     "quote": "דלאו הבא מכלל עשה עשה",
+     "he": "רבינו גרשום: ״עובר בעשה״ — כי לאו הבא מכלל עשה עשה.",
+     "en": "Rabbeinu Gershom: 'transgresses a positive commandment' because a prohibition implied from a positive command is a positive command."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:4:4",
+     "quote": "דהיינו לאו הבא מכלל עשה ועשה הוא",
+     "he": "רש״י: העשה הוא ״ואי אתה מקדיש תמימים״, והוא לאו הבא מכלל עשה.",
+     "en": "Rashi: the positive command is 'you may not consecrate unblemished animals', which is a prohibition implied from a positive command."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:6:2",
+     "quote": "לאו אמור להם לישראל דלאו איכא הכא",
+     "he": "רש״י: ״לא אמור״ — כך אמר הקב״ה, ״לאו אמור להם לישראל״, ולכן יש כאן לאו.",
+     "en": "Rashi: 'lo emor' means the Holy One said 'tell Israel a prohibition', so there is a prohibition here."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 5:6",
+     "quote": "וְלָאו הַבָּא מִכְּלַל עֲשֵׂה כַּעֲשֵׂה הוּא",
+     "he": "הרמב״ם: ״אותו אתה עושה נדבה לבדק הבית״ ולא תמימים, ולאו הבא מכלל עשה כעשה הוא.",
+     "en": "Rambam: 'you make it a gift for Temple repair', not unblemished animals, and a prohibition implied from a positive command is like a positive command."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Ramban on Leviticus 22:23:1",
+     "quote": "שֶׁהַמַּקְדִּישׁ אוֹתָן לְבֶדֶק הַבַּיִת עוֹבֵר בַּעֲשֵׂה",
+     "he": "הרמב״ן: רבותינו כללו ב״נדבה תעשה אותו״ שאי אפשר להקדיש תמימים, והמקדיש אותם לבדק הבית עובר בעשה.",
+     "en": "Ramban: our Rabbis included in 'you may make it a gift' that unblemished animals may not be, and one who consecrates them for Temple repair transgresses a positive commandment."
+    },
+    {
+     "who": {
+      "he": "זוהר הרקיע",
+      "en": "Zohar HaRakia"
+     },
+     "ref": "Zohar HaRakia, Positive Commandments 54:2",
+     "quote": "ואני תמה למה לא מנו מתפיס תמימין לבדק הבית שהרי עובר בעשה",
+     "he": "הזוהר הרקיע תמה מדוע לא מנו המונים את המתפיס תמימים לבדק הבית, שהרי עובר בעשה.",
+     "en": "Zohar HaRakia wonders why the enumerators did not count one who consecrates unblemished animals for Temple repair, since he transgresses a positive commandment."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 5:6:1",
+     "quote": "ואמרינן התם דעובר אף בלא תעשה דכתיב לאמר",
+     "he": "הכסף משנה: בתמורה אמרו שעובר גם בלא תעשה מ״לאמר״, ותמה מדוע השמיט הרמב״ם.",
+     "en": "Kessef Mishneh: in Temurah they say he also transgresses a prohibition from 'lemor', and he wonders why Rambam omitted it."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Emor 119:1",
+     "quote": "ור׳ יהודה סבירא ליה שעובר בלא תעשה משום דכתיב",
+     "he": "המלבי״ם: ״אותו״ ממעט תמימים, והוא עשה; ורבי יהודה סובר שעובר גם בלא תעשה.",
+     "en": "Malbim: 'oto' excludes unblemished animals and this is a positive command; Rabbi Yehuda holds that one also transgresses a prohibition."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 22:23:3",
+     "quote": "דחכמים פליגי עליו דלא ס\"ל הדרשה לאמר לאו אמור",
+     "he": "התורה תמימה: בתורת כהנים מבואר שחכמים חולקים על רבי יהודה ואינם דורשים ״לאמר — לאו אמור״.",
+     "en": "Torah Temimah: the Torat Kohanim shows that the Sages disagree with Rabbi Yehuda and do not expound 'lemor' as 'lav emor'."
+    },
+    {
+     "who": {
+      "he": "בן אריה",
+      "en": "Ben Aryeh"
+     },
+     "ref": "Ben Aryeh on Mishneh Torah, Appraisals and Devoted Property 5:6:1",
+     "quote": "אבל חכמים פליגי עלי' ולא דרשי כן בספרי",
+     "he": "בן אריה: טעם רבי יהודה הוא שדורש ״לאמר״ — לאו נאמר; אבל חכמים חולקים, ולכן פסק הרמב״ם כרבנן.",
+     "en": "Ben Aryeh: Rabbi Yehuda's reason is that he expounds 'lemor' as a prohibition said; the Sages disagree, which is why Rambam ruled like them."
+    },
+    {
+     "who": {
+      "he": "קנאת סופרים",
+      "en": "Kinaat Sofrim"
+     },
+     "ref": "Kinaat Sofrim on Sefer HaMitzvot, Positive Commandments List 38:5",
+     "quote": "כעשה לענין איסורא אבל לא עשה ממש למניינא",
+     "he": "קנאת סופרים: לאו הבא מכלל עשה הוא ״כעשה״ לענין איסור, אבל אינו עשה ממש לענין המנין.",
+     "en": "Kinaat Sofrim: a prohibition implied from a positive command is 'like a positive command' for the prohibition but not truly a positive command for the count."
+    },
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Yoreh De'ah 306:8",
+     "quote": "המקדיש תמימים לבדה\"ב עובר בעשה ול\"ת כדאיתא בתמורה",
+     "he": "ערוך השולחן מזכיר שהמקדיש תמימים לבדק הבית עובר בעשה ובלא תעשה, כמבואר בתמורה.",
+     "en": "Arukh HaShulchan mentions that one who consecrates unblemished animals for Temple repair transgresses a positive and a negative commandment, as stated in Temurah."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    7,
+    11
+   ],
+   "he": {
+    "title": "המעלה אברי בעלי מומין: ״לאו שבכללות״ — רבא ואביי",
+    "gemara": "רבא: המעלה אברי בעלי מומין עובר משום ״בל תקטירו כולו״ ומשום ״בל תקטירו מקצתו״; אביי: אין לוקין על לאו שבכללות. מקשים מהברייתא שהמקדיש בעלי מומין עובר משום חמשה שמות, ואביי מתרץ ״בגברי קתני״ ודוחים, ואחר כך מתרץ שמוציא את הקטרת המקצת ומכניס את קבלת הדם — וזה קשה כי קבלה היא לרבי יוסי ברבי יהודה ולא לתנא קמא. בלישנא אחרינא: הסיפא כרבי יוסי ברבי יהודה והרישא כרבנן, ותיובתא דאביי.",
+    "halakha": "הרמב״ם (סנהדרין והעונשין י״ח:ב׳): ״וְכָל לָאו שֶׁבִּכְלָלוֹת אֵין לוֹקִין עָלָיו״."
+   },
+   "en": {
+    "title": "One who burns the limbs of blemished animals: 'a prohibition within a general category' — Rava and Abaye",
+    "gemara": "Rava: one who burns the limbs of blemished animals transgresses 'do not burn all of it' and 'do not burn part of it'; Abaye: one is not flogged for a prohibition within a general category. The baraita that one who consecrates blemished animals transgresses five names is raised against Abaye; he answers 'it speaks of different men' and is refuted, then says to remove burning part and insert collection of blood, but collection is Rabbi Yosei son of Rabbi Yehuda's view, not the first tanna's. In the other version, the end of the baraita is like Rabbi Yosei son of Rabbi Yehuda and the start like the Rabbis, and Abaye is refuted.",
+    "halakha": "Rambam (Sanhedrin 18:2): 'a prohibition within a general category is not flogged'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7b:2",
+     "quote": "על לאו שכולל בו ב' איסורין דכל הקטרת כולו וכל הקטרת מקצתו מחד לאו נפקא מלא תתנו",
+     "he": "רבינו גרשום: אביי אומר שלאו שכולל שני איסורים — הקטרת כולו והקטרת מקצתו — יוצא מלאו אחד, ״לא תתנו״.",
+     "en": "Rabbeinu Gershom: Abaye means a prohibition that contains two prohibitions, burning all and burning part, which come from the single prohibition 'lo titnu'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7b:3",
+     "quote": "אחד מקדיש ואחד שוחט ואחד מקטיר לוקה כל אחד",
+     "he": "רבינו גרשום: ״בגברי קתני״ — אחד מקדיש, אחד שוחט ואחד מקטיר, וכל אחד לוקה.",
+     "en": "Rabbeinu Gershom: 'it speaks of different men' — one consecrates, one slaughters and one burns, and each is flogged."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:7:2",
+     "quote": "דהקטרת כולו ומקצתו מחד לאו נפקי",
+     "he": "רש״י: הקטרת כולו ומקצתו יוצאות מלאו אחד, ״ואשה לא תתנו מהם״.",
+     "en": "Rashi: burning all and burning part come from one prohibition, 'and an offering by fire you shall not give from them'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:9:1",
+     "quote": "אבל אי מקטיר חד לכולהו לא לקי אלא משום כולו",
+     "he": "רש״י: אם אדם אחד מקטיר את כולו, הוא לוקה רק משום ״כולו״.",
+     "en": "Rashi: if one person burns all of it, he is flogged only for 'all of it'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:10:1",
+     "quote": "או כולו או מקצתו ועייל קבלת הדם",
+     "he": "רש״י: אביי מוציא אחד מהם, כולו או מקצתו, ומכניס קבלת הדם.",
+     "en": "Rashi: Abaye removes one of them, whole or part, and inserts collection of the blood."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 7b:7:1",
+     "quote": "אין לוקין תרתי קאמר אבל חדא לקי",
+     "he": "התוספות מביאים את רש״י: ״אין לוקין״ של אביי פירושו שאין לוקין שתי מלקיות, אבל אחת לוקה.",
+     "en": "Tosafot bring Rashi: Abaye's 'one is not flogged' means not twice, but once he is flogged."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 18:2",
+     "quote": "וְכָל לָאו שֶׁבִּכְלָלוֹת אֵין לוֹקִין עָלָיו",
+     "he": "הרמב״ם: כל לאו שבכללות אין לוקין עליו.",
+     "en": "Rambam: one is not flogged for any prohibition within a general category."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Things Forbidden on the Altar 1:4",
+     "quote": "הִקְדִּישׁ בַּעַל מוּם וּשְׁחָטוֹ וְזָרַק דָּמוֹ וְהִקְטִיר אֵימוּרָיו לוֹקֶה אַרְבַּע",
+     "he": "הרמב״ם: מי שהקדיש בעל מום, שחטו, זרק דמו והקטיר אימוריו לוקה ארבע מלקיות.",
+     "en": "Rambam: one who consecrated a blemished animal, slaughtered it, sprinkled its blood and burned its sacrificial parts is flogged four times."
+    },
+    {
+     "who": {
+      "he": "רמב״ן",
+      "en": "Ramban"
+     },
+     "ref": "Hasagot HaRamban on Sefer HaMitzvot, Shorashim 9:10",
+     "quote": "והדברים נראים כטעות בספרים שלנו וגרסת הרב נכונה בהם",
+     "he": "הרמב״ן בהשגותיו: בספרים שלנו מוחלפות הגרסאות במחלוקת אביי ורבא על לאו שבכללות, וגרסת הרמב״ם נכונה.",
+     "en": "Ramban in his glosses: in our books the readings are swapped in the dispute of Abaye and Rava on a prohibition within a general category, and Rambam's reading is correct."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Things Forbidden on the Altar 1:4:2",
+     "quote": "שזה שאמרו עובר בה' אמנם הוא עם סברתו שסובר שלוקין על לאו שבכללות",
+     "he": "הכסף משנה מביא מהרמב״ם בספר המצוות שהברייתא ״עובר בחמשה״ היא כדעת מי שסובר שלוקין על לאו שבכללות.",
+     "en": "Kessef Mishneh brings Rambam's Sefer HaMitzvot that the baraita 'transgresses five' fits the view that one is flogged for a prohibition within a general category."
+    },
+    {
+     "who": {
+      "he": "יד איתן",
+      "en": "Yad Eitan"
+     },
+     "ref": "Yad Eitan on Mishneh Torah, Things Forbidden on the Altar 1:4:1",
+     "quote": "הא לא אשכחן תנא דפליג עלה דההיא ברייתא",
+     "he": "יד איתן מביא את קושיית הכסף משנה: איך פסק הרמב״ם כרבא כשלא מצאנו תנא החולק על הברייתא.",
+     "en": "Yad Eitan brings the Kessef Mishneh's question: how did Rambam rule like Rava when we find no tanna who disagrees with that baraita?"
+    },
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 290:1:1",
+     "quote": "דהר\"מ פסק דאין לוקין על לאו שבכללות שנים",
+     "he": "המנחת חינוך: הרמב״ם פסק שאין לוקין שתי מלקיות על לאו שבכללות, אך אם הקטיר מקצתו לוקה אחת.",
+     "en": "Minchat Chinukh: Rambam ruled that one is not flogged twice for a prohibition within a general category, though one is flogged once if he burned part."
+    },
+    {
+     "who": {
+      "he": "קנאת סופרים",
+      "en": "Kinaat Sofrim"
+     },
+     "ref": "Kinaat Sofrim on Sefer HaMitzvot, Shorashim 9:31",
+     "quote": "ולפי זה בהקטרת כלו מיחייב תרתי משום כלו ומשום מקצתו",
+     "he": "קנאת סופרים: לפי רבא המקטיר את כולו חייב שתים — משום כולו ומשום מקצתו.",
+     "en": "Kinaat Sofrim: according to Rava one who burns all of it is liable twice, for all of it and for part of it."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    12,
+    13
+   ],
+   "he": {
+    "title": "המשנה: הכהנים ממירים בשלהם — רבי עקיבא ורבי יוחנן בן נורי בבכור",
+    "gemara": "הכהנים ממירים בשלהם וישראל בשלהם, אבל כהן אינו ממיר בחטאת, באשם ובבכור. רבי עקיבא: חטאת ואשם מתנה לכהן ובכור מתנה לכהן, ומה בחטאת ואשם אין ממירין אף בבכור. רבי יוחנן בן נורי מקשה שבחטאת ואשם אין זכין בהם בחייהם ואילו בבכור זכין, ורבי עקיבא משיב מ״והיה הוא ותמורתו יהיה קדש״ — הקדושה חלה בבית הבעלים, אף תמורה בבית הבעלים.",
+    "halakha": "הרמב״ם (תמורה א׳:ט׳): ״וְאֵין הַכֹּהֲנִים מְמִירִין בִּבְכוֹר שֶׁאַף עַל פִּי שֶׁהוּא זוֹכֶה בּוֹ מֵחַיִּים אֵינוֹ זוֹכֶה בּוֹ מִתְּחִלָּה״."
+   },
+   "en": {
+    "title": "The mishna: priests substitute for their own — Rabbi Akiva and Rabbi Yochanan ben Nuri on the firstborn",
+    "gemara": "Priests substitute for their own offerings and Israelites for theirs, but a priest does not substitute for a sin offering, a guilt offering or a firstborn. Rabbi Akiva: a sin and a guilt offering are a gift to the priest, and so is a firstborn; just as one does not substitute for the former, so too for the firstborn. Rabbi Yochanan ben Nuri objects that priests do not acquire sin and guilt offerings in their lifetime, whereas they do acquire a firstborn; Rabbi Akiva answers from 'it and its substitute shall be holy': sanctity falls in the owners' house, so too a substitute in the owners' house.",
+    "halakha": "Rambam (Substitution 1:9): 'priests do not substitute for a firstborn, for even though he acquires it in its lifetime, he does not acquire it from the beginning'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7b:6",
+     "quote": "וכיון שבא ליד כהן יצא מבית בעלים הילכך אין ממירין",
+     "he": "רבינו גרשום: הקדושה חלה בבית הבעלים, וכשבא ליד כהן יצא מבית בעלים ולכן אין ממירין.",
+     "en": "Rabbeinu Gershom: the sanctity falls in the owners' house, and once it comes to the priest's hand it has left the owners' house, so one does not substitute."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:12:2",
+     "quote": "אין לו חלק בו אלא משעת הקטרת אימורין ואילך",
+     "he": "רש״י: בחטאת ואשם אין לכהן חלק אלא מהקטרת אימורין ואילך.",
+     "en": "Rashi: in a sin or guilt offering the priest has no share until the sacrificial parts are burned."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:13:2",
+     "quote": "אבל ישראל אם המיר בו נתפס בקדושה שהרי ברשותו חלה קדושה על הבכור",
+     "he": "רש״י: ישראל שהמיר בבכור התמורה נתפסת, כי הקדושה חלה על הבכור ברשותו.",
+     "en": "Rashi: if an Israelite substitutes for a firstborn the substitute takes effect, since the firstborn's sanctity fell in his possession."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 7b:13:1",
+     "quote": "ואי זכין בהן בחייהן היכי מימר למאן דאמר בגמרא בתר מתכפר אזלינן",
+     "he": "התוספות שואלים: אם זכין בהם בחייהם, איך אומר מי שהולך אחר המתכפר.",
+     "en": "Tosafot ask: if they do acquire them in life, how does the one who follows the person gaining atonement say so?"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:9",
+     "quote": "וְאֵין הַכֹּהֲנִים מְמִירִין בִּבְכוֹר שֶׁאַף עַל פִּי שֶׁהוּא זוֹכֶה בּוֹ מֵחַיִּים אֵינוֹ זוֹכֶה בּוֹ מִתְּחִלָּה",
+     "he": "הרמב״ם: הכהנים אינם ממירים בבכור, כי תחילתו בבית ישראל.",
+     "en": "Rambam: priests do not substitute for a firstborn, because its beginning is in an Israelite's house."
+    },
+    {
+     "who": {
+      "he": "ספר יראים",
+      "en": "Sefer Yereim"
+     },
+     "ref": "Sefer Yereim 247:1",
+     "quote": "הכהנים ממירין בשלהן וישראלים ממירין בשלהן אין הכהנים ממירין לא בחטאות ולא באשמות ולא בבכור",
+     "he": "ספר יראים מביא את משנת תמורה (ז׳ ב) בדיון באזהרת ״לא יחליפנו ולא ימיר אותו״.",
+     "en": "Sefer Yereim cites the Mishna of Temurah (7b) in discussing the warning 'he shall not exchange it nor substitute it'."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:10:14",
+     "quote": "דוקא הבעלים הישראלים ממירין על הבכור כל זמן שהוא ברשותם",
+     "he": "התורה תמימה: דוקא הבעלים הישראלים ממירים על הבכור כל זמן שהוא ברשותם.",
+     "en": "Torah Temimah: only the Israelite owners substitute for the firstborn, while it is in their possession."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Forbidden Intercourse 20:18:1",
+     "quote": "ובכור תיכף כשנותן לכהן הוה קרבן כהן",
+     "he": "הצפנת פענח מציין מה שמחלק בתמורה ז׳ ב בין בכור לשאר קרבנות לעניין זכיית הכהן.",
+     "en": "Tzafnat Pa'neach notes the distinction made in Temurah 7b between a firstborn and other offerings regarding the priest's acquisition."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    14,
+    16
+   ],
+   "he": {
+    "title": "מכירת בכור תם חי: רב נחמן ורבא",
+    "gemara": "במשנה במעשר שני: בכור מוכרין אותו תם חי ובעל מום חי ושחוט. רב נחמן בשם רבה בר אבוה: לא שנו אלא בזמן הזה שיש לכהן זכייה בגוויה, אבל בזמן שבית המקדש קיים אין מוכרין תמים חי. רבא מקשה: ״חי אין, שחוט לא״ — בזמן הזה אין תם שחוט, אז בזמן הבית, וקתני ״חי״. רב נחמן משיב שהמשנה לא אומרת ״שחוט לא״, והיא באה ללמד שגם בזמן הזה מוכרין תמים חי.",
+    "halakha": "הרמב״ם (בכורות א׳:י״ז): ״וּבַזְּמַן הַזֶּה שֶׁאֵין בַּיִת הוֹאִיל וְהוּא עוֹמֵד לַאֲכִילָה הֲרֵי הוּא מֻתָּר לְמָכְרוֹ״."
+   },
+   "en": {
+    "title": "Selling an unblemished firstborn alive: Rav Nachman and Rava",
+    "gemara": "The mishna in Maaser Sheni: a firstborn may be sold unblemished alive and blemished alive or slaughtered. Rav Nachman in the name of Rabbah bar Avuha: this was taught only in the present, when the priest has acquisition in it, but when the Temple stands one may not sell an unblemished one alive. Rava objects: 'alive yes, slaughtered no' — in the present there is no unblemished slaughtered animal, so it must be the Temple era, yet it says 'alive'. Rav Nachman answers that the mishna does not say 'slaughtered no'; it comes to teach that even in the present one may sell an unblemished one alive.",
+    "halakha": "Rambam (Firstlings 1:17): 'in the present, when there is no Temple, since it is destined to be eaten, it is permitted to sell it'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:14:1",
+     "quote": "והלוקח ימתין עד שיפול בו מום ויאכלנו",
+     "he": "רש״י: בזמן הזה מוכרין תם חי והלוקח ימתין עד שיפול בו מום ויאכלנו.",
+     "en": "Rashi: in the present one sells an unblemished one alive, and the buyer waits until a blemish falls on it and eats it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:14:6",
+     "quote": "דלית לכהן זכייה בגויה אלא מהקטרת אימורין ואילך",
+     "he": "רש״י: בזמן הבית אין לכהן זכייה בגוף הבכור אלא מהקטרת אימורין ואילך.",
+     "en": "Rashi: when the Temple stands the priest has no acquisition in the firstborn's body until the sacrificial parts are burned."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:15:1",
+     "quote": "מי איכא תם שחוט - הא הוי קדשים בחוץ",
+     "he": "רש״י: בזמן הזה תם שחוט הוא קדשים בחוץ.",
+     "en": "Rashi: in the present an unblemished slaughtered one would be an offering slaughtered outside."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 7b:16:2",
+     "quote": "ובזמן הזה ליכא תם שחוט",
+     "he": "רש״י: המשנה עוסקת בזמן הזה ובזמן הזה אין תם שחוט, ולכן לא משמע ממנה ״שחוט לא״.",
+     "en": "Rashi: the mishna deals with the present, when there is no unblemished slaughtered animal, so 'slaughtered no' is not implied."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7b:8",
+     "quote": "דכיון דאין מזבח הוי כולו דכהן",
+     "he": "רבינו גרשום: בזמן הזה הבכור כולו של הכהן כי אין מזבח.",
+     "en": "Rabbeinu Gershom: in the present the firstborn belongs entirely to the priest because there is no altar."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 7b:9",
+     "quote": "הא אין שוחטין את הבכור בזמן הזה אלא במומו",
+     "he": "רבינו גרשום: בזמן הזה אין שוחטין את הבכור אלא במומו.",
+     "en": "Rabbeinu Gershom: in the present one slaughters a firstborn only with its blemish."
+    },
+    {
+     "who": {
+      "he": "רבינו חננאל",
+      "en": "Rabbeinu Chananel"
+     },
+     "ref": "Rabbeinu Chananel on Bava Kamma 12b:2",
+     "quote": "ואוקמה רב נחמן התם בבכור בזמן הזה דכיון דלא חזי להקרבה אית לכהנים זכייה בגויה",
+     "he": "רבינו חננאל: רב נחמן העמיד את המשנה בבכור בזמן הזה, כי כיון שאינו ראוי להקרבה יש לכהנים זכייה בגופו.",
+     "en": "Rabbeinu Chananel: Rav Nachman established the mishna for a firstborn in the present, since it is not fit for offering and the priests have acquisition in its body."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Firstlings 1:17",
+     "quote": "וּבַזְּמַן הַזֶּה שֶׁאֵין בַּיִת הוֹאִיל וְהוּא עוֹמֵד לַאֲכִילָה הֲרֵי הוּא מֻתָּר לְמָכְרוֹ",
+     "he": "הרמב״ם: בזמן הזה מותר למכור את הבכור אפילו תמים, שהוא עומד לאכילה.",
+     "en": "Rambam: in the present it is permitted to sell the firstborn even unblemished, since it is destined to be eaten."
+    },
+    {
+     "who": {
+      "he": "ר״ש משאנץ",
+      "en": "Rash MiShantz"
+     },
+     "ref": "Rash MiShantz on Mishnah Maaser Sheni 1:2:3",
+     "quote": "משמע לפי המסקנא דאפילו רבי יוסי הגלילי מודה דלא הוי ממון בעלים בזמן שבית המקדש קיים",
+     "he": "הר״ש משאנץ: בבבא קמא משמע שגם רבי יוסי הגלילי מודה שבזמן שבית המקדש קיים אין הבכור ממון בעלים.",
+     "en": "Rash MiShantz: in Bava Kamma it appears that even Rabbi Yosei HaGelili agrees that when the Temple stands the firstborn is not the owner's property."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Yoreh De'ah 307:3:1",
+     "quote": "ובזמן הזה בין תם בין בעל מום יכול הכהן למוכרו",
+     "he": "בית יוסף: בזמן שבית המקדש קיים אינו רשאי למכרו כל זמן שהוא תם, ובזמן הזה הכהן יכול למכרו בין תם בין בעל מום, כמבואר בתמורה ז׳ ב.",
+     "en": "Beit Yosef: when the Temple stands he may not sell it while unblemished, but in the present the priest may sell it unblemished or blemished, as in Temurah 7b."
+    },
+    {
+     "who": {
+      "he": "ביאור הגר״א",
+      "en": "Beur HaGra"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Even HaEzer 28:61",
+     "quote": "ומוקמי' בפ\"ק דתמורה בזה\"ז וכ\"פ רמב\"ם וכ\"פ הרא\"ש",
+     "he": "הגר״א: המשנה שמקדשין בבכור מועמדת בפרק קמא דתמורה בזמן הזה, וכן פסקו הרמב״ם והרא״ש.",
+     "en": "The Gra: the mishna that one may betroth with a firstborn is established in Temurah ch. 1 for the present, and Rambam and Rosh ruled so."
+    },
+    {
+     "who": {
+      "he": "תוספות רבי עקיבא איגר",
+      "en": "Tosafot Rabbi Akiva Eiger"
+     },
+     "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Maaser Sheni 1:2:2",
+     "quote": "אבל אחר ההקטרה דזכה בו כהן יכול למוכרו",
+     "he": "רבי עקיבא איגר: לכאורה אחר ההקטרה, כשזכה בו כהן, יכול למוכרו, ומקשה על הסוגיה.",
+     "en": "Rabbi Akiva Eiger: it would seem that after the burning, when the priest has acquired it, he can sell it, and he raises a difficulty with the sugya."
+    },
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Maaser Sheni 1:2:2",
+     "quote": "דבזמן המקדש אין מוכרים אותו תמים שעומד לקרבן ואין לכהן זכות בו",
+     "he": "התוספות יום טוב: המשנה בזמן הזה, כי בזמן המקדש אין מוכרים אותו תמים.",
+     "en": "Tosafot Yom Tov: the mishna is about the present, since when the Temple stands one may not sell it unblemished."
+    },
+    {
+     "who": {
+      "he": "נודע ביהודה",
+      "en": "Noda BiYehudah"
+     },
+     "ref": "Noda BiYehudah II, Even HaEzer 129:26",
+     "quote": "בזמן המקדש דלהקרבה עומד אין הכהן יכול למכרו חי שעדיין אין לו זכיה בו",
+     "he": "נודע ביהודה: בזמן המקדש הכהן אינו יכול למכור בכור חי כי עדיין אין לו זכייה בו, כמו שאמר רב נחמן.",
+     "en": "Noda BiYehudah: when the Temple stands the priest cannot sell a firstborn alive, as he has no acquisition in it yet, as Rav Nachman said."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Numbers 18:17:3",
+     "quote": "אבל בזמן המקדש דלהקרבה עומד אסור למכרו תמים חי",
+     "he": "התורה תמימה: בזמן המקדש אסור למכור בכור תמים חי.",
+     "en": "Torah Temimah: when the Temple stands it is forbidden to sell an unblemished firstborn alive."
+    },
+    {
+     "who": {
+      "he": "מראה הפנים",
+      "en": "Mareh HaPanim"
+     },
+     "ref": "Mareh HaPanim on Jerusalem Talmud Bava Kamma 1:2:4:1",
+     "quote": "אבל בזמן הזה אפילו תמים חי ממון כהן הוא",
+     "he": "מראה הפנים: בזמן הזה אפילו תמים חי הוא ממון כהן, כאוקימתא דרב נחמן.",
+     "en": "Mareh HaPanim: in the present even an unblemished one alive is the priest's property, according to Rav Nachman's explanation."
+    }
+   ]
+  }
+ ]
+}
