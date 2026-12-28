@@ -1,0 +1,1316 @@
+{
+ "ref": "Temurah 8",
+ "date": "2026-12-28",
+ "he": {
+  "overview": "הדף עוסק בשאלה אם לכהן זכייה בגוף בכור תם (״זכייה בגויה״) כבר מחיים: עמוד א מקשה על רב נחמן מברייתות, מתערובות כהנת ושפחה, מעיר הנידחת ומ״ומעלה מעל בה׳״; עמוד ב מתרץ בבכור בחוצה לארץ כרבי שמעון, דן בתמורה בבכור בבית הכהן, ובאיסור כהן למכור לישראל ״ככהן המסייע בבית הגרנות״ ובמעשה מר זוטרא. המפרשים נחלקים בהסבר ״זמן הזה״ מול ״זמן שבית המקדש קיים״, בטעם ״בהמתה״ בעיר הנידחת, ובדין הבכור היום.",
+  "title": "סיכום — תמורה ח׳"
+ },
+ "en": {
+  "overview": "The daf asks whether a kohen acquires the body of an unblemished bechor (zechiya begavayhi) already while it is alive. Amud a challenges Rav Nachman from baraitot, from the mixed-up kohenet's and maidservant's children, from the condemned city, and from 'and commits a trespass against the Lord'. Amud b answers with a bechor outside Israel following Rabbi Shimon, then treats temura with a bechor in the kohen's house, the ban on a kohen selling to an Israelite as 'a kohen who helps at the threshing floor', and the story of Mar Zutra. The commentators differ on 'nowadays' versus 'while the Temple stands', on the reason for 'its animal' in the condemned city, and on the present-day law of the bechor.",
+  "title": "Summary — Temurah 8"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "אית להו לכהן"
+   ],
+   "he": {
+    "term": "זכייה בגוויה",
+    "explanation": "השאלה אם הכהן זוכה בגוף הבכור התם כבר בחייו, ולכן יכול למכרו, או שהוא זוכה רק לאחר הקרבת האימורים משולחן גבוה. הגמרא בודקת את כל הסוגיה לפי השאלה הזו, ורב נחמן סובר שבבכור תם אין לכהן זכייה מחיים."
+   },
+   "en": {
+    "term": "Zechiya begavayhi (acquisition of the animal itself)",
+    "explanation": "The question whether the kohen acquires the body of the unblemished bechor already while alive, so that he can sell it, or only after the sacrificial parts are offered, from the Most High's table. The Gemara tests the whole sugya by this question, and Rav Nachman holds that for an unblemished bechor the kohen has no acquisition while alive."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 8a:5:4",
+    "quote": "אלא ודאי אית ליה זכייה מחיים בבכור תם"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 4,
+   "anchors": [
+    "הגדילו התערובות"
+   ],
+   "he": {
+    "term": "תערובות כהן ועבד",
+    "explanation": "שני ילדים, אחד בן כהנת ואחד בן שפחתה, שנתערבו, ואין יודעים מי הכהן. לכן כל אחד ספק כהן: הם משחררים זה את זה, אוכלים בתרומה כל אחד לפי ספקו, ובכורם אינו נמכר אלא רועה עד שיסתאב."
+   },
+   "en": {
+    "term": "Mixed-up kohen and slave",
+    "explanation": "Two children, one of a kohenet and one of her maidservant, were mixed up, and it is unknown which is the kohen. So each is a doubtful kohen: they free each other, each eats teruma on the strength of his doubt, and their bechor is not sold but grazes until it is blemished."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 8a:4:1",
+    "quote": "ואין יודע אי זה כהן ואי זה עבד"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 11,
+   "anchors": [
+    "ולא שלל שמים"
+   ],
+   "he": {
+    "term": "שללה ולא שלל שמים",
+    "explanation": "דרשה בעיר הנידחת: ״שללה״ — של העיר ולא של הקדש. מה שמקדש להקדש אינו נשרף עם העיר. בסוגיה היא משמשת לבדוק אם הבכור, שיש בו זכייה לכהן, נחשב ״שלל שמים״ או לא."
+   },
+   "en": {
+    "term": "'Shelalah velo shelal shamayim'",
+    "explanation": "A derash in the condemned city: 'its spoil' means the city's, not the Temple's. What is consecrated to the Temple is not burned with the city. In the sugya it is used to test whether a bechor, in which the kohen has acquisition, counts as heaven's spoil."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 8a:10",
+    "quote": "תיפוק לי בכור ומעשר נמי משללה ולא שלל שמים"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 13,
+   "anchors": [
+    "שהנאתן לבעלים"
+   ],
+   "he": {
+    "term": "הנאתן לבעלים",
+    "explanation": "ההבדל בין בכור ומעשר לשאר פסולי המוקדשין: את שאר הפסולים פודים ונמכרים באיטליז ונשקלים בליטרא, כי דמיהם להקדש; הבכור והמעשר שאין דמיהם להקדש אלא נאכלים במומם — לא."
+   },
+   "en": {
+    "term": "Their benefit goes to the owners",
+    "explanation": "The difference between bechor and ma'aser and other disqualified consecrated animals: the others are redeemed and sold in the butchers' market and weighed by the litra, since their value goes to the Temple; bechor and ma'aser, whose value does not go to the Temple but which are eaten in their blemish, are not."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Things Forbidden on the Altar 1:12",
+    "quote": "אֲבָל הַבְּכוֹר וְהַמַּעֲשֵׂר שֶׁאֵין דְּמֵיהֶם לַהֶקְדֵּשׁ אֶלָּא נֶאֱכָלִין בְּמוּמָן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 14,
+   "anchors": [
+    "לרבות קדשים קלים"
+   ],
+   "he": {
+    "term": "מעילה בקדשים קלים — ממון בעלים",
+    "explanation": "דרשת רבי יוסי הגלילי שמעילה, כפירה והפקדון חלים בקדשים קלים כי הם ממון בעליהם מחיים. הגמרא מגיעה לדרשה כדי להוכיח שבבכור ״ממון כהן״ הוא ביחס לבעלים והכהן."
+   },
+   "en": {
+    "term": "Me'ilah and lesser sacrifices — owner's property",
+    "explanation": "Rabbi Yosei HaGlili's derash that the laws of trespass, denial and deposit apply to lesser sacrifices because while alive they are their owners' property. The Gemara brings the derash to prove that a bechor is the kohen's property in relation to the owner and the kohen."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 8a:12",
+    "quote": "לרבות קדשים קלים שהן ממונן"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 1,
+   "anchors": [
+    "אם באו תמימין יקרבו"
+   ],
+   "he": {
+    "term": "״אם באו תמימים יקרבו״ (רבי שמעון)",
+    "explanation": "רבי שמעון סבור שבכורות תמימים שהובאו מחוץ לארץ — מקריבים אותם בדיעבד, אך לכתחילה אין חיוב להביאם. לכן בכור בחוץ לארץ אינו עומד להקרבה והוא ממון כהן, ובכך מתרצים אביי ורבינא את הקושיות על רב נחמן."
+   },
+   "en": {
+    "term": "'If unblemished ones came, they are offered' (Rabbi Shimon)",
+    "explanation": "Rabbi Shimon holds that unblemished bechorot brought from outside Israel are offered after the fact, but there is no obligation to bring them at the outset. So a bechor outside Israel is not standing for sacrifice and is the kohen's property, which is how Abaye and Ravina answer the challenges to Rav Nachman."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 8b:1:2",
+    "quote": "אם באו בכורות תמימים מחוצה לארץ יקרבו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 4,
+   "anchors": [
+    "אין עושין תמורה"
+   ],
+   "he": {
+    "term": "תמורה בבכור",
+    "explanation": "בכור אינו מתקדש בקדושת מזבח, ולכן שאלה אם אפשר להמיר בו. הבעלים עושים תמורה כל זמן שהוא בביתם, וכשבא ליד כהן — מחלוקת התנאים אם הכהן או הבעלים עושים תמורה."
+   },
+   "en": {
+    "term": "Temura with a bechor",
+    "explanation": "Whether a bechor can be substituted for. The owners make temura as long as it is in their house; once it reaches the kohen, the Tannaim differ over whether the kohen or the owners can make temura."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Substitution 1:9",
+    "quote": "אֲבָל הַבְּעָלִים שֶׁהֵמִירוּ בִּבְכוֹר כָּל זְמַן שֶׁהוּא בְּבֵיתָם עוֹשִׂים תְּמוּרָה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 9,
+   "anchors": [
+    "ככהן המסייע בבית הגרנות"
+   ],
+   "he": {
+    "term": "כהן המסייע בבית הגרנות",
+    "explanation": "כהן שעוזר בגורן, ונותן לו הבעלים תרומה כשכר העבודה — אסור לתת לו, כי נראה כאילו נותן בשכר. כאן: כהן שמוכר בכור בזול לישראל נראה כמי שמוכר כדי שהישראל יתן לו בכורות אחרים."
+   },
+   "en": {
+    "term": "A kohen who helps at the threshing floor",
+    "explanation": "A kohen who helps at the threshing floor and receives teruma as wages — it is forbidden to give it to him, since it looks like payment. Here: a kohen who sells a bechor cheaply to an Israelite looks like he does so in order that the Israelite give him other bechorot."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 8b:9:1",
+    "quote": "נראה ככהן המסייע בבית הגרנות לזרות ולעמר כדי שיתנו לו התרומות"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    3
+   ],
+   "he": {
+    "title": "״לא תפדה ונמכר הוא״ — האם לכהן זכייה בגוף הבכור",
+    "gemara": "הברייתא אומרת על הבכור ״לא תפדה״ אך ״נמכר הוא״. הגמרא שואלת באיזה מצב עוסקים: אם בזמן הזה — אין מזבח לזרוק את הדם; אם בזמן הבית ובבעל מום — אינו ראוי להקרבה, ולכן הסיפא ״ואת דמם תזרוק״ היא בתם. ואם הרישא ״נמכר הוא״ בתם — מכאן שיש לכהן זכייה בגוף הבכור. הגמרא עונה שהרישא בבעל מום והסיפא בתם.",
+    "halakha": "הרמב״ם (בכורות א:ג): בכור בעל מום ״אם רצה אוכלו בכל מקום או מוכרו או מאכילו למי שירצה״ — כלומר הרמב״ם קובע שהוא נכסי כהן."
+   },
+   "en": {
+    "title": "'Lo tifdeh venimkar hu': does the kohen own the bechor itself",
+    "gemara": "The baraita says of a bechor 'you shall not redeem' yet 'it is sold'. The Gemara asks what case this is: nowadays there is no altar to throw the blood on; in Temple times with a blemished animal it is unfit for the altar, so the closing words 'and you shall throw their blood' must be about an unblemished one. If 'it is sold' were also said of an unblemished bechor, the kohen would own the animal itself. The Gemara answers that the first half is about a blemished animal and the last about an unblemished one.",
+    "halakha": "Rambam (Firstlings 1:3): a blemished bechor — the kohen may eat it anywhere, sell it, or feed it to whomever he wishes."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:1:1",
+     "quote": "פדיון אין לו שיכנס הפדיון בקדושה והוא יצא לחולין",
+     "he": "אין לו פדיון — שלא ייכנס הפדיון בקדושה והבכור ייצא לחולין.",
+     "en": "He has no redemption, because the redemption money would take on the sanctity and the bechor itself would go out to chol."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:1:2",
+     "quote": "ונאכל בקדושה וזו היא קדושה שלא ישחטנו באיטליז ולא ישקלנו בליטרא",
+     "he": "״נמכר הוא״ — נאכל בקדושתו; וקדושה זו היא שאינו נשחט באיטליז ואינו נשקל בליטרא.",
+     "en": "'It is sold' — it is eaten with its sanctity, and this sanctity means it is not slaughtered in the butcher's market nor weighed by the litra."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:2:1",
+     "quote": "וסופיה דכתיב ואת דמם תזרוק בתם",
+     "he": "הרישא של הפסוק עוסקת בבעל מום, וסופו ״ואת דמם תזרוק״ בתם.",
+     "en": "The first part of the verse is about a blemished animal, and its end, 'and you shall throw their blood', is about an unblemished one."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:1",
+     "quote": "דכהן מוכר אותו דהא לא כתיב ביה",
+     "he": "הכהן מוכר את הבכור, שהרי לא נאמר בו ״לא ימכר״ ולא ״לא יגאל״.",
+     "en": "The kohen sells it, since it is not written of it that it may not be sold or redeemed."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:2",
+     "quote": "ולא קשיא רישיה דקרא דכתיב לא תפדה ואמרינן דנמכר הוא בבעל מום",
+     "he": "אין קושיה: הרישא ״לא תפדה״ ״נמכר הוא״ נאמרה בבעל מום, והסיפא ״ואת דמם תזרוק״ בתם.",
+     "en": "There is no difficulty: the first part, 'you shall not redeem' and 'it is sold', is said of a blemished animal, and the end, 'throw their blood', of an unblemished one."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 8a:1:1",
+     "quote": "הוא בקדושתו לענין דאינו נמכר באיטליז",
+     "he": "תוספות: ״לא תפדה״ — הבכור נשאר תמיד בקדושתו לעניין שאינו נמכר באיטליז ואינו נשקל בליטרא.",
+     "en": "Tosafot: 'you shall not redeem' — the bechor always remains in its sanctity in that it is not sold in the butcher's market and not weighed by the litra."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Firstlings 1:3",
+     "quote": "אִם רָצָה אוֹכְלוֹ בְּכָל מָקוֹם אוֹ מוֹכְרוֹ אוֹ מַאֲכִילוֹ לְמִי שֶׁיִּרְצֶה",
+     "he": "בבכור בעל מום הכהן אוכלו בכל מקום, מוכרו או מאכילו למי שירצה, ״והרי הוא נכסי כהן״.",
+     "en": "For a blemished bechor the kohen may eat it anywhere, sell it, or feed it to whomever he likes, 'and it is the kohen's property'."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מנחת חינוך",
+      "en": "Minchat Chinukh"
+     },
+     "ref": "Minchat Chinukh 393:1:1",
+     "quote": "אין חילוק בין בכור תם ובין בכור",
+     "he": "המנחת חינוך: לדעת הרמב״ם אין הבדל בין בכור תם לבעל מום — אסור לפדותו ועובר בלאו, ואם פדה אינו פדוי.",
+     "en": "Minchat Chinukh: on Rambam's view there is no difference between a tam and a blemished bechor — it is forbidden to redeem it and one transgresses a lav, and if one did redeem it, it is not redeemed."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Numbers 18:17:3",
+     "quote": "אבל משיבא ליד כהן מוכרו לאחרים ומקדש בו את האשה",
+     "he": "התורה תמימה: ״לא תפדה״ — הבעלים אינם פודים אותו כדי להוציאו מקדושת בכור, אבל משיבוא ליד כהן מוכרו לאחרים ומקדש בו אשה, שהוא ממונו.",
+     "en": "Torah Temimah: 'you shall not redeem' means the owners may not redeem it out of bechor sanctity, but once it reaches the kohen he sells it to others and may betroth a woman with it, since it is his property."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    4,
+    8
+   ],
+   "he": {
+    "title": "בכור של תערובת כהנת וולד שפחתה",
+    "gemara": "רב משרשיא מקשה מברייתא: כהנת שנתערב ולדה בולד שפחתה והגדילו — משחררין זה את זה, שניהם אוכלים בתרומה, ובכורם ירעה עד שיסתאב ויאכל במומו. הגמרא שואלת: אם בזמן הזה — מה שונה משלנו שגם אצלנו צריך מום? ואם בזמן הבית — אם לכהן זכייה בגופו היה מקום להשהותו, ואם לא — שיבוא גזבר ויקחנו. רב נחמן עונה: בזמן הזה, ואצלנו נותנים לכהן במומו, ואילו אצלם כל אחד טוען ״אני כהן״ ואין מוציאים מידו.",
+    "halakha": "בשולחן ערוך (אה״ע ג:ח) נפסק שבתערובת כזו כל אחד ספק כהן, ״ונותנים עליהם חומרי ישראל וחומרי כהנים״."
+   },
+   "en": {
+    "title": "The bechor of mixed-up kohen's child and maidservant's child",
+    "gemara": "Rav Mesharshiya objects from a baraita: a kohenet whose child was mixed up with her maidservant's child — once grown they free each other, both eat teruma, and their bechor must graze until it is blemished and then be eaten in its blemish. The Gemara asks: if this is nowadays, how does ours differ, since ours too needs a blemish? If in Temple times, then if the kohen has acquisition of the animal itself it makes sense to keep it, but if not, the treasurer should take it. Rav Nachman answers: it is nowadays — ours we give to a kohen in its blemish, while theirs each claims 'I am the kohen' and cannot be removed from him.",
+    "halakha": "The Shulchan Arukh (EH 3:8) rules that in such a mix-up each one is a doubtful kohen, 'and the stringencies of an Israelite and of a kohen are applied to them'."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:4:1",
+     "quote": "ואין יודע אי זה כהן ואי זה עבד",
+     "he": "״בולד שפחתה״ — ואין יודעים מי הכהן ומי העבד.",
+     "en": "'The child of her maidservant' — and it is not known which is the kohen and which the slave."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:4:2",
+     "quote": "כל אחד ואחד כותב אם אני הרב ואתה העבד הרי אתה בן חורין",
+     "he": "משחררין זה את זה — כל אחד כותב לחברו ״אם אני הרב ואתה העבד, הרי אתה בן חורין״.",
+     "en": "They free each other — each writes to the other: 'if I am the master and you the slave, you are free'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:6:1",
+     "quote": "הנך תערובות ליכא איסור גזל דכל חד אומר אני כהן",
+     "he": "בתערובות אין איסור גזל, שכל אחד אומר ״אני כהן וזוכה אני בו״, והמוציא מחברו עליו הראיה.",
+     "en": "With the mixed-up ones there is no prohibition of robbery, since each says 'I am the kohen and I acquire it', and the one who would take it from another bears the burden of proof."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:5:2",
+     "quote": "והמוציא מחבירו עליו הראייה",
+     "he": "בזמן הבית הבכור יירעה עד שיוממם, כי אילו נתנוהו להקרבה לא יאכלו ממנו עוד, ובבעל מום ״והמוציא מחבירו עליו הראייה״.",
+     "en": "In Temple times the bechor grazes until blemished, since if given for sacrifice they would no longer eat of it, and once blemished 'the one who removes from his fellow bears the burden of proof'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:3",
+     "quote": "דכל חד אמר אם כהן אני תנו לי בשביל עצמי אם עבד כהן אני הרי מותר בתרומה",
+     "he": "בשניהם אוכלים בתרומה ״ממה נפשך״: כל אחד אומר ״אם כהן אני — תנו לי בשביל עצמי, ואם עבד כהן אני — מותר בתרומה״.",
+     "en": "Both eat teruma 'either way': each says 'if I am a kohen, give it to me for myself; if I am a kohen's slave, I may eat teruma'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:4",
+     "quote": "אלא ירעו עד שיסתאבו ויאכלו במומן לבעלים",
+     "he": "בכורות התערובות אינם רשאים למוכרן, כי רק כהן ודאי מוכר בכור, אלא ירעו עד שיסתאבו ויאכלו במומן לבעלים.",
+     "en": "The bechorot of these mixed-up ones may not be sold, since only a certain kohen sells a bechor; they graze until blemished and are eaten in their blemish by the owners."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:6",
+     "quote": "גזבר ולישקליה וליקרביה למזבח",
+     "he": "אם אין לכהן זכייה בגופו, כל שכן הספיקות שאין להם זכייה כלל — ויבוא גזבר ויקח ויקריבנו למזבח.",
+     "en": "If a kohen has no acquisition of the animal itself, all the more the doubtful ones have none at all, and the treasurer should come, take it and offer it on the altar."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:7",
+     "quote": "דבכורות דידן יהבינן לכהן",
+     "he": "״לעולם בזמן הזה״ — בכורות שלנו נותנים לכהן, אבל הם יכולים לדחות את הכהן.",
+     "en": "'Indeed nowadays' — our bechorot we give to the kohen, but they can put the kohen off."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Forbidden Intercourse 20:17",
+     "quote": "וְהִגְדִּילוּ הַתַּעֲרוֹבוֹת כָּל אֶחָד מֵהֶן סְפֵק כֹּהֵן",
+     "he": "הרמב״ם: כשנתערב ולד כהן בולד ישראל והגדילו — כל אחד מהם ספק כהן, ונותנים עליהם חומרי ישראל וחומרי כהנים.",
+     "en": "Rambam: when a kohen's child was mixed up with an Israelite's and they grew up, each of them is a doubtful kohen, and the stringencies of both are applied to them."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Even HaEzer 3:8",
+     "quote": "נושאים נשים הראויות לכהונה ואין מטמאים למתים ולא אוכלים בתרומה",
+     "he": "השולחן ערוך: הם נושאים רק נשים הראויות לכהונה, אינם מטמאים למתים ואינם אוכלים בתרומה.",
+     "en": "Shulchan Arukh: they marry only women fit for a kohen, do not become impure for the dead, and do not eat teruma."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תוספות רבי עקיבא איגר",
+      "en": "Tosafot Rabbi Akiva Eiger"
+     },
+     "ref": "Tosafot Rabbi Akiva Eiger on Mishnah Yevamot 11:5:1",
+     "quote": "אלא דבכור דידן יהבינן לכהן במומייהו",
+     "he": "התוספות רע״א מציין שבסוגיא בתמורה מסקנת הגמרא שמדובר בזמן הזה: בכור שלנו נותנים לכהן במומו, ובתערובות כל אחד מחזיק לעצמו מחמת הספק.",
+     "en": "Tosafot Rabbi Akiva Eiger notes that the Gemara in Temurah concludes this is nowadays: our bechor we give to a kohen in its blemish, and here each keeps it for himself because of the doubt."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 8a:2",
+     "quote": "ויתכן דרב משרשיא הוסיף זה מעצמו ליתר ביאור",
+     "he": "הרש״ש: ייתכן שרב משרשיא הוסיף מעצמו את המילים ״ויאכלו במומן״ לביאור, שכן הן אינן במשנה ביבמות.",
+     "en": "Rashash: it is possible that Rav Mesharshiya added the words 'and be eaten in their blemish' himself for clarity, since they are not in the Mishnah in Yevamot."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Mishnah Yevamot 11:5:1",
+     "quote": "תימה מדוע שינה באלו למיתני בלשון יחיד",
+     "he": "הרש״ש: תמה מדוע שינתה המשנה ביבמות ללשון יחיד, ״ובכורו״, ואילו בתמורה נאמר ״ובכורן״ בלשון רבים.",
+     "en": "Rashash: he wonders why the Mishnah in Yevamot changed to the singular, 'his bechor', while in Temurah it says 'their bechor' in the plural."
+    },
+    {
+     "who": {
+      "he": "חידושי החתם סופר",
+      "en": "Chidushei Chatam Sofer"
+     },
+     "ref": "Chidushei Chatam Sofer on Gittin 42b:5",
+     "quote": "אמנם בתמורה ח' ע\"א מייתי רב משרשיא ברייתא דתני בה להדיא משחררין זא\"ז",
+     "he": "החתם סופר: בתמורה ח׳ ע״א מביא רב משרשיא ברייתא ששנויה בה במפורש ״משחררין זה את זה״.",
+     "en": "Chatam Sofer: in Temurah 8a Rav Mesharshiya brings a baraita in which 'they free each other' is taught explicitly."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Forbidden Intercourse 20:18:1",
+     "quote": "אית ליה זכיה בגדר בעלים מ\"מ כיון דע\"י זה יהיה נפקע ממזבח",
+     "he": "הצפנת פענח: מהגמרא ״אלא אי אמרת לית ליה״ משמע שגם אם לכהן זכייה בגדר בעלים, כיון שבכך הבכור ייפקע מן המזבח — אי אפשר.",
+     "en": "Tzafnat Pa'neach: from the Gemara's 'but if you say he has none' it implies that even if he has a zechiya in the capacity of an owner, since the animal would thereby be removed from the altar, it cannot be."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    9,
+    13
+   ],
+   "he": {
+    "title": "״בהמתה״ ו״שללה״ בעיר הנידחת — בכור ומעשר",
+    "gemara": "רבי שמעון דורש ״בהמתה״ — פרט לבהמת בכור ומעשר, ״שללה״ — פרט לכסף מעשר שני. הגמרא שואלת: אם בזמן הזה — אין עיר הנידחת, שאין עושים אותה אלא בבית דין של שבעים ואחד; אם בבעל מום — זה ״בהמתה״ ממש; ואם בתם ויש לכהן זכייה — מובן, ואם לא — היה פטור משום ״שללה ולא שלל שמים״. התירוץ: בבעל מום, ״בהמתה״ — מי שנאכל בתורת בהמתו, ויצא בכור ומעשר שאינם נאכלים בתורת בהמתם, שכן נמכרים פסולי המוקדשין באיטליז חוץ מהם.",
+    "halakha": "הרמב״ם (איסורי מזבח א:יב): הבכור והמעשר ״שֶׁאֵין דְּמֵיהֶם לַהֶקְדֵּשׁ אֶלָּא נֶאֱכָלִין בְּמוּמָן״ אינם נשחטים ונמכרים בשוק הטבחים, ואף אם התפיס בכור לבדק הבית אינו נשקל בליטרא."
+   },
+   "en": {
+    "title": "'Behemtah' and 'shelalah' in the condemned city — bechor and ma'aser",
+    "gemara": "Rabbi Shimon expounds 'its animal' to exclude the animal of bechor and ma'aser, and 'its spoil' to exclude ma'aser sheni money. The Gemara asks: if nowadays — there is no condemned city, which needs a court of seventy-one; if a blemished animal — that is plainly 'its animal'; if unblemished, and the kohen owns it, it makes sense, but if he does not, it would be excluded anyway by 'its spoil, not heaven's spoil'. The answer: it is a blemished animal, and 'its animal' means one eaten as its own animal, excluding bechor and ma'aser, which are not — since all disqualified consecrated animals may be sold in the butcher's market except those.",
+    "halakha": "Rambam (Things Forbidden on the Altar 1:12): bechor and ma'aser, whose value does not go to the Temple and which are eaten in their blemish, are not slaughtered or sold in the butchers' market, and even if one designated a bechor to the Temple's upkeep it is not weighed by the litra."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:9:1",
+     "quote": "בהמתה משמע בהמה דידה שאין לגבוה חלק בה",
+     "he": "״בהמתה״ משמע בהמה שלה, שאין לגבוה חלק בה.",
+     "en": "'Its animal' implies an animal that is hers, in which the Most High has no portion."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:11:1",
+     "quote": "דכהן אוכל את הבכור וישראל את המעשר ואין לגבוה חלק בהן",
+     "he": "״היינו בהמתה״ — הכהן אוכל את הבכור וישראל את המעשר, ואין לגבוה חלק בהן.",
+     "en": "'That is its animal' — the kohen eats the bechor and an Israelite the ma'aser, and the Most High has no portion in them."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:11:2",
+     "quote": "הוא דזכה כהן בגויה",
+     "he": "רש״י: אין הבכור נפטר משום ״שללה ולא שלל שמים״ כי הוא אינו שלל שמים — הכהן זכה בגופו.",
+     "en": "Rashi: bechor is not exempt by 'its spoil, not heaven's spoil', because it is not heaven's spoil — the kohen has acquired the animal itself."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:8",
+     "quote": "פרט לבהמת בכור ומעשר",
+     "he": "״בהמתה״ שנאמרה בעיר הנידחת — פרט לבהמת בכור ומעשר, שיש בה לגבוה חלק.",
+     "en": "'Its animal', said of the condemned city, excludes the animal of bechor and ma'aser, in which the Most High has a portion."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:9",
+     "quote": "היינו בהמתה דפסול חלק של גבוה",
+     "he": "אם בבכור בעל מום — זה ״בהמתה״, כי נפסל חלק הגבוה למזבח.",
+     "en": "If it is a blemished bechor — that is 'its animal', since the portion of the Most High on the altar is disqualified."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:10",
+     "quote": "אלא מדאיצטריך בהמתה לבכור ש\"מ דאית ליה זכייה בגויה",
+     "he": "מדצריך ״בהמתה״ למעט בכור ומעשר — אף שאפשר היה ללמד מ״שללה ולא שלל שמים״ — מכאן שלכהן זכייה בגופו; וזה קשה לרב נחמן.",
+     "en": "Since 'its animal' is needed to exclude bechor and ma'aser — although 'its spoil, not heaven's spoil' could have taught it — we learn the kohen has acquisition of the animal itself; and this is difficult for Rav Nachman."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:11",
+     "quote": "יצא בכור ומעשר",
+     "he": "״לעולם בבעל מום״ — ״בהמתה״ היא מי שנאכלת בתורת בהמתה, בחולין, ויצאו בכור ומעשר.",
+     "en": "'Indeed a blemished animal' — 'its animal' is one eaten as its own animal, as chol, and bechor and ma'aser are excluded."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 8a:11:1",
+     "quote": "דעיקר הקושיא אינה אלא ממעשר דלכ\"ע בעל מום ממוניה הוא",
+     "he": "תוספות (בשם הרמ״ה): עיקר הקושיה היא ממעשר, שלכולי עלמא בעל מום ממונו של בעליו.",
+     "en": "Tosafot (citing the Rama): the main question is from ma'aser, since on everyone's view a blemished animal is its owner's property."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Zevachim 75b:5:1",
+     "quote": "שהוא דאורייתא דדריש בהמתה מי שנאכל בתורת בהמתו יצא בכור ומעשר",
+     "he": "תוספות: אי־שחיטת בכור באיטליז היא מן התורה, שהרי דורשים ״בהמתה״ — מי שנאכל בתורת בהמתו יצא בכור ומעשר.",
+     "en": "Tosafot: that bechor is not slaughtered in the butcher's market is from the Torah, for 'its animal' is expounded as one eaten as its own animal, excluding bechor and ma'aser."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Things Forbidden on the Altar 1:12",
+     "quote": "אֲבָל הַבְּכוֹר וְהַמַּעֲשֵׂר שֶׁאֵין דְּמֵיהֶם לַהֶקְדֵּשׁ אֶלָּא נֶאֱכָלִין בְּמוּמָן",
+     "he": "הרמב״ם: הבכור והמעשר, שאין דמיהם להקדש אלא נאכלים במומם, אינם נשחטים ואינם נמכרים בשוק הטבחים.",
+     "en": "Rambam: bechor and ma'aser, whose value does not go to the Temple but which are eaten in their blemish, are not slaughtered or sold in the butchers' market."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 4:13",
+     "quote": "קָדְשֵׁי בֶּדֶק הַבַּיִת יִפָּדוּ וְאַחַר כָּךְ שׂוֹרְפִין אוֹתָן",
+     "he": "הרמב״ם: בעיר הנידחת קדשי בדק הבית נפדים ואחר כך נשרפים, שנאמר ״שללה״ ולא שלל שמים.",
+     "en": "Rambam: in a condemned city, Temple-upkeep consecrations are redeemed and then burned, as it says 'its spoil' and not heaven's spoil."
+    },
+    {
+     "who": {
+      "he": "מגדל עוז",
+      "en": "Migdal Oz"
+     },
+     "ref": "Migdal Oz on Mishneh Torah, Foreign Worship and Customs of the Nations 4:13:2",
+     "quote": "ובעלי מומים הרי הן בכלל בהמתה ונהרגין",
+     "he": "מגדל עוז מצטט את הרמב״ם: ״ובעלי מומים הרי הן בכלל בהמתה ונהרגין״ ודן בהשגת הראב״ד על כך.",
+     "en": "Migdal Oz quotes Rambam: 'blemished animals are included in 'its animal' and are killed' and discusses the Raavad's objection."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 4:3",
+     "quote": "אֵין דָּנִין עִיר הַנִּדַּחַת אֶלָּא בְּבֵית דִּין שֶׁל אֶחָד וְשִׁבְעִים",
+     "he": "הרמב״ם: אין דנים עיר הנידחת אלא בבית דין של אחד ושבעים.",
+     "en": "Rambam: a condemned city is judged only by a court of seventy-one."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Bekhorot 5:1:3",
+     "quote": "דדריש בהמתה מי שנאכלים בתורת בהמתה יצאו בכור ומעשר",
+     "he": "המלאכת שלמה מביא את התוספות: הטעם ״שהנאתם לבעלים״ הוא מן התורה, שדורשים ״בהמתה״ — מי שנאכלים בתורת בהמתם יצאו בכור ומעשר.",
+     "en": "Melekhet Shelomoh cites Tosafot: the reason 'their benefit is the owners' is from the Torah, since 'its animal' is expounded as those eaten as their own animal, excluding bechor and ma'aser."
+    },
+    {
+     "who": {
+      "he": "שורשי הים",
+      "en": "Shorshei HaYam"
+     },
+     "ref": "Shorshei HaYam on Mishneh Torah, Things Forbidden on the Altar 1:12:1",
+     "quote": "שורש איסור מכירת בכור ומעשר באיטליז ובליטרא",
+     "he": "שורשי הים פותח ב״שורש איסור מכירת בכור ומעשר באיטליז ובליטרא״ ומבאר את המשנה בבכורות לא ע״א שבה הדין שנוי.",
+     "en": "Shorshei HaYam opens with 'the root of the prohibition of selling bechor and ma'aser in the butcher's market and by the litra' and explains the Mishnah in Bekhorot 31a where the law is taught."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    14,
+    17
+   ],
+   "he": {
+    "title": "״ומעלה מעל בה׳״ — האם הבכור ממון כהן מחיים",
+    "gemara": "ברייתא: ״ומעלה מעל בה׳״ — לרבות קדשים קלים שהם ממון בעלים (רבי יוסי הגלילי); בן עזאי: לרבות שלמים; אבא יוסי בן דוסאי: לא אמר בן עזאי אלא בבכור. הגמרא שואלת: אם בזמן הזה — הרי שנוי ״דומיא דשלמים״, ושלמים אין בזמן הזה; אם בזמן הבית ובבעל מום — שוב ״דומיא דשלמים״ משמע תמים. אלא בתם, ומכאן שלכהן זכייה בגופו."
+   },
+   "en": {
+    "title": "'And commits a trespass against the Lord': is the bechor the kohen's property while alive",
+    "gemara": "A baraita: 'and commits a trespass against the Lord' — to include lesser sacrifices, which are the owner's property (Rabbi Yosei HaGlili); Ben Azzai: to include shelamim; Abba Yosei ben Dosai: Ben Azzai said it only of the bechor. The Gemara asks: if this is nowadays — it is taught 'like shelamim', and there are no shelamim nowadays; if Temple times and a blemished animal — 'like shelamim' implies unblemished. So it is an unblemished one, and the kohen therefore has acquisition of the animal itself."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:14:1",
+     "quote": "שאם הפקיד שלמים או בכור או מעשר אצל חבירו וכפר ונשבע",
+     "he": "״לרבות קדשים קלים״ — שאם הפקיד שלמים או בכור או מעשר אצל חבירו, וכפר ונשבע — משלם קרן וחומש וקרבן, כי הם ממונו.",
+     "en": "'To include lesser sacrifices' — if he deposited shelamim, a bechor or ma'aser with his fellow and the latter denied and swore, he pays principal, fifth and a guilt-offering, since they are his property."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:15:1",
+     "quote": "אבל מעשר לא דאיהו לאו ממונו הוא ולא יכול למוכרו",
+     "he": "בן עזאי מרבה שלמים שהם ממונו, אבל מעשר לא — כי אינו ממונו ואינו יכול למוכרו.",
+     "en": "Ben Azzai includes shelamim, which are his property, but not ma'aser — it is not his property and he cannot sell it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:17:1",
+     "quote": "ושלמים ודאי שלמים תמימים קא מרבי דממונן הוא דאין בהן מעילה מחיים",
+     "he": "השלמים שהמקרא מרבה הם שלמים תמימים, שהם ממונו; וישראל אינו זוכה משלחן גבוה.",
+     "en": "The shelamim that the verse includes are unblemished shelamim, which are his property, and an Israelite does not acquire from the Most High's table."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:17:2",
+     "quote": "אלמא ממונא דכהן הוא",
+     "he": "הברייתא מחייבת כופר בבכור בקרבן שבועה — אלמא שהבכור ממונו של הכהן.",
+     "en": "The baraita obligates one who denies a bechor a shevuah offering — so the bechor is the kohen's property."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8a:16:1",
+     "quote": "ושלמים בזמן הזה ליכא",
+     "he": "״דומיא דשלמים קתני״ — ושלמים בזמן הזה אין.",
+     "en": "'It is taught like shelamim' — and there are no shelamim nowadays."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:12",
+     "quote": "לרבות קדשים קלים שהן ממונן",
+     "he": "״לרבות קדשים קלים שהן ממונן״ — שיש בהם לגבוה ולעמיתו, ומביא עליהן קרבן אשם מעילה.",
+     "en": "'To include lesser sacrifices which are their property' — since they have a share for the Most High and for his fellow, and he brings a guilt-offering."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:13",
+     "quote": "ממעט מעשר הואיל ואינו נמכר לא חשיב ממונו",
+     "he": "בן עזאי ממעט מעשר, שהואיל ואינו נמכר אינו נחשב ממונו.",
+     "en": "Ben Azzai excludes ma'aser, since it cannot be sold it is not considered his property."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:14",
+     "quote": "הואיל ונמכר תמים חי הוי ממונו",
+     "he": "אבא יוסי: לא ריבה בן עזאי אלא בכור, שהואיל ונמכר תמים חי הוא ממונו.",
+     "en": "Abba Yosei: Ben Azzai included only a bechor, since it is sold alive even unblemished, it is his property."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:15",
+     "quote": "ושלמים אינה אלא בזמן בית המקדש",
+     "he": "״דומיא דשלמים״ — ושלמים אין אלא בזמן בית המקדש.",
+     "en": "'Like shelamim' — and shelamim exist only in Temple times."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 8a:16:1",
+     "quote": "ונראה דמש\"ה נקט הכא דומיא דשלמים",
+     "he": "תוספות: נראה שהגמרא הזכירה כאן ״דומיא דשלמים״ כדי להוכיח שמדובר בתם ולא בבעל מום.",
+     "en": "Tosafot: it appears the Gemara mentions 'like shelamim' here to prove that it is speaking of an unblemished animal and not a blemished one."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 5:21:4",
+     "quote": "אתרבו מפני שממונו הן שהבשר והעור שלו ואין לגבוה בהן אלא אימורים",
+     "he": "התורה תמימה: קדשים קלים התרבו מפני שהם ממונו — הבשר והעור שלו ואין לגבוה אלא האימורים; אך זה רק מחיים.",
+     "en": "Torah Temimah: lesser sacrifices are included because they are his property — the meat and hide are his, and the Most High has only the sacrificial parts; but this holds only while alive."
+    },
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Bava Kamma 12b:11",
+     "quote": "ועל זה קאמר אי בזמן הזה דומיא דשלמים קתני",
+     "he": "הפני יהושע מסביר שבתמורה רבא עצמו רוצה להוכיח שמדובר בבכור העומד להקרבה, ולכן שואל ״אי בזמן הזה דומיא דשלמים קתני״.",
+     "en": "Penei Yehoshua explains that in Temurah Rava himself wants to prove it is a bechor standing for sacrifice, and so asks 'if nowadays — it is taught like shelamim'."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Torah, Deuteronomy 12:26:3",
+     "quote": "אז אין חוב על הכהן להקריבו",
+     "he": "הצפנת פענח: מתמורה ח׳ משמע שאם לכהן זכייה בבכור, אין עליו חובה להקריבו אלא יכול להשהותו עד שיפול בו מום.",
+     "en": "Tzafnat Pa'neach: from Temurah 8 it implies that if the kohen has acquisition of the bechor, he is not obliged to offer it but may keep it until it gets a blemish."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    1,
+    3
+   ],
+   "he": {
+    "title": "בכור בחוץ לארץ ו״אם באו תמימים יקרבו״",
+    "gemara": "אביי מתרץ שהברייתא עוסקת בתם, בבכור בחוצה לארץ, כרבי שמעון ש״אם באו תמימין יקרבו״ — ולכן אינו עומד להקרבה והוא ממון הכהן. מקשים מרבי יוחנן בן נורי: חטאת ואשם אין זכים בהם בחייהם, ״תאמר בבכור שזכין בחייו״; ורבינא מתרץ גם זאת בבכור בחוצה לארץ כרבי שמעון.",
+    "halakha": "הרמב״ם (תמורה א:ט): כהנים אינם ממירים בחטאת ואשם כי אינם זוכים בהם מחיים עד זריקת הדם."
+   },
+   "en": {
+    "title": "A bechor outside Israel and 'if unblemished ones came, they are offered'",
+    "gemara": "Abaye answers that the baraita is about an unblemished bechor outside Israel, following Rabbi Shimon, who says 'if unblemished ones came, they are offered' — so it is not standing for the altar and is the kohen's property. A challenge from Rabbi Yochanan ben Nuri: one does not acquire chatat and asham while alive, 'say so of the bechor, which one does acquire while alive'; Ravina answers this too: a bechor outside Israel, per Rabbi Shimon.",
+    "halakha": "Rambam (Substitution 1:9): kohanim do not make temura with chatat and asham, since they do not acquire them while alive, until the blood is thrown."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:1:1",
+     "quote": "דסתמיה לאו להקרבה קאי",
+     "he": "רש״י: בבכור בחוצה לארץ סתמו אינו עומד להקרבה אפילו בזמן הבית, ולכן זכה בו הכהן מחיים.",
+     "en": "Rashi: an ordinary bechor outside Israel is not standing for sacrifice even in Temple times, and so the kohen acquires it while alive."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:1:2",
+     "quote": "אם באו בכורות תמימים מחוצה לארץ יקרבו אם באו אין לכתחילה לא",
+     "he": "רבי שמעון אומר: אם באו בכורות תמימים מחוצה לארץ — יקרבו, אך לכתחילה לא.",
+     "en": "Rabbi Shimon says: if unblemished bechorot came from outside Israel they are offered, but not at the outset."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:2:1",
+     "quote": "אבל לאחר שחיטה זוכין אלמא בבני הקרבה עסקינן",
+     "he": "בחטאת ואשם — אין זוכים בהם בחייהם אבל לאחר שחיטה זוכים, ואלמא עוסקים בראויים להקרבה.",
+     "en": "Chatat and asham — they are not acquired while alive but are acquired after slaughter, so we are speaking of those fit for sacrifice."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8a:16",
+     "quote": "הואיל והוא כן שאין חייב לכתחלה להביאן ולהקריבן הלכך הוי ממונו",
+     "he": "רבינו גרשום: בבכור מחוץ לארץ ״אין חייב לכתחלה להביאן ולהקריבן״, ולכן הוא ממונו ויכול למוכרו; אבל בכור ארץ ישראל שצריך להקריבו לא.",
+     "en": "Rabbeinu Gershom: a bechor from outside Israel need not be brought and offered at the outset, so it is his property and he may sell it; a bechor of Israel that must be offered, not."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 8b:1:1",
+     "quote": "אבל לכתחילה לא וטעמא משום דיש להם פרנסה במקומם",
+     "he": "תוספות: ״לכתחילה לא״ — כי יש להם פרנסה במקומם; ורבי עקיבא חולק ואומר שאפילו בדיעבד לא יקרבו.",
+     "en": "Tosafot: 'not at the outset' — because they have a livelihood in their place; Rabbi Akiva disagrees and says even after the fact they are not offered."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:9",
+     "quote": "אֵין הַכֹּהֲנִים מְמִירִין בְּחַטָּאת וּבְאָשָׁם שֶׁאַף עַל פִּי שֶׁהֵם שֶׁלָּהֶם אֵינָן זוֹכִין בָּהֶן מֵחַיִּים",
+     "he": "הרמב״ם: אין הכהנים ממירים בחטאת ובאשם, שאף שהם שלהם אינם זוכים בהם מחיים עד שיזרק הדם.",
+     "en": "Rambam: kohanim do not substitute chatat and asham, for though they are theirs, they do not acquire them while alive until the blood is thrown."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Numbers 18:17:3",
+     "quote": "וכן הדין בזמן המקדש בחו\"ל דינו כבכור בזה\"ז",
+     "he": "התורה תמימה: בזמן המקדש בחוץ לארץ דינו של בכור כבזמן הזה, ומותר לכהן למכרו כשלו.",
+     "en": "Torah Temimah: in Temple times, outside Israel a bechor is treated like one nowadays, and the kohen may sell it as his own."
+    },
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Firstlings 1:17:3",
+     "quote": "וה\"ה בכור בחו\"ל בזמן שביהמ\"ק קיים כדאיתא לעיל הלכה ה'",
+     "he": "הר המוריה: הוא הדין בכור בחוץ לארץ בזמן שבית המקדש קיים, וכן בבבא קמא ובתמורה ח׳ ב׳.",
+     "en": "Har HaMoriyah: the same applies to a bechor outside Israel while the Temple stands, as in Bava Kamma and Temurah 8b."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    4,
+    6
+   ],
+   "he": {
+    "title": "תמורה בבכור — ״בבית הכהן אין עושין תמורה״ ופלוגתא דתנאי",
+    "gemara": "״לימא כתנאי״: בבכור בבית הבעלים עושין תמורה, בבית הכהן אין עושין; ורבי שמעון בן אלעזר: משבא ליד כהן אין עושין תמורה. הגמרא רוצה לראות בכך מחלוקת אם יש לכהן זכייה בגופו, ומתרצת שחלוקים בפלוגתת רבי יוחנן בן נורי ורבי עקיבא.",
+    "halakha": "הרמב״ם (תמורה א:ט): כל זמן שהבכור בבית הבעלים — עושים תמורה; כהן שהמיר בבכור שנולד לו — הרי זו תמורה."
+   },
+   "en": {
+    "title": "Temura with a bechor — 'in the kohen's house they make no temura' and the Tannaitic dispute",
+    "gemara": "'Let us say it is a Tannaitic dispute': a bechor in the owner's house — they make temura; in the kohen's house — they do not. Rabbi Shimon ben Elazar: once it reached a kohen, they make none. The Gemara sees a dispute over whether a kohen has acquisition of the animal itself, and then answers that they in fact disagree in the dispute of Rabbi Yochanan ben Nuri and Rabbi Akiva.",
+    "halakha": "Rambam (Substitution 1:9): as long as the bechor is in the owners' house, they make temura; a kohen who substituted for a bechor born to him — it is a temura."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:4:1",
+     "quote": "אי זכי כהן בבכור תם מחיים בזמן בית המקדש אי לא",
+     "he": "״לימא כתנאי״ — האם זכה כהן בבכור תם מחיים בזמן בית המקדש או לא.",
+     "en": "'Let us say it is Tannaitic' — whether a kohen acquires an unblemished bechor while alive in Temple times, or not."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:5:1",
+     "quote": "אבל כהן ממיר בו דאית ליה זכייה בגויה",
+     "he": "הברייתא הראשונה: בבית הכהן אינו עושה תמורה על ידי בעלים, אבל כהן ממיר בו — כי יש לו זכייה בגופו.",
+     "en": "The first tanna: in the kohen's house the owner cannot make temura, but the kohen can substitute for it, since he has acquisition of the animal itself."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:6:2",
+     "quote": "מאי לאו דרב נחמן איכא בינייהו",
+     "he": "רש״י: ״מאי לאו דרב נחמן איכא בינייהו״ — האם התנא הראשון סובר כרב נחמן ורבי שמעון בן אלעזר לא.",
+     "en": "Rashi: 'is it not that they differ over Rav Nachman's view' — the first tanna holds like Rav Nachman, and Rabbi Shimon ben Elazar does not."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8b:2",
+     "quote": "מדכהן עושה תמורה אלמא מצי מזבין ליה",
+     "he": "רבינו גרשום: כיוון שכהן עושה תמורה, אלמא שהוא יכול למכרו; ורבי שמעון בן אלעזר סובר שמשבא ליד כהן אין עושים תמורה — וזה כרב נחמן.",
+     "en": "Rabbeinu Gershom: since a kohen makes temura, it shows he can sell it; and Rabbi Shimon ben Elazar holds that once it reached a kohen no temura is made — which is like Rav Nachman."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8b:3",
+     "quote": "דתנא קמא דאמר בבית כהן אין עושה תמורה לבעלי' אלא לכהן סבר כר' יוחנן בן נורי",
+     "he": "רבינו גרשום: התנא הראשון סבור כרבי יוחנן בן נורי, ורבי שמעון בן אלעזר כרבי עקיבא.",
+     "en": "Rabbeinu Gershom: the first tanna follows Rabbi Yochanan ben Nuri, and Rabbi Shimon ben Elazar follows Rabbi Akiva."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 8b:6:1",
+     "quote": "לא בפלוגתא דרבי יוחנן בן נורי ורבי עקיבא דמתני' קמפלגי",
+     "he": "תוספות: ״לא — בפלוגתא דרבי יוחנן בן נורי ורבי עקיבא דמתניתין קמפלגי״, וכבר העמדנו זאת בבכור בחוץ לארץ.",
+     "en": "Tosafot: 'no — they disagree in the dispute of Rabbi Yochanan ben Nuri and Rabbi Akiva in the Mishnah', which we already established as a bechor outside Israel."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:9",
+     "quote": "אֲבָל הַבְּעָלִים שֶׁהֵמִירוּ בִּבְכוֹר כָּל זְמַן שֶׁהוּא בְּבֵיתָם עוֹשִׂים תְּמוּרָה",
+     "he": "הרמב״ם: הכהנים אינם ממירים בבכור שלקחו מישראל, אבל הבעלים כל זמן שהוא בביתם עושים תמורה.",
+     "en": "Rambam: kohanim do not substitute for a bechor they took from an Israelite, but the owners, as long as it is in their house, do make temura."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Substitution 1:9:4",
+     "quote": "ומ\"ש וכן כהן שהמיר בבכור שנולד לו וכו'",
+     "he": "הכסף משנה: דין ״כהן שהמיר בבכור שנולד לו״ נלמד ממשנה וגמרא בפרק א׳ דתמורה.",
+     "en": "Kessef Mishneh: the law of 'a kohen who substituted for a bechor born to him' is learned from the Mishnah and Gemara in the first chapter of Temurah."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Forbidden Intercourse 20:18:1",
+     "quote": "דשאר קרבנות הזכיה בא לו רק לאחר ההקרבה",
+     "he": "הצפנת פענח: בתמורה ז׳ ב׳ מחלקים בין בכור לשאר קרבנות — בשאר קרבנות הזכייה באה רק לאחר ההקרבה.",
+     "en": "Tzafnat Pa'neach: Temurah 7b distinguishes between bechor and other sacrifices — for other sacrifices the acquisition comes only after the offering."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    7,
+    9
+   ],
+   "he": {
+    "title": "כהן לישראל — ״ככהן המסייע בבית הגרנות״",
+    "gemara": "רב חסדא: לא שנו (שהכהן מוכר בכור תם חי) אלא כהן לכהן, אבל כהן לישראל — אסור, שמא ישראל ישים בו מום ויאמר לחכם ״בכור זה נתן לי כהן במומו״. מקשים מרב: אין רואין בכור לישראל אלא אם כן כהן עמו. רב הונא בריה דרב יהושע: טעם האיסור הוא מפני שנראה ככהן המסייע בבית הגרנות.",
+    "halakha": "בשולחן ערוך (יו״ד שו:ו): ״הבכור בזמן הזה מוכר אותו הכהן אפילו לישראל תמים חי ובעל מום חי ושחוט״ — אך אינו נמכר במקולין ואינו נשקל בליטרא."
+   },
+   "en": {
+    "title": "Kohen to Israelite — 'like a kohen who helps at the threshing floor'",
+    "gemara": "Rav Chisda: they taught (that a kohen may sell an unblemished living bechor) only kohen to kohen, but kohen to Israelite is forbidden, lest the Israelite blemish it and tell the sage 'a kohen gave me this bechor in its blemish'. Challenged from Rav: a bechor is not examined for an Israelite unless a kohen is with him. Rav Huna son of Rav Yehoshua: the reason for the prohibition is that it looks like a kohen who helps at the threshing floor.",
+    "halakha": "The Shulchan Arukh (YD 306:6): 'nowadays the kohen may sell the bechor even to an Israelite — alive unblemished, or blemished alive or slaughtered' — but it is not sold in the butchers' market nor weighed by the litra."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:7:1",
+     "quote": "יכול למוכרו תמים",
+     "he": "״כהן לכהן״ — יכול למוכרו תמים.",
+     "en": "'Kohen to kohen' — he may sell it unblemished."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:7:2",
+     "quote": "כל מומין הראוין לבא בידי אדם רועי ישראל נאמנים רועי כהנים אינם נאמנים",
+     "he": "מומים הבאים בידי אדם — רועי ישראל נאמנים, רועי כהנים אינם נאמנים, שנחשדו הכהנים על הבכורות.",
+     "en": "Blemishes that can come by human hand — Israelite shepherds are believed, kohen shepherds are not, since kohanim are suspected regarding bechorot."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:8:2",
+     "quote": "דכל כמה דלא אייתי ליה לא שרינן ליה הבכור",
+     "he": "״אלא אם כן כהן עמו״ — כי אם אמר ״כהן נתנו לי במומו״ אומרים לו ״הבא לי הכהן״, ועד שלא יביא — לא מתירים לו.",
+     "en": "'Unless a kohen is with him' — if he says 'a kohen gave it to me in its blemish', we say 'bring me that kohen', and until he brings him we do not permit the bechor."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:9:1",
+     "quote": "סתם בכור תם בזמן הזה נמכר בזול דבעי לוקח לשהוייה עד שיומם",
+     "he": "רש״י: סתם בכור תם בזמן הזה נמכר בזול, והכהן שמוזיל לישראל נראה ככהן המסייע בבית הגרנות, כדי שיתן לו הישראל בכורות שייוולדו בעדרו.",
+     "en": "Rashi: an ordinary unblemished bechor nowadays sells cheaply, and a kohen who lowers the price for an Israelite looks like a kohen who helps at the threshing floor, so that the Israelite will give him bechorot born in his flock."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8b:4",
+     "quote": "אין רואין בכור לישראל כשבא ואמר בכור זה נתן לי כהן במומו",
+     "he": "רבינו גרשום: אין רואים בכור לישראל כשבא ואומר ״בכור זה נתן לי כהן במומו״.",
+     "en": "Rabbeinu Gershom: a bechor is not examined for an Israelite who comes and says 'a kohen gave me this bechor in its blemish'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8b:5",
+     "quote": "היינו טעמא דלישראל אסור מפני שנראה ככהן המסייע",
+     "he": "רבינו גרשום: טעם האיסור לישראל הוא מפני שנראה ככהן המסייע — כהן שמוכר בכורו לישראל נראה כמוכרו בזול כדי שיתנהו לו כשיולד לו בכור.",
+     "en": "Rabbeinu Gershom: the reason it is forbidden to an Israelite is that it looks like the kohen helping — a kohen selling his bechor to an Israelite looks like selling cheaply so that the next bechor will be given to him."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 8b:7:1",
+     "quote": "והרי לא נחשדו ישראל על כך",
+     "he": "תוספות שואלים: הרי ישראל לא נחשדו להטיל מום בבכור; ומתרצים שכאן יש לחשדו, כי יש לו לתלות שנתן לו הכהן במומו.",
+     "en": "Tosafot ask: Israelites are not suspected of blemishing a bechor; and they answer that here he may be suspected, since he can attribute it to the kohen having given it blemished."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 8b:9:1",
+     "quote": "וכל שכן דאסור לקבלו במתנה",
+     "he": "תוספות: וכל שכן שאסור לקבל את הבכור במתנה, וצריך ליזהר שישראל שאמר לכהן ״הילך בכור זה״ ואמר לו הכהן ״שלך יהא״ — אסור לקבלו.",
+     "en": "Tosafot: all the more so it is forbidden to accept it as a gift, and one must take care that if an Israelite says to a kohen 'here is this bechor' and the kohen answers 'let it be yours', it is forbidden to accept."
+    },
+    {
+     "who": {
+      "he": "הלכות גדולות",
+      "en": "Halakhot Gedolot"
+     },
+     "ref": "Halakhot Gedolot 73:7",
+     "quote": "בכור מוכרין אותו תם וחי ובעל מום חי ושחוט ומקדשין בו את האשה",
+     "he": "בה״ג מביא: ״בכור מוכרין אותו תם וחי ובעל מום חי ושחוט ומקדשין בו את האשה״, ואחריו את דברי רב חסדא.",
+     "en": "Halakhot Gedolot cites: 'a bechor may be sold — unblemished alive, blemished alive or slaughtered — and one may betroth a woman with it', followed by Rav Chisda's words."
+    },
+    {
+     "who": {
+      "he": "פסקי תוספות",
+      "en": "Piskei Tosafot"
+     },
+     "ref": "Piskei Tosafot on Temurah 7:1",
+     "quote": "אין מראין בכור לישראל אלא אם כן כהן עמו בוודאי בכור אבל ספק בכור נאמן",
+     "he": "פסקי תוספות: ״אין מראין בכור לישראל אלא אם כן כהן עמו״ — בבכור ודאי, אבל בספק בכור הישראל נאמן.",
+     "en": "Piskei Tosafot: 'a bechor is not shown for an Israelite unless a kohen is with him' — for a certain bechor, but for a doubtful bechor he is believed."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 306:6",
+     "quote": "הבכור בזמן הזה מוכר אותו הכהן אפילו לישראל תמים חי ובעל מום חי ושחוט",
+     "he": "השולחן ערוך: הבכור בזמן הזה מוכר אותו הכהן אפילו לישראל תמים חי ובעל מום חי ושחוט, ומקדש בו את האשה.",
+     "en": "Shulchan Arukh: nowadays the kohen may sell the bechor even to an Israelite, unblemished alive or blemished alive or slaughtered, and betroth with it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 8b:1",
+     "quote": "וקשה לפ\"ז מאי קאמר מר זוטרא",
+     "he": "הרש״ש: מרש״י משמע שבבעל מום מותר למכרו לישראל, וקשה מה אמר מר זוטרא; ומביא שבשיטת הרא״ש נאמר ״שמכר לנו פלוני כהן במומו״.",
+     "en": "Rashash: from Rashi it implies that a blemished one may be sold to an Israelite, and it is difficult what Mar Zutra then said; he notes that in the Rosh's text it says 'that so-and-so the kohen sold us in its blemish'."
+    },
+    {
+     "who": {
+      "he": "חידושי הלכות",
+      "en": "Chidushei Halachot"
+     },
+     "ref": "Chidushei Halachot on Chullin 44b:4",
+     "quote": "דאסור לישראל לקנות בשר בכור מכהן",
+     "he": "החידושי הלכות מזכיר שיש מי שאומר בתחילת תמורה ש״אסור לישראל לקנות בשר בכור מכהן משום דנראה ככהן המסייע בבית הגרנות״.",
+     "en": "Chidushei Halachot mentions that there is one who says at the start of Temurah that 'it is forbidden for an Israelite to buy bechor meat from a kohen because it looks like the helping kohen'."
+    },
+    {
+     "who": {
+      "he": "העמק שאלה",
+      "en": "Haamek Sheilah"
+     },
+     "ref": "Haamek Sheilah on Sheiltot d'Rav Achai Gaon 44:6:1",
+     "quote": "אבל רבינו ביאר דדוקא בכהנים דשכיחי בהו גזרו דמשום הטפול חשידי",
+     "he": "העמק שאלה: רבינו ביאר שדווקא בכהנים גזרו, משום הטיפול בבכור הם נחשדים — ולא בישראל.",
+     "en": "Haamek Sheilah: our teacher explained that the decree is only about kohanim, who are suspected because of the burden of caring for the bechor — not about Israelites."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    10,
+    14
+   ],
+   "he": {
+    "title": "מר זוטרא ברב אשי — ״מיזבן קא זבנינן״ ומשנת ״עד כמה״",
+    "gemara": "מר זוטרא אירח אצל רב אשי, והגישו לו בשר. אמר: ״ליכול מר דמברי משום דבוכרא הוא״. שאל: מניין לכם? ענו: קנינו מכהן. הזכיר להם את רב הונא ואת המשנה: עד כמה ישראל חייב ליטפל בבכור — בדקה שלושים ובגסה חמישים — ואם אמר ״תנהו לי בתוך זמנו״ אסור, ״מפני שנראה ככהן המסייע״. השיבו: שם מוכחא מילתא, וכאן ״מיזבן קא זבנינן״. ובלשון אחר: כאן הוא נותן דמים.",
+    "halakha": "הרמב״ם (בכורות א:יד) והשולחן ערוך (יו״ד שו:ב-ג): בדקה שלושים יום ובגסה חמישים יום; ואם אמר הכהן ״תנהו לי בתוך זמן זה״ — אינו רשאי ליתנו לו, ״אם היה בעל מום״ — רשאי."
+   },
+   "en": {
+    "title": "Mar Zutra at Rav Ashi's — 'we are buying' and the Mishnah 'for how long'",
+    "gemara": "Mar Zutra visited Rav Ashi and was served meat. He said: 'let the master eat, for it is healthy, being a bechor.' He asked: how do you have it? They said they bought it from a kohen. He cited Rav Huna and the Mishnah: how long must an Israelite care for the bechor — thirty days for small cattle and fifty for large — and if he says 'give it to me within its time' he may not, 'because it looks like a kohen who helps'. They answered: there it is obvious, here we are buying. In another version: here he is paying.",
+    "halakha": "Rambam (Firstlings 1:14) and Shulchan Arukh (YD 306:2-3): thirty days for small cattle, fifty for large; if the kohen says 'give it to me within this period' he may not give it — 'and if it was blemished', he may."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:10:1",
+     "quote": "שבשר בכור בריאה לאכול משאר הבשר",
+     "he": "״דמברי״ — בשר בכור בריא לאכול יותר משאר בשר.",
+     "en": "'Healthy' — the meat of a bechor is healthier to eat than other meat."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:12:2",
+     "quote": "דהשתא הוי סיוע שמצילו מלטרוח בו",
+     "he": "״ככהן המסייע״ — כי כאן הוא סיוע שמצילו מלטרוח בו.",
+     "en": "'Like the helping kohen' — for here it is help, saving him the trouble of caring for it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:13:1",
+     "quote": "דהא מסייע הוא שהרי מיד מצילו מן הטורח והמזונות",
+     "he": "״הכא מוכחא מילתא״ — שהרי הוא מסייע, ומיד מצילו מן הטורח והמזונות.",
+     "en": "'There it is obvious' — for he is helping, immediately saving him the trouble and the feeding."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 8b:14:3",
+     "quote": "מוטב שאמכרנו בשויו דשמא אם אני מניח להם מן הדמים",
+     "he": "״בוצינא טב מקרא״: מוטב שאמכרנו בשווים, שמא אם אניח להם מן הדמים לא יועילו לי ולא יתנו לי בכורות.",
+     "en": "'A pumpkin is better than a gourd': better to sell it at its value, for perhaps if I leave them part of the price it will not help me and they will not give me their bechorot."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8b:9",
+     "quote": "הכא כיון דמוכרו דיהבינן להון דמי לא מיחזי ככהן המסייע",
+     "he": "רבינו גרשום: במשנה מוכחא מילתא כי נותן בלי דמים; כאן, כיוון שאנו נותנים דמים, אינו נראה ככהן המסייע.",
+     "en": "Rabbeinu Gershom: in the Mishnah it is obvious because he gives without payment; here, since we pay, it does not look like the helping kohen."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 8b:10",
+     "quote": "מוטב ריוח מועט שאטול עכשו שאמכרנו לו בשוויו",
+     "he": "רבינו גרשום: מוטב רווח מועט שאטול עכשיו, שאמכרנו לו בשוויו, מלפחות עכשיו בשביל רווח של אחר זמן.",
+     "en": "Rabbeinu Gershom: better a small profit that I take now by selling it at its value than reducing now for the sake of a later profit."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bekhorot 19a:1:1",
+     "quote": "אמרו ליה לטעום מר דמברי משום דבוכרא הוא",
+     "he": "תוספות בבכורות מביאים את מעשה מר זוטרא ברב אשי: ״אמרו ליה לטעום מר דמברי משום דבוכרא הוא״.",
+     "en": "Tosafot in Bekhorot cite the Mar Zutra story at Rav Ashi's: 'they said to him, let the master taste, for it is healthy, being a bechor'."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Firstlings 1:14",
+     "quote": "וְאִם אָמַר לוֹ הַכֹּהֵן תְּנֵהוּ לִי בְּתוֹךְ זְמַן זֶה וַאֲנִי אֲטַפֵּל לְעַצְמִי אֵינוֹ רַשַּׁאי לִתְּנוֹ לוֹ שֶׁזֶּה כְּמוֹ מְסַיֵּעַ עַל מַתְּנוֹתָיו",
+     "he": "הרמב״ם: אם אמר הכהן ״תנהו לי בתוך זמן זה ואני אטפל לעצמי״ — אינו רשאי ליתנו לו, שזה כמסייע על מתנותיו.",
+     "en": "Rambam: if the kohen says 'give it to me within this time and I will care for it myself', he may not give it, since this is like helping with his gifts."
+    },
+    {
+     "who": {
+      "he": "פסקי תוספות",
+      "en": "Piskei Tosafot"
+     },
+     "ref": "Piskei Tosafot on Temurah 14:1",
+     "quote": "בכור בהמה דקה מטפל בה שלשים יום ובגסה חמשים יום קודם שיתן לכהן",
+     "he": "פסקי תוספות: בכור בהמה דקה מטפל בה שלושים יום ובגסה חמישים יום קודם שיתן לכהן.",
+     "en": "Piskei Tosafot: for a small animal's bechor one cares for it thirty days, and for a large one fifty days, before giving it to the kohen."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 306:3",
+     "quote": "ואם היה בעל מום ואמר ליה תוך זמן זה תנהו לי שאוכלנו עתה רשאי ליתנו לו",
+     "he": "השולחן ערוך: אם היה בעל מום והכהן אמר ״תנהו לי תוך זמן זה שאוכלנו עתה״ — רשאי ליתנו לו.",
+     "en": "Shulchan Arukh: if it was blemished and the kohen said 'give it to me within this period so that I eat it now', he may give it to him."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 306:2",
+     "quote": "אין נותנין הבכור לכהן כשיולד שאין זו גדולה לכהן",
+     "he": "השולחן ערוך: אין נותנים הבכור לכהן כשנולד, שאין זו גדולה לכהן, אלא הבעלים מטפלים בו.",
+     "en": "Shulchan Arukh: the bechor is not given to the kohen at birth, since that is no honor for the kohen, but the owners care for it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Bekhorot 2:7:1",
+     "quote": "וכדאמרינן בפ\"ק דתמורה מר זוטרא איקלע בי רב אשי",
+     "he": "המלאכת שלמה מביא את מעשה מר זוטרא ברב אשי בפרק א׳ דתמורה כראיה שרחל שלא ילדה קודם נחשבת שמנה ומשובחת.",
+     "en": "Melekhet Shelomoh cites the Mar Zutra story at Rav Ashi's, in the first chapter of Temurah, as proof regarding an ewe that had not given birth before."
+    }
+   ]
+  }
+ ]
+}
