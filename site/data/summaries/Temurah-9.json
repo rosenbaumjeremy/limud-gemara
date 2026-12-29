@@ -1,0 +1,1348 @@
+{
+ "ref": "Temurah 9",
+ "date": "2026-12-29",
+ "he": {
+  "overview": "הדף פותח בדיני תמורה: המשנה מונה את סוגי ההמרה ולומדת אותם מ״לא יחליפנו ולא ימיר אותו טוב ברע או רע בטוב״, והגמרא מצמצמת לבעל מום שקדם הקדשו למומו. אביי ורבא נחלקים בפירוש ה״בטוב״ היתר ובשאלה אם אפשר ללמוד טוב בטוב בקל וחומר. עמוד א ממשיך ב״בשל אחרים״ ו״בשל עצמו״ ובמחלוקת רבי שמעון והרבנן אם ממירין אחד בשנים, ולאחר מכן במחלוקת ריש לקיש ורבי יוחנן בהמרה חוזרת. עמוד ב מביא את בעיות רבי אבין באשם: שני גופים ושתי קדושות, בעניין המרה ובעניין חומש, וקובע ש״הקדש ראשון מוסיף חומש ואין הקדש שני מוסיף חומש״. הראשונים והאחרונים דנים בעיקר בשיטות אביי ורבא, במי שממיר בשל אחרים, ובהגדרת ״הקדש שני״.",
+  "title": "סיכום — תמורה ט׳"
+ },
+ "en": {
+  "overview": "The daf opens with the laws of temurah: the Mishnah lists the kinds of substitution and learns them from “he shall not exchange it nor substitute it, good for bad or bad for good,” and the Gemara limits this to a blemished animal sanctified before its blemish. Abaye and Rava dispute the extra “in good” and whether good-for-good can be learned by a kal vachomer. Amud a continues with “of others” and “of one’s own” and the dispute of Rabbi Shimon and the Sages over one for two, then Resh Lakish and Rabbi Yochanan on repeated substitution. Amud b brings Rabbi Avin’s questions on the asham: two bodies and two sanctities, regarding both substitution and the fifth, and states that “the first sanctification adds a fifth and the second does not.” The Rishonim and Acharonim mostly discuss Abaye’s and Rava’s approaches, substitution in others’ animals, and the definition of a “second sanctification.”",
+  "title": "Summary — Temurah 9"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "ממירין"
+   ],
+   "he": {
+    "term": "תמורה",
+    "explanation": "כשבעל קרבן אומר על בהמת חולין ״זו תחת זו״, נתפסת בה קדושה והיא נעשית תמורה: קדושה וקרבה כמו הראשונה (בכפוף לדיני התמורה). האיסור ״לא יחליפנו ולא ימיר״ מלקה את הממיר."
+   },
+   "en": {
+    "term": "Temurah (substitution)",
+    "explanation": "When an owner of an offering says of an ordinary animal “this in place of that,” sanctity takes effect on it and it becomes a temurah. The prohibition “he shall not exchange it nor substitute it” carries lashes for the one who substitutes."
+   },
+   "source": {
+    "who": {
+     "he": "הרמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Substitution 1:14",
+    "quote": "הרי זו תמורה ולוקה כמנין הבהמות שהמיר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "טוב ברע"
+   ],
+   "he": {
+    "term": "טוב ברע",
+    "explanation": "בלשון הפסוק, ״טוב״ הוא תמים ו״רע״ הוא בעל מום. הגמרא מצמצמת: בעל מום עושה תמורה רק אם הוקדש קודם שנפל בו המום."
+   },
+   "en": {
+    "term": "“Good for bad”",
+    "explanation": "In the verse “good” means unblemished and “bad” means blemished. The Gemara limits this: a blemished animal makes a temurah only if it was sanctified before the blemish."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 9a:4",
+    "quote": "באותו שקדם הקדשו למומו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 9,
+   "anchors": [
+    "אין עונשין מן הדין"
+   ],
+   "he": {
+    "term": "אין עונשין מן הדין",
+    "explanation": "עיקרון שאין לוקים או מענישים על איסור הנלמד בקל וחומר בלבד. רבא מסתמך עליו, ואביי משיב שהקל וחומר כאן אינו אלא גילוי מילתא."
+   },
+   "en": {
+    "term": "Ein onshin min hadin (no punishment from a logical inference)",
+    "explanation": "The principle that one is not punished for a prohibition learned only through a kal vachomer. Rava relies on it; Abaye answers that the kal vachomer here is only a clarification."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 9a:9:1",
+    "quote": "משום דין קל וחומר לא מלקינן ליה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 9,
+   "anchors": [
+    "הא לאו דינא הוא"
+   ],
+   "he": {
+    "term": "גילוי מילתא בעלמא",
+    "explanation": "לדעת אביי, הקל וחומר איננו דין חדש אלא הבהרה של מה שהתורה כבר גילתה, ולכן אפשר ללמוד ממנו גם עונש."
+   },
+   "en": {
+    "term": "Gilui milta be'alma (mere clarification)",
+    "explanation": "In Abaye’s view the kal vachomer does not create a new law but clarifies what the Torah already revealed, so punishment can be learned from it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 9a:9:2",
+    "quote": "אלא אגלויי מילתא בעלמא היא"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 13,
+   "anchors": [
+    "כׇּל הָרוֹצֶה לְהָמִיר בִּבְהֶמְתּוֹ יָבֹא וְיָמִיר"
+   ],
+   "he": {
+    "term": "כל הרוצה להמיר",
+    "explanation": "כך מתיר בעל הבהמה לאחרים להמיר בה. כשהוא אומר כך, ההמרה בבהמה שאינה של הממיר אפשרית, וזהו המקרה של ״לא יחליפנו״ בשל אחרים."
+   },
+   "en": {
+    "term": "“Whoever wishes to substitute”",
+    "explanation": "This is how the owner of an animal permits others to substitute in it. With this statement a substitution in an animal that is not the substituter’s becomes possible, which is the case of “he shall not exchange it” regarding others’ animals."
+   },
+   "source": {
+    "who": {
+     "he": "תוספות",
+     "en": "Tosafot"
+    },
+    "ref": "Tosafot on Chullin 2a:4:2",
+    "quote": "וכגון דאמר חברו כל הרוצה להמיר בבהמתו ימיר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 19,
+   "anchors": [
+    "ממירין וחוזרין וממירין"
+   ],
+   "he": {
+    "term": "ממירין וחוזרין וממירין",
+    "explanation": "המרה חוזרת באותה בהמה מוקדשת. ריש לקיש סבור שמותר גם לרבי שמעון, ורבי יוחנן סבור שאין."
+   },
+   "en": {
+    "term": "Substituting again and again",
+    "explanation": "Repeated substitution in the same sanctified animal. Resh Lakish holds it works even for Rabbi Shimon; Rabbi Yochanan holds it does not."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 9a:19:1",
+    "quote": "בהמה אחרת באותה בהמה ראשונה דהקדיש"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 4,
+   "anchors": [
+    "חדא מגו חדא קמיבעיא ליה"
+   ],
+   "he": {
+    "term": "חדא מגו חדא",
+    "explanation": "כך מבארת הגמרא שהבעיות של רבי אבין אינן נפרדות אלא האחת נגזרת מן האחרת, ולכן יש לקרוא את ה״ואם תימצא לומר״ כחלק מאותה בעיה."
+   },
+   "en": {
+    "term": "Chada mego chada (one out of another)",
+    "explanation": "The Gemara explains that Rabbi Avin’s two questions are not separate but one follows from the other, so the “and if you say” belongs to the same question."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 9b:4:1",
+    "quote": "אם תמצא לומר קאמר וחדא בעיא היא"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 11,
+   "anchors": [
+    "הֶקְדֵּשׁ רִאשׁוֹן מוֹסִיף חוֹמֶשׁ"
+   ],
+   "he": {
+    "term": "הקדש ראשון והקדש שני",
+    "explanation": "הקדש ראשון הוא ההקדשה המקורית, והבעלים הפודים אותה מוסיפים חומש. הקדש שני הוא מה שנתפס בהקדש הראשון, כגון תמורה או מה שחילל עליו, ואין מוסיפים עליו חומש."
+   },
+   "en": {
+    "term": "First and second sanctification",
+    "explanation": "The first sanctification is the original one, and an owner who redeems it adds a fifth. A second sanctification is what was seized into the first, such as a temurah or what it was redeemed onto, and no fifth is added."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 9b:11:1",
+    "quote": "והיינו הקדש שני כגון שהומם הראשון וחיללו על אחר"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    2,
+    5
+   ],
+   "he": {
+    "title": "ממירים מסוג לסוג, ובעלי מומין שקדם הקדשם למומם",
+    "gemara": "המשנה מונה את כל סוגי ההמרה: מצאן על בקר, מזכרים על נקבות ומתמימים על בעלי מומין ולהפך, ולמדה מ״לא יחליפנו ולא ימיר אותו טוב ברע או רע בטוב״. הברייתא לומדת מ״בהמה בבהמה״ שממירין בכל הצדדים, ומ״טוב ברע״ מגבילה את הדין לבעל מום שקדם הקדשו למומו.",
+    "halakha": "לדברי הרמב״ם, הממיר תמים בבעל מום או בעל מום בתמים, בקר בצאן, נקבות בזכרים או להפך, הרי זו תמורה, והוא לוקה."
+   },
+   "en": {
+    "title": "Substituting across kinds, and blemished animals sanctified before the blemish",
+    "gemara": "The Mishnah lists every kind of substitution: sheep for cattle, males for females, unblemished for blemished and the reverse, and derives it from “he shall not exchange it nor substitute it, good for bad or bad for good.” The baraita learns from “an animal for an animal” that one may substitute in all these directions, and from “good for bad” limits it to a blemished animal that was sanctified before it got its blemish.",
+    "halakha": "According to the Rambam, one who substitutes an unblemished animal for a blemished one or the reverse, cattle for sheep, or females for males or the reverse, has made a temurah and receives lashes."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:2:1",
+     "quote": "ואבעל מום חיילא תמורה דכתיב או רע בטוב",
+     "he": "רש״י מבאר שמן ״או רע בטוב״ למדים שחלה תמורה גם על בעל מום, כשהוא נתפס בתם של הקדש.",
+     "en": "Rashi explains that from “or bad for good” we learn that temurah takes effect on a blemished animal too, when it is exchanged for a sanctified unblemished one."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:3:1",
+     "quote": "אבל קדם מומו את הקדשו לא עביד תמורה",
+     "he": "לפי רש״י, ״איזהו טוב ברע״ הוא בעל מום שהוקדש לפני שנפל בו המום; מי שמומו קדם להקדשו אינו עושה תמורה.",
+     "en": "Rashi: “which is good for bad” means a blemished animal that was sanctified before it was blemished; one whose blemish came before its sanctification does not make a temurah."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 9a:3:1",
+     "quote": "טוב קודש ברע דחולין או רע דקדש בטוב דחולין",
+     "he": "התוספות מפרשים את הפסוק: טוב של קודש ברע של חולין, או רע של קודש בטוב של חולין.",
+     "en": "Tosafot read the verse as: a sanctified good animal for an ordinary bad one, or a sanctified bad animal for an ordinary good one."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 9a:3:2",
+     "quote": "זהו הפך מן האחרים שהרי הכא האחד הוא הנתפס",
+     "he": "התוספות מעירים שדין בעל מום שקדם הקדשו למומו הפוך מן הקודמים, כי כאן הנתפס הוא האחד.",
+     "en": "Tosafot note that this case is the reverse of the earlier ones, since here the animal taken is the single one."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:1",
+     "quote": "של חולין על בעלי מומין של קדשים",
+     "he": "רבינו גרשום מפרש את ״מן התמימים על בעלי מומין״: תמים של חולין על בעל מום של קדשים.",
+     "en": "Rabbeinu Gershom explains “from unblemished to blemished”: an ordinary unblemished animal for a sanctified blemished one."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:3",
+     "quote": "דבעל מום איקרי רע דכתיב כל מום רע",
+     "he": "רבינו גרשום שואל מנין שבעל מום נקרא ״רע״, ומביא את הכתוב ״כל מום רע״.",
+     "en": "Rabbeinu Gershom asks how we know a blemished animal is called “bad,” and brings the verse “any evil blemish.”"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:4",
+     "quote": "באותו שקדם הקדשו למומו",
+     "he": "לפי רבינו גרשום, ״טוב של חולין ברע של קדשים״ הוא באותו שהוקדש קודם שנפל בו מום.",
+     "en": "Rabbeinu Gershom: “good of ordinary for bad of sanctified” refers to the one whose sanctification came before its blemish."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Leviticus 27:10:2",
+     "quote": "וְכָל שֶׁכֵּן טוֹב בְּטוֹב וְרַע בְּרַע",
+     "he": "רש״י על התורה כותב שמן הפסוק נלמד ״כל שכן טוב בטוב ורע ברע״ ומפנה לדף ט׳ בתמורה.",
+     "en": "Rashi on the Torah writes that the verse implies “all the more so good for good and bad for bad,” and refers to Temurah 9."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam (Mishneh Torah)"
+     },
+     "ref": "Mishneh Torah, Substitution 1:14",
+     "quote": "הרי זו תמורה ולוקה כמנין הבהמות שהמיר",
+     "he": "הרמב״ם פוסק שכל המרה כזו היא תמורה, והממיר לוקה כמספר הבהמות שהמיר.",
+     "en": "The Rambam rules that every such substitution is a temurah and the one who substitutes receives lashes by the number of animals substituted."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הכתב והקבלה",
+      "en": "HaKtav VeHaKabalah"
+     },
+     "ref": "HaKtav VeHaKabalah, Leviticus 27:10:2",
+     "quote": "דבעל מום עושה תמורה, וגם על בעל מום חיילא תמורה",
+     "he": "הכתב והקבלה כותב שבעל מום עושה תמורה, וגם על בעל מום חלה תמורה, ולומד זאת מ״או רע בטוב״.",
+     "en": "HaKtav VeHaKabalah writes that a blemished animal makes a temurah and temurah also takes effect on a blemished animal, learning this from “or bad for good.”"
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:10:6",
+     "quote": "תמים היינו טוב ובע\"מ היינו רע",
+     "he": "התורה תמימה מסביר שחז״ל פירשו ״טוב״ כתמים ו״רע״ כבעל מום.",
+     "en": "Torah Temimah explains that the Sages read “good” as unblemished and “bad” as blemished."
+    },
+    {
+     "who": {
+      "he": "קרית ספר",
+      "en": "Kiryat Sefer"
+     },
+     "ref": "Kiryat Sefer on Mishneh Torah, Substitution 3:5:1",
+     "quote": "שהקדושה חלה על התמורה בבעלת מום קבוע",
+     "he": "קרית ספר מביא את המשנה שממירין מתמימים על בעלי מומין, ומציין שהקדושה חלה על התמורה גם בבעלת מום קבוע.",
+     "en": "Kiryat Sefer cites the mishnah that one may substitute unblemished for blemished animals, noting that the sanctity takes effect on the temurah even when it has a permanent blemish."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    6,
+    9
+   ],
+   "he": {
+    "title": "מחלוקת אביי ורבא: ״בטוב״ היתור, וקל וחומר שאין עונשין מן הדין",
+    "gemara": "אביי למד מן ה״בטוב״ המיותר שטוב מעיקרו עושה תמורה ורע מעיקרו אינו עושה. רבא סבור ששני ה״טוב״ מיותרים: אחד ללמד שאף טוב בטוב לוקה, ואחד לדין בעל מום. לאביי טוב בטוב נלמד בקל וחומר, ורבא משיב שאין עונשין מן הדין, ואביי משיב שזה גילוי מילתא בעלמא.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Abaye and Rava: the extra “in good,” and a kal vachomer that cannot punish",
+    "gemara": "Abaye learns from the superfluous “in good” that one who was good from the start makes a temurah and one who was bad from the start does not. Rava holds both “good”s are superfluous: one teaches that even good for good incurs lashes, the other the blemish law. For Abaye good-for-good is a kal vachomer; Rava objects that one cannot punish from a logical inference, and Abaye answers that this is merely a clarification.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:6:1",
+     "quote": "והוי משמע או רע לא ימיר לא בטוב ולא ברע",
+     "he": "רש״י מסביר שאילו נכתב ״או רע בו״, היה משמע שרע לא ימיר לא בטוב ולא ברע.",
+     "en": "Rashi explains that had it said “or bad for it,” it would mean one may not substitute a bad animal for a good or a bad one."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:6:2",
+     "quote": "לומר לך טוב מעיקרו",
+     "he": "לפי רש״י, ה״בטוב״ הנוסף בא ללמד שבהמה שהייתה תמימה בשעת הקדשה ונפל בה מום עושה תמורה.",
+     "en": "Rashi: the additional “in good” teaches that an animal that was unblemished when sanctified and later got a blemish makes a temurah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:9:1",
+     "quote": "משום דין קל וחומר לא מלקינן ליה",
+     "he": "רש״י מבאר שלפי רבא אין מלקים טוב בטוב מכוח קל וחומר, ולכן צריך פסוק.",
+     "en": "Rashi explains that, according to Rava, we do not give lashes for good-for-good on the basis of a kal vachomer, so a verse is needed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:9:2",
+     "quote": "אלא אגלויי מילתא בעלמא היא",
+     "he": "אביי טוען שזה אינו עונש מן הדין אלא גילוי מילתא: מאחר שהתורה גילתה שלוקים על טוב בהמרה ברע, גילתה גם שלוקים בהמרה בטוב.",
+     "en": "Abaye claims this is not punishing from logic but clarifying: since the Torah revealed lashes for exchanging with a bad animal, it revealed them for a good one too (Rashi)."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:9:3",
+     "quote": "דרחמנא לא קפיד אלא דלא יחליף מידי דקדש",
+     "he": "רש״י: התורה מקפידה רק שלא יחליף דבר של קודש.",
+     "en": "Rashi: the Torah’s concern is only that one not exchange anything sanctified."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:6",
+     "quote": "קל וחומר הוא רע של קדשים בטוב דחולין",
+     "he": "רבינו גרשום מפרש את דברי רבא ואת הקל וחומר הנזכר בהמשך הסוגיה, בנוגע לרע של קדשים בטוב של חולין.",
+     "en": "Rabbeinu Gershom explains Rava’s view and the kal vachomer, regarding a sanctified bad animal exchanged for an ordinary good one."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:7",
+     "quote": "סבר גלויי מילתא בעלמא הואיל ולקי על האי",
+     "he": "רבינו גרשום: אביי סבור שזה רק גילוי מילתא, כיון שלוקה על האחד, לוקה גם על האחר.",
+     "en": "Rabbeinu Gershom: Abaye holds this is mere clarification, since one who is lashed for the one is lashed for the other too."
+    },
+    {
+     "who": {
+      "he": "המזרחי",
+      "en": "Mizrachi"
+     },
+     "ref": "Mizrachi, Leviticus 27:10:2",
+     "quote": "ורש\"י תפש דברי אביי והניח דברי רבא",
+     "he": "המזרחי מעיר שרש״י בחומש תפס את דברי אביי והניח את דברי רבא.",
+     "en": "Mizrachi notes that Rashi on the Torah adopted Abaye’s view and left Rava’s."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 9a:6:1",
+     "quote": "לאביי חד בטוב אייתורי מייתר",
+     "he": "התוספות: לאביי רק ״בטוב״ אחד מיותר, ולרבא שניהם מיותרים. ואחר כך מקשים מסוגיית בכורות י״ד ב׳.",
+     "en": "Tosafot: for Abaye only one “in good” is superfluous, for Rava both; they then raise a difficulty from Bekhorot 14b."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bekhorot 14b:14:1",
+     "quote": "ונקט הכא דרשא דאביי לפי שפשוט לו יותר",
+     "he": "התוספות בבכורות מסבירים שהגמרא שם הביאה את דרשת אביי כי היא פשוטה יותר, כדרך שמצינו בסנהדרין.",
+     "en": "Tosafot on Bekhorot explain that the Gemara there cites Abaye’s derivation because it is the more straightforward, as found also in Sanhedrin."
+    },
+    {
+     "who": {
+      "he": "ריב״א",
+      "en": "Riva"
+     },
+     "ref": "Riva on Torah, Leviticus 27:10:1",
+     "quote": "בין לאביי בין לרבא",
+     "he": "הריב״א מקשה על פירוש רש״י בחומש, שכל שכן טוב בטוב, שהוא קשה בין לאביי בין לרבא.",
+     "en": "The Riva asks on Rashi’s explanation in the Torah commentary (“all the more so good for good”) that it is difficult both for Abaye and for Rava."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "גור אריה",
+      "en": "Gur Aryeh"
+     },
+     "ref": "Gur Aryeh on Vayikra 27:10:2",
+     "quote": "דאטו הוא גרע בשביל שהוא תם",
+     "he": "הגור אריה מסביר שלפי אביי אין זה עונש מן הדין אלא גלוי מילתא: וכי גרע טוב בשביל שהוא תם.",
+     "en": "Gur Aryeh explains that for Abaye this is not punishment from logic but clarification: is it worse because it is unblemished?"
+    },
+    {
+     "who": {
+      "he": "נחל איתן",
+      "en": "Nachal Eitan"
+     },
+     "ref": "Nachal Eitan on Mishneh Torah, Forbidden Intercourse 2:6:1",
+     "quote": "ואמאי כתב כאביי נגד רבא",
+     "he": "הנחל איתן מביא את קושיית הרא״ם על רש״י: מדוע כתב כאביי נגד רבא.",
+     "en": "Nachal Eitan cites the Re’em’s question on Rashi: why did he write like Abaye against Rava?"
+    },
+    {
+     "who": {
+      "he": "יצחק ירנן",
+      "en": "Yitzchak Yeranen"
+     },
+     "ref": "Yitzchak Yeranen on Mishneh Torah, Forbidden Intercourse 2:6:2",
+     "quote": "ולא כרבא דקאמר ליה התם אין עונשין מן הדין",
+     "he": "יצחק ירנן מביא שסתם הגמרא בבכורות י״ד כאביי, ולא כרבא האומר שם שאין עונשין מן הדין.",
+     "en": "Yitzchak Yeranen notes that the unattributed Gemara in Bekhorot 14 follows Abaye, not Rava who says there that one does not punish from logic."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Forbidden Foods 2:1:1",
+     "quote": "דסתמא דגמ' כאביי",
+     "he": "הצפנת פענח מציין לבכורות י״ד ב׳, ששם סתם הגמרא כאביי.",
+     "en": "Tzafnat Pa’neach points to Bekhorot 14b, where the unattributed Gemara follows Abaye."
+    },
+    {
+     "who": {
+      "he": "תשובה מאהבה",
+      "en": "Teshuva MeAhava"
+     },
+     "ref": "Teshuva MeAhava Part I 126:4",
+     "quote": "דאין עונשין ומזהירין בדין הק\"ו",
+     "he": "התשובה מאהבה מבאר את שיטת אביי: אין עונשין ומזהירין מקל וחומר אלא בתנאים שפירט.",
+     "en": "Teshuva MeAhava explains Abaye’s approach: one neither punishes nor warns by a kal vachomer except under the conditions he sets out."
+    },
+    {
+     "who": {
+      "he": "הכתב והקבלה",
+      "en": "HaKtav VeHaKabalah"
+     },
+     "ref": "HaKtav VeHaKabalah, Leviticus 27:10:2",
+     "quote": "קל וחומר הוא, ומה טוב ברע",
+     "he": "הכתב והקבלה מצטט את הגמרא בתמורה ט׳ ״קל וחומר הוא ומה טוב ברע״, ומשווה אותה לסוגיית בכורות.",
+     "en": "HaKtav VeHaKabalah quotes Temurah 9, “it is a kal vachomer, what of good for bad,” and compares it with the sugya in Bekhorot."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:10:6",
+     "quote": "ואייתרו תרתי מלות טוב בפסוק זה",
+     "he": "התורה תמימה מסביר שהדרשה נשענת על כך שבפסוק מיותרות שתי מילים ״טוב״.",
+     "en": "Torah Temimah explains that the derivation rests on two superfluous occurrences of the word “good” in the verse."
+    },
+    {
+     "who": {
+      "he": "ביאור על ספר המצוות לרס״ג",
+      "en": "Commentary on Sefer Hamitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Laws of the Courts 58:2",
+     "quote": "כיון דגם בעונשין שבידי שמים אמרינן אין עונשין מן הדין",
+     "he": "הביאור לספר המצוות לרס״ג כותב שגם בעונשים שבידי שמים אומרים שאין עונשין מן הדין.",
+     "en": "The commentary on the Rasag’s Sefer Hamitzvot writes that even for punishments at the hand of Heaven we say one does not punish from a kal vachomer."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    10,
+    13
+   ],
+   "he": {
+    "title": "״לא יחליפנו״ בשל אחרים ו״לא ימיר״ בשל עצמו",
+    "gemara": "הברייתא דורשת ״לא יחליפנו״ בשל אחרים ו״לא ימיר אותו״ בשל עצמו. הגמרא שואלת למה צריך שניהם, ומשיבה שבלי השני היה אפשר לחשוב שמימר שמקדיש שתיהן אינו לוקה. בשל אחרים אי אפשר להמיר, כי אין אדם מקדיש דבר שאינו ברשותו, ולכן מדובר במי שאמר כל הרוצה להמיר בבהמתו יבוא וימיר.",
+    "halakha": "לדברי הרמב״ם, אין אדם ממיר בקרבן שאינו שלו, אך אם אמר בעל הקרבן ״כל הרוצה להמיר בבהמתי יבוא וימיר״, הרי זה ממיר."
+   },
+   "en": {
+    "title": "“Lo yachalifenu” for others’ animals and “lo yamir” for one’s own",
+    "gemara": "The baraita reads “he shall not exchange it” as referring to another’s animal and “nor substitute it” to one’s own. The Gemara asks why both are needed, and answers that without the second I might think one who substitutes and so sanctifies both would not be lashed. In another’s animal one cannot substitute, since a person cannot sanctify what is not in his possession, so it is where the owner said, “whoever wishes to substitute for my animal may come and substitute.”",
+    "halakha": "According to the Rambam, one cannot substitute in a sacrifice that is not his, but if the owner said “whoever wishes to substitute for my animal may come and substitute,” the substitution is valid."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:10:1",
+     "quote": "חילוף משמע ע\"י ב' אנשים",
+     "he": "רש״י: ״חילוף״ משמעו בין שני אנשים, ואין צורך ב״לא ימיר״ לשל עצמו, כי אין עצמו גרוע משל אחרים.",
+     "en": "Rashi: “exchange” implies two people, and “nor substitute” would be unneeded for one’s own animal, since one’s own is no worse than another’s."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:11:1",
+     "quote": "אפ\"ה לילקי הואיל ונתכוין להוציא הקדש לחולין",
+     "he": "רש״י: אף שהחילוף לא פועל, ילקה הואיל ונתכוון להוציא הקדש לחולין.",
+     "en": "Rashi: even though the exchange accomplishes nothing, he should be lashed since he intended to remove a sanctified animal to ordinary status."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:8",
+     "quote": "חולין של אחרים ולא ימיר אותו",
+     "he": "רבינו גרשום מפרש ״בשל אחרים״ כחולין של אחרים, ו״לא ימיר״ בחולין של עצמו.",
+     "en": "Rabbeinu Gershom explains “of others” as the ordinary animal of others, and “nor substitute” as one’s own ordinary animal."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:10",
+     "quote": "שלוקח בהמת חברו ונותן לו זו ומוציא האחרת לחולין",
+     "he": "רבינו גרשום מפרש את ״תצא זו ותכנס זו״: לוקח בהמת חברו, נותן לו זו, ומוציא את האחרת לחולין.",
+     "en": "Rabbeinu Gershom explains “this one goes out and that one comes in”: he takes his fellow’s animal, gives him this one, and removes the other to ordinary status."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Chullin 2a:4:2",
+     "quote": "דחד בשלו וחד בשל חברו",
+     "he": "התוספות בחולין: שני הלאוין, ״לא יחליפנו ולא ימיר״, אחד בשלו ואחד בשל חברו, כמו שאמרו בתמורה.",
+     "en": "Tosafot on Chullin: the two prohibitions, “not exchange nor substitute,” are one for his own and one for his fellow’s, as stated in Temurah."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Zevachim 6a:6:1",
+     "quote": "כגון דאמר מריה דבהמה דהקדש כל הרוצה להמיר בבהמתו ימיר",
+     "he": "התוספות בזבחים מפנים לתמורה ט׳: ״בשל אחרים״ מדובר כשאמר בעל הבהמה כל הרוצה להמיר בבהמתו ימיר.",
+     "en": "Tosafot on Zevachim refer to Temurah 9: “of others” is where the owner of the sanctified animal said that whoever wishes may substitute for it."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam (Mishneh Torah)"
+     },
+     "ref": "Mishneh Torah, Substitution 1:3",
+     "quote": "וְאִם אָמַר בַּעַל הַקָּרְבָּן כָּל הָרוֹצֶה לְהָמִיר בִּבְהֶמְתִּי יָבוֹא וְיָמִיר הֲרֵי זֶה מֵמִיר בָּהּ",
+     "he": "הרמב״ם פוסק שאם אמר בעל הקרבן כל הרוצה להמיר בבהמתי יבוא וימיר, הרי זה ממיר בה.",
+     "en": "The Rambam rules that if the owner of the offering said whoever wishes to substitute for my animal may come and substitute, that person may substitute in it."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam (Mishneh Torah)"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 6:22",
+     "quote": "אֵין אָדָם מַקְדִּישׁ דָּבָר שֶׁאֵינוֹ בִּרְשׁוּתוֹ",
+     "he": "הרמב״ם בהלכות ערכין: אין אדם מקדיש דבר שאינו ברשותו.",
+     "en": "The Rambam in the laws of Appraisals: a person cannot sanctify something that is not in his possession."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "קרית ספר",
+      "en": "Kiryat Sefer"
+     },
+     "ref": "Kiryat Sefer on Mishneh Torah, Substitution 1:3:1",
+     "quote": "אין אדם ממיר בהמתו בקרבן שאינו שלו",
+     "he": "קרית ספר מביא את הסוגיה בתמורה ט׳ בביאור דברי הרמב״ם שאין אדם ממיר בהמתו בקרבן שאינו שלו.",
+     "en": "Kiryat Sefer cites the sugya in Temurah 9 to explain the Rambam’s rule that one cannot substitute his animal in an offering that is not his."
+    },
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Temurah 1:1:4",
+     "quote": "חד בקרבן שלו וחד בשל חברו",
+     "he": "תוספות יום טוב מעתיק את תירוץ התוספות: שני הלאוין, אחד בקרבן שלו ואחד בשל חברו, וכגון שאמר כל הרוצה להמיר.",
+     "en": "Tosafot Yom Tov copies Tosafot’s answer: the two prohibitions are one for his own offering and one for his fellow’s, where he said “whoever wishes may substitute.”"
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 9a:2",
+     "quote": "הריני נזיר ושמע חבירו ואמר ואני ואני כולם נזירים",
+     "he": "הרש״ש מקשה על ״מי מתפיס בדבר שאינו שלו״ ממשנת נזיר: האומר הריני נזיר ושמע חבירו ואמר ואני – כולם נזירים.",
+     "en": "The Rashash asks on “can one apply sanctity to what is not his” from the mishnah in Nazir: one said “I am a nazir,” his fellow heard and said “and I” — all are nazirites."
+    },
+    {
+     "who": {
+      "he": "נודע ביהודה",
+      "en": "Noda BiYehudah"
+     },
+     "ref": "Noda BiYehudah I, Even HaEzer 76:2",
+     "quote": "יכול להמיר בשל אחר כגון דאמרו הבעלים",
+     "he": "הנודע ביהודה מציין את תמורה ט׳ שבה יכול להמיר בשל אחר כשאמרו הבעלים כל הרוצה להמיר, ומקשה על התוספות מכאן.",
+     "en": "The Noda BiYehudah cites Temurah 9, where one may substitute for another’s when the owners said whoever wishes may substitute, and raises a difficulty on Tosafot from it."
+    },
+    {
+     "who": {
+      "he": "יכין",
+      "en": "Yachin"
+     },
+     "ref": "Yachin on Mishnah Shabbat 16:38:1",
+     "quote": "מדלא מוקי לה התם. בהקדש וחולין שניהן שלו",
+     "he": "היכין מעיר שהגמרא לא העמידה את המקרה כשההקדש והחולין שניהם שלו, ובכל זאת אמרה כל הרוצה, ומכאן ראיה לשליחות.",
+     "en": "Yachin notes that the Gemara did not establish the case as one where both the sanctified and ordinary animals are his, yet said “whoever wishes,” from which he learns something about agency."
+    },
+    {
+     "who": {
+      "he": "שואל ומשיב",
+      "en": "Shoel uMeshiv"
+     },
+     "ref": "Shoel uMeshiv Mahadura III 3:138:1",
+     "quote": "בתמורה דעביד איסורא שהמיר בודאי לא חל",
+     "he": "השואל ומשיב דן בתמורה ט׳ בשאלה אם קדושת הגוף חלה בדבר שאינו ברשותו.",
+     "en": "The Shoel uMeshiv discusses Temurah 9 in the question of whether sanctity of the body takes effect on what is not in one’s possession."
+    },
+    {
+     "who": {
+      "he": "שואל ומשיב",
+      "en": "Shoel uMeshiv"
+     },
+     "ref": "Shoel uMeshiv Mahadura V 79:18",
+     "quote": "תצא זו ותכנס זו לקי אבל מימר דתרוייהו קא מקדיש להו",
+     "he": "השואל ומשיב מתמה על הגמרא ״תצא זו ותכנס זו לקי אבל מימר דתרוייהו קא מקדיש להו״ ומסביר שלדעתו הסברה הפוכה.",
+     "en": "The Shoel uMeshiv is puzzled by the Gemara’s “this goes out and that comes in, he is lashed, but a substituter sanctifies both,” and says that to him the reasoning seems the reverse."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Chullin 43a:2",
+     "quote": "דסתם לשון חילוף היינו דתרוייהו נתחלפו זה בזה מהא דתמורה",
+     "he": "הרש״ש בחולין מביא את תמורה ט׳ כראיה שלשון חילוף משמעה ששניהם נתחלפו זה בזה.",
+     "en": "The Rashash on Chullin brings Temurah 9 as proof that the word “exchange” means the two were swapped for each other."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 7:7:1",
+     "quote": "דלשון חליפין הוא תצא זו ותיכנס זו",
+     "he": "הצפנת פענח מציין לתמורה ט׳: לשון חליפין היא ״תצא זו ותיכנס זו״, ומקשה מדוע זה אינו מועיל בקדשי בדק הבית.",
+     "en": "Tzafnat Pa’neach points to Temurah 9: the language of exchange means “this goes out and that comes in,” and asks why that does not work for sanctified property of the Temple maintenance."
+    },
+    {
+     "who": {
+      "he": "מלמד להועיל",
+      "en": "Melammed Lehoil"
+     },
+     "ref": "Melammed Lehoil Part III 77:1",
+     "quote": "מה ביתו ברשותו אף כל ברשותו",
+     "he": "המלמד להועיל שואל על רש״י בבבא קמא שמחק את ״ברשותו״ מהמימרא ״מה ביתו ברשותו אף כל ברשותו״, בעוד שהיא מופיעה כך גם בתמורה ט׳.",
+     "en": "The Melammed Lehoil asks about Rashi in Bava Kamma, who erased “in his possession” from “just as his house is in his possession so everything in his possession,” a saying that appears also in Temurah 9."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    14,
+    18
+   ],
+   "he": {
+    "title": "אחד בשנים ושנים באחד: רבי שמעון והרבנן",
+    "gemara": "המשנה: ממירין אחד בשנים ושנים באחד, ורבי שמעון מתיר רק אחד באחד, מ״והיה הוא ותמורתו״. הברייתא לומדת מ״בהמה בבהמה״, ורבי שמעון משיב שבהמה אחת משמע, והרבנן מביאים ״ובהמה רבה״. הגמרא מתרצת שרבי שמעון למד תחילה מ״הוא ותמורתו״ ולאחר מכן הוסיף גם את הדרשה מ״בהמה בבהמה״.",
+    "halakha": "לדברי הרמב״ם, הממיר אחד במאה או מאה באחד, בבת אחת או בזו אחר זו, הרי זו תמורה."
+   },
+   "en": {
+    "title": "One for two and two for one: Rabbi Shimon and the Sages",
+    "gemara": "The Mishnah: one may substitute one for two and two for one, but Rabbi Shimon permits only one for one, from “he and his substitute.” The baraita learns from “an animal for an animal,” and Rabbi Shimon says that means one animal, while the Sages cite “a great animal.” The Gemara answers that Rabbi Shimon first learned from “he and his substitute,” and when he saw the Sages derive from “animal for animal” he said that his reason could be learned from there too.",
+    "halakha": "According to the Rambam, one who substitutes one for a hundred or a hundred for one, at once or one after another, has made a temurah."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:14:2",
+     "quote": "דקדש ואומר הרי זו תחת אלו",
+     "he": "רש״י מפרש ״אחד בשנים״: אחד של חולין בשני של קודש, ואומר הרי זו תחת אלו.",
+     "en": "Rashi explains “one for two”: one ordinary animal for two sanctified ones, saying “this is in place of these.”"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:14:4",
+     "quote": "מה הוא מיוחד",
+     "he": "רש״י מסביר את דרשת רבי שמעון: מה ״הוא״ מיוחד, אף תמורתו מיוחדת.",
+     "en": "Rashi explains Rabbi Shimon’s derivation: as “he” is singular, so is his substitute."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:17:1",
+     "quote": "במתניתין משום האי קרא הוא דוהיה הוא ותמורתו",
+     "he": "רש״י: בגמרא מקשים שטעמו של רבי שמעון במשנה הוא מ״והיה הוא ותמורתו״.",
+     "en": "Rashi: the Gemara objects that Rabbi Shimon’s reason in the mishnah is the verse “he and his substitute.”"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 9a:17:1",
+     "quote": "ודוחק הוא דאדרבה לדברי רבי שמעון משמע דבהמה חדא משמע ולא שנים",
+     "he": "התוספות דוחים את הלשון הראשונה ברש״י, כי לדברי רבי שמעון ״בהמה״ משמעו אחת ולא שתיים, ולכן מפנים ללשון שנייה.",
+     "en": "Tosafot reject Rashi’s first version as strained, since for Rabbi Shimon “an animal” means one and not two, and turn to the second version."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:13",
+     "quote": "בהמה ולא בהמות",
+     "he": "רבינו גרשום מציין את טעם רבי שמעון: ״בהמה״ ולא ״בהמות״.",
+     "en": "Rabbeinu Gershom states Rabbi Shimon’s reason: “an animal” and not “animals.”"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:15",
+     "quote": "ובברייתא דבעו רבנן למילף מן בהמה בבהמה אמר להו אדרבה",
+     "he": "רבינו גרשום מביא לשון אחרת: במשנה השיב להם רבי שמעון מ״והיה הוא״, ובברייתא כשרצו הרבנן ללמוד מ״בהמה בבהמה״ אמר להם להפך.",
+     "en": "Rabbeinu Gershom brings another version: in the mishnah Rabbi Shimon answered from “he shall be,” and in the baraita, when the Sages wished to learn from “animal for animal,” he told them the opposite."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam (Mishneh Torah)"
+     },
+     "ref": "Mishneh Torah, Substitution 1:14",
+     "quote": "אוֹ שֶׁהֵמִיר אֶחָד בְּמֵאָה אוֹ מֵאָה בְּאֶחָד בֵּין בְּבַת אַחַת בֵּין בָּזוֹ אַחַר זוֹ",
+     "he": "הרמב״ם פוסק כרבנן: אחד במאה או מאה באחד, בבת אחת או בזו אחר זו, הרי זו תמורה.",
+     "en": "The Rambam rules like the Sages: one for a hundred or a hundred for one, at once or one after another, is a temurah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "גליון הש״ס",
+      "en": "Gilyon HaShas"
+     },
+     "ref": "Gilyon HaShas on Temurah 9a:2",
+     "quote": "עי' קדושין דף יח ע\"א ברש\"י",
+     "he": "גליון הש״ס מפנה לגבי ״בהמה רבה איקרי״ אל קידושין י״ח ע״א ברש״י.",
+     "en": "Gilyon HaShas refers, for “it is called a great animal,” to Kiddushin 18a in Rashi."
+    },
+    {
+     "who": {
+      "he": "עיקר תוספות יום טוב",
+      "en": "Ikar Tosafot Yom Tov"
+     },
+     "ref": "Ikar Tosafot Yom Tov on Mishnah Temurah 2:3:1",
+     "quote": "דאקיש תמורה למעשר",
+     "he": "עיקר תוספות יום טוב מביא ששיטת רבי שמעון נשענת על ההיקש של תמורה למעשר.",
+     "en": "Ikar Tosafot Yom Tov brings that Rabbi Shimon’s view rests on the comparison of temurah to the tithe of animals."
+    },
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Substitution 1:6:2",
+     "quote": "אך מזה אין ראיה דשם מיירי בישראל",
+     "he": "הר המוריה מעיר שאין ראיה מהתוספתא, ומפנה לתמורה ט׳ א׳.",
+     "en": "Har HaMoriyah notes that the Tosefta is no proof, and refers to Temurah 9a."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    19,
+    20
+   ],
+   "he": {
+    "title": "ממירין וחוזרין וממירין: ריש לקיש ורבי יוחנן",
+    "gemara": "ריש לקיש אומר שרבי שמעון מודה שממירין וחוזרין וממירין, כי הקדושה הראשונה לא נעלמה. רבי יוחנן אומר שכשם שאין ממירין שנים באחד, כך אין ממירין וחוזרין וממירין. הגמרא מביאה ברייתות התומכות בכל אחד, ובהן דרשת ״והיה הוא ותמורתו אפילו במאה״.",
+    "halakha": "לדברי הרמב״ם, הממיר בבהמה וחזר והמיר בה, אפילו אלף, כולן תמורה והוא לוקה על כל אחת."
+   },
+   "en": {
+    "title": "Substituting again and again: Resh Lakish and Rabbi Yochanan",
+    "gemara": "Resh Lakish says Rabbi Shimon concedes one may substitute, and substitute again, since the first sanctity did not disappear. Rabbi Yochanan says that as one may not substitute two for one, so one may not substitute repeatedly. The Gemara brings baraitot supporting each, including the derivation “he and his substitute,” even for a hundred.",
+    "halakha": "According to the Rambam, one who substitutes in an animal and again substitutes in it, even a thousand times, all are temurot and he is lashed for each."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:19:1",
+     "quote": "בהמה אחרת באותה בהמה ראשונה דהקדיש",
+     "he": "רש״י מפרש ״ממירין וחוזרין וממירין״: בהמה אחרת באותה בהמה ראשונה שהקדיש, ואפילו עד מאה.",
+     "en": "Rashi explains “substitute again and again”: another animal in the same first animal he sanctified, even up to a hundred."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9a:19:2",
+     "quote": "שלא יתפיס עוד אחרת בקדושתו עד אלף",
+     "he": "רש״י מסביר את טעם ריש לקיש: קדושה ראשונה להיכן הלכה, שלא יתפיס עוד אחרת בקדושתו עד אלף.",
+     "en": "Rashi explains Resh Lakish’s reason: where did the first sanctity go, that he may not apply it to yet another, up to a thousand."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:14",
+     "quote": "ממירין וחוזרין וממירין באותה בהמת הקדש אפילו מאה אחד באחד בזה אחר זה",
+     "he": "רבינו גרשום: ריש לקיש סבור שרבי שמעון מודה שממירין וחוזרין וממירין באותה בהמה אפילו מאה, אחד באחד בזה אחר זה.",
+     "en": "Rabbeinu Gershom: Resh Lakish holds Rabbi Shimon agrees one may substitute and substitute again in the same sanctified animal, even a hundred, one for one in sequence."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:16",
+     "quote": "דהא כתיב הוא ותמורתו יהיה קדש",
+     "he": "רבינו גרשום מפרש את ״קדושתא קמייתא להיכן אזלא״: הרי כתוב ״הוא ותמורתו יהיה קדש״.",
+     "en": "Rabbeinu Gershom explains “where did the first sanctity go”: it is written “he and his substitute shall be holy.”"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Bekhorot 60b:6:1",
+     "quote": "אינה תופסת עוד תמורה פעם אחרת",
+     "he": "רש״י בבכורות מצטט את רבי יוחנן בתמורה ט׳ שאין ממירין וחוזרין וממירין, כי לאחר שהמירו פעם אחת אינה תופסת עוד תמורה.",
+     "en": "Rashi on Bekhorot cites the Temurah 9 principle that one does not substitute repeatedly, since after one substitution the animal does not take another."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam (Mishneh Torah)"
+     },
+     "ref": "Mishneh Torah, Substitution 1:15",
+     "quote": "אֲבָל הַמֵּמִיר בִּבְהֵמָה וְחָזַר וְהֵמִיר בָּהּ וְחָזַר וְהֵמִיר אֲפִלּוּ אֶלֶף כֻּלָּן תְּמוּרָה וְלוֹקֶה עַל כָּל אֶחָד וְאֶחָד",
+     "he": "הרמב״ם: הממיר בבהמה וחזר והמיר בה אפילו אלף, כולן תמורה ולוקה על כל אחד ואחד.",
+     "en": "The Rambam: one who substitutes in an animal and again substitutes in it, even a thousand times, all are temurot and he is lashed for each."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Bekhorot 9:8:5",
+     "quote": "כיון שהמיר על הבהמה פעם אחת שוב אינה תופסת עוד תמורה פעם אחרת",
+     "he": "מלאכת שלמה מצטט את האמור בפרק ראשון של תמורה שאין ממירין וחוזרין וממירין, כלומר שאחרי שהמיר פעם אחת אינה תופסת עוד תמורה.",
+     "en": "Melekhet Shelomoh cites the statement in the first chapter of Temurah that one does not substitute repeatedly, meaning that once substituted the animal takes no further temurah."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 9a:3",
+     "quote": "כשם שא\"מ שנים באחד כך",
+     "he": "הרש״ש מתקן את הנוסח של דברי רבי יוחנן בתורת כהנים: כשם שאין ממירין שנים באחד כך.",
+     "en": "The Rashash corrects the text of Rabbi Yochanan’s statement in the Torat Kohanim: “just as one may not substitute two for one, so.”"
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    21,
+    10
+   ],
+   "he": {
+    "title": "בעיות רבי אבין באשם: שני גופים ושתי קדושות",
+    "gemara": "לדברי האומר שאין ממירין וחוזרין וממירין, רבי אבין שואל על אשם שהמיר בו, הומם וחוללו על אחר, ונתכפר באשם אחר, וניתק לעולה: האם ימיר בו שוב. אביי מקשה שאם שני גופים וקדושה אחת, יש לשאול בלא ״נתכפר״, ואם שתי קדושות וגוף אחד, בלא ״הומם״. הגמרא מסבירה שמדובר בבעיה אחת מתוך אחת, והבעיה נשארת בתיקו. ויש לשון אחרת בגמרא.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Rabbi Avin’s questions about the asham: two bodies and two sanctities",
+    "gemara": "According to the one who says one does not substitute repeatedly, Rabbi Avin asks about an asham in which one substituted, which became blemished and was redeemed for another, and he was atoned with a different asham, and the first was consigned to a burnt offering: may he substitute in it again? Abaye objects that if it is two bodies with one sanctity, ask it without “was atoned,” and if two sanctities with one body, without “blemished.” The Gemara explains it is one question within another, and it stands unresolved (teiku). There is also another version.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9a:17",
+     "quote": "והומם האשם וחיללו על אחר",
+     "he": "רבינו גרשום מפרט את מקרה בעיית רבי אבין: הפריש אשם והמיר בו, והומם האשם וחיללו על אחר, ונאבד האחר.",
+     "en": "Rabbeinu Gershom spells out Rabbi Avin’s case: he set aside an asham and substituted in it, the asham became blemished and he redeemed it onto another, which was lost."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9b:1",
+     "quote": "דהשתא איכא ב' גופין וב' קדושות",
+     "he": "רבינו גרשום: במקרה כאן יש שני גופים ושתי קדושות.",
+     "en": "Rabbeinu Gershom: in this case there are two bodies and two sanctities."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9b:2",
+     "quote": "אם ממירין וחוזרין וממירין באותן ב' גופין בקדושה אחת",
+     "he": "רבינו גרשום מפרש את שאלת אביי: האם ממירין וחוזרין וממירין באותם שני גופים בקדושה אחת.",
+     "en": "Rabbeinu Gershom explains the matter of Abaye’s question: whether one substitutes repeatedly in those two bodies with one sanctity."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9b:4",
+     "quote": "אם תמצא לומר ב' גופין בקדושה אחת אין חוזר ומימר",
+     "he": "רבינו גרשום: ״אם תימצא לומר״ – שני גופים בקדושה אחת אין חוזר וממיר.",
+     "en": "Rabbeinu Gershom: “if you say” — with two bodies in one sanctity one does not substitute again."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9b:5",
+     "quote": "ובהאי לישנא לא מיירי כלל בב' גופין וב' קדושות",
+     "he": "רבינו גרשום מסביר שבלשון האחרת אין עוסקים כלל בשני גופים ושתי קדושות.",
+     "en": "Rabbeinu Gershom explains that in the other version the case of two bodies and two sanctities is not discussed at all."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:1:3",
+     "quote": "סתמיה לשם עולת נדבת צבור קאי",
+     "he": "רש״י מסביר ״וניתק לעולה״: אשם שכיפרו בעליו באחר נעשה סתמו לעולת נדבת ציבור.",
+     "en": "Rashi explains “consigned to a burnt offering”: an asham whose owner was atoned with another is by default for the public’s freewill burnt offering."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:1:4",
+     "quote": "או דלמא כיון דגופא אחרינא הוא וקדושה אחריתי היא",
+     "he": "רש״י מפרש את הצד לפיו ממירין: כיון שהוא גוף אחר וקדושה אחרת.",
+     "en": "Rashi explains the side that one does substitute: since it is a different body and a different sanctity."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:2:1",
+     "quote": "או דלמא כיון דקדושה אחת היא לא מימר",
+     "he": "רש״י: או שמא כיון שקדושה אחת היא, אינו ממיר.",
+     "en": "Rashi: or perhaps, since it is one sanctity, he does not substitute."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:3:1",
+     "quote": "הוה ליה גוף אחד ושתי קדושות",
+     "he": "רש״י מסביר שבמקרה שאבד הראשון ונמצא ונתק לעולה יש גוף אחד ושתי קדושות.",
+     "en": "Rashi explains that where the first was lost, then found and consigned to a burnt offering, there is one body and two sanctities."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:4:1",
+     "quote": "אם תמצא לומר קאמר וחדא בעיא היא",
+     "he": "רש״י: ״חדא מגו חדא״ משמעו ״אם תמצא לומר״, והכל בעיה אחת.",
+     "en": "Rashi: “one out of another” means “if you say,” and all is one question."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:7:1",
+     "quote": "ולהאי לישנא חשיב שני גופין וקדושה אחת חדא טפי משתי קדושות וגוף אחד",
+     "he": "רש״י מסביר שבלשון השנייה נחשבים שני גופים וקדושה אחת כצד אחד חזק יותר מאשר שתי קדושות וגוף אחד.",
+     "en": "Rashi explains that in the second version two bodies and one sanctity count as the stronger of the two cases, compared to two sanctities and one body."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 9b:5:1",
+     "quote": "ויש בספרים ב' לשונות",
+     "he": "התוספות: יש בספרים שני לשונות, ורש״י פירש את הלשון השנייה של הירושלמי.",
+     "en": "Tosafot: the texts have two versions, and Rashi explained the second, that of the Yerushalmi."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 9b:5:1",
+     "quote": "זהו שתי קדושות וגוף אחד",
+     "he": "התוספות מבהירים את המקרים: אם נתכפר באשם אחר וניתק זה לעולה, זהו שתי קדושות וגוף אחד.",
+     "en": "Tosafot clarify the cases: if he was atoned with another asham and this one was consigned to a burnt offering, that is two sanctities and one body."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 9b:1",
+     "quote": "תמוה דלקמן בס\"פ אמרינן דלמ\"ד דלנדבת ציבור אזלי פשיטא דאינו עושה תמורה",
+     "he": "הרש״ש תמה על פירוש רש״י שמדובר בעולת נדבת ציבור, שהרי למאן דאמר שלנדבת ציבור הולכים פשוט שאינו עושה תמורה.",
+     "en": "The Rashash is puzzled by Rashi’s explanation that it refers to the public’s freewill burnt offering, since according to the view that it goes to the public’s freewill offering it clearly does not make a temurah."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 9b:3",
+     "quote": "אי גוף אחר באותה קדושה",
+     "he": "הרש״ש מתקן את הגרסה בדברי אביי: ״אי גוף אחר באותה קדושה״.",
+     "en": "The Rashash corrects the reading in Abaye’s words: “if another body in the same sanctity.”"
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Rosh Hashanah 5b:2",
+     "quote": "ועי' היטב בתמורה",
+     "he": "הרש״ש בראש השנה מפנה לעיין היטב בתמורה ט׳ ב׳ כראיה נוספת לדבריו.",
+     "en": "The Rashash on Rosh Hashanah directs the reader to study Temurah 9b closely as further proof for his words."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    11,
+    12
+   ],
+   "he": {
+    "title": "הקדש ראשון מוסיף חומש, הקדש שני אינו מוסיף",
+    "gemara": "רבי יהושע בן לוי: הקדש ראשון מוסיף חומש, ואין הקדש שני מוסיף חומש. רב פפא מוכיח זאת מהפסוק ״ואם המקדיש יגאל את ביתו ויסף חמישית״ – המקדיש, ולא המתפיס.",
+    "halakha": "לדברי הרמב״ם, הפודה את הבהמה השנייה שחילל עליה או את התמורה אינו מוסיף חומש."
+   },
+   "en": {
+    "title": "First sanctification adds a fifth; a second does not",
+    "gemara": "Rabbi Yehoshua ben Levi: the first sanctification adds a fifth, and a second sanctification does not add a fifth. Rav Pappa derives it from the verse “and if the one who sanctified redeems his house, he shall add a fifth” — the one who sanctifies, not the one who applies sanctity.",
+    "halakha": "According to the Rambam, one who redeems the second animal onto which he transferred the sanctity, or the temurah, does not add a fifth."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:11:1",
+     "quote": "והיינו הקדש שני כגון שהומם הראשון וחיללו על אחר",
+     "he": "רש״י מגדיר ״הקדש שני״: כגון שהומם הראשון וחיללו על אחר, ואז האחר הוא הקדש שני.",
+     "en": "Rashi defines “second sanctification”: for example, the first became blemished and he redeemed it onto another, and the other is the second sanctification."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:11:1",
+     "quote": "ותמורה נמי הויא הקדש שני",
+     "he": "רש״י מוסיף שגם התמורה היא הקדש שני.",
+     "en": "Rashi adds that a temurah too is a second sanctification."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 9b:6",
+     "quote": "בעלים שפודין הקדשן מוסיפין חומש",
+     "he": "רבינו גרשום מבאר שבעלים הפודים את הקדשם מוסיפים חומש, ואילו בדבר אחר שנתפס בהקדש אין מוסיפים, כי ״המקדיש״ ולא ״המתפיס״.",
+     "en": "Rabbeinu Gershom explains that owners who redeem what they sanctified add a fifth, but not on something else seized into the sanctity, since the verse says “the one who sanctifies,” not “the one who applies.”"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam (Mishneh Torah)"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 7:5",
+     "quote": "כְּשֶׁהוּא פּוֹדֶה אֶת הַשְּׁנִיָּה שֶׁחִלֵּל עָלֶיהָ אוֹ אֶת הַתְּמוּרָה לְעַצְמוֹ אֵינוֹ מוֹסִיף חֹמֶשׁ",
+     "he": "הרמב״ם: כשהוא פודה את השנייה שחילל עליה או את התמורה לעצמו אינו מוסיף חומש.",
+     "en": "The Rambam: when he redeems the second animal onto which he transferred the sanctity, or the temurah, for himself, he does not add a fifth."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מראה הפנים",
+      "en": "Mareh HaPanim"
+     },
+     "ref": "Mareh HaPanim on Jerusalem Talmud Maaser Sheni 3:2:5:1",
+     "quote": "הקדש ראשון הוא שחייב בתוספת חומש אבל הקדש שני אין מוסיף עליו חומש",
+     "he": "מראה הפנים מצטט את דברי רבי יהושע בן לוי שבתמורה ט׳ ופוסק כך הרמב״ם.",
+     "en": "Mareh HaPanim cites Rabbi Yehoshua ben Levi’s statement in Temurah 9 and notes that the Rambam rules accordingly."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 3:19:1",
+     "quote": "דאין מוסיפין חומש על הקדש שני",
+     "he": "הצפנת פענח מזכיר את הכלל שאין מוסיפין חומש על הקדש שני.",
+     "en": "Tzafnat Pa’neach mentions the rule that one does not add a fifth on a second sanctification."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Woman Suspected of Infidelity 1:12:1",
+     "quote": "וכעין דאמרינן בהך דתמורה דף ט' גבי הקדש שני",
+     "he": "הצפנת פענח בהלכות סוטה מביא את הקדש שני בתמורה ט׳ כדוגמה לדבר הבא מכוח הראשון.",
+     "en": "Tzafnat Pa’neach in the laws of Sotah brings the second sanctification of Temurah 9 as an analogy for something that comes by virtue of the first."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 4:7:1",
+     "quote": "אם הוי כמו הקדש ראשון או הקדש שני",
+     "he": "הצפנת פענח מפנה לתמורה ט׳ ב׳ בשאלה אם הוי כמו הקדש ראשון או הקדש שני.",
+     "en": "Tzafnat Pa’neach refers to Temurah 9b on the question whether it is like a first or a second sanctification."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    13,
+    19
+   ],
+   "he": {
+    "title": "בעיית רבי אבין בחומש: שני גופים ושתי קדושות",
+    "gemara": "רבי אבין שואל כמו בתמורה, על אשם שהומם, הוסיף חומש, חללו חבירו ונתכפר באשם אחר וניתק לעולה: האם יוסיף חומש. אביי מקשה כמקודם, ורבי אבין עונה שהיא בעיה אחת מתוך אחת, והיא נשארת בתיקו, וגם כאן יש לשון אחרת.",
+    "halakha": ""
+   },
+   "en": {
+    "title": "Rabbi Avin’s question about the fifth: two bodies and two sanctities",
+    "gemara": "Rabbi Avin asks as before, now about adding a fifth, regarding an asham that became blemished, to which a fifth was added, which was redeemed by another, the owner was atoned with another asham, and it was consigned to a burnt offering: does one add a fifth? Abaye objects as before, Rabbi Avin answers that it is one question within another, it stands unresolved, and here too there is another version.",
+    "halakha": ""
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:13:1",
+     "quote": "דהוו להו שני גופים ושתי קדושות מהו",
+     "he": "רש״י: כדלעיל, שנתהוו שני גופים ושתי קדושות, מהו.",
+     "en": "Rashi: as above, there are two bodies and two sanctities; what is the law?"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:14:1",
+     "quote": "פריך אביי הי מינייהו עיקר בעיא דר' אבין",
+     "he": "רש״י מסביר שאביי שואל איזה חלק הוא עיקר בעיית רבי אבין.",
+     "en": "Rashi explains that Abaye asks which part is the main point of Rabbi Avin’s question."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:14:2",
+     "quote": "דחומש לא שייך בקדשי מזבח בלא מום",
+     "he": "רש״י מסביר שחומש לא שייך בקדשי מזבח בלי מום, ולכן יש לדון בהומם הראשון וחיללו.",
+     "en": "Rashi explains that a fifth does not apply to altar sanctities without a blemish, so the case is where the first became blemished and was redeemed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:15:1",
+     "quote": "ה\"ל הקדש ראשון לענין זה ומוסיף חומש",
+     "he": "רש״י מפרש את הצד שבו שתי קדושות נחשבות הקדש ראשון, ולכן מוסיף חומש.",
+     "en": "Rashi explains the side that two sanctities count as a first sanctification in this respect, so he adds a fifth."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 9b:16:3",
+     "quote": "או דלמא סוף סוף מכח קמא אתא",
+     "he": "רש״י מפרש את הצד השני: סוף סוף הוא בא מכוח הראשון, והוא הקדש שני לענין חומש.",
+     "en": "Rashi explains the other side: in the end it comes from the first, and so is a second sanctification regarding the fifth."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 9b:5:1",
+     "quote": "וכן גבי מוסיף חומש יש שתי לשונות כי הכא",
+     "he": "התוספות מעירים שגם בבעיית החומש יש שתי לשונות, כמו בבעיית ההמרה.",
+     "en": "Tosafot note that in the question about adding a fifth too there are two versions, as in the substitution question."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Heave Offerings 1:22:2",
+     "quote": "אי זה מקרי הקדש ראשון או הקדש שני",
+     "he": "הצפנת פענח בהלכות תרומות מפנה לתמורה ט׳ ב׳ בשאלה איזה נקרא הקדש ראשון או שני.",
+     "en": "Tzafnat Pa’neach in the laws of Terumot refers to Temurah 9b on which counts as a first or second sanctification."
+    }
+   ]
+  }
+ ]
+}
