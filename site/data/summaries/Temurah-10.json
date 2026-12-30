@@ -1,0 +1,1136 @@
+{
+ "ref": "Temurah 10",
+ "date": "2026-12-30",
+ "he": {
+  "overview": "הדף עוסק באמוראים שנחלקו אם מקדיש או מתכפר מוסיף חומש ועושה תמורה, ובפסוק ״מלבד אשר תשיג ידו״ בנזיר. בעמוד א׳ עוברים לטובת ההנאה של התורם ולמשנה ״אין ממירין אברים ועוברים״ ולמחלוקת בר פדא ורבי יוחנן אם קדושה חלה על עוברים. בעמוד ב׳ רבי ירמיה מקשה לרבי זירא ממשנת מערימין על הבכור, ומשיבים בקדושת דמים, ובברייתות על ולדי קדשים ועל אבר שהנשמה תלויה בו. הראשונים והאחרונים דנים מי נחשב בעלים, ומה דין העובר ואמו.",
+  "title": "סיכום — תמורה י׳"
+ },
+ "en": {
+  "overview": "The daf deals with the Amoraim's question whether the consecrator or the one atoned for adds the fifth and makes a substitution, and with the verse 'besides what his hand can reach' for a nazirite. On amud a it moves to the separator's tovat hana'ah, the mishna 'one does not substitute limbs and fetuses', and the dispute of Bar Pada and Rabbi Yochanan whether sanctity takes effect on fetuses. On amud b Rabbi Yirmeya challenges Rabbi Zeira from the mishna on tricking the firstborn, answered by monetary sanctity, and from baraitot about offspring of sacrifices and a limb on which life depends. The Rishonim and Acharonim discuss who counts as owner and what the law is of a fetus and its mother.",
+  "title": "Summary — Temurah 10"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "מקדיש מוסיף חומש"
+   ],
+   "he": {
+    "term": "חומש",
+    "explanation": "תוספת חמישית שמוסיף הבעלים כשהוא פודה את מה שהקדיש, ואם אחר פודה אינו מוסיף. בגמרא השאלה מי נחשב בעלים כשהבהמה הוקדשה לכפרת חברו."
+   },
+   "en": {
+    "term": "The fifth (chomesh)",
+    "explanation": "The extra fifth the owner adds when he redeems what he consecrated; if another redeems it he does not add. The Gemara asks who counts as owner when the animal was consecrated for another's atonement."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 10a:3:1",
+    "quote": "הבעלים מוסיפין חומש אם פודין את הקדשן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "מתכפר מוסיף חומש"
+   ],
+   "he": {
+    "term": "מתכפר",
+    "explanation": "מי שהקרבן בא לכפר עליו, להבדיל מהמקדיש שהפריש אותו. הגמרא בודקת אם הוא הנחשב בעלים לענין חומש ולענין תמורה."
+   },
+   "en": {
+    "term": "Mitkapper (the one atoned for)",
+    "explanation": "The person for whom the offering atones, as distinct from the consecrator who set it aside. The Gemara checks whether he counts as the owner for the fifth and for substitution."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Zevachim 6a:6:2",
+    "quote": "דאיהו הוה בעלים דידיה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "מלבד אשר תשיג ידו"
+   ],
+   "he": {
+    "term": "השג יד",
+    "explanation": "מושג הקשור לקרבן עולה ויורד, שמותאם ליכולתו של המביא. בנזיר הקרבן קבוע לעשיר ולעני, ולכן הגמרא דורשת את ״מלבד אשר תשיג ידו״ על כך שהפרישו לו אחרים."
+   },
+   "en": {
+    "term": "Hasagat yad (reach of the hand)",
+    "explanation": "A term tied to the going-up-and-down offering, scaled to the bringer's means. A nazirite's offering is fixed for rich and poor, so the Gemara reads 'besides what his hand can reach' as what others set aside for him."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 10a:5:1",
+    "quote": "היינו קרבן עולה ויורד"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 9,
+   "anchors": [
+    "טובת הנאה שלו"
+   ],
+   "he": {
+    "term": "טובת הנאה",
+    "explanation": "זכות הבעלים לבחור לאיזה כהן ליתן; מי שמקבל דבר מועט על כך שיתן לבן בתו כהן. בגמרא היא שייכת לתורם."
+   },
+   "en": {
+    "term": "Tovat hana'ah (benefit of choice)",
+    "explanation": "The owner's right to choose which kohen to give to; one may receive a small payment on condition that he gives to his daughter's son the kohen. Here it belongs to the one who separates."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 10a:9:2",
+    "quote": "טובת הנאה דבר מועט מקבל מישראל על מנת שיתן כל תרומותיו לבן בתו כהן"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 12,
+   "anchors": [
+    "הקדיש חטאת מעוברת"
+   ],
+   "he": {
+    "term": "ולד חטאת",
+    "explanation": "ולד של חטאת שנולד אחרי ההקדש הוא למיתה. כשהפרישה מעוברת, לפי רבי יוחנן אינו כולד חטאת אלא כשתי חטאות לאחריות."
+   },
+   "en": {
+    "term": "Valad chatat (offspring of a sin offering)",
+    "explanation": "The offspring of a sin offering born after consecration goes to die. When she was set aside pregnant, according to Rabbi Yochanan it is not that but like two sin offerings set aside as backup."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 10a:12:2",
+    "quote": "הלכה למשה מסיני נינהו חמש חטאות מתות"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 3,
+   "anchors": [
+    "אם שיירו"
+   ],
+   "he": {
+    "term": "שיירו משויר",
+    "explanation": "מי שהקדיש בהמה ושייר את העובר מההקדש, או הקדישו לקדושה אחרת — הדבר תופס, כי עובר אינו ירך אמו."
+   },
+   "en": {
+    "term": "Shiyyro meshuyar (reserving the fetus)",
+    "explanation": "If one consecrated an animal but reserved its fetus, or sanctified it differently, it takes effect, since a fetus is not its mother's thigh."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 10b:3:1",
+    "quote": "אם שיירו משוייר ועובר לאו ירך אמו הוא"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 7,
+   "anchors": [
+    "קדושת דמים"
+   ],
+   "he": {
+    "term": "קדושת דמים",
+    "explanation": "קדושה שבה הבהמה נמכרת ובדמיה מביאים קרבן, ואינה קדושת הגוף להקרבה. היא יכולה להפקיע מבכורה ולאסור בעבודה."
+   },
+   "en": {
+    "term": "Kedushat damim (monetary sanctity)",
+    "explanation": "Sanctity by which the animal is sold and an offering brought with its price, not bodily sanctity for offering. It can remove firstborn status and bar work."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 10b:7:1",
+    "quote": "שימכרנו ויביא בדמיו עולה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 15,
+   "anchors": [
+    "שהנשמה תלויה בו"
+   ],
+   "he": {
+    "term": "אבר שהנשמה תלויה בו",
+    "explanation": "אבר שחסרונו עושה את הבהמה טרפה, כמו רגל מן הארכובה ולמעלה. הקדשתו מקדישה את כל הבהמה, אפילו לרבי יהודה."
+   },
+   "en": {
+    "term": "Ever she-haneshama teluya bo (a limb on which life depends)",
+    "explanation": "A limb whose loss makes the animal a treifa, such as a leg from the knee upward. Consecrating it consecrates the whole animal, even according to Rabbi Yehuda."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 10b:15:4",
+    "quote": "מודה רבי יהודה בדבר שעושה אותו טרפה"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    3
+   ],
+   "he": {
+    "title": "מקדיש או מתכפר — מי מוסיף חומש",
+    "gemara": "הגמרא מסיימת ספק אם קדושה ראשונה ושנייה מוסיפות חומש, ואחר כך שואלת רמי בר חמא: מי מוסיף חומש כשפודים בהמה שהוקדשה לכפרת חברו — המקדיש או המתכפר. רבא מביא את הפסוק ״וְאִם הַמַּקְדִּישׁ יִגְאַל אֶת בֵּיתוֹ״: המקדיש ולא המתכפר.",
+    "halakha": "הרמב״ם: המקדיש שפדה לעצמו הוא שמוסיף חומש, ולא המתכפר."
+   },
+   "en": {
+    "title": "Mekdish or mitkapper: who adds the fifth",
+    "gemara": "The Gemara ends a doubt about whether a first or a second sanctity adds the fifth, then Rami bar Chama asks who adds the fifth when an animal consecrated for another's atonement is redeemed: the one who consecrated it or the one who is atoned for. Rava cites 'if the one who consecrates redeems his house': the consecrator, not the one atoned for.",
+    "halakha": "Rambam: the consecrator who redeems it for himself adds the fifth, not the one atoned for."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10a:1",
+     "quote": "אי זה חייב להוסיף חומש",
+     "he": "רבינו גרשום מבאר את המקרה: אחד הקדיש קרבן לפטור חובת חברו, ושואלים מי מהם חייב להוסיף חומש בפדיון.",
+     "en": "Rabbeinu Gershom explains the case: one man consecrated an offering to discharge his friend's obligation, and the question is which of them must add the fifth on redemption."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:3:1",
+     "quote": "הבעלים מוסיפין חומש אם פודין את הקדשן ואם אחרים פודין אין מוסיפין חומש",
+     "he": "רש״י: הבעלים מוסיפים חומש כשפודים את הקדשם, ואחרים אינם מוסיפים; השאלה היא מי נחשב בעלים של הקרבן — המקדיש או המתכפר.",
+     "en": "Rashi: owners add a fifth when they redeem their own consecrated item and others do not; the question is who counts as the owner, the consecrator or the one atoned for."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Nedarim 36b:8:1",
+     "quote": "חומש תלאו הכתוב במקדיש",
+     "he": "התוספות בנדרים: החומש תלוי במקדיש, שנאמר ״וְאִם הַמַּקְדִּישׁ יִגְאַל אֶת בֵּיתוֹ״, ואילו התמורה נעשית על ידי המתכפר, וטעמו מפורש בתמורה י׳.",
+     "en": "Tosafot in Nedarim: the Torah hung the fifth on the consecrator ('if the one who consecrates redeems his house'), while the one atoned for makes the substitution, whose reason is given in Temurah 10."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 7:4",
+     "quote": "והמקדיש שפדה לעצמו הוא שמוסיף חמש לא המתכפר בה שפדאה",
+     "he": "הרמב״ם פוסק: המקדיש שפדה לעצמו הוא שמוסיף חומש, לא המתכפר בה שפדאה.",
+     "en": "Rambam rules: the consecrator who redeems for himself adds the fifth, not the one atoned for who redeemed it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:15:2",
+     "quote": "משום דתלייה רחמנא לחומש במקדיש",
+     "he": "התורה תמימה: אם המפריש פודה הוא מוסיף חומש, ואם המתכפר פודה אינו מוסיף, כי התורה תלתה את החומש במקדיש.",
+     "en": "Torah Temimah: if the one who set it aside redeems, he adds a fifth; if the one atoned for redeems, he does not, because the Torah tied the fifth to the consecrator."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    4,
+    4
+   ],
+   "he": {
+    "title": "מקדיש או מתכפר — מי עושה תמורה",
+    "gemara": "רמי בר חמא שואל אם המקדיש עושה תמורה או המתכפר. רבא: אילו המקדיש עושה תמורה, היינו מוצאים ציבור ושותפים עושים תמורה, כשמינו שליח להקדיש. מכאן שהתמורה בידי המתכפר.",
+    "halakha": "הרמב״ם: המתכפר הוא שעושה תמורה, לא המקדיש."
+   },
+   "en": {
+    "title": "Mekdish or mitkapper: who makes a substitution",
+    "gemara": "Rami bar Chama asks whether the consecrator or the one atoned for makes a substitution. Rava answers that if the consecrator did, we would find a community or partners making a substitution, where they appointed an agent to consecrate. So substitution belongs to the one atoned for.",
+    "halakha": "Rambam: the one atoned for makes the substitution, not the consecrator."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:4:1",
+     "quote": "הציבור והשותפין אין עושין תמורה אלא בתר מתכפר אזלינן",
+     "he": "רש״י: שנינו בסוף המשנה שציבור ושותפים אינם עושים תמורה, והולכים אחר המתכפר; לכן אילו המקדיש עושה, היה השליח מקדיש כיחיד וקרבנם עושה תמורה.",
+     "en": "Rashi: the end of the mishna teaches that a community or partners do not make a substitution and we follow the one atoned for; so if the consecrator made it, the agent would be consecrating as an individual and their offering would make one."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 10a:4:1",
+     "quote": "דכיון דיחיד מתכפר בה לאו דצבור היא אלא דיחיד",
+     "he": "תוספות: אפשר להוכיח כך רק מצד המקדיש; אילו המתכפר עושה, לא היינו מוצאים ציבור עושה תמורה, כי יחיד מתכפר בה והיא קרבן יחיד.",
+     "en": "Tosafot: the proof works only from the consecrator's side; if the one atoned for makes it, we would not find a community doing so, since an individual is atoned by it and it is an individual's offering."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10a:2",
+     "quote": "כיון דרבים נינהו לא עבדי תמורה",
+     "he": "רבינו גרשום: הציבור והשותפים שמינו שליח להקדיש; אם המקדיש עושה תמורה, הרי זה יחיד שעושה, אך מכיוון שהם רבים אינם עושים תמורה.",
+     "en": "Rabbeinu Gershom: a community or partners appoint an agent to consecrate; if the consecrator makes the substitution then an individual is making it, yet since they are many they do not."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Zevachim 6a:6:2",
+     "quote": "דאיהו הוה בעלים דידיה",
+     "he": "רש״י בזבחים: המתכפר עושה תמורה כי הוא הבעלים של הקרבן, וטעמו נלמד בפרק ראשון של תמורה.",
+     "en": "Rashi in Zevachim: the one atoned for makes the substitution because he is the owner of the offering, and the reason is learned in the first chapter of Temurah."
+    },
+    {
+     "who": {
+      "he": "הר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Nedarim 36b:8:2",
+     "quote": "הזוכה בה לצורך קרבנו קרוי בעלים ומתפיס תמורה בה",
+     "he": "הר״ן בנדרים: לענין תמורה, מי שזכה בבהמה לצורך קרבנו נקרא בעלים ומתפיס בה תמורה, אבל המקדיש לא.",
+     "en": "Ran in Nedarim: for substitution, the one who acquired the animal for his offering is called the owner and can substitute for it, but the consecrator cannot."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:4",
+     "quote": "אותו הנזיר הוא שעושה בהן תמורה אבל לא זה שהקדיש",
+     "he": "הרמב״ם: אם הקדיש קרבנות נזיר שיתכפר בהם פלוני הנזיר, אותו נזיר עושה בהם תמורה ולא המקדיש, שאינן שלו.",
+     "en": "Rambam: if one consecrated a nazirite's offerings for a certain nazirite, that nazirite makes the substitution and not the consecrator, because they are not his."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "משפטי עוזיאל",
+      "en": "Mishpetei Uziel"
+     },
+     "ref": "Mishpetei Uziel, Volume V, Even HaEzer 88:150",
+     "quote": "דשותפים שאני דכיון שיש לו זכות לשותף להקדיש את חלקו",
+     "he": "הרב עוזיאל דן במקרה שמינו שליח להקדיש: שותפים שונים, כי לשותף יש זכות להקדיש את חלקו ויכול להקדיש גם את חלק חבריו, ואין ללמוד מכאן לשליח שאין בו שותפות.",
+     "en": "Rav Uziel discusses the agent in this case: partners are different, since a partner has a right to consecrate his share and can consecrate the others' share too, so nothing can be learned from this to an agent with no partnership."
+    },
+    {
+     "who": {
+      "he": "יד איתן",
+      "en": "Yad Eitan"
+     },
+     "ref": "Yad Eitan on Mishneh Torah, Substitution 1:4:1",
+     "quote": "הרב כ\"מ קיצר בכאן ומתבאר בגמרא פ\"ק דתמורה",
+     "he": "היד איתן: דברי הרמב״ם מתבארים בגמרא בפרק ראשון של תמורה (י׳ ע״א).",
+     "en": "Yad Eitan: Rambam's words are explained in the Gemara in the first chapter of Temurah (10a)."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    7
+   ],
+   "he": {
+    "title": "״מִלְּבַד אֲשֶׁר תַּשִּׂיג יָדוֹ״ בנזיר — הפרישו לו אחרים",
+    "gemara": "רב נחמן בשם רב הונא דורש: ״קָרְבָּנוֹ... עַל נִזְרוֹ״ — שהפריש משלו; ״מִלְּבַד אֲשֶׁר תַּשִּׂיג יָדוֹ״ — שהפרישו לו אחרים. הגמרא שואלת למה הדבר נצרך: לענין כפרה פשוט שמתכפר, ולכן אולי לענין תמורה, שהוא עושה תמורה גם כשאחרים הפרישו לו. הגמרא דוחה: לא לענין תמורה, אלא לכפרה, שלולא הפסוק הייתי אומר ש״קָרְבָּנוֹ״ — רק משלו הוא מתכפר."
+   },
+   "en": {
+    "title": "'Beyond what his hand can reach' for a nazirite: others set aside for him",
+    "gemara": "Rav Nachman citing Rav Huna teaches: 'his offering... for his nazirite vow' means what he set aside from his own; 'besides what his hand can reach' means what others set aside for him. The Gemara asks what this is for: for atonement it is obvious, so perhaps for substitution, that he makes a substitution even when others set it aside, which would show we follow the one atoned for. It rejects this: it is for atonement, since without the verse I would have said 'his offering' means only from his own."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:5:1",
+     "quote": "היינו קרבן עולה ויורד והלא קרבן נזיר קבוע הוא",
+     "he": "רש״י: ״השג יד״ הוא קרבן עולה ויורד, והרי קרבן נזיר קבוע לעשיר ולעני.",
+     "en": "Rashi: 'reach of the hand' means the offering that goes up or down with means, yet a nazirite's offering is fixed for rich and poor alike."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:5:2",
+     "quote": "מלבד אותו שאינו יכול להפריש משלו שעני הוא",
+     "he": "רש״י: ״מלבד אשר תשיג ידו״ — מי שאינו יכול להפריש משלו מפני שהוא עני, ויד אחרים תשיג לו, יביא גם כן ויצא.",
+     "en": "Rashi: 'besides what his hand can reach' refers to one too poor to set aside from his own, and others later give him; he too brings it and fulfils his obligation."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:6:1",
+     "quote": "לאשמעינן דיכול להתכפר בבהמה שהפריש אחר לצרכו",
+     "he": "רש״י: ״לענין כפרה״ בא ללמד שאפשר להתכפר בבהמה שהפריש אחר לצרכו.",
+     "en": "Rashi: 'for atonement' comes to teach that one can be atoned by an animal another set aside for him."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:6:2",
+     "quote": "אף כשהפרישו לו אחרים הוא עושה בו תמורה ולא אחר",
+     "he": "רש״י: כשם שכשהפריש הוא משלו הוא עושה בו תמורה ולא אחר, כך כשהפרישו לו אחרים הוא עושה בו תמורה ולא אחר.",
+     "en": "Rashi: as when he sets aside from his own he makes the substitution and no one else, so when others set it aside for him he makes it and no one else."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:7:1",
+     "quote": "דכתיב קרבנו לה'",
+     "he": "רש״י: ״מדידיה הוא דמתכפר״ — שכתוב ״קרבנו לה׳״.",
+     "en": "Rashi: 'he is atoned only by his own' — as it is written 'his offering to the Lord'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10a:3",
+     "quote": "אין בו קרבן עולה ויורד אלא קרבנו לה' על נזרו",
+     "he": "רבינו גרשום: אין בנזיר קרבן עולה ויורד, אלא ״קרבנו על נזרו״ הוא מה שהפריש משלו, ו״מלבד אשר תשיג ידו״ מה שהפרישו לו אחרים.",
+     "en": "Rabbeinu Gershom: a nazirite has no going-up-and-down offering; 'his offering for his nazirite vow' is what he set aside himself, and 'besides what his hand reaches' what others set aside for him."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 10a:1",
+     "quote": "לכאורה לא יהא רשאי ללות ולהביא קרבנותיו",
+     "he": "הרש״ש: לכאורה לא יהיה רשאי ללוות ולהביא קרבנותיו, כדרשת ״והשיגה ידו״ בערכין, אך נראה שזה לא היה צריך לימוד, כי פשוט שאם לוה הוא מביא משלו.",
+     "en": "Rashash: it would seem he should not be allowed to borrow and bring his offerings, per the Arakhin derivation, but this needs no teaching, since if he borrowed he brings from his own."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Arakhin 30b:2",
+     "quote": "אם השיג במתנה מחבירו שפיר קרינן ביה השיגה ידו",
+     "he": "הרש״ש בערכין: אם השיג במתנה מחברו, אומרים עליו ״השיגה ידו״, וראיה מתמורה י׳.",
+     "en": "Rashash in Arakhin: if he obtained it as a gift from his friend, 'his hand reached' applies to him, with proof from Temurah 10."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Numbers 6:21:4",
+     "quote": "והרבותא היא דאע\"פ דכתיב קרבנו בכ\"ז יוצא גם בהפריש אחר לצרכו",
+     "he": "התורה תמימה: החידוש הוא שאף על פי שכתוב ״קרבנו״, הוא יוצא גם כשאחר הפריש לצרכו.",
+     "en": "Torah Temimah: the novelty is that although it says 'his offering', he also fulfils his obligation when another set it aside for him."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    8,
+    9
+   ],
+   "he": {
+    "title": "טובת הנאה של התורם",
+    "gemara": "״מאי הוי עלה?״ — רבי אבהו בשם רבי יוחנן: מקדיש מוסיף חומש ומתכפר עושה תמורה. ועוד: תורם משלו על של אחרים — טובת הנאה שלו, שנאמר ״אֶת כׇּל מַעְשַׂר תְּבוּאָתְךָ... וְנָתַתָּ״.",
+    "halakha": "הרמב״ם: התורם משלו על של אחרים — תרומה, וטובת ההנאה שלו, שנותנה לכל כהן שירצה."
+   },
+   "en": {
+    "title": "Tovat hana'ah belongs to the one who separates",
+    "gemara": "'What came of it?' Rabbi Abbahu citing Rabbi Yochanan: the consecrator adds the fifth, and the one atoned for makes the substitution. Also, one who separates teruma from his own for another's produce has the tovat hana'ah, as it says 'all the tithe of your produce... and you shall give'.",
+    "halakha": "Rambam: one who separates from his own for others' produce makes valid teruma, and the tovat hana'ah is his, to give to any kohen he likes."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:9:1",
+     "quote": "הוי טובת הנאה שבידו ליתנו לאיזה כהן שירצה ולא למי שתרם עליו",
+     "he": "רש״י: טובת ההנאה של התורם היא שבידו ליתנה לכל כהן שירצה, ולא למי שתרם עליו.",
+     "en": "Rashi: the tovat hana'ah is the separator's, who may give it to any kohen he wants and not the person for whom he separated."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:9:2",
+     "quote": "טובת הנאה דבר מועט מקבל מישראל על מנת שיתן כל תרומותיו לבן בתו כהן",
+     "he": "רש״י: טובת ההנאה היא שמקבל דבר מועט מישראל על מנת שיתן את כל תרומותיו לבן בתו הכהן.",
+     "en": "Rashi: tovat hana'ah is that he receives a small payment from an Israelite on condition that he gives all his teruma to his daughter's son the kohen."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10a:4",
+     "quote": "טובת הנאה שלו של תורם",
+     "he": "רבינו גרשום: טובת ההנאה שייכת לתורם.",
+     "en": "Rabbeinu Gershom: the tovat hana'ah belongs to the one who separates."
+    },
+    {
+     "who": {
+      "he": "הרא״ש",
+      "en": "Rosh"
+     },
+     "ref": "Commentary of the Rosh on Nedarim 36b:11",
+     "quote": "טובת הנאה שלו של התורם דכתיב מעשר תבואתך ונתת",
+     "he": "הרא״ש בנדרים: טובת ההנאה של התורם, שנאמר ״מעשר תבואתך ונתת״, והוא הדין בתמורה י׳.",
+     "en": "Rosh in Nedarim: the tovat hana'ah is the separator's, as it says 'the tithe of your produce... and you shall give'; the same appears in Temurah 10."
+    },
+    {
+     "who": {
+      "he": "הר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Nedarim 36b:8:3",
+     "quote": "דמעשר זכאי בנתינה",
+     "he": "הר״ן בנדרים: ״עשר תעשר ונתת״ — מי שהוא מעשר זכאי בנתינה, וכך מפרשים בתמורה.",
+     "en": "Ran in Nedarim: 'you shall surely tithe... and give' — the one who tithes has the right of giving, and so it is explained in Temurah."
+    },
+    {
+     "who": {
+      "he": "הרשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Nedarim 36b:3",
+     "quote": "שהמעשר תקינו ביה ונתת שתהא טובת הנאה שלו",
+     "he": "הרשב״א בנדרים: בפרק ראשון של תמורה מפרשים את הפסוק כך, שהמעשר קבע בו ״ונתת״, כך שטובת ההנאה שלו.",
+     "en": "Rashba in Nedarim: in the first chapter of Temurah the verse is explained so that the one who tithes sets the giving, so the tovat hana'ah is his."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 4:2",
+     "quote": "וטובת הנאה שלו שנותנה לכל כהן שירצה",
+     "he": "הרמב״ם: התורם משלו על של אחרים — תרומתו תרומה, וטובת ההנאה שלו, שנותנה לכל כהן שירצה.",
+     "en": "Rambam: one who separates from his own for others — it is teruma, and the tovat hana'ah is his, to give to any kohen he wishes."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "שיטה מקובצת",
+      "en": "Shita Mekubetzet"
+     },
+     "ref": "Shita Mekubbetzet on Nedarim 36b:5",
+     "quote": "טובת הנאה שלו של תורם והתם בתמורה מפרש טעמא",
+     "he": "השיטה מקובצת: ״טובת הנאה שלו״ — של התורם, ובתמורה מפורש הטעם: ״מעשר תבואתך ונתת״ — על המעשר ליתן קאי.",
+     "en": "Shita Mekubetzet: 'the tovat hana'ah is his' means the separator's, and Temurah gives the reason: 'the tithe of your produce... you shall give' refers to the one who tithes giving."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Deuteronomy 26:12:2",
+     "quote": "ולא ביד זה שנתרם עבורו",
+     "he": "התורה תמימה: הזכות ליתנו למי שירצה היא ביד התורם ולא ביד זה שנתרם עבורו.",
+     "en": "Torah Temimah: the right to give it to whom he wishes is in the hand of the separator, not the one for whom it was separated."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 10a:2",
+     "quote": "קשה הא נפשט מהא דא\"כ מצינו ציבור ושותפין עושין תמורה",
+     "he": "הרש״ש על ״מאי הוי עלה״: קשה, הלא נפשטה הבעיה מכך שאם כן מצינו ציבור ושותפים עושים תמורה.",
+     "en": "Rashash on 'what came of it': it is difficult, since the question was already resolved by 'then we would find a community and partners making a substitution'."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    10,
+    11
+   ],
+   "he": {
+    "title": "משנה: אין ממירין אברים ועוברים; רבי יוסי",
+    "gemara": "המשנה: אין ממירין אברים בעוברים, ולא עוברים באברים, ולא אברים ועוברים בשלמים ולא שלמים בהם. רבי יוסי: ממירין אברים בשלמים אבל לא שלמים בהם, שהרי בהקדש האומר ״רגלה של זו עולה״ — כולה עולה.",
+    "halakha": "הרמב״ם: אין ממירין איברים או עוברים בשלמים ולא שלמים בהם."
+   },
+   "en": {
+    "title": "The mishna: no substitution with limbs or fetuses; Rabbi Yose",
+    "gemara": "The mishna: one cannot substitute limbs for fetuses, fetuses for limbs, limbs or fetuses for whole animals, or whole animals for them. Rabbi Yose: one may substitute limbs for whole animals but not whole animals for limbs, since in consecration 'its leg is a burnt offering' makes the whole an offering.",
+    "halakha": "Rambam: limbs or fetuses cannot be substituted for whole animals, nor whole animals for them."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:10:1",
+     "quote": "אין הקדושה חלה על האבר",
+     "he": "רש״י: אם אמר שרגל בהמה זו תמורת עובר הקדש, אין הקדושה חלה על האבר.",
+     "en": "Rashi: if he said this animal's leg is a substitute for a consecrated fetus, the sanctity does not take effect on the limb."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:10:2",
+     "quote": "אין העובר קודש",
+     "he": "רש״י: אם אמר שעובר בהמת חולין תמורת רגל בהמת קדש, אין העובר קודש.",
+     "en": "Rashi: if he said a fetus of a non-sacred animal is a substitute for a consecrated animal's leg, the fetus is not sacred."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:11:1",
+     "quote": "חלה תמורה על האבר ופשטה לה בכל הבהמה",
+     "he": "רש״י ברבי יוסי: אמר רגל בהמת חולין תמורת בהמת קודש — התמורה חלה על האבר ופשטה בכל הבהמה.",
+     "en": "Rashi on Rabbi Yose: if he said a non-sacred animal's leg is a substitute for a consecrated animal, the substitution takes effect on the limb and spreads through the whole animal."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:11:2",
+     "quote": "דאין כח באבר אחד של בהמת קדש לעשות תמורה",
+     "he": "רש״י: אין כוח באבר אחד של בהמת קדש לעשות תמורה.",
+     "en": "Rashi: a single limb of a consecrated animal has no power to make a substitution."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10a:5",
+     "quote": "דלא תפיס קדושת תמורה בחד אבר לחוד",
+     "he": "רבינו גרשום: קדושת תמורה אינה תופסת באבר אחד לבדו כשהוא מחובר לגוף הבהמה.",
+     "en": "Rabbeinu Gershom: the sanctity of substitution does not take hold in a single limb alone while it is attached to the animal's body."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10a:6",
+     "quote": "פשטה קדושת תמורה בכל הבהמה",
+     "he": "רבינו גרשום ברבי יוסי: כיון שאמר ״רגלה של זו תהא תחת זו״, פשטה קדושת תמורה בכל הבהמה.",
+     "en": "Rabbeinu Gershom on Rabbi Yose: once he said 'this one's leg in place of that one', the sanctity of substitution spread through the whole animal."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:16",
+     "quote": "אין ממירין איברים או עוברים בשלמים ולא שלמים בהן",
+     "he": "הרמב״ם פוסק כתנא קמא: אין ממירין איברים או עוברים בשלמים ולא שלמים בהם.",
+     "en": "Rambam rules as the first tanna: one does not substitute limbs or fetuses for whole animals, nor whole animals for them."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Substitution 1:16:1",
+     "quote": "ויש לעיין אי ממירין עוברין בעוברין או איברים באיברים",
+     "he": "ההר המוריה על הרמב״ם: יש לעיין אם ממירין עוברים בעוברים או איברים באיברים.",
+     "en": "Har HaMoriyah on Rambam: one should examine whether fetuses may be substituted for fetuses or limbs for limbs."
+    },
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Substitution 1:16:1",
+     "quote": "קאמר ר' יוסי במשנה והלא במוקדשין האומר רגלה של זו עולה",
+     "he": "הלחם משנה: מדברי רבי יוסי במשנה מכלל שהתנא קמא מודה בתחילת הקדש.",
+     "en": "Lechem Mishneh: from Rabbi Yose's words in the mishna it follows that the first tanna agrees about the start of a consecration."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    12,
+    5
+   ],
+   "he": {
+    "title": "בר פדא ורבי יוחנן: קדושה חלה על עוברים",
+    "gemara": "בר פדא: אין קדושה חלה על עוברים; רבי יוחנן: חלה. רבי יוחנן הולך לשיטתו: הקדיש חטאת מעוברת וילדה — רצה בה מתכפר, רצה בוולדה מתכפר. הגמרא מסבירה למה נצרכו שתי ההוראות, ובלשון אחרת מה חידש רבי יוחנן — שאם שיירו משויר, ועובר לאו ירך אמו.",
+    "halakha": "הרמב״ם: הפריש חטאת מעוברת וילדה — הרי היא וולדה כשתי חטאות שנתפרשו לאחריות."
+   },
+   "en": {
+    "title": "Bar Pada and Rabbi Yochanan: does sanctity take effect on fetuses",
+    "gemara": "Bar Pada: sanctity does not take effect on fetuses; Rabbi Yochanan: it does. Rabbi Yochanan follows his own view: one who consecrated a pregnant sin offering that gave birth may be atoned by either the mother or the offspring. The Gemara explains why both statements are needed, and in another version what Rabbi Yochanan teaches: that if he excluded the fetus it is excluded, since a fetus is not its mother's thigh.",
+    "halakha": "Rambam: if he set aside a pregnant sin offering and it gave birth, it and its offspring are like two sin offerings set aside as backup."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:12:1",
+     "quote": "אם הקדיש עובר במעי בהמה אינו קדוש ליקרב",
+     "he": "רש״י לבר פדא: אם הקדיש עובר במעי בהמה אינו קדוש ליקרב, ואם הפריש חטאת מעוברת לא הוו כשתי חטאות לאחריות אלא כולד חטאת.",
+     "en": "Rashi on Bar Pada: if he consecrated a fetus in an animal's womb it is not sacred for offering, and a pregnant sin offering is not like two backup sin offerings but like the offspring of a sin offering."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10a:12:2",
+     "quote": "חשוב עובר כבהמה אחרת וחיילא עליה קדושה באנפי נפשיה",
+     "he": "רש״י: כשהפרישה מעוברת, חשוב העובר כבהמה אחרת וקדושה חלה עליו בפני עצמו, והרי הוא כמפריש שתי חטאות לאחריות; אלמא קדושה חלה על העוברין.",
+     "en": "Rashi: when she was set aside pregnant, the fetus counts as another animal and sanctity takes hold on it by itself, like setting aside two backup sin offerings; thus sanctity does take effect on fetuses."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 10a:12:3",
+     "quote": "ולא הוי כולד חטאת אלא הולד קדושתו קדושת הפה מכח האדם",
+     "he": "תוספות לרבי יוחנן: ואם הפריש חטאת מעוברת הוי כמפריש שתי חטאות לאחריות, וקדושת הולד היא קדושת הפה מכוח האדם ולא מכוח האם.",
+     "en": "Tosafot on Rabbi Yochanan: a pregnant sin offering is like setting aside two backup sin offerings, and the offspring's sanctity is by the person's word, not from its mother."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 10a:12:4",
+     "quote": "אית ליה לר' יוחנן קדושה חלה על העוברין",
+     "he": "תוספות: מדברי רבי יוחנן ״רצה בוולדה מתכפר״ למדים שיש לו שקדושה חלה על העוברים, כי אין צריך קדושה אחרת אחרי הלידה.",
+     "en": "Tosafot: from Rabbi Yochanan's 'he may be atoned by its offspring' we learn he holds sanctity takes effect on fetuses, since no further sanctification is needed after birth."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 10b:1:1",
+     "quote": "הוא בכלל אימיה לא קדוש על פי האדם אלא מטוניה דאמו",
+     "he": "תוספות בשם הר״ם: ״הוא בכלל אימו לא קדוש״ — לא קדוש על פי האדם אלא מכוח אמו, כי עובר ירך אמו.",
+     "en": "Tosafot citing the Ram: 'he is included in his mother and not sanctified' means not by the person's word but by his mother, since a fetus is its mother's thigh."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10a:7",
+     "quote": "רצה מתכפר בה רצה מתכפר בוולדה אשמעינן דאם שיירו לעובר משוייר",
+     "he": "רבינו גרשום: רבי יוחנן מחדש שאם שייר את העובר לקדושה אחרת, העובר משויר, משום שעובר לאו ירך אמו הוא.",
+     "en": "Rabbeinu Gershom: Rabbi Yochanan teaches that if he reserved the fetus for another sanctity it is reserved, because a fetus is not its mother's thigh."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:1:1",
+     "quote": "בפני עצמו הלכך חיילא קדושה עליה",
+     "he": "רש״י: ״לעוברה גופיה״ — בפני עצמו, ולכן חלה עליו קדושה.",
+     "en": "Rashi: 'for the fetus itself' means by itself, so the sanctity takes effect on it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:3:2",
+     "quote": "הא שמעינן ליה מקמייתא דאמר קדושה חלה על העוברין",
+     "he": "רש״י: את זה כבר שמענו מהראשונה, שאמר קדושה חלה על העוברין, ומכלל שהעובר חשוב בפני עצמו.",
+     "en": "Rashi: we already hear this from the first, where he said sanctity takes effect on fetuses, which implies the fetus counts on its own."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:4:1",
+     "quote": "שהאם קדושה קדושת הגוף ליקרב",
+     "he": "רש״י: ״חזי לגופיה״ — שהאם קדושה קדושת הגוף ליקרב.",
+     "en": "Rashi: 'fit for itself' — the mother has bodily sanctity for offering."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:6",
+     "quote": "כשתי חטאות שנתפרשו לאחריות",
+     "he": "הרמב״ם: הפריש חטאת מעוברת וילדה — הרי היא וולדה כשתי חטאות שנתפרשו לאחריות.",
+     "en": "Rambam: if he set aside a pregnant sin offering and it gave birth, it and its offspring are like two sin offerings set aside as backup."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "גליון הש״ס",
+      "en": "Gilyon HaShas"
+     },
+     "ref": "Gilyon HaShas on Temurah 10a:2",
+     "quote": "דבבכור ילפינן ליה מקרא לקמן דף כה ע\"ב",
+     "he": "גליון הש״ס: בבכור לומדים זאת מפסוק בדף כ״ה ע״ב.",
+     "en": "Gilyon HaShas: for a firstborn this is learned from a verse on 25b."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    6,
+    10
+   ],
+   "he": {
+    "title": "קושיית רבי ירמיה: מערימין על הבכור — קדושת דמים",
+    "gemara": "רבי ירמיה מקשה לרבי זירא ממשנה: המבכרת שהייתה מעוברת, האומר ״מה שבמעיה עולה״ וילדה זכר — הרי זה עולה; אלמא קדוש עובר. רבי זירא: זו קדושת דמים, והקדושה הזו מפקיעה מבכורה ואוסרת בעבודה, כפי ששנינו לגבי הקדשים שקדם מום קבוע להקדשם.",
+    "halakha": "הרמב״ם: המקדיש עובר למזבח — אמו אסורה בעבודה מדברי סופרים, ומותרת בגיזה."
+   },
+   "en": {
+    "title": "Rabbi Yirmeya's challenge: tricking the firstborn and monetary sanctity",
+    "gemara": "Rabbi Yirmeya challenges Rabbi Zeira from a mishna: for a firstborn-bearing animal that was pregnant, one who says 'what is in her womb is a burnt offering' and she bears a male, it is a burnt offering, so a fetus is sacred. Rabbi Zeira: that is monetary sanctity, which can remove firstborn status and bars working, as taught about consecrated animals with a permanent blemish before consecration.",
+    "halakha": "Rambam: one who consecrates a fetus for the altar, its mother is forbidden for work by rabbinic decree and permitted for shearing."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:6:1",
+     "quote": "להפקיעו מכהן וליהנות הוא בו",
+     "he": "רש״י: ״כיצד מערימין על הבכור״ — להפקיעו מכהן וליהנות הוא בו.",
+     "en": "Rashi: 'how one tricks the firstborn' — to remove it from the kohen and benefit from it himself."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:6:2",
+     "quote": "אלמא קדיש עובר וקשיא לבר פדא",
+     "he": "רש״י: בכורה אינה קדושה עד שתקדישנו רחם, וקדושת עולה קדמה והפקיעה; אלמא קדוש עובר, וקשה לבר פדא.",
+     "en": "Rashi: the firstborn status takes effect only when the womb opens, and the burnt-offering sanctity came first and displaced it; so a fetus is sacred, and this is difficult for Bar Pada."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:7:1",
+     "quote": "שימכרנו ויביא בדמיו עולה אבל הוא גופיה לא קדיש קדושת הגוף",
+     "he": "רש״י: קדושת דמים — שימכרנו ויביא בדמיו עולה, אבל הוא עצמו לא קדוש קדושת הגוף.",
+     "en": "Rashi: monetary sanctity means it is sold and a burnt offering is brought with its price, but it is not itself sanctified with bodily sanctity."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10b:2",
+     "quote": "לא לגופו ממש להקריבו אלא למוכרו וליקח בדמיו עולה",
+     "he": "רבינו גרשום: ״ילדה זכר הוא עולה״ — לא להקריבו עצמו אלא למוכרו וליקח בדמיו עולה.",
+     "en": "Rabbeinu Gershom: 'if she bore a male it is a burnt offering' means not to offer it itself but to sell it and take a burnt offering with its price."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 10b:7:1",
+     "quote": "כיון דלית ליה אלא קדושת דמים אמאי יקרב עולה",
+     "he": "תוספות מקשים: אם יש לו רק קדושת דמים, מדוע בלידת שני זכרים אחד מהם יקרב עולה; ומתרצים שכיון שירדה בראשון קדושת דמים, ירדה בו גם קדושת הגוף.",
+     "en": "Tosafot ask: if it has only monetary sanctity, why with two males does one of them go up as a burnt offering; they answer that once monetary sanctity took hold in the first, bodily sanctity took hold in it too."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:8:3",
+     "quote": "כיון דקדם מום קבוע להקדש לא קדיש מעיקרא אלא לדמי",
+     "he": "רש״י: כיון שקדם מום קבוע להקדש, לא קדוש מעיקרו אלא קדושת דמים.",
+     "en": "Rashi: since a permanent blemish preceded the consecration, it was sanctified originally only with monetary sanctity."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:9:2",
+     "quote": "דעבודת האם מכחשא ליה לעובר אלמא קדיש עובר",
+     "he": "רש״י: ״כחוש עובר״ — עבודת האם מכחישה את העובר; אלמא קדוש עובר.",
+     "en": "Rashi: 'the fetus's emaciation' — the mother's work would weaken the fetus; so the fetus is sacred."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:10:2",
+     "quote": "שמותרין בגיזה ועבודה לאחר פדיונן",
+     "he": "רש״י: הקדשים שקדם להם מום קבוע מותרים בגיזה ועבודה לאחר פדיונם, ולכן לפני הפדיון אסורים.",
+     "en": "Rashi: consecrated animals preceded by a permanent blemish are permitted for shearing and work after redemption, hence forbidden before."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Trespass 1:13",
+     "quote": "המקדיש עובר למזבח אמו אסורה בעבודה מדברי סופרים",
+     "he": "הרמב״ם: המקדיש עובר למזבח — אמו אסורה בעבודה מדברי סופרים, מפני שעבודתה מכחשת את העובר, ומותרת בגיזה.",
+     "en": "Rambam: one who consecrates a fetus for the altar, its mother is forbidden for work by rabbinic decree because work weakens the fetus, and she is permitted for shearing."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "ערוך השולחן",
+      "en": "Arukh HaShulchan"
+     },
+     "ref": "Arukh HaShulchan, Yoreh De'ah 308:5",
+     "quote": "והמבכרת שהוציא הבכור ראשו מהרחם והחזיר דהוי כילוד מותרת אמו בגיזה ואסורה בעבודה משום כחש עובר",
+     "he": "ערוך השולחן: המבכרת שהוציא הבכור ראשו והחזירו, שהוא כילוד, אמו מותרת בגיזה ואסורה בעבודה משום כחש עובר, כדין המקדיש עובר למזבח, והוא בתמורה י׳.",
+     "en": "Arukh HaShulchan: a firstborn-bearing animal whose firstborn put out its head and returned counts as born, so its mother is permitted for shearing and forbidden for work because of the fetus's emaciation, like one who consecrates a fetus for the altar, found in Temurah 10."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 10b:2",
+     "quote": "לכאורה יל\"פ הקושיא מרישא מן לא אברים בעוברים",
+     "he": "הרש״ש: לכאורה אפשר להקשות מהרישא ״לא אברים בעוברים״.",
+     "en": "Rashash: it seems the question could be asked from the first clause, 'not limbs for fetuses'."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    11,
+    17
+   ],
+   "he": {
+    "title": "הברייתות: אין ממירין, ולדות קדשים, ואבר שהנשמה תלויה בו",
+    "gemara": "רבי ירמיה מקשה ממשנת ״אין ממירין״: אימורי הוא דלא ממירין, הא מקדש קדשי. רבי זירא: בולדי קדשים. מקשים: ולד קדשים אינו עושה תמורה בבראי? תנא אין הולד עושה תמורה — כרבי יהודה. ורבי יהודה אומר אברים לא קדשי — באיבר שהנשמה תלויה בו. ומקדישין אברים ועוברים — גם בולדי קדשים, וקשה מה ״מקדישין״.",
+    "halakha": "הרמב״ם: אין התמורה עושה תמורה ולא ולד בהמות ההקדש עושה תמורה."
+   },
+   "en": {
+    "title": "The baraitot: no substitution, offspring of sacrifices, and a limb on which life depends",
+    "gemara": "Rabbi Yirmeya challenges from the mishna 'one does not substitute': it is substitution that is excluded, but they do become sacred. Rabbi Zeira: this is about offspring of sacrifices. The Gemara asks that offspring of sacrifices might make substitution once born, yet it was taught the offspring does not make one; this is Rabbi Yehuda, who says it does. If Rabbi Yehuda, then limbs are not consecrated; the answer is a limb on which life depends. 'One may consecrate limbs and fetuses' too concerns offspring of sacrifices, and then why 'consecrate'?",
+    "halakha": "Rambam: a substitution does not make a substitution, nor does the offspring of consecrated animals make one."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:11:3",
+     "quote": "משום דבתמורה כתיב בהמה בבהמה ועובר לאו בהמה הוא",
+     "he": "רש״י: ״אימורי הוא דלא ממיר״ — משום שבתמורה כתוב ״בהמה בבהמה״ ועובר אינו בהמה.",
+     "en": "Rashi: 'substitution is what is excluded' — because for substitution it is written 'animal for animal' and a fetus is not an animal."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 10b:11:1",
+     "quote": "והכא לא מצי לתרוצי קדושת דמים כדלעיל דהא אין עושין תמורה",
+     "he": "תוספות: כאן אי אפשר לתרץ קדושת דמים כמו למעלה, שהרי אין עושים תמורה.",
+     "en": "Tosafot: here one cannot answer monetary sanctity as above, since they do not make substitutions."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:13:1",
+     "quote": "אלא ודאי במקדיש ולד עסקינן דחשוב הקדש ראשון",
+     "he": "רש״י: ודאי עוסקים במקדיש ולד, שנחשב הקדש ראשון.",
+     "en": "Rashi: we are surely dealing with one who consecrates an offspring itself, which counts as a first consecration."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:14:1",
+     "quote": "במתני' קאמר ר' יהודה ולד עושה תמורה",
+     "he": "רש״י: במשנה אמר רבי יהודה שהולד עושה תמורה.",
+     "en": "Rashi: in the mishna Rabbi Yehuda says the offspring makes a substitution."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:15:1",
+     "quote": "אם הקדיש אבר אחד פשטה קדושה בכולה",
+     "he": "רש״י: אם הקדיש אבר אחד בתחילת ההקדש פשטה הקדושה בכולה, ואשמועינן בתמורה שלא, משום ״בהמה בבהמה״ והיקש למעשר.",
+     "en": "Rashi: if he consecrated one limb at the start, the sanctity spreads through all of it; Temurah teaches it does not for substitution, because of 'animal for animal' and the comparison to the tithe."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:15:4",
+     "quote": "מודה רבי יהודה בדבר שעושה אותו טרפה",
+     "he": "רש״י: ״אבר שהנשמה תלויה בו״ — רבי יהודה מודה בדבר שעושה אותו טרפה, כגון רגליה מן הארכובה ולמעלה, שכולה עולה; ובתמורה לא דורשים ״בהמה בבהמה״.",
+     "en": "Rashi: 'a limb on which life depends' — Rabbi Yehuda agrees about what would make it a treifa, such as the legs from the knee upward, that all of it becomes an offering; for substitution we do not expound 'animal for animal'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 10b:16:1",
+     "quote": "מקדישין אברין ועוברין אבל לא ממירין",
+     "he": "רש״י: במשנה בפרק שני, ״חומר בקדשים מבתמורה״: מקדישין אברים ועוברים אבל לא ממירין.",
+     "en": "Rashi: in the mishna in chapter two, 'sacrifices are stricter than substitution': one may consecrate limbs and fetuses but not substitute."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 10b:14:1",
+     "quote": "לא פשטה קדושה בכולה הכא במאי עסקינן",
+     "he": "תוספות: ר' יהודה סובר שלא פשטה קדושה בכולה, ובמקדיש אבר שהנשמה תלויה בו כולה עולה; בתמורה לא.",
+     "en": "Tosafot: Rabbi Yehuda holds sanctity does not spread through the whole, but for a limb on which life depends the whole becomes an offering; not so for substitution."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10b:6",
+     "quote": "מודי ר' יהודה לי מן באבר שהנשמה תלויה בו",
+     "he": "רבינו גרשום: רבי יהודה מודה באבר שהנשמה תלויה בו שאם הקדישו הקדישה כולה, ולעולם בולדי קדשים מדובר.",
+     "en": "Rabbeinu Gershom: Rabbi Yehuda agrees about a limb on which life depends, that consecrating it consecrates the whole, and we are always speaking of offspring of sacrifices."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 10b:8",
+     "quote": "אי בוולדי קדשים אמאי תני מקדישין הא קדישי",
+     "he": "רבינו גרשום: אם בולדי קדשים, למה שנה ״מקדישין״, והלא קדושים כבר.",
+     "en": "Rabbeinu Gershom: if it concerns offspring of sacrifices, why teach 'consecrate', since they are already sacred."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:15",
+     "quote": "אין התמורה עושה תמורה ולא ולד בהמות ההקדש עושה תמורה",
+     "he": "הרמב״ם: אין התמורה עושה תמורה ולא ולד בהמות ההקדש עושה תמורה, שנאמר ״והיה הוא ותמורתו״.",
+     "en": "Rambam: a substitution does not make a substitution and the offspring of consecrated animals does not either, as it says 'it and its substitute'."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 10b:3",
+     "quote": "מדקאמר אין ממירין כו' מכלל דמיקדש קדשי",
+     "he": "הרש״ש: הקושיה מלשון התנא קמא עצמו, ״אין ממירין״, מכלל שמיקדש קדשי.",
+     "en": "Rashash: the question is from the first tanna's own wording, 'one does not substitute', which implies they do become sacred."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Chullin 69b:2",
+     "quote": "מסיק דמיירי באבר שהנשמה תלויה בו דמודו ר\"מ ור\"י",
+     "he": "הרש״ש בחולין: בתמורה י׳ ב׳ מסיקים שמדובר באבר שהנשמה תלויה בו, שרבי מאיר ורבי יהודה מודים בו.",
+     "en": "Rashash in Chullin: in Temurah 10b it concludes that it speaks of a limb on which life depends, which Rabbi Meir and Rabbi Yehuda concede."
+    },
+    {
+     "who": {
+      "he": "פני יהושע",
+      "en": "Penei Yehoshua"
+     },
+     "ref": "Penei Yehoshua on Kiddushin 7a:8",
+     "quote": "בדבר שהנשמה תלויה בה ממילא פשיט איסורא בכולה",
+     "he": "הפני יהושע בקידושין: אפשר שלמדים מהפסוק בתחילת תמורה שבבהמה, בדבר שהנשמה תלויה בה, האיסור פושט בכולה.",
+     "en": "Penei Yehoshua in Kiddushin: perhaps we learn from the verse at the start of Temurah that in an animal, for a thing on which life depends, the prohibition spreads through all of it."
+    }
+   ]
+  }
+ ]
+}
