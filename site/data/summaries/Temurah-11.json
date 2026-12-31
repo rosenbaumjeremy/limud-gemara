@@ -1,0 +1,1066 @@
+{
+ "ref": "Temurah 11",
+ "date": "2026-12-31",
+ "he": {
+  "overview": "הדף עוסק בקדושת אברים ועוברים. בעמוד א מסבירה הגמרא את הברייתא ״מקדישין אברין וממירין בהן״, דנה בבן ארבעה חי שנמצא בחטאת ובמחלוקת אם ולדות קדשים קדושים במעי אמם או רק בהווייתן, ומביאה את דברי רבי אליעזר ורבי מאיר על כלאים, טרפה ויוצא דופן ואת מחלוקת בר פדא ורבי יוחנן. בעמוד ב נדונה הברייתא ״האומר רגלה של זו עולה״ במחלוקת רבי מאיר ורבי יהודה מול רבי יוסי ורבי שמעון, ומחלוקת רב חסדא, רבא ורב ששת בדבר שהנשמה תלויה בו, ולאחר מכן בעיות רבא על עוף, על הקדשת אבר לדמיו, על גיזה ועבודה ועל ״שלמים וולדה חולין״. רש״י, תוספות ורבינו גרשום מבארים את הסוגיה, והרמב״ם פוסק את דיני האברים ועוברים וכסף משנה, לחם משנה והרש״ש דנים בדבריהם.",
+  "title": "סיכום — תמורה י״א"
+ },
+ "en": {
+  "overview": "The daf deals with the sanctity of limbs and fetuses. On amud a the Gemara explains the baraita “they sanctify limbs and substitute with them,” discusses a live four-month fetus found in a chatat and the dispute whether offspring of sacrifices are holy in the womb or only “in their existence,” and brings Rabbi Eliezer's and Rabbi Meir's teachings on kilayim, tereifa and yotzei dofen, and the dispute of Bar Pada and Rabbi Yochanan. On amud b it discusses the baraita “this one's leg is an olah,” where Rabbi Meir and Rabbi Yehuda dispute Rabbi Yosi and Rabbi Shimon, the dispute of Rav Chisda, Rava and Rav Sheshet about a thing on which the life depends, and then Rava's questions on a bird, on sanctifying a limb for its value, on shearing and work, and on “shelamim and its offspring non-sacred.” Rashi, Tosafot and Rabbeinu Gershom explain the sugya, the Rambam rules on the laws of limbs and fetuses, and the Kessef Mishneh, Lechem Mishneh and Rashash discuss their words.",
+  "title": "Summary — Temurah 11"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "רגלה של זו עולה"
+   ],
+   "he": {
+    "term": "פשטה קדושה בכולה",
+    "explanation": "כשמקדישים אבר של בהמה, נשאלת השאלה אם הקדושה נשארת באבר או פושטת בבהמה כולה. רבי מאיר ורבי יהודה סוברים שהקדושה אינה פושטת (והבהמה נמכרת חוץ מדמי האבר), ורבי יוסי ורבי שמעון סוברים שכולה קדושה. הגמרא קובעת שבדבר שהנשמה תלויה בו – גם רבי יהודה מודה."
+   },
+   "en": {
+    "term": "The sanctity spreads to the whole animal",
+    "explanation": "When one sanctifies a limb of an animal, the question is whether the sanctity stays in the limb or spreads through the whole animal. Rabbi Meir and Rabbi Yehuda hold it does not spread (the animal is sold except for the value of the limb), while Rabbi Yosi and Rabbi Shimon hold all of it is holy. The Gemara concludes that for a thing on which the life depends even Rabbi Yehuda agrees."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 11a:1:1",
+    "quote": "לאו למקדיש אבר לחודיה אלא למיפשט קדושה בכולה בהמה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "הן קדושים"
+   ],
+   "he": {
+    "term": "ולדי קדשים בהווייתן",
+    "explanation": "מחלוקת תנאים אם ולד של בהמת קדשים מתקדש מעת שנולד (״בהווייתן״) או כבר במעי אמו. הלשון ״בהווייתן״ משמעה בשעת הלידה, ומכאן נגזרות שאלות כמו תמורה, אכילת בן ארבעה חי ושחיטת האם בפנים."
+   },
+   "en": {
+    "term": "Offspring of sacrifices “in their existence”",
+    "explanation": "A dispute of tannaim whether the offspring of a sacred animal becomes holy only when born (“in their existence”) or already in its mother's womb. “In their existence” means at birth, and this drives questions such as substitution, eating a live four-month fetus, and slaughtering the mother inside."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 11a:7",
+    "quote": "בשעה שיצאו לאויר העולם ובתראהא)צ\"ל ובתראה דהקדישה ולבסוף נתעברה דלא קדיש וולד דלא קדיש אלא אם לחודה וכו'. דנתעברה ובסוף הקדישה דלא קדיש וולד דלא אקדיש אלא אם לחודה:"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 8,
+   "anchors": [
+    "הנשמה תלויה בו"
+   ],
+   "he": {
+    "term": "דבר שהנשמה תלויה בו",
+    "explanation": "אבר שבלעדיו הבהמה אינה יכולה לחיות, כמו לב או כבד. אם הקדיש אבר כזה – הקדושה פושטת בכל הבהמה, ובזה מודה אפילו רבי יהודה."
+   },
+   "en": {
+    "term": "A thing on which the life depends",
+    "explanation": "A limb without which the animal cannot live, such as the heart or liver. If one sanctifies such a limb, the sanctity spreads to the whole animal, and even Rabbi Yehuda agrees to this."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 11b:4",
+    "quote": "כגון לב או כבד [דקדשה כולה או] בדבר שעושה טרפה [אם ניטל ממנה אותו אבר כגון] שנחתך רגלה מן הארכובה ולמעלה:"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 6,
+   "anchors": [
+    "טרפה חיה"
+   ],
+   "he": {
+    "term": "טרפה חיה",
+    "explanation": "מחלוקת אם בהמה טרפה נחשבת ״חיה״ או לא. רב חסדא ורבא נחלקים בכך, וזה קובע אם הקדשת אבר שבנטילתו נעשית טרפה היא ״דבר שהנשמה תלויה בו״."
+   },
+   "en": {
+    "term": "Is a tereifa “alive”",
+    "explanation": "A dispute whether a tereifa animal counts as “alive.” Rav Chisda and Rava differ on this, and it determines whether sanctifying a limb whose removal makes it a tereifa counts as “a thing on which the life depends.”"
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 11b:6:1",
+    "quote": "פלוגתא היא באלו טרפות (חולין דף מב.) הלכך כיון דאינה חיה הרי הקדיש דבר שהנשמה תלויה בו הלכך מודי:"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 7,
+   "anchors": [
+    "ניטלה ירך וחלל שלה"
+   ],
+   "he": {
+    "term": "ניטלה ירך וחלל שלה",
+    "explanation": "בהמה שניטל ירכה והחלל שלה – נחשבת נבלה אף שעודנה חיה. לרבא זה ״דבר שהנשמה תלויה בו״, ורב ששת אינו סובר כרבי אלעזר."
+   },
+   "en": {
+    "term": "Removal of the thigh and its cavity",
+    "explanation": "An animal whose thigh and its cavity were removed is considered a nevelah even though it is still alive. For Rava this is “a thing on which the life depends,” while Rav Sheshet does not follow Rabbi Elazar."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 11b:7:1",
+    "quote": "אע\"פ שהיא עדיין חיה מטמאה כנבלה דכמתה היא ולא כחיה:"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 12,
+   "anchors": [
+    "קדושת הגוף"
+   ],
+   "he": {
+    "term": "קדושת דמים וקדושת הגוף",
+    "explanation": "קדושת הגוף חלה על הבהמה עצמה והיא עצמה תיקרב; קדושת דמים חלה על דמיה בלבד והיא נמכרת ובדמיה מביאים קרבן. רבא שואל אם הקדשת אבר לדמיו מורידה קדושת הגוף על כולה."
+   },
+   "en": {
+    "term": "Monetary sanctity versus bodily sanctity",
+    "explanation": "Bodily sanctity falls on the animal itself and it itself is offered; monetary sanctity falls only on its value, and it is sold and an offering is brought with the proceeds. Rava asks whether sanctifying a limb for its value brings bodily sanctity on all of it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 11b:12:1",
+    "quote": "מדאקדיש חד אבר לדמיו פשטה קדושה לכולה בהמה לדמיה ומיגו דנחתא לה קדושת דמים לכולה בהמה נחתא לה קדושת הגוף הואיל והיא גופא חזיא לעולה למה לי למוכרה ולהביא בדמיה עולה הלכך בעל כרחיה קדשי קדושת הגוף:"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 12,
+   "anchors": [
+    "חד מגו אמר"
+   ],
+   "he": {
+    "term": "חד מיגו ותרי מיגו",
+    "explanation": "״מיגו״ הוא הנימוק: מכיוון שחל דבר אחד, חל גם דבר נוסף. בעיית רבא: האם אומרים שני ״מיגו״ ברצף (אבר ← כולה לדמיה ← קדושת הגוף), או רק אחד."
+   },
+   "en": {
+    "term": "One migo versus two migos",
+    "explanation": "A “migo” is the reasoning: since one thing took effect, another also takes effect. Rava's question is whether we apply two migos in a chain (limb → whole animal for its value → bodily sanctity), or only one."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 11b:12:2",
+    "quote": "מגו דחייל אאבר חייל אכולה בהמה לדמיה ומגו דנחית כולה לדמיה נחית נמי כולה לקדושת הגוף:"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 17,
+   "anchors": [
+    "כחוש עובר"
+   ],
+   "he": {
+    "term": "כחוש – עבודה מכחשת",
+    "explanation": "עבודה (כגון חרישה) מכחישה את הבהמה, ולכן נאסרה בבהמה שהקדישו עוברה; גיזה אינה מכחישה, ולכן מותרת. רבא אומר שהאיסור הזה מדרבנן."
+   },
+   "en": {
+    "term": "Weakening – work weakens",
+    "explanation": "Work (such as plowing) weakens the animal, so it was forbidden for an animal whose fetus was sanctified; shearing does not weaken, so it is permitted. Rava says this prohibition is rabbinic."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 11b:17:1",
+    "quote": "לא מכחיש ליה לעור אבל עבודה מכחשא ליה לעור:"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    4
+   ],
+   "he": {
+    "title": "מקדישין איברין וממירין בהן – האם אבר מתקדש כולו",
+    "gemara": "הגמרא מסבירה שהברייתא ״מקדישין אברין וממירין בהן״ אינה עוסקת בעוברים שבמעי אמם. היא מקשה שאם אברים אינם עושים תמורה, הדבר אפשרי רק לפי רבי יהודה, אך רבי יהודה אינו סובר ״הָאוֹמֵר רַגְלָהּ שֶׁל זוֹ עוֹלָה – כּוּלָּהּ עוֹלָה״. התשובה: עוסקים בדבר העושה אותה טרפה, ובו מודה רבי יהודה שהקדושה פושטת בכולה.",
+    "halakha": "הרמב״ם פוסק שהממיר בכלאים, בטרפה, ביוצא דופן, בטומטום ואנדרוגינוס – אין הקדושה חלה עליהם."
+   },
+   "en": {
+    "title": "“They sanctify limbs and substitute with them” – does a limb make the whole animal holy",
+    "gemara": "The Gemara explains that the baraita “they sanctify limbs and substitute with them” is not about fetuses in their mother's womb. It asks how limbs could create a substitute, since that fits only Rabbi Yehuda, who does not hold that one who says “this one's leg is an olah” makes all of it an olah. The answer: the case is a thing that would make the animal a tereifa, where Rabbi Yehuda agrees that the sanctity spreads to the whole animal.",
+    "halakha": "The Rambam rules that one who substitutes with a kilayim, a tereifa, a yotzei dofen, a tumtum or an androginos – the sanctity does not take effect on them."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11a:1:1",
+     "quote": "לאו למקדיש אבר לחודיה אלא למיפשט קדושה בכולה בהמה",
+     "he": "רש״י מסביר שהמילים ״מקדישין אברין״ אינן על מקדיש אבר לבדו, אלא על כך שהקדושה פושטת בבהמה כולה.",
+     "en": "Rashi explains that “they sanctify limbs” is not about one who sanctifies a limb alone, but about the sanctity spreading through the whole animal."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 11a:1:1",
+     "quote": "ולא נהירא לגרוס וממירין חדא דאינו ברוב הספרים",
+     "he": "התוספות חולקים על גירסת רש״י ״וממירין״: לדבריהם אין לגרוס אותה, משום שאינה ברוב הספרים.",
+     "en": "Tosafot disagree with Rashi's reading “and substitute”: in their view it should not be read, because it is not in most manuscripts."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11a:3",
+     "quote": "לית ליה לר' יהודה האומר רגלה של זו",
+     "he": "רבינו גרשום מבאר את הקושיה: איך ממירין באברים, והרי לרבי יהודה אין ״האומר רגלה של זו עולה – כולה עולה״.",
+     "en": "Rabbeinu Gershom explains the question: how can one substitute with limbs, when Rabbi Yehuda does not hold “one who says this one's leg is an olah – all of it is an olah.”"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11a:4",
+     "quote": "הא מודי ר' יהודה דאי הקדיש אבר שהנשמה תלויה בו",
+     "he": "לפי רבינו גרשום משיבים שרבי יהודה מודה שאם הקדיש אבר שהנשמה תלויה בו – קדשה כולה.",
+     "en": "Rabbeinu Gershom: the answer is that Rabbi Yehuda agrees that if one sanctified a limb on which the life depends, the whole animal becomes holy."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:17",
+     "quote": "אֵין הַקְּדֻשָּׁה חָלָה עֲלֵיהֶן",
+     "he": "הרמב״ם כותב שהממיר בכלאים, בטרפה, ביוצא דופן, בטומטום ואנדרוגינוס – אין הקדושה חלה עליהם.",
+     "en": "The Rambam writes that one who substitutes with kilayim, tereifa, yotzei dofen, tumtum or androginos – the sanctity does not take effect on them."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 11a:6",
+     "quote": "משום דעל עוברין תני אבל לא ממירין לכן שייך שפיר למיתני גבי אברין וממירין",
+     "he": "הרש״ש מוסיף טעם נוסף להסבר רש״י: הברייתא שונה על עוברין ״אבל לא ממירין״, ולכן שייך לשנות ״וממירין״ גם באברים.",
+     "en": "The Rashash adds a further reason for Rashi's approach: the baraita teaches about fetuses “but they do not substitute,” so it is fitting to teach “and substitute” about limbs as well."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    8
+   ],
+   "he": {
+    "title": "בן ארבעה חי בחטאת – האם קדושה חלה על עוברין",
+    "gemara": "הגמרא שואלת אם מחלוקת התנאים בברייתא על השוחט חטאת ומצא בה בן ארבעה חי היא אם קדושה חלה על עוברין. היא דוחה: המחלוקת היא אם ולדות קדשים הם קדושים ״בהווייתן״ (כשנולדים) או במעי אמם. ולחלופין, זה תנא אחד, ואחת הברייתות עוסקת במי שהקדיש בהמה ואחר כך נתעברה והשנייה במי שהקדישה מעוברת.",
+    "halakha": "הרמב״ם פוסק שהשוחט חטאת ומצא בה בן ארבעה חי – נאכל כבשר החטאת, שולדי קדשים במעי אמם קדושים."
+   },
+   "en": {
+    "title": "A live four-month fetus in a chatat – does sanctity fall on fetuses",
+    "gemara": "The Gemara asks whether the tannaim in the baraita about one who slaughters a chatat and finds a live four-month fetus argue about whether sanctity falls on fetuses. It rejects this: they argue whether offspring of sacred animals are holy “in their existence” (when born) or while in the womb. Alternatively it is one tanna, one baraita speaking of one who sanctified an animal and it later became pregnant, the other of one who sanctified it while pregnant.",
+    "halakha": "The Rambam rules that one who slaughters a chatat and finds a live four-month fetus – it is eaten like the flesh of the chatat, since offspring of sacred animals are holy in the womb."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11a:5:1",
+     "quote": "קא סלקא דעתך דבמפריש בהמה מעוברת עסקינן דאי במפריש ריקנית ונתעברה דכולי עלמא הואיל ומכח אימיה הוא דקדיש חולין הוא דוולדי קדשים בהווייתן הן קדושים כשהן נולדין ולא במעי אמן:",
+     "he": "רש״י: מתחילה עולה על הדעת שמדובר במי שהפריש בהמה מעוברת.",
+     "en": "Rashi: at first it enters the mind that the case is one who set aside a pregnant animal."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11a:7:1",
+     "quote": "במפריש בהמה מעוברת לא איירי הכא כלל אלא בבהמת קדשים שנתעברה",
+     "he": "רש״י: במסקנה, לא מדובר כלל בהפריש בהמה מעוברת אלא בבהמת קדשים שנתעברה, ובזה חולקים התנאים.",
+     "en": "Rashi: in the conclusion the case is not at all one who set aside a pregnant animal, but a sacred animal that became pregnant, and about this the tannaim argue."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11a:7:2",
+     "quote": "דאיתרבו ולדות מיניה דכתיב (דברים י״ב:כ״ו) רק קדשיך אשר יהיו לך",
+     "he": "רש״י מביא את מקור הלשון ״בהווייתן״: הוא נלמד מהפסוק ״רק קדשיך אשר יהיו לך״.",
+     "en": "Rashi gives the source of the word “in their existence”: it is taken from the verse “only your holy things that you shall have.”"
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11a:8:1",
+     "quote": "דכולי עלמא קדושה חלה על העוברין לאלתר כר' יוחנן והך דקתני דלא קדיש עובר במקדיש בהמה ואח\"כ נתעברה דוולדות קדשים בהווייתן הן קדושין והאי דקתני דקדיש ולד לאלתר ולא הוי כשאר ולדי קדשים דעובר לאו ירך אמו כשהקדישה מעוברת:",
+     "he": "רש״י מסביר את התירוץ ״חד תנא הוא״: לכולי עלמא קדושה חלה על העוברין מיד, כרבי יוחנן.",
+     "en": "Rashi explains the answer “it is one tanna”: according to all, sanctity falls on fetuses immediately, like Rabbi Yochanan."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 11a:5:1",
+     "quote": "כגון שעירה דאילו כשבה אי אפשר לילד תוך שנתה",
+     "he": "התוספות מסבירים שמדובר בשעירה, כי כבשה אי אפשר לה לילד תוך שנתה.",
+     "en": "Tosafot explain that the case is a she-goat, since a ewe cannot give birth within its first year."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 11a:5:2",
+     "quote": "דאילו בן ה' בבהמה דקה אינה ניתרת לרבנן בשחיטת אמו",
+     "he": "התוספות מסבירים שנאמר ״בן ארבע״ כי בן חמש בבהמה דקה אינו ניתר בשחיטת אמו לרבנן.",
+     "en": "Tosafot explain why “four” is said: a five-month fetus of a small animal is not permitted by its mother's slaughter, according to the Rabbis."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11a:6",
+     "quote": "בבהמה דקה מיירי דמיעברה לה' חדשים:",
+     "he": "רבינו גרשום מבאר שמדובר בבהמה דקה, שהריונה חמישה חדשים.",
+     "en": "Rabbeinu Gershom explains that the case is a small animal, whose pregnancy is five months."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11a:7",
+     "quote": "בשעה שיצאו לאויר העולם ובתראהא)צ\"ל ובתראה דהקדישה ולבסוף נתעברה דלא קדיש וולד דלא קדיש אלא אם לחודה וכו'. דנתעברה ובסוף הקדישה דלא קדיש וולד דלא אקדיש אלא אם לחודה:",
+     "he": "רבינו גרשום מפרש ״בהווייתן הן קדושים״ – בשעה שיצאו לאויר העולם.",
+     "en": "Rabbeinu Gershom explains “they are holy in their existence” as: when they came out into the world."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 4:3",
+     "quote": "שֶׁוַּלְדֵי הַקָּדָשִׁים בִּמְעֵי אִמָּן הֵם קְדוֹשִׁים",
+     "he": "הרמב״ם כותב שהשוחט חטאת ומצא בה בן ארבעה חי – נאכלת כבשר החטאת, ״שֶׁוַּלְדֵי הַקָּדָשִׁים בִּמְעֵי אִמָּן הֵם קְדוֹשִׁים״.",
+     "en": "The Rambam writes that one who slaughters a chatat and finds a live four-month fetus – it is eaten like the chatat, “since offspring of sacred animals are holy in the womb.”"
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 11a:1",
+     "quote": "ברמב\"ם פ\"ד מהלכות תמורה ה\"ו בהגהת מהרי\"א מביא גי' בן שמונה חי בגסה כו'. ותמוה דחטאת נקבה ליכא מן הגסה",
+     "he": "הרש״ש מצטט שבהגהת מהרי״א על הרמב״ם יש גירסה ״בן שמונה חי בגסה״, וכותב שהדבר תמוה, שהרי חטאת נקבה אין מן הגסה.",
+     "en": "The Rashash cites a reading in the gloss of the Maharia on the Rambam, “a live eight-month fetus in a large animal,” and writes that this is puzzling, since a female chatat is not from the large animals."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    9,
+    14
+   ],
+   "he": {
+    "title": "כלאים, טרפה ויוצא דופן – ״לא קדושין ולא מקדישין״; בר פדא ורבי יוחנן",
+    "gemara": "רבי אליעזר אומר שכלאים, טרפה, יוצא דופן, טומטום ואנדרוגינוס ״לא קדושין ולא מקדישין״. רבי מאיר שואל איך ״מקדישין״ ומוצא רק במקדיש בהמה ואחר כך נטרפה, או במקדיש ולד ויצא דרך דופן – ״אלמא קדיש ולד״. בגמרא נחלקו בר פדא ורבי יוחנן בתם שבמעי בעלת מום: האם קדוש (רבי יוחנן) או לא (בר פדא); אביי מסביר שהם חולקים אם קדוש לגופו או לדמים.",
+    "halakha": "הרמב״ם פוסק שהמקדיש עובר במעי בעלת מום – קדוש, וולד בעלת מום כולד התמימה לכל דבר."
+   },
+   "en": {
+    "title": "Kilayim, tereifa and yotzei dofen – “neither holy nor sanctifying”; Bar Pada and Rabbi Yochanan",
+    "gemara": "Rabbi Eliezer says kilayim, tereifa, yotzei dofen, tumtum and androginos are “neither holy nor do they sanctify.” Rabbi Meir asks how they “sanctify,” and finds it only for one who sanctifies an animal and it later became a tereifa, or sanctifies a fetus that later came out through the side – “so the fetus is holy.” The Gemara has Bar Pada and Rabbi Yochanan dispute a whole fetus in the womb of a blemished animal: Rabbi Yochanan holds it is holy, Bar Pada not; Abaye explains that they dispute whether it is holy in itself or only in value.",
+    "halakha": "The Rambam rules that one who sanctifies a fetus in the womb of a blemished animal – it is holy, and the offspring of a blemished animal is like the offspring of an unblemished one in every way."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11a:9:1",
+     "quote": "שאם הן חולין והמירן בבהמת קדשים אינם נתפסין ואפילו תמורה שחלה על בעלי מומין קבועין אינה חלה עליהן וכל שכן אם הקדישם ממש אינן קדושין:",
+     "he": "רש״י: ״לא קדושין בתמורה״ – אם אלו חולין והמיר בהם בבהמת קדשים, אינם נתפסים.",
+     "en": "Rashi: “not holy as a substitute” – if these are non-sacred and one substituted a sacred animal with them, they are not taken."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11a:9:2",
+     "quote": "והא עץ בעלמא נינהו:",
+     "he": "רש״י מסביר את קושיית רבי מאיר: מאחר שאין בהם שום קדושת הגוף, איך יקדישו והרי הם כעץ בעלמא.",
+     "en": "Rashi explains Rabbi Meir's question: since they have no bodily sanctity, how can they sanctify, when they are mere wood."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11a:10:2",
+     "quote": "במעי אמו דחיילה עליה קדושה מיד והדר יצא דרך דופן: ",
+     "he": "רש״י: ״במקדיש ולד״ – במעי אמו, שחלה עליו קדושה מיד, ואחר כך יצא דרך דופן.",
+     "en": "Rashi: “one who sanctifies a fetus” – in its mother's womb, where sanctity falls on it immediately, and then it came out through the side."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11a:12:1",
+     "quote": "אלמא קדיש עובר מדקתני במקדיש עובר",
+     "he": "רש״י: ממה ששנוי ״במקדיש עובר ויוצא דרך דופן״ – למדנו שהעובר קדוש.",
+     "en": "Rashi: from the teaching “one who sanctifies a fetus and it comes out through the side” we learn that the fetus is holy."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11a:8",
+     "quote": "לא אלימי דלא קדישי למיתפס בהמת חולין בתמורתן]:",
+     "he": "רבינו גרשום: אם הקדשים הם כלאים וטרפה – אינם חזקים להיות נתפסים כתמורה בבהמת חולין.",
+     "en": "Rabbeinu Gershom: if the sacrifices are kilayim or tereifa, they are not strong enough to take hold on a non-sacred animal as a substitute."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11a:11",
+     "quote": "אלמא קדיש וולד במעי אמו ותיובתא לבר פדא:",
+     "he": "רבינו גרשום: ממה שהולד קדוש במעי אמו – יש תיובתא לבר פדא.",
+     "en": "Rabbeinu Gershom: from the fetus being holy in its mother's womb – there is a refutation of Bar Pada."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11a:12",
+     "quote": "אפי' בר פדא מודי לר' יוחנן דקדיש דומיא דהאי מקדיש וולד ואח\"כ יצא דרך דופן] דהיינו תם במעי תמימה כל זמן שהוא במעיה לא נחלקו כו':",
+     "he": "רבינו גרשום: בעובר תם במעי תמימה אפילו בר פדא מודה לרבי יוחנן שקדוש.",
+     "en": "Rabbeinu Gershom: for a whole fetus in an unblemished animal, even Bar Pada agrees with Rabbi Yochanan that it is holy."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11a:13",
+     "quote": "הני תרי טרפה ויוצא דופן מצית מוקמת לה אפי' בחולין",
+     "he": "רבינו גרשום: את טרפה ויוצא דופן אפשר להעמיד אפילו בחולין, אבל כלאים, טומטום ואנדרוגינוס אי אפשר להעמיד אלא בולדי קדשים.",
+     "en": "Rabbeinu Gershom: tereifa and yotzei dofen can be placed even in non-sacred cases, but kilayim, tumtum and androginos can be found only among offspring of sacrifices."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 15:8",
+     "quote": "וְהַמַּקְדִּישׁ עֻבָּר בִּמְעֵי בַּעֲלַת מוּם וְכַיּוֹצֵא בָּהּ הֲרֵי זֶה קָדוֹשׁ",
+     "he": "הרמב״ם: ״הַמַּקְדִּישׁ עֻבָּר בִּמְעֵי בַּעֲלַת מוּם וְכַיּוֹצֵא בָּהּ הֲרֵי זֶה קָדוֹשׁ״.",
+     "en": "The Rambam: “one who sanctifies a fetus in the womb of a blemished animal or the like – it is holy.”"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 4:9",
+     "quote": "וְלַד בַּעֲלַת מוּם הֲרֵי הוּא כִּוְלַד הַתְּמִימָה לְכָל דָּבָר",
+     "he": "הרמב״ם: ולד בעלת מום הרי הוא כולד התמימה לכל דבר.",
+     "en": "The Rambam: the offspring of a blemished animal is like the offspring of an unblemished one in every way."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sacrificial Procedure 15:8:3",
+     "quote": "פלוגתא דאמוראי בסוף פ\"ק דתמורה (דף י\"א) ופסק כר' יוחנן",
+     "he": "הכסף משנה מעיר שדין זה הוא מחלוקת אמוראים בסוף פרק ראשון של תמורה, והרמב״ם פסק כרבי יוחנן.",
+     "en": "The Kessef Mishneh notes that this law is an argument of amoraim at the end of the first chapter of Temurah, and the Rambam ruled like Rabbi Yochanan."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    15,
+    10
+   ],
+   "he": {
+    "title": "״רגלה של זו עולה״ – רבי מאיר ורבי יהודה מול רבי יוסי ורבי שמעון; דבר שהנשמה תלויה בו",
+    "gemara": "בברייתא: האומר ״רגלה של זו עולה״ – לרבי מאיר ורבי יהודה תימכר לצרכי עולות ודמיה חולין חוץ מדמי האבר; לרבי יוסי ורבי שמעון כולה עולה. הגמרא מקשה איך מוכרים ״בהמה מחוסרת אבר״, ורבא משיב: באומר ״הרי עלי עולה בחייה״. רב חסדא, רבא ורב ששת נחלקים באיזה דבר מודה רבי יהודה – טרפה, נבילה או מתה – ובשאלה אם טרפה חיה ואם כרבי אלעזר. הגמרא מציעה מכמה דברים, ומסיקה שרבי יהודה מודה בדבר שהנשמה תלויה בו.",
+    "halakha": "הרמב״ם פוסק שהאומר ״ידה או רגלה של זו עולה״ – תימכר לחייבי עולות ודמיה חולין חוץ מדמי האבר; ולב או ראש – כולה עולה."
+   },
+   "en": {
+    "title": "“This one's leg is an olah” – Rabbi Meir and Rabbi Yehuda versus Rabbi Yosi and Rabbi Shimon; a thing on which the life depends",
+    "gemara": "A baraita: one who says “this one's leg is an olah” – per Rabbi Meir and Rabbi Yehuda it is sold for the needs of olahs and its proceeds are non-sacred except the value of the limb; per Rabbi Yosi and Rabbi Shimon all of it is an olah. The Gemara asks how one can bring an animal lacking a limb, and Rava answers: when he says “I take upon myself an olah in its life.” Rav Chisda, Rava and Rav Sheshet dispute in what case Rabbi Yehuda concedes – tereifa, nevelah or dead – and whether a tereifa is “alive” and whether they follow Rabbi Elazar. The Gemara raises objections and concludes that Rabbi Yehuda concedes in a thing on which the life depends.",
+    "halakha": "The Rambam rules that one who says “this one's hand or leg is an olah” – it is sold to those obligated in olahs and its proceeds are non-sacred except the value of that limb; and for a heart or head – all of it is an olah."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:2:1",
+     "quote": "תמכר כולה חוץ מדמי אותו אבר שבה דדמי אותו אבר לא יטול שהרי הקדישו ואינו יכול למוכרו: ",
+     "he": "רש״י: מכיון שאותו אבר קדוש, לא יכול לשחוט את הבהמה לחולין, אלא תימכר כולה חוץ מדמי אותו אבר.",
+     "en": "Rashi: since that limb is holy, one cannot slaughter the animal as non-sacred; rather all of it is sold except the value of that limb."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:4:1",
+     "quote": "שהרי אותו האבר אינו שלו אלא לחובת המוכר הוא קרב נמצא שהלוקח זה לא הקריב עולה שלימה",
+     "he": "רש״י מסביר את קושיית ״בהמה מחוסרת אבר״: אותו אבר אינו של הלוקח, ולכן לא הקריב עולה שלמה.",
+     "en": "Rashi explains the question about an animal lacking a limb: that limb is not the buyer's, so he did not offer a whole olah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:4:2",
+     "quote": "כגון רגל מן הארכובה ולמטה שאם היה מקדיש דבר שהנשמה תלויה בו הוה פשטה קדושה בכולה כדאמר מודה ר' יהודה בדבר שעושה אותה טריפה שאם הקדיש אבר שממנו נטרפת אם היה ניטל פשטה קדושה בכולה אפי' לר' יהודה. לישנא אחרינא ירושלמי והא מייתי בהמה דמקדיש גופה כי ליתיה כולה לדידיה כלומר האי לוקח הא מייתי בהמה שאין הגוף שלו ומשני כגון דאמר כזוזא מן הדא בהמה לעולה כלומר שוה זוז מבהמה זו לעולה והרי קנה זוז (וזוז) הלכך יצא דהא לא נדר עולה שלימה:",
+     "he": "רש״י: הקדיש אבר שאין הבהמה חיה ממנו, כגון רגל מן הארכובה ולמטה; ואם הקדיש דבר שהנשמה תלויה בו – פשטה הקדושה בכולה.",
+     "en": "Rashi: the case is a limb that the animal does not live from, such as a leg below the joint; had he sanctified a thing the life depends on, the sanctity would spread to all of it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:5:2",
+     "quote": "אבל בדבר העושה אותה טרפה כמו רגלה מן הארכובה ולמעלה לא מודה וטעמא מפרש לקמיה: <br>כגון הלב או הוושט: ",
+     "he": "רש״י על רבא: ״שעושה אותה נבלה״ כגון ירך וחלל שלה; אבל בדבר העושה אותה טרפה, כרגל מן הארכובה ולמעלה, אינו מודה.",
+     "en": "Rashi on Rava: “makes it a nevelah” such as the thigh and its cavity; but in a thing that makes it a tereifa, like a leg above the joint, he does not concede."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:6:1",
+     "quote": "פלוגתא היא באלו טרפות (חולין דף מב.) הלכך כיון דאינה חיה הרי הקדיש דבר שהנשמה תלויה בו הלכך מודי",
+     "he": "רש״י: אם טרפה חיה היא מחלוקת בחולין (באלו טרפות); ולמ״ד שאינה חיה – הקדיש דבר שהנשמה תלויה בו, ולכן מודה.",
+     "en": "Rashi: whether a tereifa lives is an argument in Chullin; for the one who says it does not live, one sanctified a thing the life depends on, so he concedes."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:7:1",
+     "quote": "אע\"פ שהיא עדיין חיה מטמאה כנבלה דכמתה היא ולא כחיה:",
+     "he": "רש״י: ניטל הירך וחלל שלה – אף שעדיין חיה, מטמאה כנבלה.",
+     "en": "Rashi: if the thigh and its cavity were removed – even though it is still alive, it defiles like a nevelah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:10:1",
+     "quote": "דר' יהודה מודה ליה בדבר שהנשמה תלויה בו:",
+     "he": "רש״י: לפי התירוץ ״חסורי מחסרא״, רבי יהודה מודה לרבי יוסי בדבר שהנשמה תלויה בו.",
+     "en": "Rashi: according to the answer “the baraita is missing words,” Rabbi Yehuda agrees with Rabbi Yosi in a thing on which the life depends."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 11b:6:1",
+     "quote": "נהפכה סוגיא זאת גבי שותפות עובד כוכבים דרב חסדא סבר טריפה חיה וזו מן הסוגיות הפוכות שבהש\"ס",
+     "he": "התוספות מעירים שבבכורות (ג.) הסוגיה הפוכה: רב חסדא סובר שם טרפה חיה, וזו מן ״הסוגיות הפוכות שבש״ס״.",
+     "en": "Tosafot note that in Bekhorot (3a) this sugya is reversed: Rav Chisda there holds a tereifa lives, and this is one of the “reversed sugyot in the Shas.”"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11b:3",
+     "quote": "להביא עולה שיכולה לחיות ואפי' היתה מחוסרת אותו [אבר] שהוקדש מקודם היתה יכולה לחיות ומה שנדר הביא. ל\"א והא קא מייתי בהמה כו'. [אלא אמר רבא כגון דאמר בשעת נדרו הרי עלי] בזוזא (כלומר לא אמר בשעת נדרו אלא בשוה זוז) מן [הדא] בהמה לעולה [דלא קבל עליו אלא בשוה זוז ממנה לעולה] דהשתא [חוץ] מאותו אבר המוקדש [עדיין יש בה] שוה כמה זוזים ומה (שנדר) [ששוה יותר] יכול להביא [מודה ר' יהודה]:",
+     "he": "רבינו גרשום מפרש ״בחייה״: הרי עלי להביא עולה שיכולה לחיות, ואפילו חסרה אבר שהוקדש מקודם.",
+     "en": "Rabbeinu Gershom explains “in its life”: I take upon myself to bring an olah that can live, even lacking the limb that was sanctified earlier."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11b:4",
+     "quote": "כגון לב או כבד [דקדשה כולה או] בדבר שעושה טרפה [אם ניטל ממנה אותו אבר כגון] שנחתך רגלה מן הארכובה ולמעלה:",
+     "he": "רבינו גרשום: דבר שהנשמה תלויה בו – כגון לב או כבד.",
+     "en": "Rabbeinu Gershom: a thing on which the life depends – such as the heart or liver."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11b:5",
+     "quote": "כמאן דאמר טרפה חיה להכי קאמר בדבר שעושה אותה נבילה כגון ניטל הירך וחלל שלה",
+     "he": "רבינו גרשום: רבא סובר כמ״ד טרפה חיה, ולכן אומר ״בדבר שעושה אותה נבילה״, כגון ניטל הירך וחלל שלה.",
+     "en": "Rabbeinu Gershom: Rava holds that a tereifa lives, so he says “a thing that makes it a nevelah,” such as removing the thigh and its cavity."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11b:6",
+     "quote": "בדבר שהיא מתה מיד ולא שתהא מפרכסת [אלמא בתרווייהו פליגי:",
+     "he": "רבינו גרשום: רב ששת אינו סובר כרבי אלעזר ולכן אומר ״בדבר שהיא מתה מיד״ ולא שתהיה מפרכסת.",
+     "en": "Rabbeinu Gershom: Rav Sheshet does not hold like Rabbi Elazar, so he says “a thing by which it dies immediately,” not that it twitches."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 15:2",
+     "quote": "הוֹאִיל וְדָבָר שֶׁהַנְּשָׁמָה תְּלוּיָה בּוֹ הוּא כֻּלָּהּ עוֹלָה. הִקְדִּישׁ אֵיבָר אֶחָד מִן הָעוֹף הֲרֵי זֶה סָפֵק אִם נִתְקַדֵּשׁ כֻּלּוֹ אוֹ לֹא נִתְקַדֵּשׁ: ",
+     "he": "הרמב״ם: האומר לבה או ראשה של זו עולה – ״הואיל ודבר שהנשמה תלויה בו הוא כולה עולה״.",
+     "en": "The Rambam: one who says “this one's heart or head is an olah” – “since it is a thing on which the life depends, all of it is an olah.”"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Ritual Slaughter 3:19",
+     "quote": "בְּהֵמָה שֶׁנִּטַּל יָרֵךְ שֶׁלָּהּ וַחֲלָלָה עִמָּהּ עַד שֶׁתֵּרָאֶה חֲסֵרָה כְּשֶׁתִּרְבַּץ הֲרֵי זוֹ נְבֵלָה",
+     "he": "הרמב״ם בהלכות שחיטה: בהמה שניטל ירך שלה וחללה עמה – הרי זו נבלה ואין השחיטה מועילה בה.",
+     "en": "The Rambam in the laws of slaughter: an animal whose thigh and its cavity were taken – it is a nevelah and slaughter does not help it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sacrificial Procedure 15:2:1",
+     "quote": "פסק רבינו כר\"מ ור' יהודה משום דשקלי וטרו אמוראי אליבייהו ועוד דת\"ק דמתני' דתמורה כוותייהו וכדמפרש בפרק בהמה המקשה דהא דאמר ר' יוסי בפ\"ק דתמורה (דף י':) והלא במוקדשים האומר רגלה של זו עולה כולה עולה לאו דת\"ק מודה בהכי אלא ר' יוסי טעמא דנפשיה קאמר. ",
+     "he": "הכסף משנה מסביר שהרמב״ם פסק כרבי מאיר ורבי יהודה משום שהאמוראים שקלו וטרו לפי דבריהם.",
+     "en": "The Kessef Mishneh explains that the Rambam ruled like Rabbi Meir and Rabbi Yehuda because the amoraim discussed the matter according to their words."
+    },
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Sacrificial Procedure 15:2:2",
+     "quote": "היה לו לפרש דבדבר שהוא עושה אותה נבילה וצ\"ע: ",
+     "he": "הלחם משנה מקשה על לשון הרמב״ם ״דבר שהנשמה תלויה בו״, שהיה לו לפרש ״בדבר שעושה אותה נבילה״, וכותב ״וצ״ע״.",
+     "en": "The Lechem Mishneh questions the Rambam's wording “a thing on which the life depends”: he should have specified “a thing that makes it a nevelah,” and writes “this requires further study.”"
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 11b:2",
+     "quote": "בדינא דר\"א כ\"ע ל\"פ דהוי נבלה מחיים. ובזה מתורץ הצ\"ע דהלח\"מ ברפט\"ו מהלכות מעה\"ק על הרמב\"ם. וכן ר\"ש מצי סבר דטרפה אינה חיה. ונ\"ל דהני אמוראי פליגי ג\"כ בערכין ודמים דנידונין בכבודן והיינו באבר שהנשמה תלויה בו כדאיתא בערכין (כ) במשנה. והא דאמר שם בגמרא זה\"כ כו' לאתויי מן הארכובה ולמעלה סתמא כר\"ח דכאן. ולכאורה מפני זה ה\"ל לפסוק כוותיה. אבל הרמב\"ם שם נראה דפוסק כר\"ש ולכן לא הביא ג\"כ הא דמן הארכובה ולמעלה. ואולי סמך על פשטות לשון המשנה דשם דלא אמרה אלא ראש וכבד דהיינו דבר שמתים מיד בנטילתן:",
+     "he": "הרש״ש: בדינו של רבי אלעזר – שניטל ירך הוא נבלה מחיים – כולי עלמא לא פליגי.",
+     "en": "The Rashash: regarding Rabbi Elazar's law – that a removed thigh makes it a nevelah while alive – everyone agrees."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    11,
+    14
+   ],
+   "he": {
+    "title": "בעוף ובהקדיש אבר לדמיו – ״חד מגו״ ו״תרי מגו״",
+    "gemara": "רבא שואל: הקדיש אבר של עוף – האם הקדושה פושטת בכולו, ״בהמה״ או ״קרבן״ אמר רחמנא? נשארה בתיקו. עוד שואל רבא: הקדיש אבר לדמיו – האם יורדת קדושת הגוף לכולה, ״חד מגו״ או ״תרי מגו״? הגמרא מנסה לפשוט מדברי רבא עצמו, שהקדיש זכר לדמיו קדוש קדושת הגוף, ודוחה: שם הקדישו כולו, כאן אבר אחד – תיקו.",
+    "halakha": "הרמב״ם פוסק שהמקדיש אבר אחד מן העוף – ספק אם נתקדש כולו; והמקדיש אבר אחד לדמיו לגבוה – ספק, ולכן תיקרב ולא תיפדה."
+   },
+   "en": {
+    "title": "A bird, and sanctifying a limb for its value – “one migo” and “two migos”",
+    "gemara": "Rava asks: if one sanctified a limb of a bird, does the sanctity spread to all of it – did the Merciful One say “animal” or “offering”? It stays unresolved (teiku). Rava also asks: if one sanctified a limb for its value, does bodily sanctity descend on the whole – is it “one migo” or “two migos”? The Gemara tries to resolve it from Rava's own ruling that one who sanctified a male for its value, it is holy with bodily sanctity, and answers: there he sanctified all of it, here one limb – teiku.",
+    "halakha": "The Rambam rules that one who sanctified a limb of a bird – it is a doubt whether all of it became holy; and one who sanctified one limb for its value to the altar – it is a doubt, so it is offered and not redeemed."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:11:1",
+     "quote": "לר' יוסי קא בעי לה הקדיש רגל עוף דתור או בן יונה מי פשטה קדושה בכוליה או לא",
+     "he": "רש״י: רבא שואל זאת לרבי יוסי – אם הקדיש רגל עוף של תור או בן יונה, האם פשטה הקדושה בכולו.",
+     "en": "Rashi: Rava asks this according to Rabbi Yosi – if one sanctified the leg of a turtledove or young pigeon, whether the sanctity spread to all of it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:12:1",
+     "quote": "מי אמר לרבי יוסי מדאקדיש חד אבר לדמיו פשטה קדושה לכולה בהמה לדמיה ומיגו דנחתא לה קדושת דמים לכולה בהמה נחתא לה קדושת הגוף הואיל והיא גופא חזיא לעולה למה לי למוכרה ולהביא בדמיה עולה הלכך בעל כרחיה קדשי קדושת הגוף:",
+     "he": "רש״י מסביר את הצד הראשון של הספק: מכיון שפשטה הקדושה לכל הבהמה לדמיה, ירדה גם קדושת הגוף, כי הבהמה עצמה ראויה לעולה.",
+     "en": "Rashi explains the first side of the doubt: since the sanctity spread to the whole animal for its value, bodily sanctity descended as well, because the animal itself is fit for an olah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:12:2",
+     "quote": "מגו דחייל אאבר חייל אכולה בהמה לדמיה ומגו דנחית כולה לדמיה נחית נמי כולה לקדושת הגוף:",
+     "he": "רש״י: ״תרי מגו״ – מגו שחל על האבר חל על כל הבהמה לדמיה, ומגו שירדה לדמיה ירדה גם קדושת הגוף.",
+     "en": "Rashi: “two migos” – since it takes effect on the limb it takes effect on the whole animal for its value, and since it descended for value it descended as bodily sanctity too."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:14:1",
+     "quote": "וליכא אלא חד מיגו:",
+     "he": "רש״י: שם, שהקדישה כולה, יש רק ״חד מיגו״.",
+     "en": "Rashi: there, where he sanctified all of it, there is only one migo."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11b:9",
+     "quote": "אי אקדיש רגל מן העוף הוי נמי כולו קדוש",
+     "he": "רבינו גרשום מבאר את בעיית העוף: אם הקדיש רגל מן העוף האם כולו קדוש, או שנאמר ״קרבן אמר רחמנא״.",
+     "en": "Rabbeinu Gershom explains the question of a bird: if one sanctified a leg of a bird, is all of it holy – or do we say the Merciful One said “offering.”"
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11b:12",
+     "quote": "תרי מגו לא אמרינן:",
+     "he": "רבינו גרשום: הצד השני בספק – ״חד מגו אמרינן, תרי מגו לא אמרינן״.",
+     "en": "Rabbeinu Gershom: the other side of the doubt – “we say one migo, we do not say two migos.”"
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 15:2",
+     "quote": "הִקְדִּישׁ אֵיבָר אֶחָד מִן הָעוֹף הֲרֵי זֶה סָפֵק אִם נִתְקַדֵּשׁ כֻּלּוֹ אוֹ לֹא נִתְקַדֵּשׁ",
+     "he": "הרמב״ם: הקדיש אבר אחד מן העוף – הרי זה ספק אם נתקדש כולו או לא.",
+     "en": "The Rambam: one who sanctified a limb of a bird – it is a doubt whether all of it became holy or not."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Trespass 4:2",
+     "quote": "הִקְדִּישׁ אֵיבָר אֶחָד לְדָמָיו לַמִּזְבֵּחַ. הֲרֵי זֶה סָפֵק אִם פָּשְׁטָה קְדֻשָּׁה בְּכֻלָּן אוֹ לֹא פָּשְׁטָה לְפִיכָךְ תִּקָּרֵב וְלֹא יִפָּדֶה",
+     "he": "הרמב״ם: הקדיש אבר אחד לדמיו – ספק אם פשטה הקדושה בכולן, ולכן תיקרב ולא תיפדה.",
+     "en": "The Rambam: one who sanctified a limb for its value to the altar – it is a doubt whether the sanctity spread to all, so it is offered and not redeemed."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 5:14:1",
+     "quote": "קשה היאך כתב כאן ופ\"ד בעיא דרבא והרי זה כמזכי שטרא לבי תרי. ונראה לדחוק ולומר שרבינו סובר דהאי בעיא דרבא לכ\"ע בעי לה אף לר\"מ ור' יהודה דאע\"ג דלר\"מ ור' יהודה כי אמר רגלה של זו עולה לא פשטה קדושה בכולה היינו במקדיש אותו אבר קדושת הגוף דכיון שאותו אבר אין הנשמה תלויה בו ואינו ראוי ליקרא עולה לא חלה עליו קדושה ליקרב עולה והיאך תפשוט הקדושה בכולה מש\"ה מעטיה קרא אבל כשמקדיש אבר קדושת דמים אע\"פ שאין הנשמה תלויה בו חלה עליו קדושה לדמיו ושייך למיבעי אי אמרי' מיגו דאקדשיה לחד אבר אקדשיה לכוליה ויש הוכחה לפירוש זה דהא רבא מפרש דברי ר\"י דבדבר שעושה נבילה פשטה קדושה בכולה אלמא ס\"ל כר' יהודה והיכי סתים למיבעי בעיא סתם ולא כוותיה הילכך אית לן למימר דאליבא דכ\"ע בעי לה: ",
+     "he": "הכסף משנה מקשה: מאחר שהרמב״ם פסק כרבי מאיר ורבי יהודה, איך כתב כאן את בעיית רבא – ״והרי זה כמזכי שטרא לבי תרי״.",
+     "en": "The Kessef Mishneh asks: since the Rambam ruled like Rabbi Meir and Rabbi Yehuda, how did he write Rava's question here – “this is like giving one document to two parties.”"
+    },
+    {
+     "who": {
+      "he": "לחם משנה",
+      "en": "Lechem Mishneh"
+     },
+     "ref": "Lechem Mishneh on Mishneh Torah, Appraisals and Devoted Property 5:14:1",
+     "quote": "הרב כ\"מ ז\"ל תמה תמיה גדולה על רבינו ז\"ל ודחק עצמו בתירוצם ויש לנו על דבריו חדא דבפ\"ק דערכין תירצו הא בקדושת הגוף הא בקדושת דמים כלומר דבקדושת הגוף אמרינן פשטה קדושה בכולה ולא בקדושת דמים ואי אמר רבא איפכא דאפי' לר\"י דאמר דקדושת הגוף לא פשטה בכולה בקדושת דמים פשטה הא הוה עדיפא ליה למפרך ממאי דהקשה חד אבר נמי איבעויי וכו' ותו קשה מאי דכתב רבינו ז\"ל שהדמים חולין ואמאי בשלמא מ\"ד הכי בגמ' הוא משום דאית ליה דהיכא דאמר רגלה של זו עולה דלא פשטה קדושה בכולה ולכך תמכר חוץ מדמי אבר שבה והשאר חולין אבל כיון דהוא ספק אי פשטה קדושה בכולה א\"כ היכי נימא דהמעות חולין הוו אי פשטה קדושה בכולה הוו המעות קדש ואין יכול ליהנות מהם. ותו קשיא על דברי רבינו ז\"ל במ\"ש ואם היה אבר שהנשמה תלויה בו פשטה קדושה בכולה ואמאי פשיטא ליה לרבינו ז\"ל בהא הא בהא נמי שייך בעיא דרבא אי חד מיגו אמרינן תרי מיגו לא אמרינן כדבעי רבא בהקדיש אבר שאין הנשמה תלויה בו. וע\"ק על דברי רבינו ז\"ל מה שכתב בפט\"ו מהל' מעשה הקרבנות הקדיש אבר אחד מן העוף ה\"ז ספק אם נתקדש כולו או לא דכיון דההיא בעיא דבעי רבא בעוף לא הוי אלא לרבי יוסי כדפירש\"י ז\"ל ורבינו ז\"ל פסק כרבנן איך כתב דהוי ספק. והרב בעל כ\"מ ז\"ל כתב דאית ליה דהבעיא באבר שהנשמה תלויה בו ודוחק הוא לומר כן דרבינו ז\"ל היה לו לפרש שם ולומר דהקדיש אבר שהנשמה תלויה בו. ולתרץ כל זה אקדים ואפרש הסוגיא דערכין ותמורה לדעת רש\"י ז\"ל ואח\"כ נבאר דעת רבינו. רש\"י ז\"ל כתב בהני תרי בעיי דבעי רבא בפ\"ק דתמורה (דף י\"א:) בעיא קמייתא דעוף ובעיא תניינא דהקדיש אבר אחד לדמיו דלר\"י קא בעי. ואיכא למידק עליה אמאי לא פירש דלכ\"ע קא בעי להו לר\"י באבר שאין הנשמה תלויה בו ולרבנן באבר שהנשמה תלויה בו דכ\"כ הוי לרבנן אבר שהנשמה תלויה בו כמו לר\"י אבר שאין הנשמה תלויה בו ותו קשיא אי הך בעיא דהקדיש אבר אחד לדמיו לא הוי לרבנן א\"כ בסוגיא דפ\"ק דערכין (דף ה') כשתירצו שם על ברייתא דאמרה ולא עוד אלא אפי' אמר ראש פרה זו וכו' דאיירי בהקדיש חד אבר והקשו שם חד אבר נמי איבעויי מבעיא לן דבעי רבא הקדיש אבר לדמיו מהו כו' מאי קא פריך הא רבא לא בעי אלא לר\"י אבל לרבנן לא איירי רבא וברייתא כרבנן. וי\"ל דרש\"י ז\"ל לא מצי לפרש בעיא קמייתא אליבא דרבנן משום דאינהו מפרשי קרא דכל אשר יתן ממנו לה' באבר שאין הנשמה תלויה בו ומפרשים דקרא אתא לומר ממנו ולא כולו ואם כן היכי מצי למימר דבעי באבר שהנשמה תלויה בו דאיך יפול על זה לומר בהמה אמר רחמנא והאי לאו בהמה הוא דקרא לא בהכי איירי. ומכאן תשובה להרב בעל כ\"מ ז\"ל שפירש דרבינו ז\"ל סובר דהך בעיא הוי באבר שהנשמה תלויה בו דא\"א לומר כן כדפרישית וזהו טעמו של רש\"י ז\"ל ובבעיא בתרייתא אפשר דרש\"י ז\"ל כתב דהוי לר' יוסי ולא קאמר דהוי לרבנן ג\"כ משום דהזכיר הקדיש אבר אחד לדמיו ומדקאמר אבר אחד משמע אפי' אין הנשמה תלויה בו וה\"ה דבעיא שייכא לרבנן היכא דהקדיש אבר שהנשמה תלויה בו אלא לשונו של רבא הכריחו לרש\"י ז\"ל לפרש כן ורבא בעי לר' יוסי משום דרוצה לשאול בכל אבר והוא הדין דאיבעיא ליה לרבא באבר שהנשמה תלויה בו. עוד פירש רש\"י ז\"ל בבעיא בתרייתא דרבא דהבעיא היא אי אמרינן דנחתא קדושה לכולה בהמה קדושת הגוף דכיון דאמרינן מיגו דחייל אחד אבר קדושת דמים חייל אכולה קדושת דמים ובתר הכי אמר מגו דחייל אכולה קדושת דמים חייל אכולה קדושת הגוף או דילמא מיגו קמא אמרינן מיגו בתרא לא אמרינן משום דהוו תרי מיגו ולפ\"ז משמע דפשיטא ליה לרבא לכל הצדדין דמיגו קמא אמרינן ומיגו דנחתא קדושת דמים לחד אבר נחתא נמי אכולה קדושת דמים כך נראה לפי מה שפירש רש\"י בעיא זו בפ\"ק דתמורה וקשיא טובא דא\"כ בפ\"ק דערכין כשהקשו חד אבר איבעויי מבעיא לן לרבא הוה ליה לאקשויי טפי דהא פשיטא לרבא דמיגו דקדיש אחד אבר קדושת דמים קדיש לכולהו קדושת דמים וא\"כ כיון דהקדיש ראשה של פרה וקדושה לדמי מזבח חייל לכולה פרה כולה קדושת דמים והיכי קאמרה הברייתא דאין לו להקדש אלא ראשה של פרה שהיא קדושת דמים ולא השאר. ומה גם תגדל הקושיא הזאת במ\"ש רש\"י ז\"ל שם בערכין הא דאקדיש חד אבר כגון הכא דאמר ראש פרה לדמי עולה וכו' דתרי מיגו לא אמרינן ומאי איכפת לן דתרי מיגו לא אמרינן הא מ\"מ אמרינן חד מיגו דמיגו דחייל אחד אבר קדושת דמים חייל אכולה קדושת דמים ואמאי קאמר הברייתא דאין להקדש אלא ראשה של פרה. לכך נראה ודאי דלפי סוגיא דערכין פי' בעיא דרבא היא בגוונא אחרינא ממאי דמשמע מדברי רש\"י ז\"ל בפ\"ק דתמורה והכי פירושה הקדיש אבר לדמיו מהו דתיחול עלה קדושת הגוף לכולה בהמה מי אמרינן כיון דנחתא קדושת דמים לחד אבר נחתא נמי קדושת הגוף לההוא אבר לבד ולא יהיה לו פדיון כמו קדושת הגוף דבקדושת דמים יש לו פדיון ובקדושת הגוף אין פדיון ובתר הכי אמרינן מיגו אחרינא כיון דאקדשיה לחד אבר קדושת הגוף אקדשיה לכולה קדושת הגוף ומאי דאמרינן ומדאקדשיה לחד אבר אקדשיה לכולה הוי מיגו בתרא דמיגו דאקדשיה לחד אבר קדושת הגוף חייל לכולה בהמה קדושת הגוף ולא כדמשמע לפירוש קמא שפירשנו דהאי ומדאקדשיה לחד אבר אקדשיה לכולה הוי מיגו קמא דבתחילה אמרינן מיגו דאקדשיה לחד אבר קדושת דמים אקדשיה לכולה ובתר הכי אמרינן מיגו דאית לכולה קדושת דמים חייל עלה קדושת הגוף ולהאי פירוש בתרא אתי שפיר טפי שבאו בדברי רבא התרי מיגו על הסדר תחילה הזכיר מיגו קמא ואחר כך מיגו בתרא וכד אמרינן או דילמא חד מיגו אמרינן תרי מיגו לא אמרינן הוי פירוש איפכא מפירוש קמא דמיגו קמא אמרינן דהיינו מיגו דחייל אחד אבר קדושת דמים חייל עליה קדושת הגוף ואין לו פדיון אבל מיגו בתרא דהיינו מיגו דחייל אחד אבר אכולה בהמה לא אמרינן ומסתבר טפי להאי פירושא לומר הך מיגו קמא משום דהוי מיגו אחד אבר גופיה אבל מיגו בתרא ג\"כ לא אמרינן דהוו תרי מיגו ואפי' לחודיה מיגו בתרא דהיינו מיגו דחייל אחד אבר קדושת דמים חייל אכולה קדושת דמים לא אמרינן אלא מיגו קמא אמרינן לחודיה דמסתבר טפי דהוי אחד אבר כדפרישית. לפי זה אתי שפיר מאי דקאמר בגמ' בפ\"ק דערכין חד אבר נמי איבעויי מבעיא לן דמי שתירץ דאקדשיה לחד אבר סבר דתרי מיגו לא אמרינן אלא מיגו קמא דמיגו דחייל אחד אבר קדושת דמים חייל עליה קדושת הגוף אבל מיגו דחייל אחד אבר חייל אכולה לא אמרינן ולכך קאמר הברייתא דאין לו אלא ראשה של פרה בלבד דאקדשה קדושת הגוף במיגו דחייל אחד אבר קדושת דמים חייל עליה קדושת הגוף אבל על שאר הפרה לא חייל כלל אפילו קדושת דמים והיינו דכתב רש\"י ז\"ל דתרי מיגו לא אמרינן ולהכי פריך ליה דהא בעיא היא דבעי רבא אי אמרינן הכי ותפשוט ליה מהך ברייתא ופירוש זה דהך בעיא דבעי רבא מוכח בדברי רש\"י בפ\"ק דערכין שכתב שם איבעויי מבעיא לן וכו' מי אמרינן מיגו דקדיש חד אבר לדמיה קדיש לגופיה ומיגו דקדיש חד אבר קדיש כולה מלשון זה מוכח כפירוש בתרא דכתיבנא ואתיא סוגיא דערכין כפשטה ואע\"ג דממאי דכתב רש\"י ז\"ל בסוגיא דתמורה לא משמע הכי יש ליישב לשונו בדוחק שיסכים לפי' זה כדי שתתיישב לפי סוגית ערכין דלפי אותו הפירוש אין מקום לסוגית ערכין כדכתיבנא. ואחר אשר ביארנו פירוש רש\"י ז\"ל בסוגיות אבוא לפרש דברי רבינו ז\"ל ואומר דרוח אחרת היתה עמו וס\"ל דהנהו תרי בעיי דרבא בעי להו אליבא דרבנן והוי שפיר טפי דבעי אליבא דהלכתא ובעיא קמייתא הכי בעי לה דרבנן אמרו בברייתא יכול האומר רגלה של זו עולה תהא כולה עולה ת\"ל כל אשר יתן ממנו לה' וכו' משמע דאי לאו קרא הסברא מבחוץ הוי דהיכא דאמר רגלה עולה דליהוי כולה עולה אלא דקרא מעטיה ולכך בעי דילמא כי מיעט קרא בבהמה דוקא דבהא איירי קרא אבל בעוף הדרינן לסברתין ונאמר דרגלה של זו עולה כולה עולה או דילמא קרבן אמר רחמנא והא נמי קרבן ומיעט קרא נמי עולה ולהכי כתב רבינו ז\"ל בפט\"ו מהלכות מעשה הקרבנות דהוי ספק דאסיק בתיקו אליבא דרבא היכא דאמר רגלה של זו עולה אע\"ג דהוי דבר שאין הנשמה תלויה בו כדכתיבנא. ובעיא בתרייתא מפרש רבינו ז\"ל על זה הדרך דכי מיעט קרא לא מיעט אלא קדושת הגוף אבל קדושת דמים הדרינן לסברתין דרגלה של זו עולה כולה עולה ואמרינן תרי מיגו או דילמא חד מיגו אמרינן דהיינו מיגו דחייל אחד אבר קדושת דמים חייל עליה לבד קדושת הגוף וכדפרישית לעיל דהוא מוכרח לפי סוגיא דערכין אבל באבר שהנשמה תלויה בו ס\"ל לרבינו ז\"ל דלא מבעיא ליה לרבא דודאי פשטה קדושה בכולה קדושת הגוף משום דלא הוי תרי מיגו דהא דחייל בדבר שהנשמה תלויה בו אכולה בהמה לא הוי מיגו דחייל אחד אבר חייל אכולה אלא דכיון דהקדיש בדבר שהנשמה תלויה בו הוי כהקדיש כולה וכיון שכן לא הוי אלא חד מיגו מיגו דחייל עלה קדושת דמים חייל עלה קדושת הגוף ומשום הכי כתב רבינו ז\"ל בפשיטות דאם הוא אבר שהנשמה תלויה בו פשטה קדושה בכולה. אלא שקשה לפ\"ז כד הקשו בסוגיא דערכין חד אבר נמי איבעויי מיבעיא לן טפי הו\"ל לאקשויי דכיון דברייתא איירי בדבר שהנשמה תלויה בו דהיינו ראשה של פרה רבא קאמר דפשיטא ליה דקדשה כולה קדושת הגוף והיכי קאמר דלא קדשה. אלא שיש לתרץ לזה בדוחק דהכי קאמר אפילו אבר אחד בעלמא מבעיא ליה לרבא והיכי פשיטא לה לברייתא באבר שהנשמה תלויה בו דלא קדשה כולה והשתא א\"ש לפי פירוש זה מה שתירצו בגמרא הא בקדושת דמים דמשמע דקילי קדושת דמים מקדושת הגוף וכמו שהקשינו להרב בעל כ\"מ ז\"ל דלפי פירושנו אתי שפיר דמאי דקאמר קדושת דמים דקילי הוא משום דתרי מיגו לא אמרינן דחייל אחד אבר קדושת דמים והגוף ומיגו דחייל אחד אבר חייל אכולה בהמה אבל חד מיגו דהיינו מיגו דחייל אחד אבר קדושת דמים חייל אכולה קדושת דמים טפי אמרינן ליה ממאי דאמרינן בקדושת הגוף דקדושת הגוף מעטיה קרא ובקדושת דמים ליכא מיעוטא והדרינן לסברתין כדכתיבנא אלא מאי דאמרינן בקדושת דמים לא אמרינן הכי משום דמוקי לה בחד אבר וצריך לומר תרי מיגו וחד מיגו אמרינן דהיינו מיגו דחייל אחד אבר קדושת דמים חייל עליה קדושת הגוף לבד דהאי מיגו מסתבר טפי כדכתיבנא ובהכי קאמרה הברייתא דאין להקדש אלא ראשה על פרה לבד וכדפרישית לעיל לדעת רש\"י ז\"ל לפירוש הנראה מסוגית ערכין. ומאי דקאמר דהדמים חולין יש לתרץ דכיון דקי\"ל המוכר עולות ושלמים לא עשה כלום והדמים חולין מדין תורה כדכתב רבינו ז\"ל בפ\"ד מהלכות מעילה א\"כ כאן דיש ספק אם קדשה או לא קדשה אם לא קדשה ודאי דהדמים חולין ואם קדשה כיון דהוא מוכר להקריבה ואינה יוצאה לחולין אין הדמים נתפסים בקדושה דהוי כמוכר עולתו ושלמיו דהדמים חולין ואי הוא ודאי פשטה קדושה בכולה ודאי דאינו יכול למכור אבל על הספק מוכר כיון דלחלוקה היותר גדולה אינו בא לידי איסור מעילה של תורה כלל דאין הבהמה יוצאה לחולין ואין הדמין נתפסין כדכתיבנא. זה נ\"ל לתרץ לקושיא זאת בדוחק לדעת רבינו ז\"ל: ",
+     "he": "הלחם משנה מציין שבעל הכסף משנה תמה תמיה גדולה על הרמב״ם, ומוסיף קושיות משלו.",
+     "en": "The Lechem Mishneh notes that the Kessef Mishneh raised a great difficulty on the Rambam, and adds difficulties of his own."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 11b:9",
+     "quote": "הנה היפך המיגות מסדר הגמרא ועמש\"כ בזה בערכין שם ובמש\"כ הלח\"מ שם בהלכות ערכין:",
+     "he": "הרש״ש מעיר שרש״י הפך את סדר ה״מיגות״ ביחס לסדר הגמרא.",
+     "en": "The Rashash notes that Rashi reversed the order of the “migos” relative to the order in the Gemara."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 11b:8",
+     "quote": "אלא דיליף מערכין ודמים עיין בסוגיא דערכין (ד' ב. ה א) א\"כ פשיטא דה\"ה בעוף",
+     "he": "הרש״ש מסביר שרש״י פירש את בעיית העוף לפי רבי יוסי, כי לרבי יהודה הדין נלמד מערכין ודמים, ואז פשוט שהוא הדין בעוף.",
+     "en": "The Rashash explains why Rashi explained the bird question according to Rabbi Yosi: for Rabbi Yehuda the law is derived from Arakhin and Damim, and then it is obvious that a bird is the same."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    15,
+    18
+   ],
+   "he": {
+    "title": "הקדיש אבר – גיזה ועבודה; הקדיש עורה",
+    "gemara": "אביי שואל את רבא: הקדיש אבר אחד, מהו בגיזה? מנסים לפשוט מ״לא תגוז בכור צאנך״ – אבל גוזז בשלו ושל אחרים; ורבא דוחה: שם לא נחתה קדושה כלל, כאן נחתה. אביי שואל גם: הקדיש עורה, מהו בעבודה? מנסים לפשוט מ״מה שבמעיה של זו עולה – מותרת בגיזה ואסורה בעבודה״; ורבא משיב שהאיסור שם מדרבנן, ו״עבודה דמיכחשא גזרו בה רבנן, גיזה לא גזרו בה״.",
+    "halakha": "הרמב״ם פוסק שהמקדיש עובר – אמו אסורה בעבודה מדברי סופרים ומותרת בגיזה; והמקדיש אבר אחד – ספק אם אסורה כולה בגיזה ועבודה, ולכן אין לוקין."
+   },
+   "en": {
+    "title": "One who sanctified a limb – shearing and work; one who sanctified its hide",
+    "gemara": "Abaye asks Rava: if one sanctified one limb, what is the law regarding shearing? They try to resolve it from “you shall not shear the firstborn of your flock” – but you may shear what is yours and others'; and Rava rejects this: there no sanctity descended at all, here it did. Abaye also asks: if one sanctified its hide, what of work? They try to resolve it from “what is in this one's womb is an olah – it may be sheared but forbidden to work”; Rava answers the prohibition there is rabbinic, and “work that weakens, the Rabbis decreed, shearing they did not decree.”",
+    "halakha": "The Rambam rules that one who sanctifies a fetus – its mother is forbidden to work by rabbinic law and permitted to shear; and one who sanctifies one limb – it is a doubt whether all of it is forbidden to shear and to work, so one does not give lashes."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:15:1",
+     "quote": "בעבודה לא תיבעי לך דאסור דהא מכחיש לה:",
+     "he": "רש״י: בעבודה אין ספק שאסור, שהרי מכחיש אותה; הספק הוא בגיזה.",
+     "en": "Rashi: regarding work there is no doubt it is forbidden, since it weakens it; the doubt is about shearing."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:15:2",
+     "quote": "אם יש לך בכור בשותפות עם העובד כוכבים מותר לגוזזו הכא נמי הואיל והחולין והקדש שותפין בו מותר:",
+     "he": "רש״י מסביר את הראיה מבכור: אם יש בכור בשותפות עם עובד כוכבים מותר לגוזזו, וכן כאן הואיל והחולין והקדש שותפין בו.",
+     "en": "Rashi explains the proof from a firstborn: if there is a firstborn in partnership with a non-Jew it is permitted to shear it, and so here since non-sacred and sacred are partners in it."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:16:1",
+     "quote": "גבי בכור לא נחתא ליה שום קדושה ואפי' לחלקו של ישראל דשותפות עובד כוכבים פוטרת מן הבכורה הכא נחתא קדושה להך אבר",
+     "he": "רש״י מסביר את הדחייה: בבכור לא ירדה שום קדושה, אבל כאן ירדה קדושה לאותו אבר.",
+     "en": "Rashi explains the rejection: with a firstborn no sanctity descended at all, but here sanctity descended on that limb."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 11b:16:1",
+     "quote": "פירש רש\"י דסבר דשותפות העובד כוכבים פוטרת מן הבכורה",
+     "he": "התוספות מביאים שרש״י פירש שהשותפות פוטרת מן הבכורה, ומעירים שבבכורות (ג:) נאמר זאת אפילו למ״ד שאינה פוטרת.",
+     "en": "Tosafot cite that Rashi explained that a non-Jew's partnership exempts from the firstborn law, and note that in Bekhorot (3b) it is said even according to the one who holds it does not exempt."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11b:13",
+     "quote": "התם לא נחתא ליה קדושה בכולה דחציה דעובד כוכבים היא וחלק עובד כוכבים לא קדיש הכא דכולה שלו הויא נחתא קדושה בכולה ואסורה כולה בגיזה. הקדיש שה כי לישנא אחרינא:",
+     "he": "רבינו גרשום: שם לא ירדה קדושה בכולה כי חציה של עובד כוכבים; כאן כולה שלו ואסורה כולה בגיזה.",
+     "en": "Rabbeinu Gershom: there sanctity did not descend on all of it because half belongs to a non-Jew; here it is all his and all of it is forbidden to shear."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:17:1",
+     "quote": "לא מכחיש ליה לעור אבל עבודה מכחשא ליה לעור:",
+     "he": "רש״י: בגיזה אין ספק שמותר כי אינה מכחישה את העור, אבל עבודה מכחישה את העור.",
+     "en": "Rashi: shearing is clearly permitted since it does not weaken the hide, but work does weaken the hide."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:18:1",
+     "quote": "וכי מיבעיא ליה מדאורייתא ולמילקי עליה:",
+     "he": "רש״י מסביר שרבא משיב מדרבנן, כי אביי שאל אם אסור מן התורה ולהלקות עליו.",
+     "en": "Rashi explains that Rava answers that it is rabbinic, as Abaye asked whether it is forbidden by the Torah and one gives lashes for it."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11b:15",
+     "quote": "אסורה בעבודה מדרבנן קתני ולא מדאורייתא ואנא גבי עור בעינא אי אסור מדאורייתא אי הכי אי מדרבנן אפי' בגיזה נמי ליתסר מדרבנן גבי עובר א\"ל כו':",
+     "he": "רבינו גרשום: ״אסורה בעבודה״ שנשנה בברייתא הוא מדרבנן ולא מן התורה, ולכן אין ראיה לשאלת העור.",
+     "en": "Rabbeinu Gershom: “forbidden to work” as taught in the baraita is rabbinic and not Torah law, so it offers no proof for the question of the hide."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Trespass 1:13",
+     "quote": "אִמּוֹ אֲסוּרָה בַּעֲבוֹדָה מִדִּבְרֵי סוֹפְרִים",
+     "he": "הרמב״ם: המקדיש עובר – אמו אסורה בעבודה מדברי סופרים, ומותרת בגיזה שאין בה הפסד לולד.",
+     "en": "The Rambam: one who sanctifies a fetus – its mother is forbidden to work by rabbinic law, and is permitted to shear since this does not harm the offspring."
+    }
+   ],
+   "acharonim": []
+  },
+  {
+   "amud": "b",
+   "lines": [
+    19,
+    19
+   ],
+   "he": {
+    "title": "״היא שלמים וולדה חולין ושחטה בפנים״",
+    "gemara": "אביי שואל את רב יוסף: אם אמר ״היא שלמים וולדה חולין״ ושחטה בפנים (בעזרה), מהו? לפי מי שאומר שולדי קדשים בהווייתן הם קדושים – האם הולד נחשב ״חולין בעזרה״ או לא.",
+    "halakha": "הרמב״ם פוסק שהאומר ״בהמה זו שלמים וולדה חולין״ ונשחטה בעזרה – ולדה מותר באכילה."
+   },
+   "en": {
+    "title": "“It is shelamim and its offspring non-sacred” and he slaughtered it inside",
+    "gemara": "Abaye asks Rav Yosef: if one said “it is shelamim and its offspring non-sacred” and slaughtered it inside (in the Temple court), what is the law? According to the one who holds that offspring of sacrifices are holy “in their existence” – is the offspring considered non-sacred in the court or not.",
+    "halakha": "The Rambam rules that one who says “this animal is shelamim and its offspring non-sacred” and it was slaughtered in the court – its offspring is permitted to be eaten."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:19:1",
+     "quote": "הקדיש בהמה מעוברת חוץ מעוברה דלדברי הכל אין העובר קדוש",
+     "he": "רש״י: מדובר במי שהקדיש בהמה מעוברת חוץ מעוברה, שלדברי הכל אין העובר קדוש.",
+     "en": "Rashi: the case is one who sanctified a pregnant animal except its fetus, where all agree the fetus is not holy."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 11b:19:2",
+     "quote": "לא קדיש עובר ושחטה לאם בפנים בעזרה מי הוי ולד חולין בעזרה ומחייב דהא לא הקדיש עובר או לא:",
+     "he": "רש״י: הספק אם הולד, שלא הוקדש, נחשב חולין בעזרה.",
+     "en": "Rashi: the doubt is whether the offspring, which was not sanctified, counts as non-sacred slaughtered in the court."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 11b:19:1",
+     "quote": "ונראה דמצי למיפשטיה מההיא דלעיל דהשוחט את החטאת ומצא בה בן ד' חי משמע דלא הוי חולין בעזרה",
+     "he": "התוספות: נראה שאפשר לפשוט זאת ממה שלמעלה – השוחט חטאת ומצא בה בן ארבע חי – שמשמע שאין חולין בעזרה.",
+     "en": "Tosafot: it appears this can be resolved from the case above – one who slaughters a chatat and finds a live four-month fetus – which implies it is not non-sacred in the court."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 11b:16",
+     "quote": "בשעת לידתן ולאו ממעי אימן [הם] הכי נמי (הכא גבי חולין אמרינן דלא הוי הולד חולין) [מי אמרינן האי לא הוי חולין] אלא משעת הוויית לידתן או דילמא גבי חולין אפי' ממעי אימן הוי חולין וליחייב:",
+     "he": "רבינו גרשום: ״בהווייתן״ – בשעת לידתן ולא ממעי אמן; והספק אם גם בחולין הולד נחשב חולין רק משעת הלידה.",
+     "en": "Rabbeinu Gershom: “in their existence” – at their birth and not from their mother's womb; the doubt is whether for non-sacred matter too the offspring counts as such only from birth."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Ritual Slaughter 2:4",
+     "quote": "אִם נִשְׁחֲטָה בָּעֲזָרָה וְלָדָהּ מֻתָּר בַּאֲכִילָה. לְפִי שֶׁאֵינוֹ יָכוֹל לִשְׁחֹט אוֹתוֹ בְּרִחוּק מָקוֹם: ",
+     "he": "הרמב״ם: האומר ״בהמה זו שלמים וולדה חולין״ – אם נשחטה בעזרה, ולדה מותר באכילה.",
+     "en": "The Rambam: one who says “this animal is shelamim and its offspring non-sacred” – if slaughtered in the court, its offspring may be eaten."
+    },
+    {
+     "who": {
+      "he": "מגיד משנה",
+      "en": "Maggid Mishneh"
+     },
+     "ref": "Maggid Mishneh on Mishneh Torah, Ritual Slaughter 2:4:1",
+     "quote": "ופירשו התוס' דלענין ולד קא מיבעיא ליה אם אסור באכילה משום חולין בעזרה או לא",
+     "he": "המגיד משנה מציין שהדין הוא מבעיית אביי בפרק קמא דתמורה, ושלפי התוספות הספק הוא אם הולד אסור באכילה משום חולין בעזרה.",
+     "en": "The Maggid Mishneh notes this law is from Abaye's question in the first chapter of Temurah, and that according to Tosafot the doubt is whether the offspring is forbidden to eat as non-sacred in the court."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 11b:10",
+     "quote": "אלא דר\"ל אפילו למ\"ד וולדות קדשים ממעי אמן הן קדושין",
+     "he": "הרש״ש על רש״י ״דלדברי הכל אין העובר קדוש״: הוא מביא את דעת מי שאומר שעובר ירך אמו, ומבאר שרש״י מתכוון אפילו למ״ד ממעי אמן.",
+     "en": "The Rashash on Rashi's “all agree the fetus is not holy”: he cites the view that a fetus is its mother's limb, and explains Rashi means even according to the one who says holy from the womb."
+    }
+   ]
+  }
+ ]
+}
