@@ -1,0 +1,1084 @@
+{
+ "ref": "Temurah 12",
+ "date": "2027-01-01",
+ "he": {
+  "overview": "הדף פותח בשאלת אביי על שחיטה בחוץ של בהמת חולין שוולדה שלמים, ואחר כך עובר לדברי משנה על דברים שאינם חוזרים ועושים כמוהם אלא ״לפי חשבון״: המדומע, המחומץ והמים השאובים. הגמרא מבררת את כל אחד מהם מול ר׳ אליעזר וחכמים, ובעמוד ב׳ מתמקדת בסוגיית ״שאובה שהמשיכוה״ ובדעת ר׳ אליעזר בן יעקב ויוסף בן חוני. לאחר מכן עוברת הגמרא למי חטאת והקדמת עפר למים בשיטת ר׳ שמעון, ולבית הפרס. הראשונים והאחרונים דנים בעיקר מהו ״חשבון״ של המים השאובים, ומתי המשכה מטהרת.",
+  "title": "סיכום — תמורה י״ב"
+ },
+ "en": {
+  "overview": "The daf opens with Abaye's question about slaughtering outside an ordinary animal whose fetus is shelamim, and then turns to a Mishnah about things that do not again produce the same effect except 'by calculation': the medumma, the leavened dough and drawn water. The Gemara examines each against Rabbi Eliezer and the Sages, and on amud b it focuses on 'drawn water that was channeled' and on the views of Rabbi Eliezer ben Yaakov and Yosef ben Choni. It then moves to the red heifer waters and placing earth before water according to Rabbi Shimon, and to the beit haperas. The Rishonim and Acharonim mainly discuss what the 'count' of drawn water is and when channeling purifies.",
+  "title": "Summary — Temurah 12"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 2,
+   "anchors": [
+    "שחוטי חוץ"
+   ],
+   "he": {
+    "term": "שחוטי חוץ",
+    "explanation": "איסור לשחוט קרבן מחוץ לעזרה, שהתורה מחייבת עליו כרת. אביי שואל אם חייבים עליו גם בבהמת חולין שוולדה שלמים, ורב יוסף משיב בשאלה: האם נאמר בעובר ״והביאום לה׳״, כלומר האם הוא ראוי להבאה."
+   },
+   "en": {
+    "term": "Shechutei chutz (slaughter outside the Temple court)",
+    "explanation": "The prohibition of slaughtering a sacrifice outside the Temple court, for which the Torah imposes karet. Abaye asks whether one is liable for it when the mother is ordinary (chullin) and her fetus is shelamim, and Rav Yosef answers with a question: is the verse 'and they shall bring them to the Lord' said of a fetus, that is, is it fit to be brought?"
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 12a:1",
+    "quote": "מי קרינא ביה בעובר והביאום לה' הא לאו בר הבאה הוא ופטור"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 5,
+   "anchors": [
+    "אין המדומע מדמע אלא לפי חשבון"
+   ],
+   "he": {
+    "term": "מדומע",
+    "explanation": "תערובת של תרומה וחולין שבה התרומה לא בוטלה, ולכן היא אסורה לזרים. המשנה קובעת שמדומע שנפל למקום אחר אינו אוסר אלא לפי החלק של התרומה שיש בו, ולא כאילו כולו תרומה."
+   },
+   "en": {
+    "term": "Medumma (produce in which terumah was mixed)",
+    "explanation": "A mixture of terumah and ordinary produce in which the terumah was not nullified, so it is forbidden to non-kohanim. The Mishnah rules that such a mixture which falls elsewhere forbids only according to the amount of terumah in it, and not as if it were all terumah."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 12a:5",
+    "quote": "לפי שדין התרומה הוא שאם נפלה במאה חולין שמתבטלת"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "המחומץ מחמץ"
+   ],
+   "he": {
+    "term": "מחומץ",
+    "explanation": "עיסה שהחמיצה בשאור של תרומה. המשנה קובעת שאם ממנה נפל לעיסה אחרת, היא אוסרת רק לפי חשבון שאור התרומה שבה."
+   },
+   "en": {
+    "term": "Mechumatz (dough leavened by teruma leaven)",
+    "explanation": "Dough that was leavened with leaven of teruma. The Mishnah rules that if some of it falls into another dough, it forbids that dough only according to the amount of teruma leaven in it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 12a:6:1",
+    "quote": "עיסה של חולין שנתחמצה בשאור של תרומה הרי כולה אסורה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 6,
+   "anchors": [
+    "המים שאובין פוסלין את המקוה"
+   ],
+   "he": {
+    "term": "מים שאובים",
+    "explanation": "מים שנשאבו בכלי. שלושה לוגין מהם שנפלו למקווה חסר פוסלים אותו. המשנה אומרת שהם פוסלים ״אלא לפי חשבון״, והגמרא מבררת מה החשבון."
+   },
+   "en": {
+    "term": "Mayim she'uvin (drawn water)",
+    "explanation": "Water drawn in a vessel. Three lugin of it that fall into a mikveh that lacks forty se'ah disqualify it. The Mishnah says they disqualify only 'according to the count', and the Gemara asks what the count is."
+   },
+   "source": {
+    "who": {
+     "he": "רמב״ם",
+     "en": "Rambam"
+    },
+    "ref": "Mishneh Torah, Immersion Pools 4:8",
+    "quote": "אין המים השאובין פוסלין את המקוה בשלשה לוגין עד שיפלו לתוך המקוה מן הכלי"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 14,
+   "anchors": [
+    "ופותקן למקוה"
+   ],
+   "he": {
+    "term": "המשכה",
+    "explanation": "הולכת מים שאובים אל המקווה דרך חריץ בקרקע, ולא שפיכה ישירה מן הכלי. לפי ר׳ אליעזר בן יעקב, מים שאובים שהומשכו כך נטהרים כשיש במקווה רוב של מי גשמים."
+   },
+   "en": {
+    "term": "Hamshakhah (channeling)",
+    "explanation": "Running drawn water into the mikveh through a channel in the ground rather than pouring it directly from the vessel. According to Rabbi Eliezer ben Yaakov, drawn water channeled in this way becomes valid when the mikveh has a majority of rainwater."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 12a:14:3",
+    "quote": "אבל יעשה חריץ וגומא למרחוק ויערה מן הדלי לתוך הגומא ויקלחו המים דרך החריץ לתוך המקוה והיינו המשכה"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 3,
+   "anchors": [
+    "לפי חשבון כלים"
+   ],
+   "he": {
+    "term": "לפי חשבון כלים",
+    "explanation": "פירושו של רב פפא ל״לפי חשבון״: הלוגים הפוסלים נחשבים רק אם נפל לוג שלם מכל כלי, כדעת יוסף בן חוני. לכן שלושה לוגין שנפלו מארבעה או חמישה כלים אינם פוסלים."
+   },
+   "en": {
+    "term": "'According to the count of vessels'",
+    "explanation": "Rav Pappa's reading of 'according to the count': the three lugin count only if a full log fell from each vessel, as Yosef ben Choni holds. Hence three lugin that fell from four or five vessels do not disqualify."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 12b:4:2",
+    "quote": "שנפל לוג שלם מכל כלי פסול אבל מד' או ה' כלים דאין לוג שלם נופל כאחד לא פסלוהו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 6,
+   "anchors": [
+    "הקדים עפר למים"
+   ],
+   "he": {
+    "term": "הקדמת עפר למים",
+    "explanation": "במי חטאת: אם נתנו את האפר לכלי לפני המים. תנא קמא פוסל, ורבי שמעון מכשיר, והגמרא דנה בטעמיהם מתוך הפסוק ״ונתן עליו מים חיים אל כלי״."
+   },
+   "en": {
+    "term": "Placing the ashes before the water",
+    "explanation": "In the preparation of the red heifer waters: putting the ashes into the vessel before the water. The first tanna disqualifies it, Rabbi Shimon allows it, and the Gemara discusses their reasons from the verse 'and he shall put living water on it, into a vessel'."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 12a:7:1",
+    "quote": "הלכך בעינן שיהו מים תחילה בכלי ואח\"כ אפר"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "בית הפרס"
+   ],
+   "he": {
+    "term": "בית הפרס",
+    "explanation": "שדה שנחרש בה קבר, ונחשדת בעצמות מפוזרות. המשנה אומרת שבית הפרס אינו עושה בית הפרס אחר, כלומר הטומאה לא מתפשטת בלי סוף לשדות שסביבו."
+   },
+   "en": {
+    "term": "Beit haperas",
+    "explanation": "A field in which a grave was plowed over, and which is suspected of containing scattered bones. The Mishnah says a beit haperas does not make another beit haperas, meaning the impurity does not spread endlessly to the fields around it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 12a:7:2",
+    "quote": "שדה שנחרש בה קבר לשון דבר פרוס"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    4
+   ],
+   "he": {
+    "title": "שחיטת בהמת חולין שוולדה שלמים בחוץ",
+    "gemara": "אביי שואל את רב יוסף: בהמה שהיא חולין וולדה שלמים ושחטה בחוץ, האם חייבים עליה משום שחוטי חוץ? רב יוסף משיב בשאלה: האם נאמר בה ״כי ירחק ממך המקום… וזבחת״ (דהיינו לא), ואחר כך ״והביאום לה׳״. ולשון אחרת: הוא משיב שרק ״ראוי לפתח אוהל מועד״ חייבים עליו בחוץ.",
+    "halakha": "הרמב״ם: בהמת חולין שעוברה קדשי מזבח אסור לשוחטה בחוץ, ואם שחטה אינו לוקה, מפני שאינה ראויה לבוא לפני השם."
+   },
+   "en": {
+    "title": "Slaughtering outside an ordinary animal whose fetus is shelamim",
+    "gemara": "Abaye asks Rav Yosef: if an animal is chullin and its fetus is shelamim and one slaughtered it outside, is one liable for shechutei chutz? Rav Yosef answers with a question: is it said of it 'and they shall bring them to the Lord'? In another version he answers that only what is fit for the entrance of the Tent of Meeting carries liability outside.",
+    "halakha": "Rambam: it is forbidden to slaughter outside an ordinary animal whose fetus is an altar offering, but if one did, he does not receive lashes, because it is not fit to come before God."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:1:2",
+     "quote": "הא אינו יכול לשחוט בהמה זו אלא בעזרה שהרי שלמים היא",
+     "he": "רש״י מסביר את תשובת רב יוסף ״מי קרינא ביה כי ירחק״: אי אפשר לשחוט בהמה זו אלא בעזרה, כי היא שלמים.",
+     "en": "Rashi explains Rav Yosef's answer about 'when the place is far': this animal can be slaughtered only in the Temple court, since it is shelamim."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:2:1",
+     "quote": "ואליבא דמ\"ד קדושה חלה על העוברין ושחטה לאם בחוץ מי חייב כרת אעובר משום שחוטי חוץ",
+     "he": "רש״י מפרש את שאלת אביי כשיטת מי שסובר שהקדושה חלה על העוברים: האם חייבים כרת על העובר.",
+     "en": "Rashi explains Abaye's question according to the view that sanctity takes effect on fetuses: is one liable to karet for the fetus."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:3:1",
+     "quote": "דלא מחייב משום שחוטי חוץ אלא באותן דראויין לקרבן והאי עובר לא חזי השתא לקרבן",
+     "he": "רש״י: חייבים על שחוטי חוץ רק בדברים הראויים לקרבן, והעובר אינו ראוי עכשיו לקרבן.",
+     "en": "Rashi: liability for shechutei chutz applies only to what is fit for an offering, and this fetus is not now fit for an offering."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12a:1",
+     "quote": "מי קרינא ביה בעובר והביאום לה' הא לאו בר הבאה הוא ופטור",
+     "he": "רבינו גרשום: בעובר לא נאמר ״והביאום לה׳״, כי אינו ראוי להבאה, ולכן פטור.",
+     "en": "Rabbeinu Gershom: it is not said of a fetus 'and they shall bring them to the Lord', since it cannot be brought, so one is exempt."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12a:2",
+     "quote": "ל\"א ראוי לפתח אהל להביא חייבין עליו בחוץ",
+     "he": "רבינו גרשום מביא את הלשון האחרת: חייבים בחוץ על מה שראוי לפתח אוהל.",
+     "en": "Rabbeinu Gershom brings the other version: one is liable outside for what is fit for the entrance of the Tent."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrificial Procedure 18:13",
+     "quote": "אינו לוקה מפני שאינה ראויה לבוא לפני השם",
+     "he": "הרמב״ם פוסק שאינו לוקה, מפני שהבהמה אינה ראויה לבוא לפני השם.",
+     "en": "Rambam rules that one does not receive lashes, because the animal is not fit to come before God."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Sacrificial Procedure 18:13:1",
+     "quote": "א\"ל מי קרינן ביה והביאום לה' ל\"א א\"ל ראוי לפתח אהל מועד חייבים עליו בחוץ",
+     "he": "הכסף משנה מציין שהרמב״ם הכריע כאן בסוגיית תמורה י״ב, ומביא את שני הלשונות בתשובת רב יוסף.",
+     "en": "Kessef Mishneh notes the source of the Rambam's law in this sugya and brings both versions of Rav Yosef's answer."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    5,
+    11
+   ],
+   "he": {
+    "title": "אין המדומע מדמע אלא לפי חשבון; מחלוקת ר׳ אליעזר וחכמים",
+    "gemara": "המשנה מונה דברים שאינם חוזרים ועושים כמוהם אלא לפי חשבון, ובראשם המדומע. הגמרא שואלת מי התנא, ורבי יוחנן אומר שזה לא כר׳ אליעזר: בסאה תרומה שנפלה לפחות ממאה חולין ונדמעו, ונפל מן המדומע למקום אחר, ר׳ אליעזר אומר שהוא מדמע כתרומה ודאי כי ״סאה שנפלה היא סאה שעלתה״, וחכמים אומרים שהוא מדמע רק לפי חשבון התרומה שבו.",
+    "halakha": "הרמב״ם: סאה תרומה שנפלה לפחות ממאה ונעשה הכל מדומע ונפל ממנו למקום אחר אינו מדמע אלא לפי חשבון."
+   },
+   "en": {
+    "title": "A medumma does not make more medumma except by calculation; Rabbi Eliezer and the Sages",
+    "gemara": "The Mishnah lists things that do not again produce the same effect except by calculation, first among them the medumma. The Gemara asks who the tanna is, and Rabbi Yochanan says it is not Rabbi Eliezer: when a se'ah of teruma fell into less than a hundred of chullin and made it medumma, and some of the mixture then fell elsewhere, Rabbi Eliezer says it makes medumma as if it were certain teruma, since 'the se'ah that fell is the se'ah that came up', while the Sages say it does so only according to the teruma it contains.",
+    "halakha": "Rambam: a se'ah of teruma that fell into less than a hundred and made everything medumma, and some of the mixture fell elsewhere, makes medumma only according to the calculation."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:10:1",
+     "quote": "שאם נפלה סאה מן הדימוע למקום אחר ואין שם מאה סאין לבד סאה זו כולן אסורין",
+     "he": "רש״י: לפי ר׳ אליעזר, אם נפלה סאה מן הדימוע למקום אחר ואין שם מאה סאין מלבד סאה זו, הכל אסור.",
+     "en": "Rashi: according to Rabbi Eliezer, if a se'ah of the mixture fell elsewhere and there are not a hundred se'ah there besides it, all of it is forbidden."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:11:1",
+     "quote": "לפי מה שיש תרומה בסאה זו של דימוע בעינן מאה שיעורין מן החולין אבל מאה סאין לא בעינן",
+     "he": "רש״י: לחכמים, צריך מאה שיעורים של חולין כנגד התרומה שבסאה הזו, ולא מאה סאים.",
+     "en": "Rashi: according to the Sages, one needs a hundred times the teruma in this se'ah of mixture, not a hundred se'ah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12a:6",
+     "quote": "היא סאה עצמה שעלתה וחזרה ונפלה למקום אחר",
+     "he": "רבינו גרשום מפרש את טעם ר׳ אליעזר: זו הסאה עצמה שעלתה וחזרה ונפלה למקום אחר, ואינה מתבטלת.",
+     "en": "Rabbeinu Gershom explains Rabbi Eliezer's reason: it is the very se'ah that came up and fell again elsewhere, so it is not nullified."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12a:7",
+     "quote": "אין באותה סאה אלא אחד מעשרים בתרומה ושאר חולין",
+     "he": "רבינו גרשום מפרש את דעת חכמים: בסאה הזו רק אחד מעשרים תרומה והשאר חולין, ולכן היא מתבטלת במאה חולין.",
+     "en": "Rabbeinu Gershom explains the Sages: that se'ah holds only one twentieth teruma and the rest is chullin, so it is nullified in a hundred of chullin."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 12a:5:1",
+     "quote": "וצריך להעלות מפני גזל השבט",
+     "he": "התוספות: דברי ר׳ אליעזר נכונים גם אם יש בשנייה מאה לבטל, כי צריך להעלות מפני גזל השבט.",
+     "en": "Tosafot: Rabbi Eliezer's view applies even if the second batch has a hundred to nullify, since it must be lifted out because of robbing the tribe of kohanim."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bekhorot 22b:2:1",
+     "quote": "במדומע דלר\"א מדמע בתרומה ודאי ולרבנן לפי חשבון אבל פשיטא דקדושת תרומה יש בה",
+     "he": "התוספות בבכורות מזכירים את מחלוקת ר׳ אליעזר וחכמים בתמורה י״ב, וקובעים שקדושת תרומה יש בו.",
+     "en": "Tosafot in Bekhorot cite the dispute of Rabbi Eliezer and the Sages in Temurah 12 and state that it does have the sanctity of teruma."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 13:3",
+     "quote": "וכן סאה תרומה שנפלה לפחות ממאה ונעשה הכל מדומע ונפל מן המדומע למקום אחר אינו מדמע אלא לפי חשבון",
+     "he": "הרמב״ם פוסק כמשנה.",
+     "en": "Rambam rules as the Mishnah does."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Rashba on Chullin 108b:3",
+     "quote": "אלא לפי החשבון בתרומה שאף על פי שכבר נאסר המדומע בשביל שלא היה בו כשיעור לבטל את התרומה",
+     "he": "הרשב״א מביא את המשנה בתמורה להוכיח שאין אומרים בתרומה ״חתיכה עצמה נעשית נבילה״.",
+     "en": "Rashba cites this Mishnah in Temurah as proof about the rule that a piece itself becomes forbidden, as it applies in teruma."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 12a:3",
+     "quote": "מלשון זה משמע דהחולין שבמדומע לא מצטרפי לבטלו וכדעת הרמב\"ם שהבאתי שם בתרומות ודלא כפרש\"י",
+     "he": "הרש״ש: מלשון התוספות משמע שהחולין שבמדומע אינם מצטרפים לבטלו, כדעת הרמב״ם ולא כרש״י.",
+     "en": "Rashash: from Tosafot's wording it seems the chullin within the medumma do not join to nullify it, like the Rambam and unlike Rashi."
+    },
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Terumot 5:6:1",
+     "quote": "ובפ\"ק דתמורה קתני ר\"א אומר מדמעת כתרומה ודאי שאני אומר סאה שנפלה היא סאה שעלתה",
+     "he": "מלאכת שלמה מביא את לשון ר׳ אליעזר בתמורה ומשווה אותו ללשון המשנה בתרומות.",
+     "en": "Melekhet Shelomoh cites Rabbi Eliezer's wording in Temurah and compares it with the wording of the Mishnah in Terumot."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    12,
+    13
+   ],
+   "he": {
+    "title": "אין המחומץ מחמץ אלא לפי חשבון",
+    "gemara": "רבי אבא אומר בשם רבי יוחנן שגם המשנה על המחומץ אינה כר׳ אליעזר. הגמרא מביאה משנה: שאור של חולין ושל תרומה שנפלו לעיסה, ואין בכל אחד כדי להחמיץ והם חימצו יחד. ר׳ אליעזר אומר ״אחר אחרון אני בא״, וחכמים אומרים שאין אסור עד שיהיה באיסור עצמו כדי להחמיץ.",
+    "halakha": "הרמב״ם: שאור של כלאי הכרם ושל תרומה שנפלו לעיסה, ואין באחד מהם כדי להחמיץ ובשניהם יש, אותה עיסה אסורה לישראל ומותרת לכהנים."
+   },
+   "en": {
+    "title": "A leavened dough does not leaven except by calculation",
+    "gemara": "Rabbi Abba says in Rabbi Yochanan's name that the Mishnah on the leavened dough is likewise not according to Rabbi Eliezer. The Gemara cites a Mishnah: leaven of chullin and of teruma fell into a dough, neither having enough to leaven, and together they leavened it. Rabbi Eliezer says 'I follow the last', and the Sages say it is not forbidden unless the forbidden leaven alone has enough to leaven.",
+    "halakha": "Rambam: if leaven of diverse kinds in the vineyard and of teruma fell into a dough, neither having enough to leaven but together having enough, that dough is forbidden to Israelites and permitted to kohanim."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:12:1",
+     "quote": "לא בעי שיהא שם מן האיסור כדי לחמץ אלא האיסור וההיתר מצטרפין לאיסור",
+     "he": "רש״י: ר׳ אליעזר אינו דורש שיהיה באיסור עצמו כדי לחמץ, אלא האיסור וההיתר מצטרפים.",
+     "en": "Rashi: Rabbi Eliezer does not require that the forbidden leaven alone suffice to leaven; the forbidden and permitted join together."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:13:1",
+     "quote": "שהוא גורם את החימוץ ואם נפל האיסור בסוף אסורה",
+     "he": "רש״י מפרש ״אחר אחרון אני בא״: האחרון הוא הגורם לחימוץ, ואם נפל האיסור בסוף העיסה אסורה.",
+     "en": "Rashi explains 'I follow the last': the last is what causes the leavening, and if the forbidden leaven fell last, the dough is forbidden."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12a:9",
+     "quote": "אם נפל אותו של היתר בסוף ביטל הראשון של איסור והוי כמו הכל של היתר",
+     "he": "רבינו גרשום מפרש: לפי ר׳ אליעזר, אם נפל ההיתר בסוף הוא מבטל את האיסור הראשון.",
+     "en": "Rabbeinu Gershom explains: according to Rabbi Eliezer, if the permitted leaven fell last it nullifies the first, forbidden one."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 12a:6:1",
+     "quote": "לכן נראה לפרש כגון כזית שאור של תרומה וכזית שאור של חולין שניהם בעין ונפלו לתוך עיסה של חולין וחימצו",
+     "he": "התוספות חולקים על פירוש רש״י למשנה, ומפרשים שהמשנה עוסקת בכזית שאור של תרומה וכזית שאור של חולין שנפלו לעיסה וחימצו.",
+     "en": "Tosafot disagree with Rashi's explanation of the Mishnah, and explain that it concerns an olive's bulk of teruma leaven and one of chullin leaven that fell into a dough and leavened it."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Pesachim 27a:1:1",
+     "quote": "פי' באיסור דאי יש באיסור וגם בהיתר כדי להחמיץ נראה לרשב\"א דשרי",
+     "he": "התוספות בפסחים מביאים את דעת הרשב״א: אם יש כדי להחמיץ גם באיסור וגם בהיתר, מותר.",
+     "en": "Tosafot in Pesachim cite the Rashba: if both the forbidden and the permitted leaven have enough to leaven, it is permitted."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Forbidden Foods 16:13",
+     "quote": "אותה עיסה אסורה לישראל ומותרת לכהנים",
+     "he": "הרמב״ם פוסק שהעיסה אסורה לישראל ומותרת לכהנים.",
+     "en": "Rambam rules that the dough is forbidden to Israelites and permitted to kohanim."
+    },
+    {
+     "who": {
+      "he": "ר״ן",
+      "en": "Ran"
+     },
+     "ref": "Ran on Avodah Zarah 35b:2",
+     "quote": "משום דלא אמרינן חתיכה עצמה נעשה נבלה אלא בדברים המתבשלים דומיא דבשר בחלב",
+     "he": "הר״ן מסביר את דין המדומע והמחומץ: לא אומרים ״חתיכה עצמה נעשית נבילה״ אלא בדברים המתבשלים, כבשר בחלב.",
+     "en": "Ran explains the medumma and mechumatz laws: we say that a piece itself becomes forbidden only in things that are cooked, like meat and milk."
+    },
+    {
+     "who": {
+      "he": "רש משנץ",
+      "en": "Rash MiShantz"
+     },
+     "ref": "Rash MiShantz on Mishnah Terumot 5:6:2",
+     "quote": "ואין המחומץ מחמיץ אלא לפי חשבון. כגון עיסה שנתחמצה בשאור תרומה הרי כולה אסורה",
+     "he": "הר״ש משנץ מפרש את המשנה בתרומות בעיסה שנתחמצה בשאור תרומה, ומסיים בהסבר תמורה י״ב.",
+     "en": "Rash MiShantz explains the Mishnah in Terumot as concerning dough leavened with teruma leaven, and connects it to the Gemara in Temurah 12."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 12a:4",
+     "quote": "תד\"ה ואין המחומץ. לכן נל\"פ כגון כזית שאור כו'",
+     "he": "הרש״ש מציין תיקון בלשון התוספות: ״לכן נראה לפרש כגון כזית שאור״.",
+     "en": "Rashash notes a correction to Tosafot's wording: 'therefore it seems to explain: an olive's bulk of leaven'."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Mishnah Terumot 5:6:1",
+     "quote": "שפי' להא דאין המחומץ כו' לכוונה אחרת שאינה ענין לחנ\"נ",
+     "he": "הרש״ש: תוספות בתמורה מפרשים את ״אין המחומץ״ באופן אחר שאינו עוסק ב״חתיכה עצמה נעשית נבילה״.",
+     "en": "Rashash: Tosafot in Temurah explain 'the leavened dough' in a different way that has nothing to do with 'the piece itself becomes forbidden'."
+    },
+    {
+     "who": {
+      "he": "שואל ומשיב",
+      "en": "Shoel uMeshiv"
+     },
+     "ref": "Shoel uMeshiv Mahadura II 4:101:5",
+     "quote": "ואנן בעינן שיהיה באיסור לבד כדי להחמיץ וכדמוקי בתמורה דף י\"ב שם כרבנן דר\"א",
+     "he": "השואל ומשיב: אנו דורשים שיהיה באיסור לבדו כדי להחמיץ, כפי שהגמרא בתמורה מעמידה את המשנה כחכמים.",
+     "en": "Shoel uMeshiv: we require that the forbidden leaven alone suffice to leaven, as the Gemara in Temurah places the Mishnah with the Sages."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    14,
+    4
+   ],
+   "he": {
+    "title": "המים שאובים אינם פוסלים אלא לפי חשבון: שאובה שהמשיכוה",
+    "gemara": "המשנה אומרת שהמים השאובים פוסלים את המקווה רק לפי חשבון. לדעת רבי יוחנן זה ר׳ אליעזר בן יעקב: מקווה שיש בו עשרים ואחד סאה מי גשמים, ממלא בכתף תשע עשרה סאה ופותקן, והן טהורים, ״שהשאיבה מטהרת ברבייה ובהמשכה״. הגמרא מקשה שמכאן שחכמים מחמירים, ואילו רבין אמר משמו של ר׳ יוחנן ששאובה שהמשיכוה כולה טהורה, ואינה לא כר׳ אליעזר בן יעקב ולא כחכמים. רבה מתרץ: ״לפי חשבון כלים״, והמשנה היא כיוסף בן חוני.",
+    "halakha": "שולחן ערוך: אין המים השאובים פוסלים את המקווה בשלושה לוגין עד שיפלו לתוכו מן הכלי; אם נמשכו וירדו למקווה, אינם פוסלים עד שיהיו מחצה על מחצה, ואם רוב מן הכשרים הרי המקווה כשר."
+   },
+   "en": {
+    "title": "Drawn water disqualifies a mikveh only by calculation: drawn water that was channeled",
+    "gemara": "The Mishnah says drawn water disqualifies a mikveh only 'by calculation'. Rabbi Yochanan says this is Rabbi Eliezer ben Yaakov: a mikveh with twenty-one se'ah of rainwater, one may carry nineteen se'ah on the shoulder and let them run in, and they are valid, 'for drawing is purified by increase and by channeling'. The Gemara objects that this implies the Sages are stricter, while Ravin said in Rabbi Yochanan's name that drawn water that was entirely channeled is valid, which fits neither Rabbi Eliezer ben Yaakov nor the Sages. Rabbah resolves: 'by the count of vessels', and the Mishnah follows Yosef ben Choni.",
+    "halakha": "Shulchan Arukh: drawn water does not disqualify a mikveh with three lugin until it falls into it from the vessel; if it was channeled and descended into the mikveh, it does not disqualify until it is half and half, and if most is valid water the mikveh is valid."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:14:3",
+     "quote": "אבל יעשה חריץ וגומא למרחוק ויערה מן הדלי לתוך הגומא ויקלחו המים דרך החריץ לתוך המקוה והיינו המשכה",
+     "he": "רש״י מפרש ״ופותקן״: לא יערה ישירות מן הדלי אלא דרך חריץ, וזו המשכה.",
+     "en": "Rashi explains 'and lets them run': one must not pour directly from the bucket but through a channel, which is hamshakhah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12b:1:2",
+     "quote": "שנפלו מעצמן לתוכו והמשיך מיעוט של שאיבה לתוכו דרך חריץ מטהרת השאיבה",
+     "he": "רש״י: כשהרוב ממי גשמים שנפלו מעצמם והמשיך מיעוט שאוב דרך חריץ, המים השאובים נטהרים.",
+     "en": "Rashi: when most is rainwater that fell by itself and a minority of drawn water was channeled in through a channel, the drawn water is purified."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12b:4:2",
+     "quote": "שנפל לוג שלם מכל כלי פסול אבל מד' או ה' כלים דאין לוג שלם נופל כאחד לא פסלוהו",
+     "he": "רש״י: משניים או שלושה כלים שנפל לוג שלם מכל אחד, המקווה פסול; מארבעה או חמישה אין בכל אחד לוג שלם ולא פסלוהו.",
+     "en": "Rashi: with two or three vessels from each of which a full log fell, the mikveh is disqualified; with four or five there is no full log from each, so it is not disqualified."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12b:1",
+     "quote": "שהשאובה נטהרת ברובה אם רובה הוו דלאו שאובין ובהמשכה",
+     "he": "רבינו גרשום: המים השאובים נטהרים ברוב של מים שאינם שאובים ובהמשכה.",
+     "en": "Rabbeinu Gershom: drawn water is purified by a majority of undrawn water, and by channeling."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12b:2",
+     "quote": "סברי דברובה והמשכה לא מיתבטל",
+     "he": "רבינו גרשום: מכאן שחכמים הסוברים לחומרא סוברים שברוב והמשכה אין המים השאובים מתבטלים.",
+     "en": "Rabbeinu Gershom: so the Sages, who are stricter, hold that by majority and channeling the drawn water is not nullified."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12b:4",
+     "quote": "שלשת לוגין מים שאובין שנפלו לתוך המקוה ממש בלא המשכה",
+     "he": "רבינו גרשום: הברייתא עוסקת בשלושה לוגין שנפלו לתוך המקווה ממש, בלא המשכה.",
+     "en": "Rabbeinu Gershom: the baraita concerns three lugin that fell right into the mikveh, without channeling."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12b:5",
+     "quote": "כיון דבכל כלי לוג או יותר מלוג הוי דבר חשוב ופסול",
+     "he": "רבינו גרשום מפרש את יוסף בן חוני: בשניים או שלושה כלים יש בכל כלי לוג או יותר, וזה דבר חשוב ופוסל.",
+     "en": "Rabbeinu Gershom explains Yosef ben Choni: with two or three vessels each holds a log or more, which is significant and disqualifies."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 12b:3:1",
+     "quote": "והנראה לפי האמת דאין לעשות מקוה כולהו שאוב ע\"י המשכה",
+     "he": "התוספות: לפי האמת אין לעשות מקווה שכולו שאוב על ידי המשכה.",
+     "en": "Tosafot: in truth one should not make a mikveh entirely of drawn water by channeling."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 12b:3:1",
+     "quote": "והקשה ה\"ר שמואל מלוני\"ל דאין זה שיטת הש\"ס",
+     "he": "התוספות מביאים שר׳ שמואל מלוניל הקשה על פירוש רש״י שאין זה שיטת הש״ס.",
+     "en": "Tosafot bring that Rabbi Shmuel of Lunel objected that Rashi's explanation is not the approach of the Gemara."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 12b:4:1",
+     "quote": "ופסק ה\"ר אברהם בר דוד דהלכה כיוסף בר חוני",
+     "he": "התוספות: הראב״ד פסק שהלכה כיוסף בן חוני.",
+     "en": "Tosafot: Rabbi Avraham ben David ruled that the halakha follows Yosef ben Choni."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Bava Batra 65b:6:1",
+     "quote": "אבל אם נפלו מצינור לקרקע ומקרקע למקוה המשכה היא ואינו פוסל המקוה אם יש כבר במקוה כ\"א סאה מי גשמים",
+     "he": "התוספות בבבא בתרא: אם המים נפלו מהצינור לקרקע ומשם למקווה, זו המשכה ואינה פוסלת, אם יש כבר במקווה עשרים ואחת סאה מי גשמים.",
+     "en": "Tosafot in Bava Batra: if the water fell from the pipe to the ground and from the ground into the mikveh, that is channeling and does not disqualify, if the mikveh already has twenty-one se'ah of rainwater."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Chullin 84a:15:1",
+     "quote": "השאיבה מטהרת ברבייה והמשכה אם רבו מי גשמים עד כ\"א סאין ממשיך לתוכן שאובין בזחילה י\"ט סאין",
+     "he": "רש״י בחולין מביא את דין תמורה: אם יש עשרים ואחת סאה מי גשמים, ממשיך לתוכן תשע עשרה סאין שאובין.",
+     "en": "Rashi in Chullin cites the Temurah law: if there are twenty-one se'ah of rainwater, he may channel nineteen se'ah of drawn water into them."
+    },
+    {
+     "who": {
+      "he": "ריף",
+      "en": "Rif"
+     },
+     "ref": "Rif Shevuot 5b:3",
+     "quote": "והיכא דלית ביה מ' סאה ואייתי מים שאובין ואמשכי' מאבראי שפיר דמי",
+     "he": "הריף: במקווה שאין בו ארבעים סאה, אם הביא מים שאובים והמשיכם מבחוץ, כשר.",
+     "en": "Rif: in a mikveh lacking forty se'ah, if one brought drawn water and channeled it from outside, it is fine."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Rambam on Mishnah Mikvaot 4:4:1",
+     "quote": "שאובה שהמשיכוה כשרה אך יצטרך שיהיו השאובין מעוט המקוה",
+     "he": "הרמב״ם בפירוש המשנה: שאובה שהמשיכוה כשרה, אך צריך שהשאובים יהיו מיעוט המקווה.",
+     "en": "Rambam in his Mishnah commentary: drawn water that was channeled is valid, but the drawn water must be the minority of the mikveh."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Rambam on Mishnah Terumot 5:6:3",
+     "quote": "וזה דעת יחיד והוא דחוי וכן אמרו בגמרא תמורה לפי חשבון כלים ויוסי בן חוני היא",
+     "he": "הרמב״ם בתרומות: ״ארבעה או חמישה כלים אינם פוסלים״ הוא דעת יחיד והוא דחוי, וכן אמרו בגמרא בתמורה.",
+     "en": "Rambam in Terumot: 'four or five vessels do not disqualify' is an individual's view which is rejected, as the Gemara in Temurah says."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Immersion Pools 4:8",
+     "quote": "אין המים השאובין פוסלין את המקוה בשלשה לוגין עד שיפלו לתוך המקוה מן הכלי",
+     "he": "הרמב״ם פוסק שהמים השאובים פוסלים רק כשנופלים ישירות מן הכלי.",
+     "en": "Rambam rules that drawn water disqualifies only when it falls straight from the vessel."
+    },
+    {
+     "who": {
+      "he": "רא״ש",
+      "en": "Rosh"
+     },
+     "ref": "Teshuvot HaRosh 31:11:1",
+     "quote": "קיימא לן דשאיבה מטהרת ברבייה והמשכה כרבי אליעזר בן יעקב",
+     "he": "הרא״ש בתשובה: קיימא לן ששאיבה מטהרת ברבייה ובהמשכה כר׳ אליעזר בן יעקב.",
+     "en": "Rosh in a responsum: we hold that drawn water is purified by increase and channeling, like Rabbi Eliezer ben Yaakov."
+    },
+    {
+     "who": {
+      "he": "רשב״א",
+      "en": "Rashba"
+     },
+     "ref": "Teshuvot haRashba part V 63:2",
+     "quote": "ואם נמשכין מן החריץ שבקרקע למקוה הרי זה כשר לכ\"ע",
+     "he": "הרשב״א בתשובה: אם נמשכים מן החריץ שבקרקע למקווה, כשר לכולי עלמא.",
+     "en": "Rashba in a responsum: if they flow from the channel in the ground into the mikveh, it is valid according to everyone."
+    },
+    {
+     "who": {
+      "he": "ריב״ש",
+      "en": "Rivash"
+     },
+     "ref": "Teshuvot HaRivash 125:2",
+     "quote": "שאובה כשרה ברביה והמשכה רצה לומר שאם יש במקוה כ\"א סאה מי גשמים שהם רוב כמקוה ממשיך י\"ט סאה",
+     "he": "הריב״ש מפרש ״שאובה כשרה ברביה והמשכה״: כשיש במקווה עשרים ואחת סאה מי גשמים, ממשיך תשע עשרה.",
+     "en": "Rivash explains 'drawn water is valid by increase and channeling': when the mikveh holds twenty-one se'ah of rainwater he may channel in nineteen."
+    },
+    {
+     "who": {
+      "he": "מאירי",
+      "en": "Meiri"
+     },
+     "ref": "Meiri on Chullin 84a:5",
+     "quote": "ויש מתירין בשאובה שהמשיכוה אף בכלה ואין הדברים נראים",
+     "he": "המאירי: יש מתירים בשאובה שהמשיכוה אפילו כולה, ואין הדברים נראים, ועניין זה מתבאר במסכת תמורה.",
+     "en": "Meiri: some permit even when all of it was drawn and channeled, but this does not seem right, and the matter is explained in Temurah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Immersion Pools 4:10:3",
+     "quote": "ומשמע לחכמי המערב דראב\"י בעי רבייה דכשרים והמשכה דשאובים",
+     "he": "הכסף משנה מסביר את הוראת חכמי המערב מהגמרא בתמורה: ר׳ אליעזר בן יעקב דורש רבייה של כשרים והמשכה של שאובים.",
+     "en": "Kessef Mishneh explains the ruling of the western sages from the Gemara in Temurah: Rabbi Eliezer ben Yaakov requires an increase of valid water and channeling of drawn water."
+    },
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Immersion Pools 4:8:1",
+     "quote": "ופירש\"י ופותקן למקוה שלא יערה מן הדלי לתוך המקוה",
+     "he": "הכסף משנה מביא את פירוש רש״י ל״ופותקן״.",
+     "en": "Kessef Mishneh brings Rashi's explanation of 'and lets them run'."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 201:44",
+     "quote": "שהשאובה שהמשיכוה כשרה אם היה שם רוב מ' סאה מן הכשר",
+     "he": "השולחן ערוך: שאובה שהמשיכוה כשרה אם יש שם רוב מארבעים סאה מן הכשר.",
+     "en": "Shulchan Arukh: drawn water that was channeled is valid if most of the forty se'ah is of valid water."
+    },
+    {
+     "who": {
+      "he": "רמ״א",
+      "en": "Rema"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 201:44",
+     "quote": "אבל אם המשיך תחילה מים פסולים ואח\"כ הביא עליהם רוב מים כשרים לא מהני",
+     "he": "הרמ״א: אם המשיך תחילה מים פסולים ואחר כך הביא עליהם רוב מים כשרים, לא מועיל.",
+     "en": "Rema: if one first channeled invalid water and then brought a majority of valid water onto it, it does not help."
+    },
+    {
+     "who": {
+      "he": "שולחן ערוך",
+      "en": "Shulchan Arukh"
+     },
+     "ref": "Shulchan Arukh, Yoreh De'ah 201:15",
+     "quote": "אבל כל זמן שאין במקוה מ' סאה אפילו אם אינו חסר אלא כל שהוא אם נפלו לתוכו ג' לוגים מים שאובים פסלוהו",
+     "he": "השולחן ערוך: כל זמן שאין במקווה ארבעים סאה, אפילו חסר כל שהוא, שלושה לוגין שאובים פוסלים אותו.",
+     "en": "Shulchan Arukh: as long as the mikveh lacks forty se'ah, even by the slightest amount, three lugin of drawn water disqualify it."
+    },
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Yoreh De'ah 201:12:1",
+     "quote": "כל זמן שיש במקוה כ\"א סאה אינו נפסל אם שפך מים על גגו ונמשכו למקוה",
+     "he": "בית יוסף מביא את הרא״ש: כל זמן שיש במקווה עשרים ואחת סאה אינו נפסל אם שפך מים על גגו ונמשכו למקווה.",
+     "en": "Beit Yosef brings the Rosh: as long as the mikveh has twenty-one se'ah it is not disqualified if water was poured on its roof and channeled into it."
+    },
+    {
+     "who": {
+      "he": "בית יוסף",
+      "en": "Beit Yosef"
+     },
+     "ref": "Beit Yosef, Yoreh De'ah 201:30:1",
+     "quote": "ודע שכתב רש\"י בפ\"ק דתמורה דב' או ג' כלים שנפל לוג שלם מכל כלי פסול",
+     "he": "בית יוסף מציין את רש״י בתמורה: משניים או שלושה כלים שנפל לוג שלם מכל כלי, פסול.",
+     "en": "Beit Yosef notes Rashi in Temurah: from two or three vessels from each of which a full log fell, it is disqualified."
+    },
+    {
+     "who": {
+      "he": "הגר״א",
+      "en": "Vilna Gaon"
+     },
+     "ref": "Beur HaGra on Shulchan Arukh, Yoreh De'ah 201:76",
+     "quote": "מ\"מ קי\"ל כראב\"י דתמורה הואיל והביאו בגמ' שם ולא הביאו ההיא דתוספתא",
+     "he": "הגר״א: קיימא לן כר׳ אליעזר בן יעקב שבתמורה, כיוון שהגמרא מביאה אותו.",
+     "en": "Vilna Gaon: we hold like Rabbi Eliezer ben Yaakov in Temurah, since the Gemara there brings it."
+    },
+    {
+     "who": {
+      "he": "באר הגולה",
+      "en": "Be'er HaGolah"
+     },
+     "ref": "Be'er HaGolah on Shulchan Arukh, Yoreh De'ah 201:108",
+     "quote": "דאיירי רבי יוחנן כשיבאו במקוה מי גשמים מ' סאה",
+     "he": "באר הגולה מביא את התוספות בשם ר׳ שמואל: ר׳ יוחנן מדבר כשיבואו אחר כך למקווה ארבעים סאה מי גשמים.",
+     "en": "Be'er HaGolah brings Tosafot in the name of Rabbi Shmuel: Rabbi Yochanan speaks of when forty se'ah of rainwater later come into the mikveh."
+    },
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Terumot 5:6:2",
+     "quote": "וכ\"א סאין דנקטי ברישא לאו דוקא אלא כל שיש יותר משהו מעשרים סאין סגי כדעת הרמב\"ם",
+     "he": "תוספות יום טוב: ״עשרים ואחת סאה״ אינו מדויק, ודי בכל שיש יותר משהו מעשרים סאין, כדעת הרמב״ם.",
+     "en": "Tosafot Yom Tov: 'twenty-one se'ah' is not exact, and anything more than a trace over twenty se'ah suffices, like the Rambam."
+    },
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Terumot 5:6:2",
+     "quote": "כי לפי הפי' שפי' ר\"ע ז\"ל כאן מתני' ראב\"י היא ולפי הפי' האחר שפי' ר\"ע ז\"ל בפ\"ק דתמורה אתיא מתניתין אליבא דיוסי בן חוני",
+     "he": "מלאכת שלמה: לפי פירושו של ר׳ עובדיה כאן המשנה היא ר׳ אליעזר בן יעקב, ולפי פירושו האחר בתמורה היא כיוסי בן חוני.",
+     "en": "Melekhet Shelomoh: by Rabbi Ovadyah's explanation here the Mishnah is Rabbi Eliezer ben Yaakov, and by his other explanation in Temurah it is according to Yosi ben Choni."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 12b:1",
+     "quote": "ובמחכ\"ת ל\"ד דהרי מסיק שם דבטלוה והעמידו על כ\"א סאה",
+     "he": "הרש״ש חולק על דברי התוספות יום טוב בשם הבית יוסף, כי שם מסיקים שביטלו ועמדו על עשרים ואחת סאה.",
+     "en": "Rashash disagrees with what Tosafot Yom Tov brings in the name of Beit Yosef, since there it concludes that they cancelled it and settled on twenty-one se'ah."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    5,
+    11
+   ],
+   "he": {
+    "title": "אין מי חטאת נעשים אלא עם מתן אפר: הקדים עפר למים",
+    "gemara": "המשנה: אין מי חטאת נעשים מי חטאת אלא עם מתן אפר. רבי יוחנן אומר שזה לא כר׳ שמעון, כי בברייתא ״הקדים עפר למים – פסול, ורבי שמעון מכשיר״. טעם ר׳ שמעון: הוא לומד גזירה שווה ״עפר״ ״עפר״ מסוטה, ומה שם עפר על גבי המים, כך כאן, ומה שם כשר כשהקדים, כך גם כאן. לתנא דידן ״ונתן עליו״ בסוף הפסוק בא ״לערבן״.",
+    "halakha": "הרמב״ם: אם נתן האפר תחילה ואחר כך נתן עליו המים, פסל; ו״ונתן עליו מים חיים״ בא כדי לערב את האפר במים."
+   },
+   "en": {
+    "title": "Red heifer waters are made only with the giving of ashes: placing the earth first",
+    "gemara": "The Mishnah: red heifer waters are made so only with the giving of ashes. Rabbi Yochanan says this is not like Rabbi Shimon, for in a baraita 'if one placed the earth before the water, it is disqualified, and Rabbi Shimon allows it'. Rabbi Shimon's reason: he derives a gezeirah shavah 'earth' 'earth' from the sotah, so that just as there the earth goes on the water, so here, and just as there it is valid if placed first, so here. According to our tanna, 'and he shall put on it' at the end of the verse is 'to mix them'.",
+    "halakha": "Rambam: if one put in the ashes first and then the water on them, it is disqualified; and 'and he shall put living water on it' is to mix the ashes into the water."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:7:1",
+     "quote": "הלכך בעינן שיהו מים תחילה בכלי ואח\"כ אפר",
+     "he": "רש״י: לכן דרושים מים תחילה בכלי ואחר כך אפר.",
+     "en": "Rashi: therefore the water must be in the vessel first and then the ashes."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12b:8:1",
+     "quote": "אף כאן עפר ע\"ג מים וזו היא הכשר מצוותה לכתחילה",
+     "he": "רש״י מפרש את הגזירה שווה של ר׳ שמעון: כמו בסוטה עפר על גבי המים, וזו המצווה לכתחילה.",
+     "en": "Rashi explains Rabbi Shimon's gezeirah shavah: as in the sotah the earth is on the water, and this is the preferred way to fulfill the mitzvah."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12b:9:1",
+     "quote": "דמשמע דהמים יהיו נתונין אל כלי ולא אל העפר דאל כלי משמע עפר ברישא פסול",
+     "he": "רש״י: ״מים חיים אל כלי״ משמע שהמים יהיו נתונים אל הכלי ולא אל העפר, ולכן עפר ראשון פסול.",
+     "en": "Rashi: 'living water into a vessel' implies that the water be put into the vessel and not onto the earth, so earth first is disqualified."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12b:10:1",
+     "quote": "ונתן עליו לאו למימרא דאם הקדים עפר כשר אלא למימרא להזהר",
+     "he": "רש״י: ״ונתן עליו״ אינו אומר שאם הקדים עפר כשר, אלא להזהר לערבם.",
+     "en": "Rashi: 'and he shall put on it' does not say that earth first is valid, but is to be careful to mix them."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 12b:7",
+     "quote": "ולעולם מים ברישא וממאי דהכי הוא",
+     "he": "רבינו גרשום: תמיד המים קודמים.",
+     "en": "Rabbeinu Gershom: the water always comes first."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 12b:9:1",
+     "quote": "וי\"ל דלמצוה בעינן מים תחילה ואח\"כ עפר",
+     "he": "התוספות מתרצים: לכתחילה דרושים מים תחילה ואחר כך עפר, ולכן באה הגזירה שווה.",
+     "en": "Tosafot answer: as a mitzvah we need the water first and then the earth, and that is why the gezeirah shavah comes."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Sukkah 37b:1:1",
+     "quote": "נמי קאמר תרי קראי כתיבי ונתן עליו אלמא אפר ברישא",
+     "he": "התוספות בסוכה מזכירים את הסוגיה בתמורה: שני פסוקים כתובים, ״ונתן עליו״ משמע אפר ראשון.",
+     "en": "Tosafot in Sukkah cite the sugya in Temurah: two verses are written, and 'and he shall put on it' implies ashes first."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Red Heifer 9:1",
+     "quote": "ואם נתן האפר תחלה ואחר כך נתן עליו המים פסל",
+     "he": "הרמב״ם פוסק שאם נתן האפר תחילה, פסל.",
+     "en": "Rambam rules that if one put the ashes first, the waters are disqualified."
+    },
+    {
+     "who": {
+      "he": "סמ״ג",
+      "en": "Sefer Mitzvot Gadol"
+     },
+     "ref": "Sefer Mitzvot Gadol, Positive Commandments 233:1",
+     "quote": "הקדים אפר למים פסול דבעינן מים חיים אל כלי",
+     "he": "הסמ״ג מביא את הברייתא בתמורה: הקדים אפר למים פסול, כי דרושים מים חיים אל כלי.",
+     "en": "Semag brings the baraita in Temurah: ashes before water is disqualified, because living water must go into the vessel."
+    },
+    {
+     "who": {
+      "he": "רש משנץ",
+      "en": "Rash MiShantz"
+     },
+     "ref": "Rash MiShantz on Mishnah Parah 6:2:1",
+     "quote": "נתן את האפר ואח\"כ נתן את המים פסול ור\"ש מכשיר",
+     "he": "הר״ש משנץ מביא את הברייתא בתוספתא: נתן את האפר ואחר כך את המים פסול, ור׳ שמעון מכשיר.",
+     "en": "Rash MiShantz brings the baraita in the Tosefta: if he put the ashes and then the water it is disqualified, and Rabbi Shimon allows it."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "כסף משנה",
+      "en": "Kessef Mishneh"
+     },
+     "ref": "Kessef Mishneh on Mishneh Torah, Red Heifer 9:1:1",
+     "quote": "ואם נתן האפר תחלה ואח\"כ נתן עליו המים פסול",
+     "he": "הכסף משנה מביא את דברי הרמב״ם ומציין את מקורם בסוטה ובתמורה י״ב.",
+     "en": "Kessef Mishneh brings the Rambam's words and notes their source in Sotah and Temurah 12."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    12,
+    13
+   ],
+   "he": {
+    "title": "אין בית הפרס עושה בית הפרס",
+    "gemara": "המשנה: אין בית הפרס עושה בית הפרס. הגמרא אומרת שהמשנה אינה כר׳ אליעזר, ששנינו ״בית הפרס עושה בית הפרס״. לחכמים שואלת הגמרא עד כמה, ומתחילה תשובת רב דימי בשם ריש לקיש בשם ר׳ שמעון בר אבא."
+   },
+   "en": {
+    "title": "A beit haperas does not make a beit haperas",
+    "gemara": "The Mishnah: a beit haperas does not make another beit haperas. The Gemara says the Mishnah is not according to Rabbi Eliezer, who taught 'a beit haperas makes a beit haperas'. It asks how far it goes according to the Sages, and begins Rav Dimi's answer in the name of Reish Lakish in the name of Rabbi Shimon bar Abba."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12a:7:2",
+     "quote": "שדה שנחרש בה קבר לשון דבר פרוס",
+     "he": "רש״י מפרש: בית הפרס הוא שדה שנחרש בה קבר.",
+     "en": "Rashi explains: a beit haperas is a field in which a grave was plowed."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 12b:12:1",
+     "quote": "כל ארבע השדות שסביב בית הפרס הן אם נחרשו דעפר בית הפרס מטמאן",
+     "he": "רש״י מפרש את ר׳ אליעזר: כל ארבע השדות שסביב בית הפרס, אם נחרשו, עפר בית הפרס מטמא אותם.",
+     "en": "Rashi explains Rabbi Eliezer: all four fields around the beit haperas, if plowed, are made impure by the earth of the beit haperas."
+    },
+    {
+     "who": {
+      "he": "רש משנץ",
+      "en": "Rash MiShantz"
+     },
+     "ref": "Rash MiShantz on Mishnah Oholot 17:2:2",
+     "quote": "שלש שדות ושתי מענות וכמה מלא מענה מאה אמה",
+     "he": "הר״ש משנץ מביא את תשובת רב דימי: שלוש שדות ושתי מענות, ומלוא מענה מאה אמה.",
+     "en": "Rash MiShantz brings Rav Dimi's answer: three fields and two furrow-lengths, and a furrow-length is a hundred cubits."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Defilement by a Corpse 10:3",
+     "quote": "חרש כמו חמשים אמה או יתר וחזר וחרש עד שהשלים המאה הכל בית הפרס",
+     "he": "הרמב״ם: אם חרש כחמישים אמה או יותר וחזר וחרש עד שהשלים מאה, הכל בית הפרס.",
+     "en": "Rambam: if he plowed about fifty cubits or more and then plowed again until he completed a hundred, all of it is a beit haperas."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלאכת שלמה",
+      "en": "Melekhet Shelomoh"
+     },
+     "ref": "Melekhet Shelomoh on Mishnah Oholot 17:2:2",
+     "quote": "מה שפי' רש\"י ז\"ל לר' אליעזר לא נהירא",
+     "he": "מלאכת שלמה מביא את התוספות שפירוש רש״י לר׳ אליעזר אינו נראה להם.",
+     "en": "Melekhet Shelomoh brings Tosafot that Rashi's explanation of Rabbi Eliezer does not seem right to them."
+    }
+   ]
+  }
+ ]
+}
