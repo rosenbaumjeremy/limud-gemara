@@ -1,0 +1,1241 @@
+{
+ "ref": "Temurah 13",
+ "date": "2027-01-02",
+ "he": {
+  "overview": "הדף פותח בשיעור בית הפרס ובדין תרומה אחר תרומה, ועובר לתמורה: אין תמורה עושה תמורה, ואין הולד עושה תמורה (רבי יהודה חולק). בעמוד א נדונים עופות, מנחות, ציבור, שותפים וקדשי בדק הבית, ורבי שמעון לומד מהיקש למעשר; רש״י, רבינו גרשום והתוספות מבארים את פלוגתת הסוגיות בשאלה אם קדשי בדק הבית נקראו 'קרבן'. בעמוד ב רבי מסביר מדוע יצא מעשר (תמורת שמו וגופו), ומבררים אם עולה הבאה מן המותרות עושה תמורה ואת בעיית רבי אבין, והאחרונים מוסיפים שאלות על שיטת רבי שמעון והמותרות.",
+  "title": "סיכום — תמורה י״ג"
+ },
+ "en": {
+  "overview": "The daf opens with the measure of beit haperas and the law of 'teruma after teruma', then turns to substitution: a substitute does not make a substitute, nor does offspring (Rabbi Yehuda disagrees). On amud a birds, meal offerings, the community, partners and Temple-maintenance items are discussed, and Rabbi Shimon learns from the comparison to the tithe; Rashi, Rabbeinu Gershom and Tosafot explain the sugyot' dispute over whether Temple-maintenance items are called 'an offering'. On amud b Rabbi explains why the tithe was singled out (substitution of its name and of its body), and the Gemara examines whether a burnt offering from surplus makes a substitute and Rabbi Avin's dilemma, with the Acharonim raising further questions on Rabbi Shimon's view and the surplus funds.",
+  "title": "Summary — Temurah 13"
+ },
+ "musagim": [
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "בית הפרס"
+   ],
+   "he": {
+    "term": "בית הפרס",
+    "explanation": "שדה שנחרש בה קבר. עצמות המת התפזרו בעפר, ולכן גזרו טומאה על כל השדה. הגמרא מבררת עד היכן הטומאה מגיעה."
+   },
+   "en": {
+    "term": "Beit haperas (field of a plowed grave)",
+    "explanation": "A field in which a grave was plowed. The dead person's bones scattered in the soil, so the Sages decreed impurity on the whole field. The Gemara clarifies how far the impurity extends."
+   },
+   "source": {
+    "who": {
+     "he": "רבינו גרשום",
+     "en": "Rabbeinu Gershom"
+    },
+    "ref": "Rabbeinu Gershom on Temurah 13a:1",
+    "quote": "דשדה שנחרש בה קבר היינו בית הפרס וכל השדה הוי ספק טומאה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 1,
+   "anchors": [
+    "מלא מענה"
+   ],
+   "he": {
+    "term": "מלא מענה",
+    "explanation": "שיעור אורך של חריש, מאה אמה. לפי חכמים כך ראוי שהעצמות יתגלגלו על ידי המחרישה, ולפיכך בית הפרס מתפשט מלא מענה."
+   },
+   "en": {
+    "term": "Melo ma'anah (a full furrow-length)",
+    "explanation": "A plowing length of a hundred amot. The Sages measured that this is how far bones can be rolled by the plow, so a beit haperas extends a full ma'anah."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 13a:1:1",
+    "quote": "דמלא מענה ראויות העצמות להתגלגל ע\"י המחרישה"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 3,
+   "anchors": [
+    "אין תרומת שניהם תרומה"
+   ],
+   "he": {
+    "term": "תורם שלא מדעת",
+    "explanation": "כשאחד משותפים תורם ואחר כך השני תורם שוב, השני מראה שאינו רוצה בתרומת הראשון. לפי רבי עקיבא, תרומת הראשון נחשבת תרומה שלא מדעת, ולכן אינה תרומה."
+   },
+   "en": {
+    "term": "One who separates without consent",
+    "explanation": "When one partner separates teruma and then the other separates again, the second shows he does not want the first's teruma. According to Rabbi Akiva the first's is teruma separated without consent, and so is not teruma."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 13a:3:1",
+    "quote": "והוה ליה ראשון תורם שלא מדעת וכן שני"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 4,
+   "anchors": [
+    "ולא תמורת תמורתו"
+   ],
+   "he": {
+    "term": "תמורה עושה תמורה",
+    "explanation": "אם אדם ממיר בהמת חולין בבהמה שנתקדשה רק בתורת תמורה, הבהמה החדשה נשארת חולין. הדין נלמד מהפסוק 'ותמורתו' ולא תמורת תמורתו."
+   },
+   "en": {
+    "term": "A substitute making a substitute",
+    "explanation": "If one substitutes a non-sacred animal for one that became sacred only as a substitute, the new animal stays non-sacred. This is learned from the verse 'and its substitute', not the substitute of its substitute."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Bekhorot 60a:9:1",
+    "quote": "אין תמורה עושה תמורה משום דכתיב תמורתו ולא תמורת תמורתו"
+   }
+  },
+  {
+   "amud": "a",
+   "line": 7,
+   "anchors": [
+    "קדשי בדק הבית"
+   ],
+   "he": {
+    "term": "קדשי בדק הבית",
+    "explanation": "דברים שהוקדשו לצורכי תיקון המקדש, ולא להקרבה על המזבח. לפי המשנה אינם עושים תמורה, והגמרא דנה אם הם נקראים 'קרבן'."
+   },
+   "en": {
+    "term": "Kodshei bedek habayit (items for Temple maintenance)",
+    "explanation": "Items consecrated for the upkeep of the Temple, not for offering on the altar. According to the mishna they do not make a substitute, and the Gemara asks whether they are called 'an offering'."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 13a:7:2",
+    "quote": "וקדשי בדק הבית לא איקרו קרבן"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 2,
+   "anchors": [
+    "תמורת שמו"
+   ],
+   "he": {
+    "term": "תמורת שמו ותמורת גופו",
+    "explanation": "במעשר בהמה: תמורת שמו היא כשטעה המונה וקרא לעשירי תשיעי ולאחד עשר עשירי, ותמורת גופו היא כשהעמיד בהמת חולין אצל המעשר והמיר."
+   },
+   "en": {
+    "term": "Substitution of its name and of its body",
+    "explanation": "With the animal tithe: substitution of its name is when the counter erred and called the tenth 'ninth' and the eleventh 'tenth'; substitution of its body is when one stood a non-sacred animal beside the tithe and substituted."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 13b:2:2",
+    "quote": "שאם קרא לעשירי תשיעי ולאחד עשר עשירי שניהן קדושין והיינו תמורת שמו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 6,
+   "anchors": [
+    "דבר הבא לידון בדבר החדש"
+   ],
+   "he": {
+    "term": "דבר שהיה בכלל ויצא לידון בדבר חדש",
+    "explanation": "כלל בסוגיה: כשדבר יצא מן הכלל כדי ללמד חידוש מסוים, אין לו אלא אותו חידוש בלבד ולא מרחיבים ממנו הלאה."
+   },
+   "en": {
+    "term": "A matter included and singled out to discuss a novelty",
+    "explanation": "A rule in the sugya: when something is singled out from a category to teach a particular novelty, it has only that novelty and one does not extend further from it."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 13b:6:4",
+    "quote": "בתמורת שמו אין לך בו אלא חידושו"
+   }
+  },
+  {
+   "amud": "b",
+   "line": 8,
+   "anchors": [
+    "לעולה הבאה מן המותרות"
+   ],
+   "he": {
+    "term": "עולה הבאה מן המותרות",
+    "explanation": "כשאדם הפריש מעות לחטאת או אשם ונשארו מהן מותרות, קונים בהן עולה. הגמרא דנה אם עולה כזו עושה תמורה."
+   },
+   "en": {
+    "term": "A burnt offering from surplus funds",
+    "explanation": "When one set aside money for a sin or guilt offering and some remained, a burnt offering is bought with it. The Gemara discusses whether such a burnt offering makes a substitute."
+   },
+   "source": {
+    "who": {
+     "he": "רש״י",
+     "en": "Rashi"
+    },
+    "ref": "Rashi on Temurah 13b:8:1",
+    "quote": "כל הבא ממותר חטאת וממותר אשם ילקח בהן עולות"
+   }
+  }
+ ],
+ "topics": [
+  {
+   "amud": "a",
+   "lines": [
+    1,
+    1
+   ],
+   "he": {
+    "title": "בית הפרס: שלוש שדות ושתי מענות",
+    "gemara": "הגמרא מבארת את דין בית הפרס: השדה שנחרש בה קבר נטמאת כולה, ובשתי השדות שלצדה נטמא רק שיעור שתי מענות, מענה מכאן ומענה מכאן. מלוא מענה הוא מאה אמה, כפי ששנינו בברייתא בחורש את הקבר.",
+    "halakha": "מלוא מענה הוא מאה אמה מקום הקבר (רמב״ם, הלכות טומאת מת)."
+   },
+   "en": {
+    "title": "Beit haperas: three fields and two ma'anot",
+    "gemara": "The Gemara explains the law of beit haperas: the field in which a grave was plowed is impure in its entirety, and in the two fields beside it only two ma'anot (furrow-lengths) are impure, one on each side. A full ma'anah is a hundred amot, as taught in the baraita about one who plows a grave.",
+    "halakha": "A full ma'anah is a hundred amot from the place of the grave (Rambam, Laws of Defilement by a Corpse)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:1:1",
+     "quote": "אבל אותה שדה שהקבר בה טמאה כולה דלא ידעינן באיזה מקום ממנה היה הקבר",
+     "he": "רש״י: השדה שהקבר בה טמאה כולה משום שאין יודעים באיזה מקום בה היה הקבר, ולכן היא עושה מלוא מענה לכל צד; ושתי השדות האחרות טמאות רק שיעור מענה לכל צד.",
+     "en": "Rashi: the field with the grave is wholly impure because we do not know where in it the grave was, so it extends a full ma'anah to each side; the other two fields are impure only to the extent of a ma'anah each."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 13a:1:1",
+     "quote": "שאם חרשו ממזרח למערב למה יטמאו צפון ודרום",
+     "he": "התוספות חולקים על פירוש רש״י ברבי אליעזר (ארבע שדות מסביב): אם חרשו ממזרח למערב, מדוע יטמאו הצפון והדרום?",
+     "en": "Tosafot object to Rashi's explanation of Rabbi Eliezer (four surrounding fields): if the plowing went east to west, why would the north and south become impure?"
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 13a:1:1",
+     "quote": "בית הפרס עושה בית הפרס דלעולם מה שנחרש מבית הפרס לשדה אחר שאצלו עשאהו בית הפרס",
+     "he": "ולכן מפרשים התוספות שרבי אליעזר סובר שבית הפרס עושה בית הפרס: מה שנחרש מבית הפרס לשדה סמוכה, עשאה בית הפרס, וכן הלאה.",
+     "en": "Tosafot therefore explain that Rabbi Eliezer holds a beit haperas makes a beit haperas: whatever is plowed from a beit haperas into an adjoining field makes that field a beit haperas too, and so on."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13a:1",
+     "quote": "ואין אדם עשוי לחרוש שדהו שתי וערב",
+     "he": "רבינו גרשום: נאמרו שתי מענות ולא ארבע רוחות, משום שאין אדם עשוי לחרוש שדהו שתי וערב.",
+     "en": "Rabbeinu Gershom: two ma'anot are stated, not all four directions, because people do not plow their field crosswise."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13a:2",
+     "quote": "היינו מקום זריעה ד' סאין",
+     "he": "רבינו גרשום: מאה על מאה אמה הוא מקום זריעה של ארבע סאין.",
+     "en": "Rabbeinu Gershom: a hundred by a hundred amot is the sowing area of four se'ah."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Defilement by a Corpse 10:1",
+     "quote": "עַד כַּמָּה הִיא נַעֲשֵׂית בֵּית הַפְּרָס. מֵאָה אַמָּה עַל מֵאָה אַמָּה מִמְּקוֹם הַקֶּבֶר",
+     "he": "הרמב״ם פוסק: השדה נעשית בית הפרס מאה אמה על מאה אמה ממקום הקבר.",
+     "en": "Rambam: the field becomes a beit haperas to a hundred amot by a hundred amot from the place of the grave."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Oholot 17:2:2",
+     "quote": "דהשתא שייך שפיר. בית הפרס עושה בית הפרס",
+     "he": "התוספות יום טוב: מפני הקושי במשנה באהלות בא רב דימי לבאר בשלוש שדות, שאז שייך היטב לומר שבית הפרס עושה בית הפרס.",
+     "en": "Tosafot Yom Tov: because of the difficulty in the mishna in Oholot, Rav Dimi comes to explain it with three fields, where it is properly said that a beit haperas makes a beit haperas."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 13a:1",
+     "quote": "דזה הכל נקרא ס' אחד אם נתגלגל עצם עד כאן או לא",
+     "he": "הרש״ש: על קושיית הר״ש (באהלות) בדברי רש״י שזה ספק ספקא, הוא כותב שכל זה נקרא ספק אחד: אם התגלגל עצם עד כאן או לא.",
+     "en": "Rashash: to the Rash's objection (in Oholot) that Rashi's reasoning is a double doubt, he writes that all of it is one doubt: whether a bone rolled this far or not."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    2,
+    3
+   ],
+   "he": {
+    "title": "אין תרומה אחר תרומה: שותפים שתרמו זה אחר זה",
+    "gemara": "המשנה 'אין תרומה אחר תרומה' היא כרבי עקיבא, ששנינו בשותפים שתרמו זה אחר זה: לרבי אליעזר תרומת שניהם תרומה, לרבי עקיבא אין תרומת שניהם תרומה, ולחכמים אם תרם הראשון כשיעור אין תרומת השני תרומה, ואם לא כשיעור תרומת השני תרומה.",
+    "halakha": "פרות השותפים חייבות בתרומה; אם היו ממחין זה על זה תרומת השני אינה תרומה (רמב״ם, הלכות תרומות)."
+   },
+   "en": {
+    "title": "No teruma after teruma: partners who separated one after the other",
+    "gemara": "The mishna's 'there is no teruma after teruma' follows Rabbi Akiva, as we learned about partners who separated teruma one after the other: Rabbi Eliezer says both are teruma, Rabbi Akiva says neither is, and the Rabbis say that if the first separated the right measure the second's is not teruma, otherwise it is.",
+    "halakha": "Partners' produce is obligated in teruma; if they objected to each other, the second's teruma is not teruma (Rambam, Laws of Heave Offerings)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:3:1",
+     "quote": "כיון דחזר השני ותרם גלי אדעתיה דלא ניחא ליה בתרומת הראשון",
+     "he": "רש״י: לרבי עקיבא אף תרומת הראשון אינה תרומה, שכשחזר השני ותרם גילה דעתו שאינו רוצה בתרומת הראשון, והראשון נעשה תורם שלא מדעת.",
+     "en": "Rashi: for Rabbi Akiva even the first's teruma is not teruma, for when the second separated again he revealed he did not want the first's, so the first became one who separates without consent."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:3:3",
+     "quote": "ולרבי עקיבא בין כך ובין כך לא הויא תרומה ומתניתין נמי סתמא קאמר הלכך רבי עקיבא היא",
+     "he": "רש״י: לרבי עקיבא בין כך ובין כך אין תרומה, והמשנה מדברת בסתם, ולכן היא כרבי עקיבא.",
+     "en": "Rashi: for Rabbi Akiva in either case there is no teruma; the mishna speaks without qualification, so it is Rabbi Akiva's."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:2:1",
+     "quote": "שהרי לשניהם חלק בו",
+     "he": "רש״י: תרומת שניהם תרומה לרבי אליעזר, שהרי לשניהם חלק בו.",
+     "en": "Rashi: for Rabbi Eliezer both are teruma, since both have a share in it."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 13a:3:1",
+     "quote": "בשמעתין מיירי כשנתנו רשות זה לזה לתרום",
+     "he": "התוספות: אין נראה פירוש רש״י; ולדעת ר״י בסוגייתנו מדובר כשנתנו רשות זה לזה לתרום, ולכן לרבי עקיבא תרומת הראשון תרומה והשני אינו כלום, ובמשנה בתרומות מדובר כשלא נתנו רשות.",
+     "en": "Tosafot: Rashi's explanation seems wrong; in the view of the Ri our sugya speaks where they gave each other permission to separate, so for Rabbi Akiva the first's is teruma and the second's nothing, while the mishna in Terumot speaks where they gave no permission."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13a:5",
+     "quote": "עין יפה תורם אחד מארבעים",
+     "he": "רבינו גרשום: שיעור התרומה שאמרו חכמים: עין יפה אחד מארבעים, בינונית אחד מחמישים, עין רעה אחד מששים.",
+     "en": "Rabbeinu Gershom: the measure the Sages set: a generous one separates a fortieth, an average one a fiftieth, a stingy one a sixtieth."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13a:6",
+     "quote": "שכבר פטרו הראשון",
+     "he": "רבינו גרשום: אין תרומת השני תרומה, כי הראשון כבר פטר את הכול.",
+     "en": "Rabbeinu Gershom: the second's teruma is not teruma, since the first had already exempted the produce."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Heave Offerings 4:8",
+     "quote": "אִם הָיוּ מְמַחִין זֶה עַל זֶה תְּרוּמַת הַשֵּׁנִי אֵינָהּ תְּרוּמָה",
+     "he": "הרמב״ם: אם היו ממחין זה על זה, תרומת השני אינה תרומה.",
+     "en": "Rambam: if they objected to one another, the second's teruma is not teruma."
+    },
+    {
+     "who": {
+      "he": "רש משנץ",
+      "en": "Rash MiShantz"
+     },
+     "ref": "Rash MiShantz on Mishnah Terumot 3:3:1",
+     "quote": "פירוש בממחין בקיאין לתרום דניחא ליה לשותף חברו שיתרום כיון שהוא בקי",
+     "he": "הרש משנץ (על משנה בתרומות) מבאר בשם הירושלמי: ממחין הם בקיאים בתרומה, וניחא לשותף שחברו יתרום כיון שהוא בקי.",
+     "en": "Rash MiShantz (on the mishna in Terumot), explaining the Yerushalmi: 'objecting' means those skilled in separating teruma; a partner is content that his fellow separate since he is skilled."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "הון עשיר",
+      "en": "Hon Ashir"
+     },
+     "ref": "Hon Ashir on Mishnah Terumot 3:3:1",
+     "quote": "אם כשיעור התורה או כשיעור חביריו",
+     "he": "ההון עשיר: הירושלמי מסתפק מה פירוש 'כשיעור' של רבי יוסי, אם כשיעור התורה או כשיעור חבריו, ומכך ילמד אם רבי יוסי חולק על חכמים.",
+     "en": "Hon Ashir: the Yerushalmi is unsure what Rabbi Yosei's 'the measure' means, the Torah's measure or his fellows' measure, and from this it derives whether Rabbi Yosei disagrees with the Rabbis."
+    },
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Mishnah Terumot 1:4:1",
+     "quote": "גירסא אחרת דר\"א אמר ת\"ש תרומה",
+     "he": "הרש״ש (על משנה בתרומות) מפנה לגרסה אחרת במסכת תמורה י״ג בדברי רבי אליעזר.",
+     "en": "Rashash (on a mishna in Terumot) refers to a different version, in Temurah 13, of Rabbi Eliezer's words."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    4,
+    6
+   ],
+   "he": {
+    "title": "אין תמורה עושה תמורה ואין הולד עושה תמורה",
+    "gemara": "'אין תמורה עושה תמורה' נלמד מ'ותמורתו' ולא תמורת תמורתו; 'אין הולד עושה תמורה' נלמד מ'הוא' ולא ולד. רבי יהודה אומר שהולד עושה תמורה, שכן 'יהיה' בא לרבות את הולד, ורבנן דורשים 'יהיה' לרבות שוגג כמזיד."
+   },
+   "en": {
+    "title": "A substitute does not make a substitute, nor does offspring",
+    "gemara": "'A substitute does not make a substitute' is learned from 'and its substitute' and not the substitute of its substitute; 'offspring does not make a substitute' from 'it' and not offspring. Rabbi Yehuda says offspring does make a substitute, as 'shall be' includes offspring, while the Rabbis read 'shall be' as including the unwitting like the deliberate."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Bekhorot 60a:9:1",
+     "quote": "אין תמורה עושה תמורה משום דכתיב תמורתו ולא תמורת תמורתו",
+     "he": "רש״י (בבכורות): גומרים בתמורה שאין תמורה עושה תמורה, משום שכתוב 'תמורתו' ולא תמורת תמורתו.",
+     "en": "Rashi (in Bekhorot): in Temurah we derive that a substitute does not make a substitute, because it is written 'its substitute' and not the substitute of its substitute."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:6:1",
+     "quote": "מפרש לה כסבור להמיר שחור והמיר לבן",
+     "he": "רש״י: 'לרבות שוגג כמזיד' מתבאר בפרק שני, כגון שסבור להמיר שחור והמיר לבן.",
+     "en": "Rashi: 'including the unwitting like the deliberate' is explained in the second chapter, e.g. one who meant to substitute a black animal and substituted a white one."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Chullin 2a:4:1",
+     "quote": "משמע דמן הדין ראוי להיות תמורה במזיד יותר מבשוגג",
+     "he": "התוספות (בחולין) מעירים שמסוף פרק ראשון בתמורה משמע שמן הדין ראוי שתחול תמורה במזיד יותר מבשוגג, שהרי 'יהיה לרבות שוגג כמזיד'.",
+     "en": "Tosafot (in Chullin) note that from the end of the first chapter of Temurah it seems that by law substitution should apply more to the deliberate than the unwitting, since 'shall be' includes the unwitting like the deliberate."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "אדרת אליהו",
+      "en": "Aderet Eliyahu"
+     },
+     "ref": "Aderet Eliyahu, Leviticus 27:10:8",
+     "quote": "ותמורתו. ולא תמורת תמורתו",
+     "he": "אדרת אליהו מביא את הדרשות: 'והיה הוא' ולא ולד, 'ותמורתו' ולא תמורת תמורתו.",
+     "en": "Aderet Eliyahu cites the derivations: 'and it shall be' and not offspring, 'and its substitute' and not the substitute of its substitute."
+    },
+    {
+     "who": {
+      "he": "הר המוריה",
+      "en": "Har HaMoriyah"
+     },
+     "ref": "Har HaMoriyah on Mishneh Torah, Substitution 1:2:1",
+     "quote": "דמפיק לה ליהיה קדש לענין דחל תמורה אבעל מום קבוע",
+     "he": "ההר המוריה: לתנא קמא שלומד מ'יהיה' שהתמורה חלה על בעל מום קבוע, אין 'יהיה' לרבות שוגג כמזיד; ולכן קשה על הרמב״ם שכתב שלא מצא חולק.",
+     "en": "Har HaMoriyah: for the first tanna, who reads 'shall be' as meaning substitution applies to a permanently blemished animal, it does not include the unwitting like the deliberate; hence a difficulty on Rambam's statement that he found no one disagreeing."
+    },
+    {
+     "who": {
+      "he": "עיקר תוספות יום טוב",
+      "en": "Ikar Tosafot Yom Tov"
+     },
+     "ref": "Ikar Tosafot Yom Tov on Mishnah Temurah 2:3:4",
+     "quote": "אמרינן בפרק קמא רבי יהודה כו' ורבנן יהיה לרבות שוגג כמזיד אלמא רבנן הכי סבירא להו",
+     "he": "העיקר תוספות יום טוב: בפרק ראשון אמרו שרבנן דורשים 'יהיה' לרבות שוגג כמזיד, ומכאן שכך סוברים רבנן.",
+     "en": "Ikar Tosafot Yom Tov: in the first chapter it says the Rabbis read 'shall be' as including the unwitting like the deliberate, so that is what the Rabbis hold."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    7,
+    9
+   ],
+   "he": {
+    "title": "עופות, מנחות, ציבור, שותפים וקדשי בדק הבית אין עושין תמורה",
+    "gemara": "המשנה: עופות ומנחות אינם עושים תמורה, שלא נאמר אלא בהמה; הציבור והשותפים אינם עושים, שנאמר 'לא יחליפנו ולא ימיר'; וקדשי בדק הבית אינם עושים. רבי שמעון אומר שמעשר בא להקיש אליו: מה מעשר קרבן יחיד, יצאו קרבנות ציבור, ומה מעשר קרבן מזבח, יצאו קדשי בדק הבית.",
+    "halakha": "העופות והמנחות אינם עושים תמורה; והממיר לוקה (רמב״ם, הלכות תמורה)."
+   },
+   "en": {
+    "title": "Birds, meal offerings, the community, partners and Temple-maintenance items do not make substitutes",
+    "gemara": "The mishna: birds and meal offerings do not make substitutes, as only 'an animal' is stated; the community and partners do not, as it says 'he shall not alter it nor substitute it'; nor do Temple-maintenance items. Rabbi Shimon says the tithe was singled out to compare to it: just as the tithe is an individual's offering, communal offerings are excluded, and just as it is an altar offering, Temple-maintenance items are excluded.",
+    "halakha": "Birds and meal offerings do not make a substitute; and one who substitutes receives lashes (Rambam, Laws of Substitution)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:7:1",
+     "quote": "ימיר בהמה בבהמה",
+     "he": "רש״י: 'אלא בהמה' – ימיר בהמה בבהמה.",
+     "en": "Rashi: 'only an animal' – one substitutes an animal for an animal."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:7:2",
+     "quote": "וקדשי בדק הבית לא איקרו קרבן",
+     "he": "רש״י: בתמורה כתוב 'קרבן', וקדשי בדק הבית לא נקראו קרבן.",
+     "en": "Rashi: in the passage on substitution 'offering' is written, and Temple-maintenance items are not called an offering."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:8:1",
+     "quote": "מה מעשר קרבן יחיד הוא דעושה תמורה אף כל קרבן יחיד עושה תמורה יצאו קרבנות צבור",
+     "he": "רש״י: רבי שמעון סובר שקדשי בדק הבית נקראו קרבן, ולכן למד ממעשר: מה מעשר קרבן יחיד עושה תמורה, אף כל קרבן יחיד, ויצאו קרבנות ציבור.",
+     "en": "Rashi: Rabbi Shimon holds Temple-maintenance items are called an offering, so he derives from the tithe: just as the tithe, an individual's offering, makes a substitute, so all individual offerings, and communal offerings are excluded."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13a:7",
+     "quote": "שלא נאמר תמורה אלא בבהמה",
+     "he": "רבינו גרשום: לא נאמר תמורה אלא בבהמה, כפי שכתוב 'ואם בהמה אשר יקריבו ממנה'.",
+     "en": "Rabbeinu Gershom: substitution is stated only for an animal, as written 'and if it is an animal of which they bring'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13a:8",
+     "quote": "שהרי מעשר בכלל כל בהמה היה ולמה יצא להקיש",
+     "he": "רבינו גרשום: רבי שמעון מפרש את הטעם: שהרי מעשר היה בכלל כל בהמה, ולמה יצא – להקיש.",
+     "en": "Rabbeinu Gershom: Rabbi Shimon explains the reason: the tithe was included in all animals, so why was it singled out – to compare."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:11",
+     "quote": "הָעוֹפוֹת וְהַמְּנָחוֹת אֵינָן עוֹשִׂין תְּמוּרָה",
+     "he": "הרמב״ם: העופות והמנחות אינם עושים תמורה.",
+     "en": "Rambam: birds and meal offerings do not make a substitute."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:1",
+     "quote": "כָּל הַמֵּמִיר לוֹקֶה עַל כָּל בְּהֵמָה וּבְהֵמָה",
+     "he": "הרמב״ם: כל הממיר לוקה על כל בהמה ובהמה.",
+     "en": "Rambam: whoever substitutes receives lashes for each and every animal."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Kiddushin 7a:16:1",
+     "quote": "דשותפין אין ממירין כדאמר בתמורה",
+     "he": "התוספות (בקידושין): שותפין אין ממירין, כמו שנאמר בתמורה.",
+     "en": "Tosafot (in Kiddushin): partners do not substitute, as stated in Temurah."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 13a:4",
+     "quote": "דלדינא אין ביניהם מחלוקת",
+     "he": "הרש״ש: התוספות יום טוב כתב שלדינא אין מחלוקת בין התנא של המשנה לרבי שמעון.",
+     "en": "Rashash: Tosafot Yom Tov wrote that as to the law there is no dispute between the mishna's tanna and Rabbi Shimon."
+    },
+    {
+     "who": {
+      "he": "תוספות יום טוב",
+      "en": "Tosafot Yom Tov"
+     },
+     "ref": "Tosafot Yom Tov on Mishnah Temurah 1:6:1",
+     "quote": "כולי מתני' ר\"ש היא",
+     "he": "התוספות יום טוב: לגרסה זו כל המשנה היא דברי רבי שמעון.",
+     "en": "Tosafot Yom Tov: according to this reading the whole mishna is Rabbi Shimon's."
+    },
+    {
+     "who": {
+      "he": "פתח עינים",
+      "en": "Petach Einayim"
+     },
+     "ref": "Petach Einayim on Horayot 6b:1",
+     "quote": "קשה דר\"ש ס\"ל בתמורה דף י\"ג לימוד אחר",
+     "he": "הפתח עינים: קשה, שרבי שמעון סובר בתמורה י״ג לימוד אחר (מעשר) מהלימוד של רש״י בהוריות ('לשון יחיד').",
+     "en": "Petach Einayim: difficult, since Rabbi Shimon holds in Temurah 13 a different derivation (the tithe) from the one Rashi gives in Horayot ('singular language')."
+    },
+    {
+     "who": {
+      "he": "קרית ספר",
+      "en": "Kiryat Sefer"
+     },
+     "ref": "Kiryat Sefer on Mishneh Torah, Substitution 1:1:1",
+     "quote": "שלא ימיר בהמת קדש בבהמה אחרת",
+     "he": "הקרית ספר: האזהרה היא שלא ימיר בהמת קדש בבהמה אחרת, שנאמר 'לא יחליפנו ולא ימיר'.",
+     "en": "Kiryat Sefer: the prohibition is not to substitute a consecrated animal with another animal, as it says 'he shall not alter it nor substitute it'."
+    }
+   ]
+  },
+  {
+   "amud": "a",
+   "lines": [
+    10,
+    14
+   ],
+   "he": {
+    "title": "האם קדשי בדק הבית נקראו 'קרבן'",
+    "gemara": "הברייתא ממעטת קדשי בדק הבית מ'קרבן'; מקשה הגמרא מברייתא אחרת שבה קדשי בדק הבית נקראו 'קרבן' לעניין שחוטי חוץ. רבי חנינא מתרץ שזו רבי שמעון וזו רבנן. ומקשים על רבנן 'ונקרב את קרבן ה'', ומשיבים: 'קרבן ה'' נקרא, 'קרבן לה'' לא."
+   },
+   "en": {
+    "title": "Are Temple-maintenance items called 'korban'?",
+    "gemara": "A baraita excludes Temple-maintenance items by the word 'offering'; the Gemara objects from another baraita in which they are called 'offering' regarding slaughter outside. Rabbi Hanina resolves: one is Rabbi Shimon, the other the Rabbis. Against the Rabbis: 'we brought the Lord's offering'; answer: 'the Lord's offering' they are called, 'an offering to the Lord' they are not."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:11:2",
+     "quote": "סתמן בעלי מומין ואינן ראויין לאהל מועד מ\"מ קרבן איקרו",
+     "he": "רש״י: קדשי בדק הבית בדרך כלל בעלי מומים ואינם ראויים לאהל מועד, ובכל זאת נקראו קרבן.",
+     "en": "Rashi: Temple-maintenance items are usually blemished and not fit for the Tent of Meeting, yet they are called an offering."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:13:1",
+     "quote": "דמתניתין איקרו קרבן ומש\"ה ממעט להו איהו מהיקשא דמעשר בהמה ולא מקרבן",
+     "he": "רש״י: לרבי שמעון, במשנה, הם נקראו קרבן, ולכן הוא ממעט אותם מהיקש מעשר בהמה ולא מ'קרבן'.",
+     "en": "Rashi: for Rabbi Shimon, in the mishna, they are called an offering, so he excludes them from the comparison to the animal tithe and not from 'offering'."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:14:1",
+     "quote": "דההוא הוי משמע קרבן סתמא אבל השתא לא משמע קרבן סתמא",
+     "he": "רש״י: 'קרבן ה'' אינו משמע 'קרבן' סתם, אלא דורון.",
+     "en": "Rashi: 'the Lord's offering' does not denote a plain 'offering'."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13a:9",
+     "quote": "ואלו לא נקדשו להקריב עצמן אלא לדמיהן",
+     "he": "רבינו גרשום: בברייתא ההו״א שיהיו חייבים משום שחוטי חוץ, ואילו הם לא נקדשו להקרבה אלא לדמיהם.",
+     "en": "Rabbeinu Gershom: the baraita first supposes liability for slaughter outside, although they were consecrated for their value and not to be offered."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13a:10",
+     "quote": "ולא למעוטי קרבנות בדק הבית",
+     "he": "רבינו גרשום: רבי מפרש שמעשר יצא לדרשה אחרת ולא למעט קרבנות בדק הבית, כי לדעתו לא נקראו קרבן.",
+     "en": "Rabbeinu Gershom: Rabbi explains the tithe was singled out for another derivation and not to exclude Temple-maintenance items, since in his view they are not called offerings."
+    },
+    {
+     "who": {
+      "he": "רע״ב",
+      "en": "Bartenura"
+     },
+     "ref": "Bartenura on Mishnah Temurah 7:1:1",
+     "quote": "לְעֵיל בְּסוֹף פֶּרֶק קַמָּא מְמַעֲטִינַן לְקָדְשֵׁי בֶּדֶק הַבַּיִת",
+     "he": "הרע״ב (במשנה ז): בסוף פרק ראשון ממעטים קדשי בדק הבית, שאינם עושים תמורה.",
+     "en": "Bartenura (on Mishna 7:1): at the end of the first chapter we exclude Temple-maintenance items, which do not make a substitute."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Bechukotai 68:1",
+     "quote": "פירושו תשורה ודורון ואינו נקרא קרבן סתם",
+     "he": "המלבי״ם: כשאמר 'קרבן ה'' פירושו תשורה ודורון ואינו נקרא קרבן סתם; אבל 'קרבן לה'' מוסב על 'יקריבו לה' קרבן'.",
+     "en": "Malbim: when it says 'the Lord's offering' it means a gift and is not called a plain 'offering'; but 'an offering to the Lord' refers back to 'they bring an offering to the Lord'."
+    },
+    {
+     "who": {
+      "he": "מלבי״ם",
+      "en": "Malbim"
+     },
+     "ref": "Malbim on Leviticus, Achrei Mot 91:1",
+     "quote": "לכלול גם קדשי בדק הבית שנקראים בשם קרבן",
+     "he": "המלבי״ם (אחרי מות): הוסיף שם 'קרבן' כדי לכלול גם קדשי בדק הבית שנקראים קרבן.",
+     "en": "Malbim (Acharei Mot): the word 'offering' was added to include also Temple-maintenance items that are called an offering."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:9:1",
+     "quote": "לא מקרו קרבן לה' רק סתם קרבן",
+     "he": "התורה תמימה: קדשי בדק הבית נקראו 'קרבן ה'' אך לא 'קרבן לה'', אלא קרבן סתם.",
+     "en": "Torah Temimah: Temple-maintenance items are called 'the Lord's offering' but not 'an offering to the Lord', only a plain offering."
+    },
+    {
+     "who": {
+      "he": "משך חכמה",
+      "en": "Meshekh Chokhmah"
+     },
+     "ref": "Meshekh Chokhmah, Mattot 35",
+     "quote": "לכן לא אמר ונקרב קרבן לד'",
+     "he": "המשך חכמה: 'ונקרב את קרבן ה'' ולא 'קרבן לה'' – כי הקרבנו משל ה'.",
+     "en": "Meshekh Chokhmah: 'we brought the Lord's offering' and not 'an offering to the Lord' – because we offered of what is the Lord's."
+    },
+    {
+     "who": {
+      "he": "ביאור לספר המצוות לרס״ג",
+      "en": "Commentary on Sefer Hamitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Negative Commandments 264:121",
+     "quote": "מוקמינן לי' בבהמה שכבר נתקדשה למזבח",
+     "he": "הפירוש לספר המצוות לרס״ג: מהברייתא ומרש״י רואים שפסוק 'אם בהמה אשר יקריבו ממנה קרבן' עוסק בבהמה שכבר נתקדשה למזבח.",
+     "en": "The commentary on Rasag's Sefer Hamitzvot: from the baraita and Rashi we see that the verse 'if it is an animal of which they bring an offering' speaks of an animal already consecrated for the altar."
+    }
+   ]
+  },
+  {
+   "amud": "ab",
+   "lines": [
+    15,
+    1
+   ],
+   "he": {
+    "title": "'לא יבקר' במעשר: ארבעת הפרטים של רבי שמעון",
+    "gemara": "הברייתא שואלת מדוע נאמר 'לא יבקר... ולא ימירנו' במעשר והרי כבר נאמר 'לא יחליפנו'. רבי שמעון: מעשר בכלל היה ויצא לומר לך: מה מעשר קרבן יחיד, קרבן מזבח, דבר שבא בחובה ודבר שאינו בשותפות – אף כל קרבן כך.",
+    "halakha": "סתמא דמתניתין כרבי שמעון, וקיימא לן כמותו (תורה תמימה)."
+   },
+   "en": {
+    "title": "'He shall not inquire' regarding the tithe: Rabbi Shimon's four features",
+    "gemara": "The baraita asks why 'he shall not inquire... nor substitute it' is said of the tithe when 'he shall not alter it' was already said. Rabbi Shimon: the tithe was included and singled out to tell you: just as the tithe is an individual's offering, an altar offering, an obligatory one and not held in partnership – so every offering that makes a substitute.",
+    "halakha": "The anonymous mishna is like Rabbi Shimon, and we rule like him (Torah Temimah)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:15:1",
+     "quote": "ליכא פלוגתא אלא כולה ר\"ש",
+     "he": "רש״י: בלשון אחרת, במשנה אין מחלוקת אלא כולה רבי שמעון.",
+     "en": "Rashi: in another version, there is no dispute in the mishna; all of it is Rabbi Shimon."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:15:2",
+     "quote": "דמשמע כל הקדשים עבדי תמורה ומעשר בכלל",
+     "he": "רש״י: 'לא יחליפנו' משמע שכל הקדשים עושים תמורה ומעשר בכלל.",
+     "en": "Rashi: 'he shall not alter it' implies all consecrated animals make a substitute, the tithe included."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:16:1",
+     "quote": "והאי ברייתא כולה רבי שמעון היא דאית ליה קדשי ב\"ה איקרו קרבן",
+     "he": "רש״י: ברייתא זו כולה רבי שמעון, שסובר שקדשי בדק הבית נקראו קרבן.",
+     "en": "Rashi: this baraita is entirely Rabbi Shimon's, who holds Temple-maintenance items are called an offering."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13a:17:2",
+     "quote": "יהיה לך ולא של שותפות",
+     "he": "רש״י: 'ודבר שאינו בשותפות' – 'יהיה לך' ולא של שותפות.",
+     "en": "Rashi: 'not held in partnership' – 'it shall be yours' and not a partnership's."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Substitution 1:12",
+     "quote": "קָרְבְּנוֹת בֶּדֶק הַבַּיִת אֵינָן עוֹשִׂין תְּמוּרָה שֶׁנֶּאֱמַר בְּמַעֲשֵׂר",
+     "he": "הרמב״ם פוסק כדברי רבי שמעון: קרבנות בדק הבית אינם עושים תמורה, שנאמר במעשר 'לא יבקר'.",
+     "en": "Rambam rules like Rabbi Shimon: Temple-maintenance offerings do not make a substitute, as said of the tithe 'he shall not inquire'."
+    },
+    {
+     "who": {
+      "he": "ריטב״א",
+      "en": "Ritva"
+     },
+     "ref": "Ritva on Chullin 69b:1",
+     "quote": "הקשת כל הקדשי' למעש'",
+     "he": "הריטב״א (בחולין) מביא את בעל המאור, שההיקש הוא של כל הקדשים למעשר ולא של תמורה למעשר דווקא.",
+     "en": "Ritva (in Chullin) cites the Ba'al HaMaor that the comparison is of all consecrated animals to the tithe, not of substitution alone."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:33:4",
+     "quote": "לא ללמד על עצמו יצא אלא ללמד על הכלל כולו יצא",
+     "he": "התורה תמימה: כלל בידינו שדבר שהיה בכלל ויצא מן הכלל ללמד, לא ללמד על עצמו יצא אלא ללמד על הכלל כולו.",
+     "en": "Torah Temimah: the rule is that something included in a general category and singled out to teach was singled out to teach about the whole category, not about itself."
+    },
+    {
+     "who": {
+      "he": "תורה תמימה",
+      "en": "Torah Temimah"
+     },
+     "ref": "Torah Temimah on Torah, Leviticus 27:33:4",
+     "quote": "ואחרי שסתמא דמתני' כר\"ש קי\"ל כותיה",
+     "he": "התורה תמימה: מאחר שסתם המשנה כרבי שמעון, קיימא לן כמותו.",
+     "en": "Torah Temimah: since the anonymous mishna is like Rabbi Shimon, we rule like him."
+    },
+    {
+     "who": {
+      "he": "ביאור לספר המצוות לרס״ג",
+      "en": "Commentary on Sefer Hamitzvot of Rasag"
+     },
+     "ref": "Commentary on Sefer Hamitzvot of Rasag, Negative Commandments 219:7",
+     "quote": "ומנ\"ל דיצא ללמד על כל הכלל למעוטי קדשי בדה\"ב וקרבנות צבור",
+     "he": "הפירוש לרס״ג שואל: מנין שמעשר יצא ללמד על כל הכלל, למעט קדשי בדק הבית וקרבנות ציבור, ושמא יצא לדון בדבר החדש?",
+     "en": "The commentary on Rasag asks: how do we know the tithe was singled out to teach about the whole category, to exclude Temple-maintenance items and communal offerings, and not merely to discuss a novel matter?"
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    2,
+    6
+   ],
+   "he": {
+    "title": "רבי: מעשר יצא לידון בתמורת שמו ותמורת גופו",
+    "gemara": "רבי אומר שמעשר יצא לידון בתמורת שמו ותמורת גופו: תמורת שמו קריבה ונגאלת ואינה חלה אלא על דבר הראוי; תמורת גופו אינה קריבה ואינה נגאלת וחלה אף על בעל מום. הגמרא מסבירה שמפני שיצא לידון בדבר החדש אין לך בו אלא חידושו."
+   },
+   "en": {
+    "title": "Rabbi: the tithe was singled out for substitution of its name and of its body",
+    "gemara": "Rabbi says the tithe was singled out to discuss substitution of its name and of its body: the substitute of its name is offered and redeemed and takes effect only on a fit animal; the substitute of its body is neither offered nor redeemed and takes effect even on a blemished animal. The Gemara explains that since it was singled out to discuss a novel matter, it has only its novelty."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:2:1",
+     "quote": "אלמא אית ליה לרבי דקדשי בדק הבית לא איקרו קרבן",
+     "he": "רש״י: מכאן שלרבי קדשי בדק הבית לא נקראו קרבן.",
+     "en": "Rashi: hence for Rabbi Temple-maintenance items are not called an offering."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:2:2",
+     "quote": "שאם קרא לעשירי תשיעי ולאחד עשר עשירי שניהן קדושין והיינו תמורת שמו",
+     "he": "רש״י: תמורת שמו היא כשקרא לעשירי 'תשיעי' ולאחד עשר 'עשירי' – שניהם קדושים.",
+     "en": "Rashi: substitution of its name is when one called the tenth 'ninth' and the eleventh 'tenth' – both are sanctified."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:3:2",
+     "quote": "הן הן קריבין ואין תמורתן קריבין",
+     "he": "רש״י: תמורת גופו אינה קריבה, כי בבכור נאמר 'הן הן קריבין' ולא תמורתן.",
+     "en": "Rashi: the substitute of its body is not offered, because of the firstborn it says 'they themselves are offered' and not their substitutes."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:4:1",
+     "quote": "כמעשר דחל על בעל מום ונפקא מינה לאכלו בקדושת מעשר שלא ישחט באיטליז ולא ישקל בליטרא",
+     "he": "רש״י: תמורת גופו חלה על בעל מום כמו המעשר, ונפקא מינה לאוכלו בקדושת מעשר שלא ישחט באיטליז ולא ישקל בליטרא.",
+     "en": "Rashi: the substitute of its body takes effect on a blemished animal like the tithe, with the consequence that it is eaten with tithe sanctity and not slaughtered at the market or weighed by the pound."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 13b:2:3",
+     "quote": "דקיימא לן (בכורות דף ס.) דשלשתן מקודשין",
+     "he": "התוספות: תמורת שמו – אם קרא לעשירי תשיעי ולתשיעי עשירי ולאחד עשר עשירי, קיימא לן בבכורות ששלשתם מקודשים.",
+     "en": "Tosafot: substitution of its name – if he called the tenth ninth, the ninth tenth and the eleventh tenth, we rule in Bekhorot that all three are sanctified."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Temurah 13b:2:1",
+     "quote": "דסבירא ליה לרבי דלקרבן יחיד ולמעוטי צבור ושותפין לא איצטריך שהרי כל הפרשה דתמורה בלשון יחיד נאמרה",
+     "he": "התוספות: לרבי לא היה צריך את מעשר למעט ציבור ושותפין, שהרי כל פרשת תמורה נאמרה בלשון יחיד.",
+     "en": "Tosafot: Rabbi did not need the tithe to exclude the community and partners, since the whole passage on substitution is stated in the singular."
+    },
+    {
+     "who": {
+      "he": "תוספות",
+      "en": "Tosafot"
+     },
+     "ref": "Tosafot on Zevachim 114b:1:1",
+     "quote": "כעין דבר שהיה בכלל ויצא לידון בדבר החדש",
+     "he": "התוספות (בזבחים) משווים 'נתקו הכתוב' לכעין דבר שהיה בכלל ויצא לידון בדבר החדש, כמו בסוף פרק ראשון בתמורה.",
+     "en": "Tosafot (in Zevachim) compare 'the verse detached it' to something included in a category and singled out to discuss a novel matter, as at the end of the first chapter of Temurah."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13b:3",
+     "quote": "ותמורת שמו נגאלת מ\"ט משום דשלמים נגאלין כשאר קדשים",
+     "he": "רבינו גרשום: תמורת שמו נגאלת משום ששלמים נגאלים כשאר קדשים.",
+     "en": "Rabbeinu Gershom: the substitute of its name is redeemed because peace offerings are redeemed like other consecrated animals."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13b:8",
+     "quote": "שיצא לידון בדבר החדש דתמורת שמו קרבה ונגאלת",
+     "he": "רבינו גרשום: רב הונא: מפני שיצא לידון בדבר החדש – תמורת שמו קרבה ונגאלת, ואין לך בו אלא חידושו.",
+     "en": "Rabbeinu Gershom: Rav Huna: because it was singled out to discuss a novel matter – the substitute of its name is offered and redeemed – it has only its novelty."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 13b:2",
+     "quote": "שא\"ח אלא ע\"ד הראוי סברא היא",
+     "he": "הרש״ש: על רש״י ד״ה לא – הוא מציין שתמורת שמו חלה רק על דבר הראוי, כסברא.",
+     "en": "Rashash: on Rashi's comment, he notes that the substitute of its name takes effect only on a fit item, as reasoning."
+    },
+    {
+     "who": {
+      "he": "אור שמח",
+      "en": "Ohr Sameach"
+     },
+     "ref": "Ohr Sameach on Mishneh Torah, Firstlings 8:2:1",
+     "quote": "ותמורת שמו בעי להיות האחד עשר ראוי להיות מעשר",
+     "he": "האור שמח: לדעתו 'ראוי' פירושו כמניין – תמורת שמו צריך שהאחד עשר יהיה ראוי להיות מעשר, מטלאים שלא נתעשרו.",
+     "en": "Ohr Sameach: in his view 'fit' means by count – for the substitute of its name the eleventh must be fit to be tithe, from lambs not yet tithed."
+    },
+    {
+     "who": {
+      "he": "חתם סופר",
+      "en": "Chatam Sofer"
+     },
+     "ref": "Responsa Chatam Sofer, Yoreh De'ah 6:5",
+     "quote": "אין לך בו אלא חידושו באיסור דאורייתא החמורים ולא בדרבנן דקילי",
+     "he": "החתם סופר: הכלל 'אין לך בו אלא חידושו' נאמר באיסורי תורה החמורים ולא בדרבנן.",
+     "en": "Chatam Sofer: the rule 'it has only its novelty' applies to severe Torah prohibitions and not rabbinic ones."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    7,
+    11
+   ],
+   "he": {
+    "title": "עולה הבאה מן המותרות: האם עושה תמורה",
+    "gemara": "רב נחמן בר יצחק שואל לרבא: האם רק עולת חובה עושה תמורה לרבי שמעון? רבא משיב שגם נדבה, וההגבלה 'דבר שבא בחובה' באה למעט עולה הבאה מן המותרות. הגמרא מבררת שרבי שמעון סובר כרבי אליעזר שמותרות לנדבת יחיד, אך חולק שאינה עושה תמורה.",
+    "halakha": "קיימא לן שהמותרות הולכים לנדבות ציבור (צפנת פענח)."
+   },
+   "en": {
+    "title": "A burnt offering from surplus funds: does it make a substitute?",
+    "gemara": "Rav Nahman bar Yitzhak asks Rava: for Rabbi Shimon, does only an obligatory burnt offering make a substitute? Rava answers that a voluntary one does too; the qualification 'comes as an obligation' excludes a burnt offering from surplus. The Gemara clarifies that Rabbi Shimon agrees with Rabbi Eliezer that surplus goes to an individual's offering, but disagrees that it makes a substitute.",
+    "halakha": "We rule that surplus goes to communal gift offerings (Tzafnat Pa'neach)."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:8:1",
+     "quote": "וכגון הפריש מעות לחטאתו ואשמו וניתותרו מביא באותן דמים עולה",
+     "he": "רש״י: מותרות – כגון שהפריש מעות לחטאתו ואשמו וניתותרו, מביא באותן דמים עולה.",
+     "en": "Rashi: surplus – e.g. one set aside money for his sin or guilt offering and some remained; he brings a burnt offering with that money."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:9:1",
+     "quote": "לנדבת צבור אזלי",
+     "he": "רש״י: המותרות הולכים לנדבת ציבור, לשופרות.",
+     "en": "Rashi: the surplus goes to communal gift offerings, to the shofar chests."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:10:1",
+     "quote": "הבעלים עצמן מביאין בדמים עולה ואינה עולה להן לחובתן אלא לשם דורון הוא",
+     "he": "רש״י: נדבת יחיד – הבעלים מביאים בדמים עולה, ואינה עולה לחובתם אלא כדורון.",
+     "en": "Rashi: an individual's gift – the owners bring a burnt offering with the money, not counting toward their obligation but as a gift."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:11:1",
+     "quote": "דמותרות לנדבת יחיד אזלי דלהכי אצטריך למעוטיה מתמורה",
+     "he": "רש״י: רבי שמעון סובר כרבי אליעזר שהמותרות לנדבת יחיד, ולכן צריך למעט אותם מתמורה.",
+     "en": "Rashi: Rabbi Shimon agrees that surplus goes to an individual's gift, so it must be excluded from substitution."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13b:10",
+     "quote": "דהא אמרי רבנן מותרות לנדבת ציבור אזלן וציבור לא עבדי תמורה",
+     "he": "רבינו גרשום: עולה הבאה מן המותרות לא עושה תמורה, שהרי אמרו רבנן שהמותרות לנדבת ציבור, ובציבור אין תמורה.",
+     "en": "Rabbeinu Gershom: a burnt offering from surplus does not make a substitute, since the Rabbis said surplus goes to communal gifts, and there is no substitution in the community."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Sacrifices Rendered Unfit 5:9",
+     "quote": "מוֹתְרֵיהֶם יִפְּלוּ לִנְדָבָה וְיִקָּרְבוּ עוֹלוֹת",
+     "he": "הרמב״ם: מותרי החטאות והאשמות יפלו לנדבה ויקרבו עולות.",
+     "en": "Rambam: the surplus of sin and guilt offerings falls to gift offerings and is offered as burnt offerings."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Sheqel Dues 2:2:1",
+     "quote": "מבואר דר\"ש ס\"ל דמותרות לנדבת יחיד אזלא",
+     "he": "הצפנת פענח: בתמורה י״ג ע״ב מבואר שרבי שמעון סובר שהמותרות לנדבת יחיד, ואילו כאן מוכח שסובר לנדבת ציבור, ויש לתרץ.",
+     "en": "Tzafnat Pa'neach: in Temurah 13b it is stated that Rabbi Shimon holds surplus goes to an individual's gift, while here it is shown he holds communal gifts, which must be reconciled."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 7:4:1",
+     "quote": "דאנן קי\"ל כמ\"ד דמותרות לנדבות ציבור אזלי",
+     "he": "הצפנת פענח: אנו פוסקים כמי שאמר שהמותרות לנדבות ציבור.",
+     "en": "Tzafnat Pa'neach: we rule like the one who said surplus goes to communal gift offerings."
+    }
+   ]
+  },
+  {
+   "amud": "b",
+   "lines": [
+    12,
+    16
+   ],
+   "he": {
+    "title": "בעיית רבי אבין: ממירין וחוזרין וממירין",
+    "gemara": "הגמרא מקשה על רבי שמעון מבעיית רבי אבין: האם אשם שהמיר בו, ונתכפר באחר, וניתק לעולה, חוזר וממיר. מתרצים שרבי אבין שאל אם יש תנא שסובר כרבי שמעון וכרבי אליעזר: בשני גופים וקדושה אחת מה הדין, ואם תאמר כך, בשתי קדושות וגוף אחד – תיבעי."
+   },
+   "en": {
+    "title": "Rabbi Avin's dilemma: substituting again",
+    "gemara": "The Gemara objects from Rabbi Avin's dilemma: a guilt offering for which one substituted, then atoned with another, and the first was turned into a burnt offering – may one substitute again? It answers that Rabbi Avin asked whether a tanna holds like both Rabbi Shimon and Rabbi Eliezer: with two bodies and one sanctity what is the law, and if so, with two sanctities and one body – the question stands."
+   },
+   "rishonim": [
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:12:3",
+     "quote": "אמר רבי יוחנן אליבא דרבי שמעון אין ממירין וחוזרין וממירין היכא דקאים בקדושתיה",
+     "he": "רש״י: רבי יוחנן אמר לרבי שמעון שאין ממירין וחוזרין וממירין כשהבהמה עומדת בקדושתה; וכאן שואל בקדושה אחרת.",
+     "en": "Rashi: Rabbi Yohanan said for Rabbi Shimon that one does not substitute and substitute again where the animal stands in its sanctity; here he asks about another sanctity."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:14:1",
+     "quote": "דסבירא ליה כרבי אליעזר וכר' יוחנן",
+     "he": "רש״י: אם יש תנא שסובר כרבי אליעזר וכרבי יוחנן.",
+     "en": "Rashi: if there is a tanna who holds like Rabbi Eliezer and like Rabbi Yohanan."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:15:1",
+     "quote": "דהיינו הפריש אשם להתכפר בו והמיר בו והומם וחיללו על אחר",
+     "he": "רש״י: שני גופין וקדושה אחת – הפריש אשם, המיר בו, הומם וחיללו על אחר.",
+     "en": "Rashi: two bodies and one sanctity – he set aside a guilt offering, substituted for it, it was blemished and he redeemed it on another."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:16:1",
+     "quote": "דהיינו נתכפר באשם אחר ונמצא ראשון האבוד וניתק לעולה",
+     "he": "רש״י: שתי קדושות וגוף אחד – נתכפר באשם אחר ונמצא הראשון האבוד וניתק לעולה.",
+     "en": "Rashi: two sanctities and one body – he atoned with another guilt offering, the lost first one was found and turned into a burnt offering."
+    },
+    {
+     "who": {
+      "he": "רש״י",
+      "en": "Rashi"
+     },
+     "ref": "Rashi on Temurah 13b:16:2",
+     "quote": "לשון ירושלמי כמו תיקו בלשון בבלי",
+     "he": "רש״י: 'תיבעי' הוא לשון ירושלמי, כמו 'תיקו' בלשון בבלי.",
+     "en": "Rashi: 'tibe'ei' is Yerushalmi language, like 'teiku' in Babylonian language."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13b:13",
+     "quote": "בב' גופין וקדושה אחת מאי היינו בלא נתכפר",
+     "he": "רבינו גרשום: בשני גופין וקדושה אחת – היינו כשלא נתכפר.",
+     "en": "Rabbeinu Gershom: two bodies and one sanctity – that is where atonement had not been achieved."
+    },
+    {
+     "who": {
+      "he": "רבינו גרשום",
+      "en": "Rabbeinu Gershom"
+     },
+     "ref": "Rabbeinu Gershom on Temurah 13b:12",
+     "quote": "אי אליבא דר' שמעון דאמר ממעשר ילפינן",
+     "he": "רבינו גרשום: בלשון אחר – אם הדבר לפי רבי שמעון שלומד ממעשר.",
+     "en": "Rabbeinu Gershom: in another version – if it is according to Rabbi Shimon, who learns from the tithe."
+    },
+    {
+     "who": {
+      "he": "רמב״ם",
+      "en": "Rambam"
+     },
+     "ref": "Mishneh Torah, Appraisals and Devoted Property 7:6",
+     "quote": "הֲרֵי הוּא סָפֵק אִם מוֹסִיף עָלֶיהָ חֹמֶשׁ",
+     "he": "הרמב״ם: באשם שניתק לעולה, ספק אם מוסיף חומש.",
+     "en": "Rambam: for a guilt offering turned into a burnt offering, it is a doubt whether he adds a fifth."
+    }
+   ],
+   "acharonim": [
+    {
+     "who": {
+      "he": "רש״ש",
+      "en": "Rashash"
+     },
+     "ref": "Rashash on Temurah 9b:1",
+     "quote": "אליבא דר' אלעזר דס\"ל דלנדבת יחיד אזלי ועושה תמורה",
+     "he": "הרש״ש: בעיית רבי אבין היא לרבי אלעזר, שסובר שהמותרות לנדבת יחיד ועושה תמורה.",
+     "en": "Rashash: Rabbi Avin's dilemma is according to Rabbi Eliezer, who holds surplus goes to an individual's gift and makes a substitute."
+    },
+    {
+     "who": {
+      "he": "צפנת פענח",
+      "en": "Tzafnat Pa'neach"
+     },
+     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 7:4:1",
+     "quote": "אי לאו דהקדש שני צריך להוסיף עליו חומש",
+     "he": "הצפנת פענח (על הרמב״ם בדין החומש): אף שפוסקים שהמותרות לנדבות ציבור, אי לאו דהקדש שני צריך להוסיף עליו חומש.",
+     "en": "Tzafnat Pa'neach (on Rambam's law of the fifth): although we rule that surplus goes to communal gifts, were it not for [a second consecration] he would need to add a fifth."
+    }
+   ]
+  }
+ ]
+}
